@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29 12:17",
+ "generated_at": "2026-11-29 14:23",
  "raw_total": 140,
  "items": [
   {
@@ -43,6 +43,16 @@
    "score": 40
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美银“撕报告”后总结：“基本面”还重要吗？叙事为先！",
+   "link": "https://wallstreetcn.com/articles/3786928",
+   "time": "11-29 05:18",
+   "summary": "美国中期选举次日，AI股大涨，理由是监管收紧将放缓AI扩张步伐，利好行业；隔天同一批股票暴跌，理由是监管收紧将伤害AI，利空行业。美银（BofA）股票衍生品团队用这48小时内的戏剧性翻转，为2026年的市场画了一幅精准素描—— 在当今市场，驱动价格的不是基本面，而是叙事与注意力。 美银在其2027年展望报告《注意力是你拥有的一切（Attention Is All You Have）》中明确指出， ",
+   "comment": "",
+   "score": 39
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Amazon Earnings, The Chip Question, About Agents",
@@ -70,17 +80,7 @@
    "time": "11-29 01:00",
    "summary": "11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 首先是议息前的非农数据。 美国11月非农下周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。 其次关注黄仁勋与英伟达。 黄仁勋将出席参议院银行委",
    "comment": "",
-   "score": 35
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？",
-   "link": "https://wallstreetcn.com/articles/3786914",
-   "time": "11-28 11:31",
-   "summary": "野村证券警告 ，美联储当前缺乏转向鸽派的宏观依据，但一场由\"替罪羊\"引发的“小型金融冲击”，或将成为其政策转向的导火索——候选对象包括一家小型新云公司或科技投资基金的倒闭，而非超大规模科技巨头。 据追风交易台，野村证券首席策略师Naka Matsuzawa在11月27日发布的宏观策略周报中指出， 近期美国经济数据持续强劲，通胀与增长均未给美联储提供任何暂停加息的理由 。然而，科技板块信用利差持续走",
-   "comment": "",
-   "score": 32
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -91,6 +91,16 @@
    "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
    "comment": "",
    "score": 31
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储转鸽的催化剂：一家小型新云公司倒闭，引爆一场“小型金融危机”？",
+   "link": "https://wallstreetcn.com/articles/3786914",
+   "time": "11-28 11:31",
+   "summary": "野村证券警告 ，美联储当前缺乏转向鸽派的宏观依据，但一场由\"替罪羊\"引发的“小型金融冲击”，或将成为其政策转向的导火索——候选对象包括一家小型新云公司或科技投资基金的倒闭，而非超大规模科技巨头。 据追风交易台，野村证券首席策略师Naka Matsuzawa在11月27日发布的宏观策略周报中指出， 近期美国经济数据持续强劲，通胀与增长均未给美联储提供任何暂停加息的理由 。然而，科技板块信用利差持续走",
+   "comment": "",
+   "score": 30
   },
   {
    "group": "快讯",
@@ -133,16 +143,6 @@
    "score": 27
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力",
-   "link": "https://wallstreetcn.com/articles/3786923",
-   "time": "11-29 01:27",
-   "summary": "在单季净值暴跌65%、管理规模从约400亿美元高点急速缩水之后，25岁的Leopold Aschenbrenner没有写一封简短的道歉信，而是交出了一份167页的投资者信。据彭博和华尔街日报此前报道，其掌舵的Situational Awareness基金第三季度净值下跌65%，7月单月净跌67%。这封信没有回避亏损数字，但也没有下调任何预测——恰恰相反，基金越小，预测越大。 信中核心判断是： 超级",
-   "comment": "",
-   "score": 26
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "An Interview With Eric Seufert About Agentic Commerce",
@@ -161,6 +161,16 @@
    "summary": "November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%.",
    "comment": "",
    "score": 25
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力",
+   "link": "https://wallstreetcn.com/articles/3786923",
+   "time": "11-29 01:27",
+   "summary": "在单季净值暴跌65%、管理规模从约400亿美元高点急速缩水之后，25岁的Leopold Aschenbrenner没有写一封简短的道歉信，而是交出了一份167页的投资者信。据彭博和华尔街日报此前报道，其掌舵的Situational Awareness基金第三季度净值下跌65%，7月单月净跌67%。这封信没有回避亏损数字，但也没有下调任何预测——恰恰相反，基金越小，预测越大。 信中核心判断是： 超级",
+   "comment": "",
+   "score": 24
   },
   {
    "group": "AI与数据",
@@ -189,16 +199,6 @@
    "link": "https://wallstreetcn.com/articles/3786911",
    "time": "11-28 10:25",
    "summary": "AI算力租赁市场出现新的价格信号。马斯克最新透露称， 面向大规模、高带宽AI训练的GPU集群租金正在显著上涨，而小规模算力租赁价格反而下跌。 马斯克周六在社交平台X上表示， 谷歌有意向SpaceX租用更多算力资源 。这一表态源于市场对谷歌与Anthropic谁会成为SpaceX更大算力客户的讨论。马斯克回应称： “不确定谁会租得更多，但谷歌已经表达了向我们租用更多算力的意愿。” 除了透露潜在客户需",
-   "comment": "",
-   "score": 20
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "40%！美国家庭股票敞口创历史新高，AI暴跌之际仍在疯狂买入",
-   "link": "https://wallstreetcn.com/articles/3786910",
-   "time": "11-28 09:55",
-   "summary": "美国家庭对股市的押注已达到有史以来最高水平，即便AI股票近期大幅下挫，散户资金仍源源不断涌入。这场长达四年的牛市正将数以百万计的普通投资者推向前所未有的风险敞口，而他们的财富走向，也将在很大程度上左右市场能否企稳。 据德意志银行对EPFR数据的分析， 今年流入追踪美股的ETF及共同基金的新增资金已超过4500亿美元，有望创下历史纪录。即便在过去一个月AI交易全面瓦解、市场剧烈震荡之际，仅11月截至",
    "comment": "",
    "score": 20
   },
