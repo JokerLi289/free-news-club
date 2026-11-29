@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29 21:13",
+ "generated_at": "2026-11-30 00:15",
  "raw_total": 140,
  "items": [
   {
@@ -123,16 +123,6 @@
    "score": 30
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Stock Market is Too Big to Fail",
-   "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-stock-market-is-too-big-to-fail/",
-   "time": "11-25 13:00",
-   "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
-   "comment": "",
-   "score": 29
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Thoughts on Verification Engineering in the Agentic SDLC",
@@ -141,6 +131,16 @@
    "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
    "comment": "",
    "score": 29
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Stock Market is Too Big to Fail",
+   "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-stock-market-is-too-big-to-fail/",
+   "time": "11-25 13:00",
+   "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
+   "comment": "",
+   "score": 28
   },
   {
    "group": "财经深度",
@@ -183,16 +183,6 @@
    "score": 24
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: The Anthropic IPO",
-   "link": "https://awealthofcommonsense.com/2026/11/talk-your-book-the-anthropic-ipo/",
-   "time": "11-16 13:00",
-   "summary": "On today's Talk Your Book we speak with Derek Yan from KraneShares about investing in public and private market AI companies, how to build an AI portfolio, the most important information from Anthropi",
-   "comment": "",
-   "score": 21
-  },
-  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "爆仓后依旧是焦点！“AI股神”第五封投资者信：超级智能将在2028年到来，明年AI收入破万亿美元，押注Anthropic、存储、现货算力",
@@ -210,7 +200,17 @@
    "time": "11-24 20:10",
    "summary": "Is the stock market too big to fail? The post The Most Powerful Force on Earth appeared first on A Wealth of Common Sense. ...",
    "comment": "",
-   "score": 18
+   "score": 17
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Biggest Losers of the Year",
+   "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-biggest-losers-of-the-year/",
+   "time": "11-18 13:00",
+   "summary": "On today’s show we discuss Jensen’s resignation, what this means for Nvidia, why the stock market isn’t down more, hubris is a risk, the end of the AI bubble, semiconductor valuations, hedge fund herd",
+   "comment": "",
+   "score": 12
   }
  ]
 }
