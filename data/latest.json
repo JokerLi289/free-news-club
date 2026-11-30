@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 02:19",
+ "generated_at": "2026-12-01 03:13",
  "raw_total": 188,
  "items": [
   {
@@ -53,14 +53,14 @@
    "score": 55
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "关税与能源通胀难解，辜朝明：美联储加息路径或“更慢但更长”",
-   "link": "https://wallstreetcn.com/articles/3786966",
-   "time": "11-30 06:48",
-   "summary": "美国经济呈现出罕见的不对称格局：宏观数据持续走强，微观体感却持续恶化。野村综合研究所首席经济学家辜朝明（Richard Koo）在最新报告中指出， 美联储主席沃什口中的“强劲经济”，实际只惠及约25%的美国人，其余75%的普通家庭正在承受切实的压力。 辜朝明的判断建立在一组反差鲜明的数据之上。美国第三季度GDP增速被上修至4.3%，失业率仅为4.1%，沃什在10月议息会后记者会上用“强劲”一词形容",
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Weekly Dose of Optimism #217",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-217",
+   "time": "10-30 12:58",
+   "summary": "Anduril BlueChip, OpenAI Science, Anthropic Drugs, Robot Brain Surgery, Readwise Books, Reta, Neuralink VOICE + Extra Doses",
    "comment": "",
-   "score": 50
+   "score": 45
   },
   {
    "group": "快讯",
@@ -70,17 +70,7 @@
    "time": "11-30 13:46",
    "summary": "土耳其正再度陷入外汇危机。央行净外汇资产跌破零，被迫通过技术手段实施变相加息，而此前四个月累计降息400基点的政策操作，如今看来代价高昂。 上周四， 土耳其央行（TCMB）悄然暂停一周期回购拍卖，将银行融资渠道推向利率走廊上限的隔夜窗口，实际融资成本从36%跳升至39%，相当于变相加息300基点。 整个过程没有会议，没有投票，没有声明。 原本押注12月10日央行降息100基点的交易员，已几乎全面撤",
    "comment": "",
-   "score": 45
-  },
-  {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #217",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-217",
-   "time": "10-30 12:58",
-   "summary": "Anduril BlueChip, OpenAI Science, Anthropic Drugs, Robot Brain Surgery, Readwise Books, Reta, Neuralink VOICE + Extra Doses",
-   "comment": "",
-   "score": 45
+   "score": 43
   },
   {
    "group": "AI与数据",
@@ -160,7 +150,7 @@
    "time": "11-26 23:02",
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
-   "score": 37
+   "score": 36
   },
   {
    "group": "快讯",
@@ -203,12 +193,12 @@
    "score": 30
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-   "link": "https://latent.space/p/canva/",
-   "time": "11-30 15:00",
-   "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "从发卡到受理，Visa在亚太启动智能体支付第二阶段测试",
+   "link": "https://wallstreetcn.com/articles/3786977",
+   "time": "11-30 07:28",
+   "summary": "近日，华尔街见闻获悉，Visa（维萨）已在亚太地区进一步拓展Agentic Ready计划，将智能体支付测试从发卡端推进到商户受理端。 据悉，该计划第二阶段于11月中下旬启动，首批参与机构超过50家，包括收单机构、支付服务商、支付网关和部分商户。它们将与Visa在真实商业环境中测试，商户现有的收款系统能否受理AI智能体发起的交易。 今年4月，Visa在亚太地区启动第一阶段测试，参与方主要是发卡机构",
    "comment": "",
    "score": 30
   },
@@ -241,6 +231,16 @@
    "summary": "arXiv:2611.35011v1 Announce Type: new Abstract: Stacked layers in a transformer can be read as steps of a discretized ODE acting on a latent state. In standard models, this latent trajectory is strongly curved, and pruning layers after training sharply degrades performance. We propose a trajectory-straightening regularizer that penalizes each layer's update for deviating from the average update, which pushes successive layers to move the hidden state in a shared direction. At inference, an extrapolation rule replaces dropped layers by repeating the last computed update. We test the idea on vision transformers (for classification of MNIST, CIFAR100, satellite cloud images) and on diffusion transformers (for MNIST super-resolution, Moving MNIST video prediction, 2m temperature nowcasting). The regularizer lowers a directional-misalignment measure by one to several orders of magnitude and, at moderate strengths, largely preserves full-depth quality on most tasks. Models trained with it degrade far more gracefully than unconstrained models when layers are removed, and more gracefully than LayerDrop under aggressive reductions, although LayerDrop is as good or better for mild reductions. The costs are real: lower full-depth quality at large $\\lambda$, steep accuracy loss under aggressive depth reduction on harder tasks, and slower optimization. We compare against LayerDrop, a structured-dropout baseline, on every task. Our evidence is that shaping the geometry of latent trajectories is a promising route to depth-flexible models, not that it already beats existing alternatives. Code is available at https://github.com/Siddharth-Rout/straightenedTransformer.",
    "comment": "",
    "score": 30
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "link": "https://latent.space/p/canva/",
+   "time": "11-30 15:00",
+   "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
+   "comment": "",
+   "score": 29
   },
   {
    "group": "AI与数据",
