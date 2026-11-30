@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 03:13",
+ "generated_at": "2026-12-01 04:16",
  "raw_total": 188,
  "items": [
   {
@@ -63,16 +63,6 @@
    "score": 45
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
-   "link": "https://wallstreetcn.com/articles/3787008",
-   "time": "11-30 13:46",
-   "summary": "土耳其正再度陷入外汇危机。央行净外汇资产跌破零，被迫通过技术手段实施变相加息，而此前四个月累计降息400基点的政策操作，如今看来代价高昂。 上周四， 土耳其央行（TCMB）悄然暂停一周期回购拍卖，将银行融资渠道推向利率走廊上限的隔夜窗口，实际融资成本从36%跳升至39%，相当于变相加息300基点。 整个过程没有会议，没有投票，没有声明。 原本押注12月10日央行降息100基点的交易员，已几乎全面撤",
-   "comment": "",
-   "score": 43
-  },
-  {
    "group": "AI与数据",
    "source": "Lil'Log",
    "title": "Adversarial Attacks on LLMs",
@@ -81,6 +71,16 @@
    "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shoutout to them) have invested a lot of effort to build default ",
    "comment": "",
    "score": 43
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
+   "link": "https://wallstreetcn.com/articles/3787008",
+   "time": "11-30 13:46",
+   "summary": "土耳其正再度陷入外汇危机。央行净外汇资产跌破零，被迫通过技术手段实施变相加息，而此前四个月累计降息400基点的政策操作，如今看来代价高昂。 上周四， 土耳其央行（TCMB）悄然暂停一周期回购拍卖，将银行融资渠道推向利率走廊上限的隔夜窗口，实际融资成本从36%跳升至39%，相当于变相加息300基点。 整个过程没有会议，没有投票，没有声明。 原本押注12月10日央行降息100基点的交易员，已几乎全面撤",
+   "comment": "",
+   "score": 42
   },
   {
    "group": "AI与数据",
@@ -193,16 +193,6 @@
    "score": 30
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "从发卡到受理，Visa在亚太启动智能体支付第二阶段测试",
-   "link": "https://wallstreetcn.com/articles/3786977",
-   "time": "11-30 07:28",
-   "summary": "近日，华尔街见闻获悉，Visa（维萨）已在亚太地区进一步拓展Agentic Ready计划，将智能体支付测试从发卡端推进到商户受理端。 据悉，该计划第二阶段于11月中下旬启动，首批参与机构超过50家，包括收单机构、支付服务商、支付网关和部分商户。它们将与Visa在真实商业环境中测试，商户现有的收款系统能否受理AI智能体发起的交易。 今年4月，Visa在亚太地区启动第一阶段测试，参与方主要是发卡机构",
-   "comment": "",
-   "score": 30
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "The Self-Organizing Data Stack",
@@ -241,6 +231,16 @@
    "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
    "comment": "",
    "score": 29
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美股暴跌之际，企业高管逆势抄底，内部人买入比例创18个月新高",
+   "link": "https://wallstreetcn.com/articles/3787018",
+   "time": "11-30 18:58",
+   "summary": "美股11月遭遇罕见重挫，但至少有一类投资者选择逆势加仓——上市公司高管。内部人士买入与卖出的比率升至2025年5月以来最高水平，市场将其解读为对企业基本面的信心投票，但分析师对这一信号能否预示市场触底仍存在分歧。 据华盛顿服务公司数据，本月迄今已有至少585家公司的内部人士买入本公司股票，买卖比率升至0.56。这是自特朗普关税政策引发市场剧烈震荡以来的最高值。 与此同时，标普500指数本月跌幅一度",
+   "comment": "",
+   "score": 28
   },
   {
    "group": "AI与数据",
