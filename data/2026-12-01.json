@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 04:16",
+ "generated_at": "2026-12-01 07:14",
  "raw_total": 188,
  "items": [
   {
@@ -73,16 +73,6 @@
    "score": 43
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
-   "link": "https://wallstreetcn.com/articles/3787008",
-   "time": "11-30 13:46",
-   "summary": "土耳其正再度陷入外汇危机。央行净外汇资产跌破零，被迫通过技术手段实施变相加息，而此前四个月累计降息400基点的政策操作，如今看来代价高昂。 上周四， 土耳其央行（TCMB）悄然暂停一周期回购拍卖，将银行融资渠道推向利率走廊上限的隔夜窗口，实际融资成本从36%跳升至39%，相当于变相加息300基点。 整个过程没有会议，没有投票，没有声明。 原本押注12月10日央行降息100基点的交易员，已几乎全面撤",
-   "comment": "",
-   "score": 42
-  },
-  {
    "group": "AI与数据",
    "source": "Lil'Log",
    "title": "LLM Powered Autonomous Agents",
@@ -91,6 +81,26 @@
    "summary": "Building agents with LLM (large language model) as its core controller is a cool concept. Several proof-of-concepts demos, such as AutoGPT , GPT-Engineer and BabyAGI , serve as inspiring examples. The",
    "comment": "",
    "score": 42
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI股月末连涨两日，美存储与光通信股继续领涨，标普11月仍累跌3%，黄金冲高转跌",
+   "link": "https://wallstreetcn.com/articles/3786985",
+   "time": "11-30 23:02",
+   "summary": "11月最后一个交易日，AI相关股票延续上周的修复行情，存储与光通信板块继续领涨。美债收益率随油价回升走高，美元指数升至104之上，黄金承压下跌。市场把目光转向周五的非农就业数据和下周的议息会议。 周一标普500收于7,344.73点，涨0.65%；纳斯达克综合指数收于24,479.21点，涨1.45%；道琼斯工业平均指数收于50,823.73点，涨0.10%。存储板块涨幅居前，希捷和西部数据都涨超",
+   "comment": "",
+   "score": 40
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
+   "link": "https://wallstreetcn.com/articles/3787008",
+   "time": "11-30 13:46",
+   "summary": "土耳其正再度陷入外汇危机。央行净外汇资产跌破零，被迫通过技术手段实施变相加息，而此前四个月累计降息400基点的政策操作，如今看来代价高昂。 上周四， 土耳其央行（TCMB）悄然暂停一周期回购拍卖，将银行融资渠道推向利率走廊上限的隔夜窗口，实际融资成本从36%跳升至39%，相当于变相加息300基点。 整个过程没有会议，没有投票，没有声明。 原本押注12月10日央行降息100基点的交易员，已几乎全面撤",
+   "comment": "",
+   "score": 40
   },
   {
    "group": "AI与数据",
@@ -150,7 +160,7 @@
    "time": "11-26 23:02",
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
-   "score": 36
+   "score": 35
   },
   {
    "group": "快讯",
@@ -169,26 +179,6 @@
    "link": "https://wallstreetcn.com/articles/3786996",
    "time": "11-30 11:44",
    "summary": "摩根士丹利策略师团队认为， 投资者应当立即买入美股，而不是等待美联储政策不确定性消散 。该团队由Michael Wilson领衔，其核心判断是： 市场对美联储加息幅度的定价过高，而金融条件已经收紧至2022年水平，这将迫使央行在明年转向更宽松的货币政策路径。 “ 我们认为牛市的下一阶段正在开启， ”Wilson团队在最新报告中写道。他们建议当下增持周期股以及部分人工智能相关标的，并点名博通（Bro",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "高利率之下，全球新云巨头谁更抗压？",
-   "link": "https://wallstreetcn.com/articles/3786976",
-   "time": "11-30 09:17",
-   "summary": "利率上行正在重新给全球GPU算力服务商定价。谁对利率更敏感，主要取决于浮息债务规模、尚未覆盖的融资缺口和债务到期安排三件事。同样的AI订单，落到资产负债表结构不同的公司手里，抗压能力并不相同。 长江证券11月30日发布的《全球重点Neocloud比较研究》给出的判断是， 看好已有头部客户订单、交付计划清晰、剩余融资缺口较小的新云 。截至2026年11月1日，全球重点AI集群IT容量约15.08GW",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨",
-   "link": "https://wallstreetcn.com/articles/3786957",
-   "time": "11-30 08:51",
-   "summary": "11月30日，A股全天震荡上涨，午后进一步扩大早盘涨势，三大股指持续拉升，创业板涨超4%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。 华尔街见闻文章 写道，中韩半导体ETF华泰柏瑞连续两个交易日触及涨停，成为近期市场资金关注的焦点。11月30日，该ETF全天成交额达到433亿元，刷新自",
    "comment": "",
    "score": 30
   },
@@ -230,16 +220,6 @@
    "time": "11-30 15:00",
    "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
    "comment": "",
-   "score": 29
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美股暴跌之际，企业高管逆势抄底，内部人买入比例创18个月新高",
-   "link": "https://wallstreetcn.com/articles/3787018",
-   "time": "11-30 18:58",
-   "summary": "美股11月遭遇罕见重挫，但至少有一类投资者选择逆势加仓——上市公司高管。内部人士买入与卖出的比率升至2025年5月以来最高水平，市场将其解读为对企业基本面的信心投票，但分析师对这一信号能否预示市场触底仍存在分歧。 据华盛顿服务公司数据，本月迄今已有至少585家公司的内部人士买入本公司股票，买卖比率升至0.56。这是自特朗普关税政策引发市场剧烈震荡以来的最高值。 与此同时，标普500指数本月跌幅一度",
-   "comment": "",
    "score": 28
   },
   {
@@ -261,6 +241,16 @@
    "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
    "comment": "",
    "score": 27
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "IMF估算人工智能循环融资规模已超1万亿美元，约三分之二由债务支撑",
+   "link": "https://wallstreetcn.com/articles/3787027",
+   "time": "11-30 22:32",
+   "summary": "人工智能热潮背后积累的金融风险正迅速浮出水面。超过一万亿美元的循环融资、急剧攀升的企业债务发行，以及首批高调违约事件的出现，正在将AI行业从增长叙事推向信用压力测试的前沿。 据国际货币基金组织估算，AI领域循环融资规模已超过1万亿美元，其中约三分之二以债务支撑。 独立市场机构的追踪数据与此相近，估计私募投资者之间形成的多年期循环采购承诺与股权闭环规模在8000亿至9000亿美元之间。 这种人为堆砌",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "财经深度",
@@ -291,6 +281,16 @@
    "summary": "As agents build data systems, models must help us understand the decisions behind them.",
    "comment": "",
    "score": 23
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美股暴跌之际，企业高管逆势抄底，内部人买入比例创18个月新高",
+   "link": "https://wallstreetcn.com/articles/3787018",
+   "time": "11-30 18:58",
+   "summary": "美股11月遭遇罕见重挫，但至少有一类投资者选择逆势加仓——上市公司高管。内部人士买入与卖出的比率升至2025年5月以来最高水平，市场将其解读为对企业基本面的信心投票，但分析师对这一信号能否预示市场触底仍存在分歧。 据华盛顿服务公司数据，本月迄今已有至少585家公司的内部人士买入本公司股票，买卖比率升至0.56。这是自特朗普关税政策引发市场剧烈震荡以来的最高值。 与此同时，标普500指数本月跌幅一度",
+   "comment": "",
+   "score": 20
   },
   {
    "group": "财经深度",
