@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30 22:18",
+ "generated_at": "2026-11-30 23:16",
  "raw_total": 188,
  "items": [
   {
@@ -170,7 +170,7 @@
    "time": "11-26 23:02",
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
-   "score": 38
+   "score": 37
   },
   {
    "group": "快讯",
@@ -199,6 +199,16 @@
    "link": "https://wallstreetcn.com/articles/3786976",
    "time": "11-30 09:17",
    "summary": "利率上行正在重新给全球GPU算力服务商定价。谁对利率更敏感，主要取决于浮息债务规模、尚未覆盖的融资缺口和债务到期安排三件事。同样的AI订单，落到资产负债表结构不同的公司手里，抗压能力并不相同。 长江证券11月30日发布的《全球重点Neocloud比较研究》给出的判断是， 看好已有头部客户订单、交付计划清晰、剩余融资缺口较小的新云 。截至2026年11月1日，全球重点AI集群IT容量约15.08GW",
+   "comment": "",
+   "score": 30
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "link": "https://latent.space/p/canva/",
+   "time": "11-30 15:00",
+   "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
    "comment": "",
    "score": 30
   },
@@ -269,16 +279,6 @@
    "link": "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
    "time": "11-19 11:00",
    "summary": "An interview with Eric Seufert about agentic commerce, including why he thinks ads will be the answer, and why I want retailers who cater to agents.",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Gemini 4 Neon marks GDM's full return as a Frontier Lab",
-   "link": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-   "time": "11-25 04:29",
-   "summary": "November 24, 2026 — Neon beats Astra and Fable on LiveBench and cuts Theo’s TS Rust benchmark runtime by 48.6%.",
    "comment": "",
    "score": 25
   },
