@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-11-30 12:19",
- "raw_total": 140,
+ "generated_at": "2026-11-30 14:34",
+ "raw_total": 160,
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "强烈暗示12月加息！日本央行行长警告“核心CPI或破3%”",
+   "link": "https://wallstreetcn.com/articles/3786969",
+   "time": "11-30 06:19",
+   "summary": "日本央行行长植田和男明确警告核心通胀率面临破“3”风险，并强烈暗示在即将到来的12月货币政策会议上采取加息行动。 植田和男周一在名古屋对商界领袖发表演讲时指出， 央行将在包括下月在内的每次政策会议上，根据经济活动、物价及金融状况适时做出利率决定 。 虽然植田和男的言辞表面上保持克制，但明确提及“下一次会议”的举动，与他在9月加息前的操作如出一辙。 受此信号推动，隔夜指数掉期定价显示，投资者预计在即",
+   "comment": "",
+   "score": 60
+  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -11,16 +21,6 @@
    "summary": "随着外部供给冲击快速消退，全球大宗商品价格与通胀预期正呈现显著回落态势。经济学家Daniel Lacalle指出，在通胀压力实质性降温的背景下， 美联储若在12月继续加息，将是把顽固伪装成信誉 。 市场数据显示，11月以来能源与农产品价格出现普跌， 布伦特原油当月跌幅约两成，零售汽油价格一个月内下跌约15% 。据彭博物价指数指向，11月美国消费者价格指数（CPI）环比或下降0.1%，若数据确认，将",
    "comment": "",
    "score": 50
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件",
-   "link": "https://wallstreetcn.com/articles/3786946",
-   "time": "11-30 02:04",
-   "summary": "摩根大通在最新发布的96页《2027全球股市展望》报告中认为，市场低估了AI需求，在当前恶劣的宏观环境下， 买入暴跌后的AI资产 。但是若要实现标普500指数2027年底8200点的目标位，需要同时满足三个条件。 该行全球市场策略主管Dubravko Lakos-Bujas等在报告中称，尽管当前市场面临美联储加息、经济增长放缓、信用利差扩大以及AI溢价被大幅抹平的逆风，摩根大通仍将 2027年底标",
-   "comment": "",
-   "score": 46
   },
   {
    "group": "财经深度",
@@ -43,6 +43,16 @@
    "score": 43
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件",
+   "link": "https://wallstreetcn.com/articles/3786946",
+   "time": "11-30 02:04",
+   "summary": "摩根大通在最新发布的96页《2027全球股市展望》报告中认为，市场低估了AI需求，在当前恶劣的宏观环境下， 买入暴跌后的AI资产 。但是若要实现标普500指数2027年底8200点的目标位，需要同时满足三个条件。 该行全球市场策略主管Dubravko Lakos-Bujas等在报告中称，尽管当前市场面临美联储加息、经济增长放缓、信用利差扩大以及AI溢价被大幅抹平的逆风，摩根大通仍将 2027年底标",
+   "comment": "",
+   "score": 42
+  },
+  {
    "group": "AI与数据",
    "source": "Lil'Log",
    "title": "LLM Powered Autonomous Agents",
@@ -51,16 +61,6 @@
    "summary": "Building agents with LLM (large language model) as its core controller is a cool concept. Several proof-of-concepts demos, such as AutoGPT , GPT-Engineer and BabyAGI , serve as inspiring examples. The",
    "comment": "",
    "score": 42
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板早盘跌2%之后急拉近3%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨0.8%，AI硬件侧大涨",
-   "link": "https://wallstreetcn.com/articles/3786957",
-   "time": "11-30 04:02",
-   "summary": "11月30日，A股延续上周五的强势，早盘三大股指震荡上涨，盘初一度回落，创业板跌2%，随后快速拉升翻红，三大股指集体上涨，午盘扩大涨幅，创业板涨超2%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。 消息面，11月27日，国常会专题研究资本市场投融资综合改革，明确“资本市场事关经济发展大局",
-   "comment": "",
-   "score": 40
   },
   {
    "group": "AI与数据",
@@ -94,13 +94,33 @@
   },
   {
    "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "The Self-Organizing Data Stack",
-   "link": "https://www.dataengineeringweekly.com/p/the-self-organizing-data-stack",
-   "time": "10-14 10:41",
-   "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
+   "source": "Import AI",
+   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+   "link": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
+   "time": "11-02 14:30",
+   "summary": "What do LLMs think about vision models?",
    "comment": "",
-   "score": 31
+   "score": 37
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "创业板早盘跌2%之后急拉近3%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨0.8%，AI硬件侧大涨",
+   "link": "https://wallstreetcn.com/articles/3786957",
+   "time": "11-30 04:02",
+   "summary": "11月30日，A股延续上周五的强势，早盘三大股指震荡上涨，盘初一度回落，创业板跌2%，随后快速拉升翻红，三大股指集体上涨，午盘扩大涨幅，创业板涨超2%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。 消息面，11月27日，国常会专题研究资本市场投融资综合改革，明确“资本市场事关经济发展大局",
+   "comment": "",
+   "score": 36
+  },
+  {
+   "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
+   "link": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
+   "time": "10-12 12:30",
+   "summary": "Will we give robots the moon?",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "快讯",
@@ -123,24 +143,24 @@
    "score": 30
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美银“撕报告”后总结：“基本面”还重要吗？叙事为先！",
-   "link": "https://wallstreetcn.com/articles/3786928",
-   "time": "11-29 05:18",
-   "summary": "美国中期选举次日，AI股大涨，理由是监管收紧将放缓AI扩张步伐，利好行业；隔天同一批股票暴跌，理由是监管收紧将伤害AI，利空行业。美银（BofA）股票衍生品团队用这48小时内的戏剧性翻转，为2026年的市场画了一幅精准素描—— 在当今市场，驱动价格的不是基本面，而是叙事与注意力。 美银在其2027年展望报告《注意力是你拥有的一切（Attention Is All You Have）》中明确指出， ",
+   "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+   "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+   "time": "11-23 14:11",
+   "summary": "Could the scientific method be emergent?",
    "comment": "",
    "score": 30
   },
   {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
-   "title": "Thoughts on Verification Engineering in the Agentic SDLC",
-   "link": "https://www.dataengineeringweekly.com/p/thoughts-on-verification-engineering",
-   "time": "11-18 21:59",
-   "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
+   "title": "The Self-Organizing Data Stack",
+   "link": "https://www.dataengineeringweekly.com/p/the-self-organizing-data-stack",
+   "time": "10-14 10:41",
+   "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
    "comment": "",
-   "score": 29
+   "score": 30
   },
   {
    "group": "财经深度",
@@ -149,6 +169,16 @@
    "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-stock-market-is-too-big-to-fail/",
    "time": "11-25 13:00",
    "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
+   "comment": "",
+   "score": 28
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "Thoughts on Verification Engineering in the Agentic SDLC",
+   "link": "https://www.dataengineeringweekly.com/p/thoughts-on-verification-engineering",
+   "time": "11-18 21:59",
+   "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
    "comment": "",
    "score": 28
   },
@@ -190,7 +220,7 @@
    "time": "10-28 04:22",
    "summary": "As agents build data systems, models must help us understand the decisions behind them.",
    "comment": "",
-   "score": 24
+   "score": 23
   },
   {
    "group": "财经深度",
