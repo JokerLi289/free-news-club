@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30 21:17",
- "raw_total": 208,
+ "generated_at": "2026-11-30 22:18",
+ "raw_total": 188,
  "items": [
   {
    "group": "学术",
@@ -55,6 +55,16 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "土耳其净外储告急，央行变相加息300基点，黄金储备再受关注",
+   "link": "https://wallstreetcn.com/articles/3787008",
+   "time": "11-30 13:46",
+   "summary": "土耳其正再度陷入外汇危机。央行净外汇资产跌破零，被迫通过技术手段实施变相加息，而此前四个月累计降息400基点的政策操作，如今看来代价高昂。 上周四， 土耳其央行（TCMB）悄然暂停一周期回购拍卖，将银行融资渠道推向利率走廊上限的隔夜窗口，实际融资成本从36%跳升至39%，相当于变相加息300基点。 整个过程没有会议，没有投票，没有声明。 原本押注12月10日央行降息100基点的交易员，已几乎全面撤",
+   "comment": "",
+   "score": 50
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "关税与能源通胀难解，辜朝明：美联储加息路径或“更慢但更长”",
    "link": "https://wallstreetcn.com/articles/3786966",
    "time": "11-30 06:48",
@@ -103,16 +113,6 @@
    "score": 42
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件",
-   "link": "https://wallstreetcn.com/articles/3786946",
-   "time": "11-30 02:04",
-   "summary": "摩根大通在最新发布的96页《2027全球股市展望》报告中认为，市场低估了AI需求，在当前恶劣的宏观环境下， 买入暴跌后的AI资产 。但是若要实现标普500指数2027年底8200点的目标位，需要同时满足三个条件。 该行全球市场策略主管Dubravko Lakos-Bujas等在报告中称，尽管当前市场面临美联储加息、经济增长放缓、信用利差扩大以及AI溢价被大幅抹平的逆风，摩根大通仍将 2027年底标",
-   "comment": "",
-   "score": 40
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
@@ -141,16 +141,6 @@
    "summary": "arXiv:2611.35010v1 Announce Type: new Abstract: AI-Generated Content (AIGC) powered by Generative Diffusion Models (GDMs) is transforming content creation and driving significant advancements across various fields. With the advancement of Mobile Edge Computing (MEC) and model compression techniques, GDMs are increasingly being deployed on Edge Servers (ESs) and User Equipment (UEs), offering more adaptive and flexible AIGC services. In the MEC scenario, however, designing an efficient inference scheme remains a significant challenge, due to the diverse intentions of users, as well as the resource limitations of ESs and UEs. In this work, we propose a novel Hybrid Inference Scheme (HIS) for MEC-enabled AIGC services, consisting of two phases: (i) a common inference phase that generates shared intermediate results for users with similar intentions using public prompts derived from their provided personal prompts, and (ii) a personalized inference phase that generates final results (contents) for each individual user based on their personal prompts. To quantitatively measure the service quality of the HIS, we derive a novel Hybrid Inference Quality Metric (HIQM) through real-world data, which measures the semantic alignment of generated content across varying semantic similarities and common inference steps. Building upon this metric, we formulate a joint optimization problem that integrates user clustering, model inferencing, and resource allocation, aiming to optimize service quality, delay, and energy consumption jointly. We further propose a semantic-based user clustering approach, and an integrated deep reinforcement learning and optimization approach for model inferencing and resource allocation. Simulation results demonstrate that our approach significantly outperforms existing benchmarks, achieving performance improvements ranging from 36.8% to 94.3%.",
    "comment": "",
    "score": 40
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "亚马逊自研芯片的野心：在英伟达的地盘上分一杯羹",
-   "link": "https://wallstreetcn.com/articles/3786999",
-   "time": "11-30 12:10",
-   "summary": "亚马逊正把自研AI芯片从“自用”推向“外卖”，试图在英伟达主导的AI算力市场撕开一道口子。 这是一场以数十亿美元计的豪赌，成败取决于它能否说服外部客户相信，Trainium不只是“便宜替代品”。 亚马逊CEO Andy Jassy在上月的财报电话会上首次明确表态， 公司将启动一项数十亿美元规模的业务，向其他企业出售自研AI芯片。 此前，高管们对这一计划只是暗示。亚马逊创始人Jeff Bezos认为",
-   "comment": "",
-   "score": 39
   },
   {
    "group": "学术",
@@ -185,32 +175,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "亚马逊自研芯片的野心：在英伟达的地盘上分一杯羹",
+   "link": "https://wallstreetcn.com/articles/3786999",
+   "time": "11-30 12:10",
+   "summary": "亚马逊正把自研AI芯片从“自用”推向“外卖”，试图在英伟达主导的AI算力市场撕开一道口子。 这是一场以数十亿美元计的豪赌，成败取决于它能否说服外部客户相信，Trainium不只是“便宜替代品”。 亚马逊CEO Andy Jassy在上月的财报电话会上首次明确表态， 公司将启动一项数十亿美元规模的业务，向其他企业出售自研AI芯片。 此前，高管们对这一计划只是暗示。亚马逊创始人Jeff Bezos认为",
+   "comment": "",
+   "score": 32
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "大摩Wilson：投资者对美联储加息担忧过头了，应立即抄底美股",
    "link": "https://wallstreetcn.com/articles/3786996",
    "time": "11-30 11:44",
    "summary": "摩根士丹利策略师团队认为， 投资者应当立即买入美股，而不是等待美联储政策不确定性消散 。该团队由Michael Wilson领衔，其核心判断是： 市场对美联储加息幅度的定价过高，而金融条件已经收紧至2022年水平，这将迫使央行在明年转向更宽松的货币政策路径。 “ 我们认为牛市的下一阶段正在开启， ”Wilson团队在最新报告中写道。他们建议当下增持周期股以及部分人工智能相关标的，并点名博通（Bro",
    "comment": "",
-   "score": 37
-  },
-  {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-   "link": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-   "time": "11-02 14:30",
-   "summary": "What do LLMs think about vision models?",
-   "comment": "",
-   "score": 37
-  },
-  {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-   "link": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
-   "time": "10-12 12:30",
-   "summary": "Will we give robots the moon?",
-   "comment": "",
-   "score": 34
+   "score": 30
   },
   {
    "group": "快讯",
@@ -219,16 +199,6 @@
    "link": "https://wallstreetcn.com/articles/3786976",
    "time": "11-30 09:17",
    "summary": "利率上行正在重新给全球GPU算力服务商定价。谁对利率更敏感，主要取决于浮息债务规模、尚未覆盖的融资缺口和债务到期安排三件事。同样的AI订单，落到资产负债表结构不同的公司手里，抗压能力并不相同。 长江证券11月30日发布的《全球重点Neocloud比较研究》给出的判断是， 看好已有头部客户订单、交付计划清晰、剩余融资缺口较小的新云 。截至2026年11月1日，全球重点AI集群IT容量约15.08GW",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-   "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-   "time": "11-23 14:11",
-   "summary": "Could the scientific method be emergent?",
    "comment": "",
    "score": 30
   },
@@ -263,16 +233,6 @@
    "score": 30
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Stock Market is Too Big to Fail",
-   "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-stock-market-is-too-big-to-fail/",
-   "time": "11-25 13:00",
-   "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
-   "comment": "",
-   "score": 28
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Thoughts on Verification Engineering in the Agentic SDLC",
@@ -281,6 +241,16 @@
    "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
    "comment": "",
    "score": 28
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Stock Market is Too Big to Fail",
+   "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-stock-market-is-too-big-to-fail/",
+   "time": "11-25 13:00",
+   "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
+   "comment": "",
+   "score": 27
   },
   {
    "group": "财经深度",
@@ -330,7 +300,7 @@
    "time": "11-24 20:10",
    "summary": "Is the stock market too big to fail? The post The Most Powerful Force on Earth appeared first on A Wealth of Common Sense. ...",
    "comment": "",
-   "score": 17
+   "score": 16
   },
   {
    "group": "财经深度",
@@ -340,7 +310,7 @@
    "time": "11-18 13:00",
    "summary": "On today’s show we discuss Jensen’s resignation, what this means for Nvidia, why the stock market isn’t down more, hubris is a risk, the end of the AI bubble, semiconductor valuations, hedge fund herd",
    "comment": "",
-   "score": 12
+   "score": 11
   }
  ]
 }
