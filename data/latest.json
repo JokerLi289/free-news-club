@@ -1,7 +1,17 @@
 {
- "generated_at": "2026-11-30 14:34",
- "raw_total": 160,
+ "generated_at": "2026-11-30 15:21",
+ "raw_total": 140,
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "关税与能源通胀难解，辜朝明：美联储加息路径或“更慢但更长”",
+   "link": "https://wallstreetcn.com/articles/3786966",
+   "time": "11-30 06:48",
+   "summary": "美国经济呈现出罕见的不对称格局：宏观数据持续走强，微观体感却持续恶化。野村综合研究所首席经济学家辜朝明（Richard Koo）在最新报告中指出， 美联储主席沃什口中的“强劲经济”，实际只惠及约25%的美国人，其余75%的普通家庭正在承受切实的压力。 辜朝明的判断建立在一组反差鲜明的数据之上。美国第三季度GDP增速被上修至4.3%，失业率仅为4.1%，沃什在10月议息会后记者会上用“强劲”一词形容",
+   "comment": "",
+   "score": 60
+  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -10,7 +20,7 @@
    "time": "11-30 06:19",
    "summary": "日本央行行长植田和男明确警告核心通胀率面临破“3”风险，并强烈暗示在即将到来的12月货币政策会议上采取加息行动。 植田和男周一在名古屋对商界领袖发表演讲时指出， 央行将在包括下月在内的每次政策会议上，根据经济活动、物价及金融状况适时做出利率决定 。 虽然植田和男的言辞表面上保持克制，但明确提及“下一次会议”的举动，与他在9月加息前的操作如出一辙。 受此信号推动，隔夜指数掉期定价显示，投资者预计在即",
    "comment": "",
-   "score": 60
+   "score": 57
   },
   {
    "group": "快讯",
@@ -43,16 +53,6 @@
    "score": 43
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件",
-   "link": "https://wallstreetcn.com/articles/3786946",
-   "time": "11-30 02:04",
-   "summary": "摩根大通在最新发布的96页《2027全球股市展望》报告中认为，市场低估了AI需求，在当前恶劣的宏观环境下， 买入暴跌后的AI资产 。但是若要实现标普500指数2027年底8200点的目标位，需要同时满足三个条件。 该行全球市场策略主管Dubravko Lakos-Bujas等在报告中称，尽管当前市场面临美联储加息、经济增长放缓、信用利差扩大以及AI溢价被大幅抹平的逆风，摩根大通仍将 2027年底标",
-   "comment": "",
-   "score": 42
-  },
-  {
    "group": "AI与数据",
    "source": "Lil'Log",
    "title": "LLM Powered Autonomous Agents",
@@ -61,6 +61,16 @@
    "summary": "Building agents with LLM (large language model) as its core controller is a cool concept. Several proof-of-concepts demos, such as AutoGPT , GPT-Engineer and BabyAGI , serve as inspiring examples. The",
    "comment": "",
    "score": 42
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件",
+   "link": "https://wallstreetcn.com/articles/3786946",
+   "time": "11-30 02:04",
+   "summary": "摩根大通在最新发布的96页《2027全球股市展望》报告中认为，市场低估了AI需求，在当前恶劣的宏观环境下， 买入暴跌后的AI资产 。但是若要实现标普500指数2027年底8200点的目标位，需要同时满足三个条件。 该行全球市场策略主管Dubravko Lakos-Bujas等在报告中称，尽管当前市场面临美联储加息、经济增长放缓、信用利差扩大以及AI溢价被大幅抹平的逆风，摩根大通仍将 2027年底标",
+   "comment": "",
+   "score": 40
   },
   {
    "group": "AI与数据",
@@ -83,6 +93,16 @@
    "score": 39
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "创业板午后大涨超4%，科创50涨5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨1%，AI硬件侧大涨",
+   "link": "https://wallstreetcn.com/articles/3786957",
+   "time": "11-30 06:43",
+   "summary": "11月30日，A股午后进一步扩大早盘的涨势，三大股指持续拉升，创业板涨超4%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。 消息面，11月27日，国常会专题研究资本市场投融资综合改革，明确“资本市场事关经济发展大局”，围绕稳市机制、分红回购、中长期资金入市、输入性风险防范等作出系统部署。",
+   "comment": "",
+   "score": 38
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -93,62 +113,12 @@
    "score": 38
   },
   {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-   "link": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-   "time": "11-02 14:30",
-   "summary": "What do LLMs think about vision models?",
-   "comment": "",
-   "score": 37
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板早盘跌2%之后急拉近3%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨0.8%，AI硬件侧大涨",
-   "link": "https://wallstreetcn.com/articles/3786957",
-   "time": "11-30 04:02",
-   "summary": "11月30日，A股延续上周五的强势，早盘三大股指震荡上涨，盘初一度回落，创业板跌2%，随后快速拉升翻红，三大股指集体上涨，午盘扩大涨幅，创业板涨超2%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。 消息面，11月27日，国常会专题研究资本市场投融资综合改革，明确“资本市场事关经济发展大局",
-   "comment": "",
-   "score": 36
-  },
-  {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-   "link": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
-   "time": "10-12 12:30",
-   "summary": "Will we give robots the moon?",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "华尔街见闻早餐FM-Radio | 2026年11月30日",
    "link": "https://wallstreetcn.com/articles/3786898",
    "time": "11-29 23:00",
    "summary": "华见早安之声 要闻精选 中国 国常会 ： 加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能 。 证监会 ： 抓紧研究出台相关增量政策，壮大中长期资金入市力量 。 监管部门 ：全力维护资本市场平稳运行，严防“伪科技”借机上市、无真实业绩公司“注水”上市。 中国央行 发布新规， 贷款罚息利率不再设上下限 ，由金融机构与借款人协商确定。 中国10月规模以上工业企业利润 同比加速增长",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "本周重磅日程：美非农、黄仁勋听证会、特斯拉股东大会、亚马逊与英伟达AI大会",
-   "link": "https://wallstreetcn.com/articles/3786937",
-   "time": "11-29 11:09",
-   "summary": "11月29日 - 12月07日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒本周重点关注： 首先是议息前的非农数据。 美国11月非农本周五揭晓，新增就业预期由16.5万降至9万，失业率预计持平4.1%，这是12月议息会议前最后一份就业报告；美联储已进入静默期。此外，中国11月官方制造业PMI也将出炉，前值49.3，关注景气度是否回升。 其次关注黄仁勋与英伟达。 黄仁勋将出席参议院银行委",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-   "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-   "time": "11-23 14:11",
-   "summary": "Could the scientific method be emergent?",
    "comment": "",
    "score": 30
   },
