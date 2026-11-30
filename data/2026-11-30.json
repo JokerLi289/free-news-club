@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30 16:23",
+ "generated_at": "2026-11-30 17:22",
  "raw_total": 188,
  "items": [
   {
@@ -43,16 +43,6 @@
    "score": 58
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "关税与能源通胀难解，辜朝明：美联储加息路径或“更慢但更长”",
-   "link": "https://wallstreetcn.com/articles/3786966",
-   "time": "11-30 06:48",
-   "summary": "美国经济呈现出罕见的不对称格局：宏观数据持续走强，微观体感却持续恶化。野村综合研究所首席经济学家辜朝明（Richard Koo）在最新报告中指出， 美联储主席沃什口中的“强劲经济”，实际只惠及约25%的美国人，其余75%的普通家庭正在承受切实的压力。 辜朝明的判断建立在一组反差鲜明的数据之上。美国第三季度GDP增速被上修至4.3%，失业率仅为4.1%，沃什在10月议息会后记者会上用“强劲”一词形容",
-   "comment": "",
-   "score": 57
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Reliable Agentic Data Systems: Challenges, Principles, and a Research Agenda",
@@ -65,12 +55,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "关税与能源通胀难解，辜朝明：美联储加息路径或“更慢但更长”",
+   "link": "https://wallstreetcn.com/articles/3786966",
+   "time": "11-30 06:48",
+   "summary": "美国经济呈现出罕见的不对称格局：宏观数据持续走强，微观体感却持续恶化。野村综合研究所首席经济学家辜朝明（Richard Koo）在最新报告中指出， 美联储主席沃什口中的“强劲经济”，实际只惠及约25%的美国人，其余75%的普通家庭正在承受切实的压力。 辜朝明的判断建立在一组反差鲜明的数据之上。美国第三季度GDP增速被上修至4.3%，失业率仅为4.1%，沃什在10月议息会后记者会上用“强劲”一词形容",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "强烈暗示12月加息！日本央行行长警告“核心CPI或破3%”",
    "link": "https://wallstreetcn.com/articles/3786969",
    "time": "11-30 06:19",
    "summary": "日本央行行长植田和男明确警告核心通胀率面临破“3”风险，并强烈暗示在即将到来的12月货币政策会议上采取加息行动。 植田和男周一在名古屋对商界领袖发表演讲时指出， 央行将在包括下月在内的每次政策会议上，根据经济活动、物价及金融状况适时做出利率决定 。 虽然植田和男的言辞表面上保持克制，但明确提及“下一次会议”的举动，与他在9月加息前的操作如出一辙。 受此信号推动，隔夜指数掉期定价显示，投资者预计在即",
    "comment": "",
-   "score": 54
+   "score": 52
   },
   {
    "group": "快讯",
@@ -115,6 +115,16 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "高利率之下，全球新云巨头谁更抗压？",
+   "link": "https://wallstreetcn.com/articles/3786976",
+   "time": "11-30 09:17",
+   "summary": "利率上行正在重新给全球GPU算力服务商定价。谁对利率更敏感，主要取决于浮息债务规模、尚未覆盖的融资缺口和债务到期安排三件事。同样的AI订单，落到资产负债表结构不同的公司手里，抗压能力并不相同。 长江证券11月30日发布的《全球重点Neocloud比较研究》给出的判断是， 看好已有头部客户订单、交付计划清晰、剩余融资缺口较小的新云 。截至2026年11月1日，全球重点AI集群IT容量约15.08GW",
+   "comment": "",
+   "score": 40
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件",
    "link": "https://wallstreetcn.com/articles/3786946",
    "time": "11-30 02:04",
@@ -155,10 +165,10 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "从发卡到受理，Visa在亚太启动智能体支付第二阶段测试",
-   "link": "https://wallstreetcn.com/articles/3786977",
-   "time": "11-30 07:28",
-   "summary": "近日，华尔街见闻获悉，Visa（维萨）已在亚太地区进一步拓展Agentic Ready计划，将智能体支付测试从发卡端推进到商户受理端。 据悉，该计划第二阶段于11月中下旬启动，首批参与机构超过50家，包括收单机构、支付服务商、支付网关和部分商户。它们将与Visa在真实商业环境中测试，商户现有的收款系统能否受理AI智能体发起的交易。 今年4月，Visa在亚太地区启动第一阶段测试，参与方主要是发卡机构",
+   "title": "创业板午后大涨超4%，科创50涨逾5%，物理AI爆发，半导体掀涨停潮，恒科指探底回升涨近1%，AI硬件侧大涨",
+   "link": "https://wallstreetcn.com/articles/3786957",
+   "time": "11-30 08:51",
+   "summary": "11月30日，A股全天震荡上涨，午后进一步扩大早盘涨势，三大股指持续拉升，创业板涨超4%，沪指涨超1%。半导体板块再度爆发，半导体设备、先进封装、光刻机、半导体硅片等概念股掀涨停潮，物理AI、人形机器人等亦爆发。银行、油气、贵金属等板块陷入调整。 华尔街见闻文章 写道，中韩半导体ETF华泰柏瑞连续两个交易日触及涨停，成为近期市场资金关注的焦点。11月30日，该ETF全天成交额达到433亿元，刷新自",
    "comment": "",
    "score": 39
   },
@@ -181,16 +191,6 @@
    "summary": "arXiv:2611.34961v1 Announce Type: new Abstract: The electrocardiogram (ECG) is the most widely used cardiac diagnostic tool, but it reflects cardiac structure and function only indirectly. Aligning ECG and cardiac magnetic resonance (CMR) representations offers a way to transfer imaging-derived structural knowledge into the ECG encoder without compromising the electrophysiological information it already carries. Contrastive learning has become the predominant approach for ECG-CMR alignment, yet the quality of the learned representation is jointly determined by the CMR target representation, the alignment objective, and the preservation of electrophysiological information unique to the ECG. We propose CardioJEPA, a predictive alignment framework built on frozen cardiac foundation models that addresses all three: a target that separates static anatomy from cardiac motion, a predictive objective that maps ECG representations onto a fixed CMR target without instance discrimination, and a preservation term that retains nearly all pre-alignment electrophysiological information. On 63,193 paired ECG-CMR recordings from the UK Biobank, CardioJEPA outperforms previous ECG-CMR alignment methods across structural, electrical, and diagnostic tasks, retains 98.6% of the ECG-unique information present before alignment, substantially reduces the modality gap relative to matched contrastive alignment, and transfers to external cohorts for structural heart disease and Chagas cardiomyopathy without task-specific training, achieving state-of-the-art performance.",
    "comment": "",
    "score": 39
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国黑五零售销售同比增长5.8%，创四年最大增幅，AI代理首次登场",
-   "link": "https://wallstreetcn.com/articles/3786964",
-   "time": "11-30 07:23",
-   "summary": "美国“黑五”初步销售数据超出市场预期，消费韧性再度得到印证，但通胀因素与低收入家庭承压的现实，让这份“亮眼”成绩单的成色打了折扣。 据彭博援引万事达卡SpendingPulse初步数据， 剔除汽车和汽油后的美国黑五零售销售额同比增长5.8%。其中，线上消费飙升13.3%，线下门店增长3.8%，为2022年以来最强增速。 这一数据是假日购物季开启后，首份对消费者健康状况的全面观测。 路透社援引Ado",
-   "comment": "",
-   "score": 38
   },
   {
    "group": "AI与数据",
