@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-11-30 20:22",
- "raw_total": 188,
+ "generated_at": "2026-11-30 21:17",
+ "raw_total": 208,
  "items": [
   {
    "group": "学术",
@@ -105,16 +105,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "亚马逊自研芯片的野心：在英伟达的地盘上分一杯羹",
-   "link": "https://wallstreetcn.com/articles/3786999",
-   "time": "11-30 12:10",
-   "summary": "亚马逊正把自研AI芯片从“自用”推向“外卖”，试图在英伟达主导的AI算力市场撕开一道口子。 这是一场以数十亿美元计的豪赌，成败取决于它能否说服外部客户相信，Trainium不只是“便宜替代品”。 亚马逊CEO Andy Jassy在上月的财报电话会上首次明确表态， 公司将启动一项数十亿美元规模的业务，向其他企业出售自研AI芯片。 此前，高管们对这一计划只是暗示。亚马逊创始人Jeff Bezos认为",
-   "comment": "",
-   "score": 40
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "摩根大通“2027全球股市展望”：市场低估了AI需求，但实现标普8200点目标需同时满足三个条件",
    "link": "https://wallstreetcn.com/articles/3786946",
    "time": "11-30 02:04",
@@ -153,6 +143,16 @@
    "score": 40
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "亚马逊自研芯片的野心：在英伟达的地盘上分一杯羹",
+   "link": "https://wallstreetcn.com/articles/3786999",
+   "time": "11-30 12:10",
+   "summary": "亚马逊正把自研AI芯片从“自用”推向“外卖”，试图在英伟达主导的AI算力市场撕开一道口子。 这是一场以数十亿美元计的豪赌，成败取决于它能否说服外部客户相信，Trainium不只是“便宜替代品”。 亚马逊CEO Andy Jassy在上月的财报电话会上首次明确表态， 公司将启动一项数十亿美元规模的业务，向其他企业出售自研AI芯片。 此前，高管们对这一计划只是暗示。亚马逊创始人Jeff Bezos认为",
+   "comment": "",
+   "score": 39
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation",
@@ -161,16 +161,6 @@
    "summary": "arXiv:2611.34961v1 Announce Type: new Abstract: The electrocardiogram (ECG) is the most widely used cardiac diagnostic tool, but it reflects cardiac structure and function only indirectly. Aligning ECG and cardiac magnetic resonance (CMR) representations offers a way to transfer imaging-derived structural knowledge into the ECG encoder without compromising the electrophysiological information it already carries. Contrastive learning has become the predominant approach for ECG-CMR alignment, yet the quality of the learned representation is jointly determined by the CMR target representation, the alignment objective, and the preservation of electrophysiological information unique to the ECG. We propose CardioJEPA, a predictive alignment framework built on frozen cardiac foundation models that addresses all three: a target that separates static anatomy from cardiac motion, a predictive objective that maps ECG representations onto a fixed CMR target without instance discrimination, and a preservation term that retains nearly all pre-alignment electrophysiological information. On 63,193 paired ECG-CMR recordings from the UK Biobank, CardioJEPA outperforms previous ECG-CMR alignment methods across structural, electrical, and diagnostic tasks, retains 98.6% of the ECG-unique information present before alignment, substantially reduces the modality gap relative to matched contrastive alignment, and transfers to external cohorts for structural heart disease and Chagas cardiomyopathy without task-specific training, achieving state-of-the-art performance.",
    "comment": "",
    "score": 39
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "大摩Wilson：投资者对美联储加息担忧过头了，应立即抄底美股",
-   "link": "https://wallstreetcn.com/articles/3786996",
-   "time": "11-30 11:44",
-   "summary": "摩根士丹利策略师团队认为， 投资者应当立即买入美股，而不是等待美联储政策不确定性消散 。该团队由Michael Wilson领衔，其核心判断是： 市场对美联储加息幅度的定价过高，而金融条件已经收紧至2022年水平，这将迫使央行在明年转向更宽松的货币政策路径。 “ 我们认为牛市的下一阶段正在开启， ”Wilson团队在最新报告中写道。他们建议当下增持周期股以及部分人工智能相关标的，并点名博通（Bro",
-   "comment": "",
-   "score": 38
   },
   {
    "group": "财经深度",
@@ -195,10 +185,50 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "大摩Wilson：投资者对美联储加息担忧过头了，应立即抄底美股",
+   "link": "https://wallstreetcn.com/articles/3786996",
+   "time": "11-30 11:44",
+   "summary": "摩根士丹利策略师团队认为， 投资者应当立即买入美股，而不是等待美联储政策不确定性消散 。该团队由Michael Wilson领衔，其核心判断是： 市场对美联储加息幅度的定价过高，而金融条件已经收紧至2022年水平，这将迫使央行在明年转向更宽松的货币政策路径。 “ 我们认为牛市的下一阶段正在开启， ”Wilson团队在最新报告中写道。他们建议当下增持周期股以及部分人工智能相关标的，并点名博通（Bro",
+   "comment": "",
+   "score": 37
+  },
+  {
+   "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+   "link": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
+   "time": "11-02 14:30",
+   "summary": "What do LLMs think about vision models?",
+   "comment": "",
+   "score": 37
+  },
+  {
+   "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
+   "link": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
+   "time": "10-12 12:30",
+   "summary": "Will we give robots the moon?",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "高利率之下，全球新云巨头谁更抗压？",
    "link": "https://wallstreetcn.com/articles/3786976",
    "time": "11-30 09:17",
    "summary": "利率上行正在重新给全球GPU算力服务商定价。谁对利率更敏感，主要取决于浮息债务规模、尚未覆盖的融资缺口和债务到期安排三件事。同样的AI订单，落到资产负债表结构不同的公司手里，抗压能力并不相同。 长江证券11月30日发布的《全球重点Neocloud比较研究》给出的判断是， 看好已有头部客户订单、交付计划清晰、剩余融资缺口较小的新云 。截至2026年11月1日，全球重点AI集群IT容量约15.08GW",
+   "comment": "",
+   "score": 30
+  },
+  {
+   "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+   "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+   "time": "11-23 14:11",
+   "summary": "Could the scientific method be emergent?",
    "comment": "",
    "score": 30
   },
