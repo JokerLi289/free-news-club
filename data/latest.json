@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 21:22",
+ "generated_at": "2026-12-01 23:20",
  "raw_total": 194,
  "items": [
   {
@@ -60,16 +60,6 @@
    "time": "12-01 12:13",
    "summary": "过去不到两个月，科创50跌了两成，而卖豆浆机和电饭煲的九阳股份却涨了两倍多。从跌停拉到涨停，隔天从涨停砸回跌停，第三天再走一遍地天板。 这种剧情连续上演，在短线资金的讨论里， 九阳已经贴上了“类脑AI”“机器人”和“跨年龙”的标签。 同一轮行情里，九阳交出了2026年第三季度财报。单季营业收入15.63亿元，同比下降2.21%；归母净利润21.63万元，归母净利率仅0.014%。 拉长到前三季度，",
    "comment": "",
-   "score": 57
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
-   "link": "https://wallstreetcn.com/articles/3787102",
-   "time": "12-01 13:17",
-   "summary": "全球最大资产管理公司贝莱德自2020年以来首次对美国国债转为看多立场，认为当前高企的收益率已足以补偿投资者面临的利率风险，并判断美联储进一步加息的空间将低于市场预期。 据彭博报道，贝莱德在周二发布的2027年全球展望报告中指出， 美债收益率已重新成为\"有意义的收入来源和潜在回报\"，并对短期及中期美债持超配立场。该公司预计，随着人工智能基础设施投资增速放缓、借贷成本上升压制消费与房地产，美国经济增速",
-   "comment": "",
    "score": 50
   },
   {
@@ -93,6 +83,16 @@
    "score": 45
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
+   "link": "https://wallstreetcn.com/articles/3787102",
+   "time": "12-01 13:17",
+   "summary": "全球最大资产管理公司贝莱德自2020年以来首次对美国国债转为看多立场，认为当前高企的收益率已足以补偿投资者面临的利率风险，并判断美联储进一步加息的空间将低于市场预期。 据彭博报道，贝莱德在周二发布的2027年全球展望报告中指出， 美债收益率已重新成为\"有意义的收入来源和潜在回报\"，并对短期及中期美债持超配立场。该公司预计，随着人工智能基础设施投资增速放缓、借贷成本上升压制消费与房地产，美国经济增速",
+   "comment": "",
+   "score": 43
+  },
+  {
    "group": "AI与数据",
    "source": "Lil'Log",
    "title": "Adversarial Attacks on LLMs",
@@ -103,16 +103,6 @@
    "score": 43
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "日本央行高官：12月加息的可能性很高",
-   "link": "https://wallstreetcn.com/articles/3787082",
-   "time": "12-01 11:19",
-   "summary": "日本央行12月加息预期明显升温，通胀压力持续，经济与物价走势基本符合政策判断，市场已大体消化基准利率升至1.5%的可能性。 12月1日，据彭博援引知情人士报道， 日本央行官员认为，在12月18日结束的政策会议上加息的概率较高。目前日本基准利率为1.25%，若此次加息，将进一步推动货币政策正常化。 消息发布后，日元兑美元一度从约159.80升至159.62。隔夜指数掉期显示，投资者预计日本央行本月加",
-   "comment": "",
-   "score": 42
-  },
-  {
    "group": "AI与数据",
    "source": "Lil'Log",
    "title": "LLM Powered Autonomous Agents",
@@ -121,6 +111,16 @@
    "summary": "Building agents with LLM (large language model) as its core controller is a cool concept. Several proof-of-concepts demos, such as AutoGPT , GPT-Engineer and BabyAGI , serve as inspiring examples. The",
    "comment": "",
    "score": 42
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "日本央行高官：12月加息的可能性很高",
+   "link": "https://wallstreetcn.com/articles/3787082",
+   "time": "12-01 11:19",
+   "summary": "日本央行12月加息预期明显升温，通胀压力持续，经济与物价走势基本符合政策判断，市场已大体消化基准利率升至1.5%的可能性。 12月1日，据彭博援引知情人士报道， 日本央行官员认为，在12月18日结束的政策会议上加息的概率较高。目前日本基准利率为1.25%，若此次加息，将进一步推动货币政策正常化。 消息发布后，日元兑美元一度从约159.80升至159.62。隔夜指数掉期显示，投资者预计日本央行本月加",
+   "comment": "",
+   "score": 40
   },
   {
    "group": "AI与数据",
@@ -153,6 +153,16 @@
    "score": 37
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
+   "link": "https://wallstreetcn.com/articles/3787106",
+   "time": "12-01 14:28",
+   "summary": "欧元区通胀在11月出现五个月来的首次回落，核心通胀也意外降温，但能源成本仍是推动物价上涨的主要因素，通胀反弹风险尚未消除。 欧盟统计局周二公布， 欧元区11月消费者价格同比上涨3.7%，低于10月的4%和市场预期的3.8%。剔除燃料和食品等项目后的核心通胀降至2.4%，回到中东冲突爆发前的水平，显示能源冲击向更广泛价格领域的传导暂时有限。 不过，欧洲央行并未因此放松警惕。决策者担心能源价格上涨将在",
+   "comment": "",
+   "score": 36
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -171,16 +181,6 @@
    "summary": "arXiv:2611.37967v1 Announce Type: new Abstract: In reinforcement learning for robotics, particularly for long-horizon manipulation tasks, a fixed reset distribution forces the agent to keep re-traversing already mastered stages before ever reaching the point where it is currently struggling, an inefficient experience that compounds training's usual instability. We introduce a curriculum that instead adapts an environment's reset pose to the agent's own empirical sub-task performance, concentrating experience at its current bottleneck rather than repeatedly performing solved stages. It is a seamless addition, requiring no change to the environment, reward, or learning algorithm. Using IsaacLab, we evaluate this curriculum across up to 16 seeds per environment on three multi-step manipulation tasks, reporting full results for Franka Cabinet, Franka Factory, and Franka Lift, and 11 ablation tests on the curriculum. Respectively, Cabinet, Factory, and Lift achieve Interquartile Mean (IQM) success rate absolute increases of 9.3 (70.7 $\\rightarrow$ 80.0), 2.2 (91.0 $\\rightarrow$ 93.2), and 62.7 (36.3 $\\rightarrow$ 99.0) points from their baselines. Factory's baseline is already tightly saturated near the ceiling, so this remaining gain is increasingly difficult to obtain. The curriculum is also more reliable: on Lift, it converges on 14 of 16 seeds compared to the baseline's 7 of 16, recovering runs that would otherwise collapse under the baseline.",
    "comment": "",
    "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普拟入股英伟达提振AI交易，纳指期货涨幅扩大至1%，英伟达涨超4%，金油齐涨",
-   "link": "https://wallstreetcn.com/articles/3787069",
-   "time": "12-01 11:30",
-   "summary": "美国政府可能入股英伟达的消息叠加公司密集发布AI布局新计划，为科技股带来提振，美股股指期货随之走高，英伟达领涨。 周二，美股股指期货短线拉升，纳指期货涨幅扩大至1%，标普500指数期货涨0.7%，英伟达盘前涨超4%。 英伟达在12月1日华盛顿GTC大会期间密集发布15项公告，将AI基础设施布局从芯片和服务器延伸至太空计算、企业级AI模型、机器人及美国本土制造。 重点包括与SpaceX开发太空计算平",
-   "comment": "",
-   "score": 33
   },
   {
    "group": "AI与数据",
