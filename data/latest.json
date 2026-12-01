@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-01 11:25",
- "raw_total": 188,
+ "generated_at": "2026-12-01 12:24",
+ "raw_total": 208,
  "items": [
   {
    "group": "学术",
@@ -113,6 +113,16 @@
    "score": 40
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "创业板跌2%，MLCC、地产股逆势走强，算力硬件回落，恒科指跌超2%，康方生物暴涨30%",
+   "link": "https://wallstreetcn.com/articles/3787043",
+   "time": "12-01 04:03",
+   "summary": "12月1日，A股三大指数集体低开后弱势震荡，创业板指、科创50跌幅双双超过2%，昨天领涨的算力硬件——新易盛、中际旭创、寒武纪集体下跌。房地产在万科A涨停带动下逆势拉升，MLCC在涨价逻辑支撑下反复活跃，物理AI、AI应用等全线调整，宇树科技、上纬新材跌幅居前，网络安全爆发。 港股低开低走，恒科指、恒指双双下跌，恒科指跌超2%，权重科网股普遍下跌，阿里、美团、京东、小米、腾讯等跌幅居前。芯片股冲高",
+   "comment": "",
+   "score": 39
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation",
@@ -133,14 +143,14 @@
    "score": 38
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大指数集体低开，创业板跌1%，网络安全爆发，物理AI集体调整，恒科指跌超2%，康方生物暴涨30%",
-   "link": "https://wallstreetcn.com/articles/3787043",
-   "time": "12-01 02:29",
-   "summary": "12月1日，A股早盘低开，三大股指盘初集体下跌，创业板跌超1%，物理AI、AI应用等全线调整，宇树科技、上纬新材跌幅居前，生物科技板块逆势上涨，疫苗、合成生物、干细胞等概念股拉升，网络安全爆发。 港股低开低走，恒科指、恒指盘初均跌超1%，恒科指跌近2%，权重科网股普遍下跌，阿里、美团、京东、小米等跌幅居前。芯片股延续反弹，华虹宏力、兆易创新涨4%。恒生生物科技指数冲高回落，涨幅收窄至1%以内，康方",
+   "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+   "link": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
+   "time": "11-02 14:30",
+   "summary": "What do LLMs think about vision models?",
    "comment": "",
-   "score": 35
+   "score": 36
   },
   {
    "group": "AI与数据",
@@ -153,12 +163,22 @@
    "score": 35
   },
   {
+   "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
+   "link": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
+   "time": "10-12 12:30",
+   "summary": "Will we give robots the moon?",
+   "comment": "",
+   "score": 33
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "顶级私募巨头：AI黑客迫使企业放弃“降本增效”，网络安全是下一个长期大机会",
-   "link": "https://wallstreetcn.com/articles/3787049",
-   "time": "12-01 03:14",
-   "summary": "顶级私募巨头认为，人工智能正在重塑全球投资格局，这项技术不仅大幅拓宽了私募股权的潜在收购标的池，其 引发的黑客攻击激增正迫使企业放弃多年来对“降本增效”的执着，转而重建系统冗余。 据英国《金融时报》11月30日报道，贝恩资本（Bain Capital）管理合伙人David Gross警告称，由AI驱动的黑客攻击正在显著推高企业的运营成本。集中式技术使关键基础设施在黑客面前暴露无遗，这种脆弱性正促使",
+   "title": "AI芯片的“2028周期”：供给放量、需求下修、融资忧虑与技术演进",
+   "link": "https://wallstreetcn.com/articles/3787042",
+   "time": "12-01 04:06",
+   "summary": "野村证券认为，AI芯片行业真正需要警惕的风险正在指向2028年，届时新增芯片产能可能超过已经得到确认的数据中心需求，融资成本上升、政策限制和技术瓶颈也可能同时影响行业扩张。 追风交易台消息，12月1日，野村证券Aaron Jeng团队研报预计， 2027年AI芯片和硬件供应链仍将面临普遍短缺，但2028年可能出现供需关系逆转。 按照其测算， 2028年芯片对应的实际机架供应能力约为51吉瓦，而已经",
    "comment": "",
    "score": 30
   },
@@ -224,6 +244,26 @@
   },
   {
    "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+   "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+   "time": "11-23 14:11",
+   "summary": "Could the scientific method be emergent?",
+   "comment": "",
+   "score": 29
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "何小鹏：人形机器人利润三至五年内将超越汽车业务",
+   "link": "https://wallstreetcn.com/articles/3787040",
+   "time": "12-01 03:26",
+   "summary": "小鹏汽车首席执行官何小鹏近日表示，公司人形机器人业务的利润将在三至五年内超越汽车业务，为这一尚未大规模商业化的技术设定了雄心勃勃的时间表。 何小鹏在接受彭博社采访时透露，小鹏计划于2026年1月启动旗下IRON人形机器人的量产，并于2027年第二季度正式上市，面向公众的交付也将在明年跟进。 何小鹏透露，小鹏计划生产的机器人中，约98%将面向外部商业合作伙伴销售，而非用于公司内部运营。 在定价方面，",
+   "comment": "",
+   "score": 28
+  },
+  {
+   "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
    "link": "https://latent.space/p/canva/",
@@ -241,16 +281,6 @@
    "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
    "comment": "",
    "score": 28
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI芯片的“2028周期”：供给放量、需求下修、融资忧虑与技术演进",
-   "link": "https://wallstreetcn.com/articles/3787042",
-   "time": "12-01 02:52",
-   "summary": "野村证券认为，AI芯片行业真正需要警惕的风险正在指向2028年，届时新增芯片产能可能超过已经得到确认的数据中心需求，融资成本上升、政策限制和技术瓶颈也可能同时影响行业扩张。 追风交易台消息，12月1日，野村证券Aaron Jeng团队研报预计， 2027年AI芯片和硬件供应链仍将面临普遍短缺，但2028年可能出现供需关系逆转。 按照其测算， 2028年芯片对应的实际机架供应能力约为51吉瓦，而已经",
-   "comment": "",
-   "score": 27
   },
   {
    "group": "财经深度",
