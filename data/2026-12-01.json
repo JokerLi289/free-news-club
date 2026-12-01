@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 18:21",
+ "generated_at": "2026-12-01 19:20",
  "raw_total": 194,
  "items": [
   {
@@ -103,16 +103,6 @@
    "score": 40
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "Amazon Earnings, The Chip Question, About Agents",
-   "link": "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/",
-   "time": "11-23 11:00",
-   "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
-   "comment": "",
-   "score": 38
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence",
@@ -121,6 +111,16 @@
    "summary": "arXiv:2611.37962v1 Announce Type: new Abstract: Production deployments of large language models face a cost-quality dilemma: frontier models are expensive at scale, while cheaper models fail unpredictably. We present Agent Weaver eXtreme (AWX), a domain-agnostic framework that coordinates heterogeneous LLMs through swarm-intelligence-inspired stigmergic signals. AWX attains accuracy comparable to state-of-the-art frontier LLMs at a fraction of their cost, redefining the Pareto frontier for multi-model systems.",
    "comment": "",
    "score": 38
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Amazon Earnings, The Chip Question, About Agents",
+   "link": "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/",
+   "time": "11-23 11:00",
+   "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
+   "comment": "",
+   "score": 37
   },
   {
    "group": "AI与数据",
@@ -143,6 +143,16 @@
    "score": 34
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI交易反弹动能减弱，美股盘前纳指反弹、英伟达涨超3.7%，油价与美债收益率同步走高",
+   "link": "https://wallstreetcn.com/articles/3787069",
+   "time": "12-01 11:09",
+   "summary": "人工智能概念股的反弹正在失去动能，对AI投资回报的疑虑、持续走高的债券收益率与地缘政治风险三者叠加，令投资者在12月的首个交易日转向谨慎。全球股市涨幅明显收窄，美债延续跌势，原油在11月重挫后强劲反弹逾2%。 截至周二，美股期货回吐早盘全部涨幅，纳斯达克100指数期货基本持平，标普500指数期货涨幅收缩至0.2%，显示华尔街周一的乐观情绪正在消退。Anthropic美股盘前跌超3%，现报102.4",
+   "comment": "",
+   "score": 30
+  },
+  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "The Self-Organizing Data Stack",
@@ -151,16 +161,6 @@
    "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
    "comment": "",
    "score": 30
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "明年AI赢家大洗牌？经历10月暴跌后，大摩重构量化选股策略",
-   "link": "https://wallstreetcn.com/articles/3787070",
-   "time": "12-01 09:03",
-   "summary": "AI投资的赢家标准正在改变。随着单纯追逐股价动量的策略遭遇重挫，盈利兑现、估值水平和研发能力正成为量化选股的新重点。 摩根士丹利量化团队在最新发布的报告中，对10月动量因子崩塌进行了复盘，并据此重构选股模型。 其核心思路是保留动量，但剥离容易受到资金流和市场情绪干扰的价格信号，将选股重心转向盈利修正、低估值和研发投入。 10月，标普500指数仅下跌0.9%，但市场内部经历了剧烈的风格切换：美国动量",
-   "comment": "",
-   "score": 29
   },
   {
    "group": "学术",
@@ -193,16 +193,6 @@
    "score": 28
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI交易反弹动能减弱，美股期货回吐涨幅，Anthropic盘前跌超3%，油价与美债收益率同步走高",
-   "link": "https://wallstreetcn.com/articles/3787069",
-   "time": "12-01 09:02",
-   "summary": "人工智能概念股的反弹正在失去动能，对AI投资回报的疑虑、持续走高的债券收益率与地缘政治风险三者叠加，令投资者在12月的首个交易日转向谨慎。全球股市涨幅明显收窄，美债延续跌势，原油在11月重挫后强劲反弹逾2%。 截至周二，美股期货回吐早盘全部涨幅，纳斯达克100指数期货基本持平，标普500指数期货涨幅收缩至0.2%，显示华尔街周一的乐观情绪正在消退。Anthropic美股盘前跌超3%，现报102.4",
-   "comment": "",
-   "score": 27
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Stock Market is Too Big to Fail",
@@ -220,17 +210,17 @@
    "time": "11-20 11:00",
    "summary": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
    "comment": "",
-   "score": 26
+   "score": 25
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "印度卢比11月升值近3%，创八年来最佳单月表现",
-   "link": "https://wallstreetcn.com/articles/3787076",
-   "time": "12-01 08:32",
-   "summary": "印度卢比周二延续反弹，兑美元升破92关口，11月累计上涨近3%，创八年来最佳单月表现。 经济增长超预期、外资大规模回流以及国际油价回落，共同推动卢比从5月创下的历史低位快速修复。 卢比周二早盘报91.97兑1美元，较前一交易日收盘价92.30上涨0.35%，盘中一度上涨0.8%至91.5550，为3月以来最高水平，并成为当日亚洲表现最强的货币。汇率突破92这一关键关口，反映市场情绪明显改善，此前的",
+   "title": "明年AI赢家大洗牌？经历10月暴跌后，大摩重构量化选股策略",
+   "link": "https://wallstreetcn.com/articles/3787070",
+   "time": "12-01 09:03",
+   "summary": "AI投资的赢家标准正在改变。随着单纯追逐股价动量的策略遭遇重挫，盈利兑现、估值水平和研发能力正成为量化选股的新重点。 摩根士丹利量化团队在最新发布的报告中，对10月动量因子崩塌进行了复盘，并据此重构选股模型。 其核心思路是保留动量，但剥离容易受到资金流和市场情绪干扰的价格信号，将选股重心转向盈利修正、低估值和研发投入。 10月，标普500指数仅下跌0.9%，但市场内部经历了剧烈的风格切换：美国动量",
    "comment": "",
-   "score": 25
+   "score": 24
   },
   {
    "group": "财经深度",
@@ -239,16 +229,6 @@
    "link": "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
    "time": "11-19 11:00",
    "summary": "An interview with Eric Seufert about agentic commerce, including why he thinks ads will be the answer, and why I want retailers who cater to agents.",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板跌近3%，稀土午后爆发，MLCC、地产逆势走强，算力硬件回落，恒科指跌超2%，康方生物暴涨30%",
-   "link": "https://wallstreetcn.com/articles/3787043",
-   "time": "12-01 08:16",
-   "summary": "12月1日，A股全天低开低走，午后跌幅一度扩大，创业板跌3%，尾盘略有收回但未能翻红，三大股指集体收跌。稀土永磁概念直线拉升，中国稀土、北方稀土等。昨天领涨的算力硬件——新易盛、中际旭创、寒武纪集体下跌。房地产在万科A涨停带动下逆势拉升，MLCC在涨价逻辑支撑下反复活跃，物理AI、AI应用等全线调整，宇树科技、上纬新材跌幅居前。 多只宽基ETF尾盘显著放量，15分钟内，中证1000ETF南方成交超",
    "comment": "",
    "score": 24
   },
@@ -265,10 +245,20 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "三座大山压顶，铜价可能尚未见底！",
-   "link": "https://wallstreetcn.com/articles/3787080",
-   "time": "12-01 09:42",
-   "summary": "铜价反弹尚未扭转基本面压力，宏观政策不确定性、AI资本开支增速放缓与精炼铜供需过剩，正成为压制铜价的三重因素。 申万宏源近日发布的报告认为， 当前铜价反弹更接近技术性修复，尚不具备确认趋势性底部的条件。 尽管矿端供应偏紧能够为价格提供支撑，但需求边际拉动减弱、精炼铜过剩格局可能扩大，意味着铜价上行仍面临阻力。 报告指出，过去几年AI基础设施投资扩张显著抬升了铜价中枢，但这一轮需求拉动可能在2026",
+   "title": "印度卢比11月升值近3%，创八年来最佳单月表现",
+   "link": "https://wallstreetcn.com/articles/3787076",
+   "time": "12-01 08:32",
+   "summary": "印度卢比周二延续反弹，兑美元升破92关口，11月累计上涨近3%，创八年来最佳单月表现。 经济增长超预期、外资大规模回流以及国际油价回落，共同推动卢比从5月创下的历史低位快速修复。 卢比周二早盘报91.97兑1美元，较前一交易日收盘价92.30上涨0.35%，盘中一度上涨0.8%至91.5550，为3月以来最高水平，并成为当日亚洲表现最强的货币。汇率突破92这一关键关口，反映市场情绪明显改善，此前的",
+   "comment": "",
+   "score": 21
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "创业板跌近3%，稀土午后爆发，MLCC、地产逆势走强，算力硬件回落，恒科指跌超2%，康方生物暴涨30%",
+   "link": "https://wallstreetcn.com/articles/3787043",
+   "time": "12-01 08:16",
+   "summary": "12月1日，A股全天低开低走，午后跌幅一度扩大，创业板跌3%，尾盘略有收回但未能翻红，三大股指集体收跌。稀土永磁概念直线拉升，中国稀土、北方稀土等。昨天领涨的算力硬件——新易盛、中际旭创、寒武纪集体下跌。房地产在万科A涨停带动下逆势拉升，MLCC在涨价逻辑支撑下反复活跃，物理AI、AI应用等全线调整，宇树科技、上纬新材跌幅居前。 多只宽基ETF尾盘显著放量，15分钟内，中证1000ETF南方成交超",
    "comment": "",
    "score": 20
   },
@@ -279,6 +269,16 @@
    "link": "https://wallstreetcn.com/articles/3787066",
    "time": "12-01 06:31",
    "summary": "经历了破产重整与所有权更迭的法国运动品牌乐卡克，其中国运营主体或将迎来新的控股股东。 2026年11月30日，国家市场监督管理总局经营者集中公示显示，波司登创始人高德康及其关联实体已签署收购协议。 标的为乐卡克（上海）商贸有限公司，即法国品牌le coq sportif的中国运营主体。 高德康一方拟收购其中55%的股权。 交易前，迪桑特持有乐卡克100%股权；交易完成后，高德康与迪桑特将分别持有5",
+   "comment": "",
+   "score": 20
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI芯片的“2028周期”：供给放量、需求下修、融资忧虑与技术演进",
+   "link": "https://wallstreetcn.com/articles/3787042",
+   "time": "12-01 04:06",
+   "summary": "野村证券认为，AI芯片行业真正需要警惕的风险正在指向2028年，届时新增芯片产能可能超过已经得到确认的数据中心需求，融资成本上升、政策限制和技术瓶颈也可能同时影响行业扩张。 追风交易台消息，12月1日，野村证券Aaron Jeng团队研报预计， 2027年AI芯片和硬件供应链仍将面临普遍短缺，但2028年可能出现供需关系逆转。 按照其测算， 2028年芯片对应的实际机架供应能力约为51吉瓦，而已经",
    "comment": "",
    "score": 20
   },
