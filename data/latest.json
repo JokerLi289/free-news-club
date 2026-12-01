@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 20:29",
+ "generated_at": "2026-12-01 21:22",
  "raw_total": 194,
  "items": [
   {
@@ -53,6 +53,26 @@
    "score": 60
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "九阳股份，A股的“游戏驿站”",
+   "link": "https://wallstreetcn.com/articles/3787096",
+   "time": "12-01 12:13",
+   "summary": "过去不到两个月，科创50跌了两成，而卖豆浆机和电饭煲的九阳股份却涨了两倍多。从跌停拉到涨停，隔天从涨停砸回跌停，第三天再走一遍地天板。 这种剧情连续上演，在短线资金的讨论里， 九阳已经贴上了“类脑AI”“机器人”和“跨年龙”的标签。 同一轮行情里，九阳交出了2026年第三季度财报。单季营业收入15.63亿元，同比下降2.21%；归母净利润21.63万元，归母净利率仅0.014%。 拉长到前三季度，",
+   "comment": "",
+   "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
+   "link": "https://wallstreetcn.com/articles/3787102",
+   "time": "12-01 13:17",
+   "summary": "全球最大资产管理公司贝莱德自2020年以来首次对美国国债转为看多立场，认为当前高企的收益率已足以补偿投资者面临的利率风险，并判断美联储进一步加息的空间将低于市场预期。 据彭博报道，贝莱德在周二发布的2027年全球展望报告中指出， 美债收益率已重新成为\"有意义的收入来源和潜在回报\"，并对短期及中期美债持超配立场。该公司预计，随着人工智能基础设施投资增速放缓、借贷成本上升压制消费与房地产，美国经济增速",
+   "comment": "",
+   "score": 50
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
@@ -61,16 +81,6 @@
    "summary": "arXiv:2611.38268v1 Announce Type: new Abstract: Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an \"Aristotelian\" world of observable consequences, rather than only a \"Platonic\" world of abstract representations. Such a world model must simulate how actions change the world by reasoning about conceptual (e.g., what happens) and perceptual information (e.g., what it looks like) to produce predictions that can be checked against observations, letting an agent reason about the outcomes of its choices before acting. We build PAN 2, an open-source world model for these requirements, by combining a pretrained large language model (LLM), which predicts the next conceptual state as a structured, time-grounded description, with a latent diffusion model (LDM) we pretrain from scratch on large-scale visual data to predict the corresponding perceptual state, within a generative latent prediction (GLP) architecture. We examine six dimensions of physical intelligence (6D-PI) that faithful simulation requires, from physical consistency to viewpoint invariance, and the simulation of multi-step plans, checking every step. PAN 2 scores 84.5% on 6D-PI, exceeding or competitive with leading open-weight and proprietary baselines, and achieves the highest full-plan completion (34.0%, with 75.1% step completion). Full-plan completion follows a compounding curve that predicts rapid growth as per-step reliability improves. Both LLM-based conceptual and LDM-based perceptual reasoning prove essential: without either, full-plan completion drops to 0% and step completion collapses. PAN 2 also simulates conditions absent from its training data, enabling counterfactual reasoning, and supports agents that learn from simulated interaction. These findings point towards general-purpose world simulators that learn faithful, actionable physical reasoning from observed data and interaction.",
    "comment": "",
    "score": 50
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "日本央行高官：12月加息的可能性很高",
-   "link": "https://wallstreetcn.com/articles/3787082",
-   "time": "12-01 11:19",
-   "summary": "日本央行12月加息预期明显升温，通胀压力持续，经济与物价走势基本符合政策判断，市场已大体消化基准利率升至1.5%的可能性。 12月1日，据彭博援引知情人士报道， 日本央行官员认为，在12月18日结束的政策会议上加息的概率较高。目前日本基准利率为1.25%，若此次加息，将进一步推动货币政策正常化。 消息发布后，日元兑美元一度从约159.80升至159.62。隔夜指数掉期显示，投资者预计日本央行本月加",
-   "comment": "",
-   "score": 46
   },
   {
    "group": "财经深度",
@@ -91,6 +101,16 @@
    "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shoutout to them) have invested a lot of effort to build default ",
    "comment": "",
    "score": 43
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "日本央行高官：12月加息的可能性很高",
+   "link": "https://wallstreetcn.com/articles/3787082",
+   "time": "12-01 11:19",
+   "summary": "日本央行12月加息预期明显升温，通胀压力持续，经济与物价走势基本符合政策判断，市场已大体消化基准利率升至1.5%的可能性。 12月1日，据彭博援引知情人士报道， 日本央行官员认为，在12月18日结束的政策会议上加息的概率较高。目前日本基准利率为1.25%，若此次加息，将进一步推动货币政策正常化。 消息发布后，日元兑美元一度从约159.80升至159.62。隔夜指数掉期显示，投资者预计日本央行本月加",
+   "comment": "",
+   "score": 42
   },
   {
    "group": "AI与数据",
@@ -123,16 +143,6 @@
    "score": 38
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普拟入股英伟达提振AI交易，纳指期货涨幅扩大至1%，英伟达涨超4%，金油齐涨",
-   "link": "https://wallstreetcn.com/articles/3787069",
-   "time": "12-01 11:30",
-   "summary": "美国政府可能入股英伟达的消息叠加公司密集发布AI布局新计划，为科技股带来提振，美股股指期货随之走高，英伟达领涨。 周二，美股股指期货短线拉升，纳指期货涨幅扩大至1%，标普500指数期货涨0.7%，英伟达盘前涨超4%。 英伟达在12月1日华盛顿GTC大会期间密集发布15项公告，将AI基础设施布局从芯片和服务器延伸至太空计算、企业级AI模型、机器人及美国本土制造。 重点包括与SpaceX开发太空计算平",
-   "comment": "",
-   "score": 37
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Amazon Earnings, The Chip Question, About Agents",
@@ -161,6 +171,16 @@
    "summary": "arXiv:2611.37967v1 Announce Type: new Abstract: In reinforcement learning for robotics, particularly for long-horizon manipulation tasks, a fixed reset distribution forces the agent to keep re-traversing already mastered stages before ever reaching the point where it is currently struggling, an inefficient experience that compounds training's usual instability. We introduce a curriculum that instead adapts an environment's reset pose to the agent's own empirical sub-task performance, concentrating experience at its current bottleneck rather than repeatedly performing solved stages. It is a seamless addition, requiring no change to the environment, reward, or learning algorithm. Using IsaacLab, we evaluate this curriculum across up to 16 seeds per environment on three multi-step manipulation tasks, reporting full results for Franka Cabinet, Franka Factory, and Franka Lift, and 11 ablation tests on the curriculum. Respectively, Cabinet, Factory, and Lift achieve Interquartile Mean (IQM) success rate absolute increases of 9.3 (70.7 $\\rightarrow$ 80.0), 2.2 (91.0 $\\rightarrow$ 93.2), and 62.7 (36.3 $\\rightarrow$ 99.0) points from their baselines. Factory's baseline is already tightly saturated near the ceiling, so this remaining gain is increasingly difficult to obtain. The curriculum is also more reliable: on Lift, it converges on 14 of 16 seeds compared to the baseline's 7 of 16, recovering runs that would otherwise collapse under the baseline.",
    "comment": "",
    "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "特朗普拟入股英伟达提振AI交易，纳指期货涨幅扩大至1%，英伟达涨超4%，金油齐涨",
+   "link": "https://wallstreetcn.com/articles/3787069",
+   "time": "12-01 11:30",
+   "summary": "美国政府可能入股英伟达的消息叠加公司密集发布AI布局新计划，为科技股带来提振，美股股指期货随之走高，英伟达领涨。 周二，美股股指期货短线拉升，纳指期货涨幅扩大至1%，标普500指数期货涨0.7%，英伟达盘前涨超4%。 英伟达在12月1日华盛顿GTC大会期间密集发布15项公告，将AI基础设施布局从芯片和服务器延伸至太空计算、企业级AI模型、机器人及美国本土制造。 重点包括与SpaceX开发太空计算平",
+   "comment": "",
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -245,16 +265,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美股泡沫或藏在“盈利”里：分析师不断上修预期，市场却开始转向防御",
-   "link": "https://wallstreetcn.com/articles/3787091",
-   "time": "12-01 12:14",
-   "summary": "华尔街期待已久的盈利放缓迟迟没有出现。全球主要股市的远期盈利预期仍在不断刷新历史高位，但市场情绪已悄然转变：投资者开始从周期股撤向防御股，为经济增长动能减弱提前布局。 分析师仍在上调盈利预期，投资者却开始质疑这轮增长能否持续。 法国兴业银行预计，标普500指数2027年和2028年每股盈利增速均为11%，显著低于市场一致预期的18%和17%，其中半导体行业的预测分歧尤为突出。 AI投资也可能从盈利",
-   "comment": "",
-   "score": 20
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "明年AI赢家大洗牌？经历10月暴跌后，大摩重构量化选股策略",
    "link": "https://wallstreetcn.com/articles/3787070",
    "time": "12-01 09:03",
@@ -269,16 +279,6 @@
    "link": "https://wallstreetcn.com/articles/3787076",
    "time": "12-01 08:32",
    "summary": "印度卢比周二延续反弹，兑美元升破92关口，11月累计上涨近3%，创八年来最佳单月表现。 经济增长超预期、外资大规模回流以及国际油价回落，共同推动卢比从5月创下的历史低位快速修复。 卢比周二早盘报91.97兑1美元，较前一交易日收盘价92.30上涨0.35%，盘中一度上涨0.8%至91.5550，为3月以来最高水平，并成为当日亚洲表现最强的货币。汇率突破92这一关键关口，反映市场情绪明显改善，此前的",
-   "comment": "",
-   "score": 20
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板跌近3%，稀土午后爆发，MLCC、地产逆势走强，算力硬件回落，恒科指跌超2%，康方生物暴涨30%",
-   "link": "https://wallstreetcn.com/articles/3787043",
-   "time": "12-01 08:16",
-   "summary": "12月1日，A股全天低开低走，午后跌幅一度扩大，创业板跌3%，尾盘略有收回但未能翻红，三大股指集体收跌。稀土永磁概念直线拉升，中国稀土、北方稀土等。昨天领涨的算力硬件——新易盛、中际旭创、寒武纪集体下跌。房地产在万科A涨停带动下逆势拉升，MLCC在涨价逻辑支撑下反复活跃，物理AI、AI应用等全线调整，宇树科技、上纬新材跌幅居前。 多只宽基ETF尾盘显著放量，15分钟内，中证1000ETF南方成交超",
    "comment": "",
    "score": 20
   },
