@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 06:20",
+ "generated_at": "2026-12-02 07:17",
  "raw_total": 194,
  "items": [
   {
@@ -33,6 +33,16 @@
    "score": 69
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Cerebras“化敌为友”、联手英伟达加速AI智能体推理，股价大涨17%",
+   "link": "https://wallstreetcn.com/articles/3787132",
+   "time": "12-01 22:37",
+   "summary": "AI芯片巨头英伟达与对手Cerebras Systems宣布达成多年战略合作，将英伟达GPU与Cerebras晶圆级芯片整合，用于加速AI智能体推理。消息公布后，Cerebras股价1日周二大幅收涨逾17%，显示市场将这项合作视为对其技术路线和商业化前景的重要认可。 这项合作颇具看点：Cerebras长期被视为英伟达在AI计算领域的挑战者之一，如今双方却选择将各自擅长的硬件结合起来。英伟达GPU负",
+   "comment": "",
+   "score": 68
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Coverage Is Not Redundancy: Maintenance Cost and Exposure of Query-Aware Admission Indexes in Vector Databases Under Workload Drift",
@@ -55,12 +65,12 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引超预期｜财报见闻",
-   "link": "https://wallstreetcn.com/articles/3787127",
-   "time": "12-01 21:50",
-   "summary": "美国芯片制造商Marvell Technology公布2027财年第三财季业绩， 营收同比增长52%至31.55亿美元，创历史新高，其中数据中心业务营收同比增长75%，成为推动业绩增长的核心动力。 公司同时给出了强劲的第四财季业绩指引，预计营收达到39亿美元，上下浮动5%，高于分析师平均预期的37.5亿美元。 公司预计，第四财季数据中心业务营收将同比增长一倍以上，AI相关订单需求依然强劲。 Mar",
+   "title": "美国政府拟入股英伟达，科技股力撑标普三连涨，10年期美债收益率大涨重返5%，原油大涨",
+   "link": "https://wallstreetcn.com/articles/3787069",
+   "time": "12-01 22:38",
+   "summary": "特朗普政府考虑入股英伟达的报道提振AI交易，美股连续第三个交易日上涨，英伟达等科技股领涨。 与此同时，强劲的经济数据与油价飙升强化了加息预期，推动10年期美债收益率升破5%，美元指数升至约18个月高位，现货黄金在日内冲高后转跌。 周二，标普500指数上涨0.83%，纳斯达克综合指数上涨1.33%，以科技股为主的纳斯达克100指数上涨1.7%。道琼斯工业平均指数上涨0.25%，连续第六日收高。芯片指",
    "comment": "",
-   "score": 50
+   "score": 59
   },
   {
    "group": "快讯",
@@ -81,6 +91,16 @@
    "summary": "arXiv:2611.38268v1 Announce Type: new Abstract: Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an \"Aristotelian\" world of observable consequences, rather than only a \"Platonic\" world of abstract representations. Such a world model must simulate how actions change the world by reasoning about conceptual (e.g., what happens) and perceptual information (e.g., what it looks like) to produce predictions that can be checked against observations, letting an agent reason about the outcomes of its choices before acting. We build PAN 2, an open-source world model for these requirements, by combining a pretrained large language model (LLM), which predicts the next conceptual state as a structured, time-grounded description, with a latent diffusion model (LDM) we pretrain from scratch on large-scale visual data to predict the corresponding perceptual state, within a generative latent prediction (GLP) architecture. We examine six dimensions of physical intelligence (6D-PI) that faithful simulation requires, from physical consistency to viewpoint invariance, and the simulation of multi-step plans, checking every step. PAN 2 scores 84.5% on 6D-PI, exceeding or competitive with leading open-weight and proprietary baselines, and achieves the highest full-plan completion (34.0%, with 75.1% step completion). Full-plan completion follows a compounding curve that predicts rapid growth as per-step reliability improves. Both LLM-based conceptual and LDM-based perceptual reasoning prove essential: without either, full-plan completion drops to 0% and step completion collapses. PAN 2 also simulates conditions absent from its training data, enabling counterfactual reasoning, and supports agents that learn from simulated interaction. These findings point towards general-purpose world simulators that learn faithful, actionable physical reasoning from observed data and interaction.",
    "comment": "",
    "score": 50
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Credo Q2财报超预期并上调指引，但毛利率预期逊色，股价盘后重挫｜财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787130",
+   "time": "12-01 22:37",
+   "summary": "Credo Technology第二财季业绩超预期并给出高于市场预期的收入指引，但毛利率展望不及预期，令股价在财报公布后承压。 周二美股盘后，AI数据中心连接设备厂商Credo Technology公布截至10月31日的第二财季业绩报告，调整后每股收益为1.36美元，营收5.402亿美元。 FactSet调查的分析师此前预期每股收益1.29美元、营收5.318亿美元。去年同期，公司调整后每股收益为",
+   "comment": "",
+   "score": 47
   },
   {
    "group": "财经深度",
@@ -123,16 +143,6 @@
    "score": 40
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "日本央行高官：12月加息的可能性很高",
-   "link": "https://wallstreetcn.com/articles/3787082",
-   "time": "12-01 11:19",
-   "summary": "日本央行12月加息预期明显升温，通胀压力持续，经济与物价走势基本符合政策判断，市场已大体消化基准利率升至1.5%的可能性。 12月1日，据彭博援引知情人士报道， 日本央行官员认为，在12月18日结束的政策会议上加息的概率较高。目前日本基准利率为1.25%，若此次加息，将进一步推动货币政策正常化。 消息发布后，日元兑美元一度从约159.80升至159.62。隔夜指数掉期显示，投资者预计日本央行本月加",
-   "comment": "",
-   "score": 40
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
@@ -141,16 +151,6 @@
    "summary": "November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with.",
    "comment": "",
    "score": 40
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度提升5倍",
-   "link": "https://wallstreetcn.com/articles/3787118",
-   "time": "12-01 21:33",
-   "summary": "亚马逊正在加速构建自主AI技术体系，从基础模型到底层芯片同步发力。在年度大会上，亚马逊发布开放权重AI模型Ergo，并推出专为推理任务设计的新型芯片Trainium3SR，试图在AI模型、算力基础设施和企业应用市场建立更完整的竞争优势。 其中， Trainium3SR通过增加芯片内部存储能力，提升AI模型生成响应的速度。亚马逊称，新系统在特定模型上的Token生成速度较传统芯片配置快5倍。新模型E",
-   "comment": "",
-   "score": 39
   },
   {
    "group": "学术",
@@ -175,12 +175,12 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "OpenAI今年现金消耗预计将达450亿美元，明年营收有望飙升至1050亿美元",
-   "link": "https://wallstreetcn.com/articles/3787121",
-   "time": "12-01 20:29",
-   "summary": "12月1日，据美科技媒体The Information报道， 由于在人工智能领域与Anthropic等竞争对手展开激烈角逐，OpenAI今年的现金消耗预计将达到450亿美元。 在巨额支出的同时，OpenAI的销售增长势头正在重燃， 公司预计2027年营收大约1050亿美元，那将较2026年增长两倍。 与此同时 华尔街见闻提及 ，这家ChatGPT开发商新一轮融资遇冷， 目前正寻求以1.25万亿美元",
+   "title": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引低于分析师最高预期｜财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787127",
+   "time": "12-01 21:50",
+   "summary": "美国芯片制造商Marvell Technology公布2027财年第三财季业绩， 营收同比增长52%至31.55亿美元，创历史新高，其中数据中心业务营收同比增长75%，成为推动业绩增长的核心动力。 公司同时给出了强劲的第四财季业绩指引，预计营收达到39亿美元，上下浮动5%，高于分析师平均预期的37.5亿美元，但低于分析师最高预期的39.3亿美元。 公司预计，第四财季数据中心业务营收将同比增长一倍以",
    "comment": "",
-   "score": 34
+   "score": 36
   },
   {
    "group": "AI与数据",
