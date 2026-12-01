@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 00:22",
+ "generated_at": "2026-12-02 01:19",
  "raw_total": 194,
  "items": [
   {
@@ -240,7 +240,7 @@
    "time": "11-25 13:00",
    "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
    "comment": "",
-   "score": 27
+   "score": 26
   },
   {
    "group": "财经深度",
@@ -283,6 +283,16 @@
    "score": 20
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "How to Build Wealth Slowly",
+   "link": "https://awealthofcommonsense.com/2026/12/how-to-build-wealth-slowly/",
+   "time": "12-01 15:22",
+   "summary": "The Costco cashier who is a millionaire. The post How to Build Wealth Slowly appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 20
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
@@ -300,17 +310,7 @@
    "time": "11-24 20:10",
    "summary": "Is the stock market too big to fail? The post The Most Powerful Force on Earth appeared first on A Wealth of Common Sense. ...",
    "comment": "",
-   "score": 16
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Biggest Losers of the Year",
-   "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-biggest-losers-of-the-year/",
-   "time": "11-18 13:00",
-   "summary": "On today’s show we discuss Jensen’s resignation, what this means for Nvidia, why the stock market isn’t down more, hubris is a risk, the end of the AI bubble, semiconductor valuations, hedge fund herd",
-   "comment": "",
-   "score": 11
+   "score": 15
   }
  ]
 }
