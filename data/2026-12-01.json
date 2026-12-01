@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 10:29",
+ "generated_at": "2026-12-01 11:25",
  "raw_total": 188,
  "items": [
   {
@@ -51,16 +51,6 @@
    "summary": "arXiv:2611.36738v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly query, transform, remember, and act on data. Their failures are often silent: an operation executes, its output looks plausible, and the resulting claim or action is still unsupported. We argue that reliability in an agentic data system is therefore an end-to-end systems property, not merely a property of the model. Many facts needed to judge an agent's output-which state was read, whether a result is complete, what evidence supports it, and whether its inputs have changed-originate inside the data system and should not be reconstructed by the model after the fact. We develop a reliability framework around obligations carried by agent answers and actions, identify root causes that explain why those obligations fail, and derive system guardrails that place checks where the relevant information exists. The resulting design principle is simple: record the conditions under which a result is valid, enforce what can be checked deterministically, preserve lineage and time for state that outlives a request, and expose uncertainty that cannot be discharged mechanically. This perspective leads to a research agenda around intent, composable evidence, checkable claims, freshness of derived artifacts, transactional agent actions, and independent assurance. The goal is not an infallible agent, but a data system in which unsupported claims are difficult to release silently and the remaining uncertainty is visible to whoever must act on it.",
    "comment": "",
    "score": 55
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大指数集体低开，创业板跌1%，网络安全爆发，物理AI集体调整，恒科指跌近2%，康方生物暴涨30%",
-   "link": "https://wallstreetcn.com/articles/3787043",
-   "time": "12-01 01:45",
-   "summary": "12月1日，A股早盘低开，三大股指盘初集体下跌，创业板跌超1%，物理AI、AI应用等全线调整，宇树科技、上纬新材跌幅居前，生物科技板块逆势上涨，疫苗、合成生物、干细胞等概念股拉升，网络安全爆发。 港股低开低走，恒科指、恒指盘初均跌超1%，恒科指跌近2%，权重科网股普遍下跌，阿里、美团、京东、小米等跌幅居前。芯片股延续反弹，华虹宏力、兆易创新涨4%。生物科技爆发，康方生物大涨30%，此前公司抗肿瘤药",
-   "comment": "",
-   "score": 48
   },
   {
    "group": "财经深度",
@@ -145,10 +135,10 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%",
-   "link": "https://wallstreetcn.com/articles/3787038",
-   "time": "12-01 00:46",
-   "summary": "英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场， 部分多年期租赁合同的报价在数周内骤降30%至40% 。 据科技媒体The Information 11月30日报道， 美国出口新规于11月19日正式生效，要求所有境外数据中心在向特定客户提供超过一定规模算力服务前，须事先获得",
+   "title": "A股三大指数集体低开，创业板跌1%，网络安全爆发，物理AI集体调整，恒科指跌超2%，康方生物暴涨30%",
+   "link": "https://wallstreetcn.com/articles/3787043",
+   "time": "12-01 02:29",
+   "summary": "12月1日，A股早盘低开，三大股指盘初集体下跌，创业板跌超1%，物理AI、AI应用等全线调整，宇树科技、上纬新材跌幅居前，生物科技板块逆势上涨，疫苗、合成生物、干细胞等概念股拉升，网络安全爆发。 港股低开低走，恒科指、恒指盘初均跌超1%，恒科指跌近2%，权重科网股普遍下跌，阿里、美团、京东、小米等跌幅居前。芯片股延续反弹，华虹宏力、兆易创新涨4%。恒生生物科技指数冲高回落，涨幅收窄至1%以内，康方",
    "comment": "",
    "score": 35
   },
@@ -165,20 +155,30 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "英伟达为芯片植入定位，董事会“清洗”在即",
-   "link": "https://wallstreetcn.com/articles/3787039",
-   "time": "12-01 00:30",
-   "summary": "美国当地时间11月30日，英伟达宣布启动一项覆盖全公司的国家安全与出口管制合规升级计划。 此次调整涉及管理层架构、董事会监督、芯片部署追踪和云服务访问限制，英伟达正试图从公司治理到技术管控，全面加强对全球业务的合规管理。 过去一年，美国国会与商务部持续收紧高性能AI芯片的出口及远程云访问限制，如何核验产品的最终物理部署地与实际使用方，已成为华盛顿审查英伟达的核心焦点。 按照日程，黄仁勋将于12月1",
+   "title": "顶级私募巨头：AI黑客迫使企业放弃“降本增效”，网络安全是下一个长期大机会",
+   "link": "https://wallstreetcn.com/articles/3787049",
+   "time": "12-01 03:14",
+   "summary": "顶级私募巨头认为，人工智能正在重塑全球投资格局，这项技术不仅大幅拓宽了私募股权的潜在收购标的池，其 引发的黑客攻击激增正迫使企业放弃多年来对“降本增效”的执着，转而重建系统冗余。 据英国《金融时报》11月30日报道，贝恩资本（Bain Capital）管理合伙人David Gross警告称，由AI驱动的黑客攻击正在显著推高企业的运营成本。集中式技术使关键基础设施在黑客面前暴露无遗，这种脆弱性正促使",
    "comment": "",
-   "score": 33
+   "score": 30
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "“惯用话术”再现！野村预判：除非股市崩盘，日本12月将再次加息",
-   "link": "https://wallstreetcn.com/articles/3787045",
-   "time": "12-01 02:14",
-   "summary": "日本央行行长植田和男再度祭出“惯用话术”，向市场发出加息信号。野村证券依据其讲话内容，预判日本央行将在12月货币政策会议上再次加息，前提是金融市场不出现剧烈波动。这一逻辑与植田去年同期的操作如出一辙，令市场对年内第三次加息的预期迅速升温。 华尔街见闻文章 写道，11月30日，植田和男在名古屋发表演讲，表示日本央行将“充分分析经济活动、物价及金融状况的动态，并在包括下次会议在内的每次货币政策会议上作",
+   "title": "出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%",
+   "link": "https://wallstreetcn.com/articles/3787038",
+   "time": "12-01 00:46",
+   "summary": "英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场， 部分多年期租赁合同的报价在数周内骤降30%至40% 。 据科技媒体The Information 11月30日报道， 美国出口新规于11月19日正式生效，要求所有境外数据中心在向特定客户提供超过一定规模算力服务前，须事先获得",
+   "comment": "",
+   "score": 30
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达为芯片植入定位，董事会“清洗”在即",
+   "link": "https://wallstreetcn.com/articles/3787039",
+   "time": "12-01 00:30",
+   "summary": "美国当地时间11月30日，英伟达宣布启动一项覆盖全公司的国家安全与出口管制合规升级计划。 此次调整涉及管理层架构、董事会监督、芯片部署追踪和云服务访问限制，英伟达正试图从公司治理到技术管控，全面加强对全球业务的合规管理。 过去一年，美国国会与商务部持续收紧高性能AI芯片的出口及远程云访问限制，如何核验产品的最终物理部署地与实际使用方，已成为华盛顿审查英伟达的核心焦点。 按照日程，黄仁勋将于12月1",
    "comment": "",
    "score": 30
   },
@@ -243,6 +243,16 @@
    "score": 28
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI芯片的“2028周期”：供给放量、需求下修、融资忧虑与技术演进",
+   "link": "https://wallstreetcn.com/articles/3787042",
+   "time": "12-01 02:52",
+   "summary": "野村证券认为，AI芯片行业真正需要警惕的风险正在指向2028年，届时新增芯片产能可能超过已经得到确认的数据中心需求，融资成本上升、政策限制和技术瓶颈也可能同时影响行业扩张。 追风交易台消息，12月1日，野村证券Aaron Jeng团队研报预计， 2027年AI芯片和硬件供应链仍将面临普遍短缺，但2028年可能出现供需关系逆转。 按照其测算， 2028年芯片对应的实际机架供应能力约为51吉瓦，而已经",
+   "comment": "",
+   "score": 27
+  },
+  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Stock Market is Too Big to Fail",
@@ -281,16 +291,6 @@
    "summary": "As agents build data systems, models must help us understand the decisions behind them.",
    "comment": "",
    "score": 23
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月1日",
-   "link": "https://wallstreetcn.com/articles/3787030",
-   "time": "11-30 23:17",
-   "summary": "华见早安之声 要闻精选 中国 中国11月官方制造业PMI 升至49.4， 高技术制造业PMI连续22个月扩张，综合PMI产出指数升至50。 中国商务部 ： 对部分腿式机器人相关物项实施出口管制。 工信部等四部门 部署生物制造“十五五” ：到2030年产值力争翻番，培育10个超500亿元产业集群。 433亿元！ 中韩半导体ETF 连续两日涨停、成交额创历史天量 ，中韩“稳市”信号共振。 海外 特朗普",
-   "comment": "",
-   "score": 20
   },
   {
    "group": "财经深度",
