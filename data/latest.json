@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 08:51",
+ "generated_at": "2026-12-01 09:29",
  "raw_total": 188,
  "items": [
   {
@@ -123,16 +123,6 @@
    "score": 40
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "英伟达为芯片植入定位，董事会“清洗”在即",
-   "link": "https://wallstreetcn.com/articles/3787039",
-   "time": "12-01 00:30",
-   "summary": "美国当地时间11月30日，英伟达宣布启动一项覆盖全公司的国家安全与出口管制合规升级计划。 此次调整涉及管理层架构、董事会监督、芯片部署追踪和云服务访问限制，英伟达正试图从公司治理到技术管控，全面加强对全球业务的合规管理。 过去一年，美国国会与商务部持续收紧高性能AI芯片的出口及远程云访问限制，如何核验产品的最终物理部署地与实际使用方，已成为华盛顿审查英伟达的核心焦点。 按照日程，黄仁勋将于12月1",
-   "comment": "",
-   "score": 39
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "CardioJEPA: A Framework for Holistic Cardiac Representations Through Predictive Multimodal Alignment with ECG-Preservation",
@@ -143,6 +133,16 @@
    "score": 39
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%",
+   "link": "https://wallstreetcn.com/articles/3787038",
+   "time": "12-01 00:46",
+   "summary": "英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场， 部分多年期租赁合同的报价在数周内骤降30%至40% 。 据科技媒体The Information 11月30日报道， 美国出口新规于11月19日正式生效，要求所有境外数据中心在向特定客户提供超过一定规模算力服务前，须事先获得",
+   "comment": "",
+   "score": 38
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Amazon Earnings, The Chip Question, About Agents",
@@ -151,6 +151,16 @@
    "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
    "comment": "",
    "score": 38
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达为芯片植入定位，董事会“清洗”在即",
+   "link": "https://wallstreetcn.com/articles/3787039",
+   "time": "12-01 00:30",
+   "summary": "美国当地时间11月30日，英伟达宣布启动一项覆盖全公司的国家安全与出口管制合规升级计划。 此次调整涉及管理层架构、董事会监督、芯片部署追踪和云服务访问限制，英伟达正试图从公司治理到技术管控，全面加强对全球业务的合规管理。 过去一年，美国国会与商务部持续收紧高性能AI芯片的出口及远程云访问限制，如何核验产品的最终物理部署地与实际使用方，已成为华盛顿审查英伟达的核心焦点。 按照日程，黄仁勋将于12月1",
+   "comment": "",
+   "score": 36
   },
   {
    "group": "AI与数据",
@@ -170,7 +180,7 @@
    "time": "11-30 23:02",
    "summary": "11月最后一个交易日，AI相关股票延续上周的修复行情，存储与光通信板块继续领涨。美债收益率随油价回升走高，美元指数升至104之上，黄金承压下跌。市场把目光转向周五的非农就业数据和下周的议息会议。 周一标普500收于7,344.73点，涨0.65%；纳斯达克综合指数收于24,479.21点，涨1.45%；道琼斯工业平均指数收于50,823.73点，涨0.10%。存储板块涨幅居前，希捷和西部数据都涨超",
    "comment": "",
-   "score": 33
+   "score": 30
   },
   {
    "group": "AI与数据",
@@ -243,16 +253,6 @@
    "score": 26
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月1日",
-   "link": "https://wallstreetcn.com/articles/3787030",
-   "time": "11-30 23:17",
-   "summary": "华见早安之声 要闻精选 中国 中国11月官方制造业PMI 升至49.4， 高技术制造业PMI连续22个月扩张，综合PMI产出指数升至50。 中国商务部 ： 对部分腿式机器人相关物项实施出口管制。 工信部等四部门 部署生物制造“十五五” ：到2030年产值力争翻番，培育10个超500亿元产业集群。 433亿元！ 中韩半导体ETF 连续两日涨停、成交额创历史天量 ，中韩“稳市”信号共振。 海外 特朗普",
-   "comment": "",
-   "score": 25
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "An Interview With Eric Seufert About Agentic Commerce",
@@ -261,16 +261,6 @@
    "summary": "An interview with Eric Seufert about agentic commerce, including why he thinks ads will be the answer, and why I want retailers who cater to agents.",
    "comment": "",
    "score": 25
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "英伟达联手四伙伴在以色列部署超20万颗GPU，AI算力基建扩张至2030年",
-   "link": "https://wallstreetcn.com/articles/3787031",
-   "time": "11-30 23:06",
-   "summary": "英伟达宣布携手四家基础设施合作伙伴，在以色列建设AI工厂，计划部署超过20万颗GPU，相关算力设施将分阶段上线，建设周期延续至2030年。 英伟达11月30日发布公告称，Crusoe、Highrise AI、Nebius和SDS AI将共同参与这一项目，部署英伟达Blackwell和Rubin架构GPU，并配套Grace和Vera CPU、高速网络设备及软件。项目建设已经启动，未来将为当地初创企业",
-   "comment": "",
-   "score": 24
   },
   {
    "group": "AI与数据",
@@ -285,12 +275,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "AI能力逼近密码学红线，OpenAI与Anthropic划出安全边界",
-   "link": "https://wallstreetcn.com/articles/3787037",
-   "time": "12-01 00:36",
-   "summary": "人工智能在数学领域的持续突破，正将其与密码学安全的潜在冲突推至台前。 据The Information报道，11月下旬，OpenAI首席研究官Mark Chen向公司研究人员发出一封内部邮件， 要求他们立即停止使用公司AI——包括仅供内部使用、尚未对外发布的模型——来研究可能攻破加密体系的数学和算法问题 。 Mark Chen在邮件中写道，公司需要“谨慎行事”，因为一旦在加密领域取得突破，其影响将",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月1日",
+   "link": "https://wallstreetcn.com/articles/3787030",
+   "time": "11-30 23:17",
+   "summary": "华见早安之声 要闻精选 中国 中国11月官方制造业PMI 升至49.4， 高技术制造业PMI连续22个月扩张，综合PMI产出指数升至50。 中国商务部 ： 对部分腿式机器人相关物项实施出口管制。 工信部等四部门 部署生物制造“十五五” ：到2030年产值力争翻番，培育10个超500亿元产业集群。 433亿元！ 中韩半导体ETF 连续两日涨停、成交额创历史天量 ，中韩“稳市”信号共振。 海外 特朗普",
    "comment": "",
-   "score": 20
+   "score": 22
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达联手四伙伴在以色列部署超20万颗GPU，AI算力基建扩张至2030年",
+   "link": "https://wallstreetcn.com/articles/3787031",
+   "time": "11-30 23:06",
+   "summary": "英伟达宣布携手四家基础设施合作伙伴，在以色列建设AI工厂，计划部署超过20万颗GPU，相关算力设施将分阶段上线，建设周期延续至2030年。 英伟达11月30日发布公告称，Crusoe、Highrise AI、Nebius和SDS AI将共同参与这一项目，部署英伟达Blackwell和Rubin架构GPU，并配套Grace和Vera CPU、高速网络设备及软件。项目建设已经启动，未来将为当地初创企业",
+   "comment": "",
+   "score": 21
   },
   {
    "group": "财经深度",
