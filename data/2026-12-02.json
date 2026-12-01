@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 05:19",
+ "generated_at": "2026-12-02 06:20",
  "raw_total": 194,
  "items": [
   {
@@ -55,6 +55,16 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引超预期｜财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787127",
+   "time": "12-01 21:50",
+   "summary": "美国芯片制造商Marvell Technology公布2027财年第三财季业绩， 营收同比增长52%至31.55亿美元，创历史新高，其中数据中心业务营收同比增长75%，成为推动业绩增长的核心动力。 公司同时给出了强劲的第四财季业绩指引，预计营收达到39亿美元，上下浮动5%，高于分析师平均预期的37.5亿美元。 公司预计，第四财季数据中心业务营收将同比增长一倍以上，AI相关订单需求依然强劲。 Mar",
+   "comment": "",
+   "score": 50
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "九阳股份，A股的“游戏驿站”",
    "link": "https://wallstreetcn.com/articles/3787096",
    "time": "12-01 12:13",
@@ -105,16 +115,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度提升5倍",
-   "link": "https://wallstreetcn.com/articles/3787120",
-   "time": "12-01 21:16",
-   "summary": "亚马逊正在加速构建自主AI技术体系，从基础模型到底层芯片同步发力。在年度大会上，亚马逊发布开放权重AI模型Ergo，并推出专为推理任务设计的新型芯片Trainium3SR，试图在AI模型、算力基础设施和企业应用市场建立更完整的竞争优势。 其中， Trainium3SR通过增加芯片内部存储能力，提升AI模型生成响应的速度。亚马逊称，新系统在特定模型上的Token生成速度较传统芯片配置快5倍。新模型E",
-   "comment": "",
-   "score": 40
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
    "link": "https://wallstreetcn.com/articles/3787102",
    "time": "12-01 13:17",
@@ -141,6 +141,16 @@
    "summary": "November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with.",
    "comment": "",
    "score": 40
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度提升5倍",
+   "link": "https://wallstreetcn.com/articles/3787118",
+   "time": "12-01 21:33",
+   "summary": "亚马逊正在加速构建自主AI技术体系，从基础模型到底层芯片同步发力。在年度大会上，亚马逊发布开放权重AI模型Ergo，并推出专为推理任务设计的新型芯片Trainium3SR，试图在AI模型、算力基础设施和企业应用市场建立更完整的竞争优势。 其中， Trainium3SR通过增加芯片内部存储能力，提升AI模型生成响应的速度。亚马逊称，新系统在特定模型上的Token生成速度较传统芯片配置快5倍。新模型E",
+   "comment": "",
+   "score": 39
   },
   {
    "group": "学术",
@@ -170,7 +180,7 @@
    "time": "12-01 20:29",
    "summary": "12月1日，据美科技媒体The Information报道， 由于在人工智能领域与Anthropic等竞争对手展开激烈角逐，OpenAI今年的现金消耗预计将达到450亿美元。 在巨额支出的同时，OpenAI的销售增长势头正在重燃， 公司预计2027年营收大约1050亿美元，那将较2026年增长两倍。 与此同时 华尔街见闻提及 ，这家ChatGPT开发商新一轮融资遇冷， 目前正寻求以1.25万亿美元",
    "comment": "",
-   "score": 35
+   "score": 34
   },
   {
    "group": "AI与数据",
@@ -191,16 +201,6 @@
    "summary": "arXiv:2611.37967v1 Announce Type: new Abstract: In reinforcement learning for robotics, particularly for long-horizon manipulation tasks, a fixed reset distribution forces the agent to keep re-traversing already mastered stages before ever reaching the point where it is currently struggling, an inefficient experience that compounds training's usual instability. We introduce a curriculum that instead adapts an environment's reset pose to the agent's own empirical sub-task performance, concentrating experience at its current bottleneck rather than repeatedly performing solved stages. It is a seamless addition, requiring no change to the environment, reward, or learning algorithm. Using IsaacLab, we evaluate this curriculum across up to 16 seeds per environment on three multi-step manipulation tasks, reporting full results for Franka Cabinet, Franka Factory, and Franka Lift, and 11 ablation tests on the curriculum. Respectively, Cabinet, Factory, and Lift achieve Interquartile Mean (IQM) success rate absolute increases of 9.3 (70.7 $\\rightarrow$ 80.0), 2.2 (91.0 $\\rightarrow$ 93.2), and 62.7 (36.3 $\\rightarrow$ 99.0) points from their baselines. Factory's baseline is already tightly saturated near the ceiling, so this remaining gain is increasingly difficult to obtain. The curriculum is also more reliable: on Lift, it converges on 14 of 16 seeds compared to the baseline's 7 of 16, recovering runs that would otherwise collapse under the baseline.",
    "comment": "",
    "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
-   "link": "https://wallstreetcn.com/articles/3787106",
-   "time": "12-01 14:28",
-   "summary": "欧元区通胀在11月出现五个月来的首次回落，核心通胀也意外降温，但能源成本仍是推动物价上涨的主要因素，通胀反弹风险尚未消除。 欧盟统计局周二公布， 欧元区11月消费者价格同比上涨3.7%，低于10月的4%和市场预期的3.8%。剔除燃料和食品等项目后的核心通胀降至2.4%，回到中东冲突爆发前的水平，显示能源冲击向更广泛价格领域的传导暂时有限。 不过，欧洲央行并未因此放松警惕。决策者担心能源价格上涨将在",
-   "comment": "",
-   "score": 30
   },
   {
    "group": "AI与数据",
