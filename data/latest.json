@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01 23:20",
+ "generated_at": "2026-12-02 00:22",
  "raw_total": 194,
  "items": [
   {
@@ -83,16 +83,6 @@
    "score": 45
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
-   "link": "https://wallstreetcn.com/articles/3787102",
-   "time": "12-01 13:17",
-   "summary": "全球最大资产管理公司贝莱德自2020年以来首次对美国国债转为看多立场，认为当前高企的收益率已足以补偿投资者面临的利率风险，并判断美联储进一步加息的空间将低于市场预期。 据彭博报道，贝莱德在周二发布的2027年全球展望报告中指出， 美债收益率已重新成为\"有意义的收入来源和潜在回报\"，并对短期及中期美债持超配立场。该公司预计，随着人工智能基础设施投资增速放缓、借贷成本上升压制消费与房地产，美国经济增速",
-   "comment": "",
-   "score": 43
-  },
-  {
    "group": "AI与数据",
    "source": "Lil'Log",
    "title": "Adversarial Attacks on LLMs",
@@ -111,6 +101,16 @@
    "summary": "Building agents with LLM (large language model) as its core controller is a cool concept. Several proof-of-concepts demos, such as AutoGPT , GPT-Engineer and BabyAGI , serve as inspiring examples. The",
    "comment": "",
    "score": 42
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
+   "link": "https://wallstreetcn.com/articles/3787102",
+   "time": "12-01 13:17",
+   "summary": "全球最大资产管理公司贝莱德自2020年以来首次对美国国债转为看多立场，认为当前高企的收益率已足以补偿投资者面临的利率风险，并判断美联储进一步加息的空间将低于市场预期。 据彭博报道，贝莱德在周二发布的2027年全球展望报告中指出， 美债收益率已重新成为\"有意义的收入来源和潜在回报\"，并对短期及中期美债持超配立场。该公司预计，随着人工智能基础设施投资增速放缓、借贷成本上升压制消费与房地产，美国经济增速",
+   "comment": "",
+   "score": 40
   },
   {
    "group": "快讯",
@@ -153,16 +153,6 @@
    "score": 37
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
-   "link": "https://wallstreetcn.com/articles/3787106",
-   "time": "12-01 14:28",
-   "summary": "欧元区通胀在11月出现五个月来的首次回落，核心通胀也意外降温，但能源成本仍是推动物价上涨的主要因素，通胀反弹风险尚未消除。 欧盟统计局周二公布， 欧元区11月消费者价格同比上涨3.7%，低于10月的4%和市场预期的3.8%。剔除燃料和食品等项目后的核心通胀降至2.4%，回到中东冲突爆发前的水平，显示能源冲击向更广泛价格领域的传导暂时有限。 不过，欧洲央行并未因此放松警惕。决策者担心能源价格上涨将在",
-   "comment": "",
-   "score": 36
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -181,6 +171,26 @@
    "summary": "arXiv:2611.37967v1 Announce Type: new Abstract: In reinforcement learning for robotics, particularly for long-horizon manipulation tasks, a fixed reset distribution forces the agent to keep re-traversing already mastered stages before ever reaching the point where it is currently struggling, an inefficient experience that compounds training's usual instability. We introduce a curriculum that instead adapts an environment's reset pose to the agent's own empirical sub-task performance, concentrating experience at its current bottleneck rather than repeatedly performing solved stages. It is a seamless addition, requiring no change to the environment, reward, or learning algorithm. Using IsaacLab, we evaluate this curriculum across up to 16 seeds per environment on three multi-step manipulation tasks, reporting full results for Franka Cabinet, Franka Factory, and Franka Lift, and 11 ablation tests on the curriculum. Respectively, Cabinet, Factory, and Lift achieve Interquartile Mean (IQM) success rate absolute increases of 9.3 (70.7 $\\rightarrow$ 80.0), 2.2 (91.0 $\\rightarrow$ 93.2), and 62.7 (36.3 $\\rightarrow$ 99.0) points from their baselines. Factory's baseline is already tightly saturated near the ceiling, so this remaining gain is increasingly difficult to obtain. The curriculum is also more reliable: on Lift, it converges on 14 of 16 seeds compared to the baseline's 7 of 16, recovering runs that would otherwise collapse under the baseline.",
    "comment": "",
    "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "欧元区通胀五个月来首次降温，11月回落至3.7%，欧洲央行仍可能加息",
+   "link": "https://wallstreetcn.com/articles/3787106",
+   "time": "12-01 14:28",
+   "summary": "欧元区通胀在11月出现五个月来的首次回落，核心通胀也意外降温，但能源成本仍是推动物价上涨的主要因素，通胀反弹风险尚未消除。 欧盟统计局周二公布， 欧元区11月消费者价格同比上涨3.7%，低于10月的4%和市场预期的3.8%。剔除燃料和食品等项目后的核心通胀降至2.4%，回到中东冲突爆发前的水平，显示能源冲击向更广泛价格领域的传导暂时有限。 不过，欧洲央行并未因此放松警惕。决策者担心能源价格上涨将在",
+   "comment": "",
+   "score": 33
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "蔚来Q3营收增长56%，净亏损收窄99%，三品牌协同推动盈利能力改善｜财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787113",
+   "time": "12-01 16:18",
+   "summary": "蔚来正逐步走出持续亏损的经营阶段，收入增长与成本控制开始共同推动财务表现改善。 2026年第三季度，蔚来实现总营收339.5亿元，同比增长55.8%；净亏损仅3280万元，较去年同期的34.8亿元收窄99.1%，创上市以来单季度最低亏损纪录。 这一变化背后，是三品牌协同带来的交付增长，以及产品结构优化和费用管理的共同作用。前三季度，公司汽车交付量、总营收和毛利分别同比增长49%、73%和185%，",
+   "comment": "",
+   "score": 30
   },
   {
    "group": "AI与数据",
@@ -269,16 +279,6 @@
    "link": "https://wallstreetcn.com/articles/3787070",
    "time": "12-01 09:03",
    "summary": "AI投资的赢家标准正在改变。随着单纯追逐股价动量的策略遭遇重挫，盈利兑现、估值水平和研发能力正成为量化选股的新重点。 摩根士丹利量化团队在最新发布的报告中，对10月动量因子崩塌进行了复盘，并据此重构选股模型。 其核心思路是保留动量，但剥离容易受到资金流和市场情绪干扰的价格信号，将选股重心转向盈利修正、低估值和研发投入。 10月，标普500指数仅下跌0.9%，但市场内部经历了剧烈的风格切换：美国动量",
-   "comment": "",
-   "score": 20
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "印度卢比11月升值近3%，创八年来最佳单月表现",
-   "link": "https://wallstreetcn.com/articles/3787076",
-   "time": "12-01 08:32",
-   "summary": "印度卢比周二延续反弹，兑美元升破92关口，11月累计上涨近3%，创八年来最佳单月表现。 经济增长超预期、外资大规模回流以及国际油价回落，共同推动卢比从5月创下的历史低位快速修复。 卢比周二早盘报91.97兑1美元，较前一交易日收盘价92.30上涨0.35%，盘中一度上涨0.8%至91.5550，为3月以来最高水平，并成为当日亚洲表现最强的货币。汇率突破92这一关键关口，反映市场情绪明显改善，此前的",
    "comment": "",
    "score": 20
   },
