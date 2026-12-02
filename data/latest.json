@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 05:20",
+ "generated_at": "2026-12-03 06:19",
  "raw_total": 190,
  "items": [
   {
@@ -61,6 +61,16 @@
    "summary": "arXiv:2612.00962v1 Announce Type: new Abstract: Semantic query engines let SQL filter and aggregate rows by what their text says, by prompting a large language model (LLM) for every row they read. Most return the rows the model accepts without a probability for each answer, and those that bound their errors do so relative to an LLM or to labels collected for one query, not to a reading of the text that the user chooses. Decision models, small models that return the probability of a yes instead of generating text, make per-answer probabilities cheap, and probabilistic databases have long known how to query such probabilities. We present DecideSQL, a semantic query engine on DuckDB that treats a natural-language predicate as a probabilistic relation whose probabilities a model supplies on demand. A decision store keys every decision by its decider, question and text, so a stored decision is not requested again, and Explain counts the decisions a query needs before any model is called. Calibration maps turn a model's scores into the probability that a reference of the user's choice says yes, where the reference can be the labels that came with the data or what the text says. References are stored like deciders, so one SQL query yields both an answer and the reference's answer. Answer probabilities are SQL aggregates that implement the independent project of safe plans, and for the benchmark's queries a label planner follows each answer's lineage to the decisions whose labels would most reduce its expected error. DecideSQL is an open-source Python package with a web interface, and it served as the testbed of an experimental study of decision models. On that study's benchmark, it answers every query from its store in tens of milliseconds on a laptop, and Explain predicts exactly the decisions of every query that carries probabilities to its answers.",
    "comment": "",
    "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Snowflake大涨！Q3营收增长43%，Q4指引超预期，扩大与微软合作｜财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787223",
+   "time": "12-02 22:11",
+   "summary": "AI需求持续推动企业数据平台支出增长，Snowflake交出了一份营收强劲、盈利承压的季度成绩单。 当地时间12月2日， Snowflake公布2027财年第三季度业绩，总营收同比增长43%至17.4亿美元，超过市场预期的16.5亿美元；产品收入同比增长45%至16.82亿美元，连续第四个季度加速增长 。 不过，AI业务扩张也带来了成本压力。公司第三季度调整后每股收益为0.57美元，低于分析师预期",
+   "comment": "",
+   "score": 50
   },
   {
    "group": "学术",
@@ -163,6 +173,26 @@
    "score": 40
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "C3.ai第二财季收入同比下滑29%，撤回全年指引，盘后股价重挫16% | 财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787226",
+   "time": "12-02 22:00",
+   "summary": "企业AI软件公司C3 AI公布截至2026年10月31日的2027财年第二季度业绩，季度收入5324.5万美元，订阅收入5073.2万美元，占总收入95%。 但从同比看，公司仍处在明显收缩中， 季度营收较上年同期7514.7万美元下降约29%，订阅收入同比下降约28%。 C3 AI本季度GAAP净亏损8411.1万美元，较上年同期亏损1.05亿美元有所收窄 ；GAAP每股亏损0.52美元，非GAA",
+   "comment": "",
+   "score": 39
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "欧央行管委Kocher：通胀降温不改前景，仍有必要进一步加息",
+   "link": "https://wallstreetcn.com/articles/3787210",
+   "time": "12-02 21:24",
+   "summary": "欧洲央行内部对通胀反弹风险的警惕并未因近期数据回落而减弱，进一步加息仍被部分决策者视为必要选项。 12月2日，据路透报道， 欧洲央行管理委员会成员、奥地利央行行长Martin Kocher表示，上月通胀回落不足以改变他对物价走势的整体判断，通胀风险依然偏向上行。如果经济和通胀前景没有实质变化，欧央行仍有必要进一步加息。 Kocher预计，欧央行即将公布的新一轮经济预测可能上调通胀预期，尤其是202",
+   "comment": "",
+   "score": 37
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Amazon Earnings, The Chip Question, About Agents",
@@ -171,16 +201,6 @@
    "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
    "comment": "",
    "score": 36
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化",
-   "link": "https://wallstreetcn.com/articles/3787211",
-   "time": "12-02 15:45",
-   "summary": "英伟达正式加入智能体安全运营中心联盟（Agentic SOC Alliance），成为该行业联盟的最新成员。这一动作表明，在自主AI智能体承担越来越多安全防御任务的背景下，AI安全正从附加功能变为安全架构的基础部分。 联盟于12月2日宣布了这一消息。 英伟达将与Armadin、CrowdStrike、LangChain、ReversingLabs等创始成员合作，共同定义开放、可互操作的AI驱动安全",
-   "comment": "",
-   "score": 34
   },
   {
    "group": "AI与数据",
@@ -193,6 +213,16 @@
    "score": 33
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化",
+   "link": "https://wallstreetcn.com/articles/3787211",
+   "time": "12-02 15:45",
+   "summary": "英伟达正式加入智能体安全运营中心联盟（Agentic SOC Alliance），成为该行业联盟的最新成员。这一动作表明，在自主AI智能体承担越来越多安全防御任务的背景下，AI安全正从附加功能变为安全架构的基础部分。 联盟于12月2日宣布了这一消息。 英伟达将与Armadin、CrowdStrike、LangChain、ReversingLabs等创始成员合作，共同定义开放、可互操作的AI驱动安全",
+   "comment": "",
+   "score": 30
+  },
+  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "The Self-Organizing Data Stack",
@@ -201,16 +231,6 @@
    "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
    "comment": "",
    "score": 30
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Meta拟签数百亿美元AI芯片租约，外部算力成为AI投入新路径",
-   "link": "https://wallstreetcn.com/articles/3787220",
-   "time": "12-02 20:57",
-   "summary": "Meta将通过长期租赁获取大规模AI算力，这标志着大型科技公司在AI基础设施投入上，正从单纯自建扩张转向更灵活的外部容量安排。 12月2日，据彭博援引知情人士报道， Meta接近与Crux AI达成一项租赁人工智能芯片的协议，交易价值预计达数百亿美元,约375兆瓦算力容量。 Crux AI由黑石集团和谷歌联合支持成立，是一家“新云”（neocloud）AI 算力基础设施公司，主营业务是采购AI芯片",
-   "comment": "",
-   "score": 29
   },
   {
    "group": "AI与数据",
@@ -231,6 +251,16 @@
    "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
    "comment": "",
    "score": 26
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Meta拟签数百亿美元AI芯片租约，外部算力成为AI投入新路径",
+   "link": "https://wallstreetcn.com/articles/3787220",
+   "time": "12-02 20:57",
+   "summary": "Meta将通过长期租赁获取大规模AI算力，这标志着大型科技公司在AI基础设施投入上，正从单纯自建扩张转向更灵活的外部容量安排。 12月2日，据彭博援引知情人士报道， Meta接近与Crux AI达成一项租赁人工智能芯片的协议，交易价值预计达数百亿美元,约375兆瓦算力容量。 Crux AI由黑石集团和谷歌联合支持成立，是一家“新云”（neocloud）AI 算力基础设施公司，主营业务是采购AI芯片",
+   "comment": "",
+   "score": 25
   },
   {
    "group": "财经深度",
@@ -261,36 +291,6 @@
    "summary": "As agents build data systems, models must help us understand the decisions behind them.",
    "comment": "",
    "score": 23
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "黄仁勋听证风波扰动AI交易，英伟达跌超2%，美股科技普跌，黄金站上3660美元",
-   "link": "https://wallstreetcn.com/articles/3787163",
-   "time": "12-02 14:41",
-   "summary": "黄仁勋国会作证后的争议表态令英伟达承压，全球股市自感恩节前的反弹势头转为回落；美债收益率突破5%，油价因地缘冲突连续第二日上涨。 美国国会议员就英伟达首席执行官黄仁勋的闭门作证发表措辞严厉的评论，质疑人工智能板块的修复基础，此前由AI交易重燃热情推动的全球股市涨势随即开始动摇。 美股盘初，标普500指数跌0.18%，道琼斯工业平均指数涨0.03%，纳斯达克综合指数跌0.48%，纳斯达克100指数跌",
-   "comment": "",
-   "score": 22
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美财政部明年或发行万亿美元短债，华尔街警告供需失衡将推高融资成本",
-   "link": "https://wallstreetcn.com/articles/3787219",
-   "time": "12-02 20:57",
-   "summary": "12月2日，据彭博报道， 美国财政部明年可能通过发行逾1万亿美元短期国库券筹资 。华尔街策略师警告，市场对短债供应的承接能力正在受到考验，融资成本上升的风险随之加大。 若融资成本持续上升，美国政府的借款负担将进一步加重，短端市场重新定价也可能波及更广泛的融资市场，尤其是在财政部明年晚些时候需要迅速补充现金储备时。 美国银行全球利率联席主管Mark Cabana表示， 短期国库券将不得不承担更重的融",
-   "comment": "",
-   "score": 20
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国司法部向英伟达发出传票！",
-   "link": "https://wallstreetcn.com/articles/3787199",
-   "time": "12-02 12:42",
-   "summary": "当地时间周三，据彭博援引知情人士消息，美国司法部正加大对芯片出口管制合规问题的刑事调查力度， 并在近几周向英伟达发出传票，要求其协助配合相关调查。 不过， 英伟达本身并非调查对象，而是以证人身份协助检方调查涉嫌违反美国出口管制规定的行为。 知情人士称，部分信息调取要求可追溯至数月之前，另一些则是在英伟达应对相关风波期间发出的。检方索要的信息涉及超微电脑产品被指用于违规转运搭载英伟达芯片的服务器一事",
-   "comment": "",
-   "score": 20
   },
   {
    "group": "财经深度",
