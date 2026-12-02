@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 20:29",
+ "generated_at": "2026-12-02 21:21",
  "raw_total": 190,
  "items": [
   {
@@ -11,6 +11,16 @@
    "summary": "arXiv:2612.00190v1 Announce Type: new Abstract: Recent advances have reframed Artificial Intelligence (AI) around world models, internal simulators that predict environmental dynamics and support general intelligence. This review surveys Large Language Models (LLMs) and Vision-Language Models (VLMs) not merely as text or vision processors, but as predictive systems capable of modeling state, causality, and dynamics. We organize the literature with a dual taxonomy: a theoretical taxonomy covering pixel-space generative simulators, latent-space predictive architectures, neuro-symbolic and code-coupled models, autoregressive foundation models, and hybrid mixtures of world models; and an application taxonomy covering autonomous driving, embodied robotics, interactive simulation and gaming, and social and agentic simulation. Synthesizing recent works, we conclude that although autoregressive transformers exhibit emergent topological and causal reasoning, robust physical world modeling requires moving beyond next-token prediction toward hybrid architectures that integrate generative diffusion models with symbolic grounding.",
    "comment": "",
    "score": 80
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储先加息再降息、AI资本开支收缩、日元升向140……机构列出2027年十大冷门交易",
+   "link": "https://wallstreetcn.com/articles/3787200",
+   "time": "12-02 12:49",
+   "summary": "研究机构Variant Perception列出2027年十大可能让基金经理措手不及的十项“冷门交易”，核心判断是： 通胀比预期更黏、固定收益跑赢股票、日元大幅升值、英国股市与金矿股逆势走强。 报告最引人注目的预测是美联储的政策路径可能先紧后松。 当前美国消费者价格指数为3.7%，美联储主席沃什在通胀压力下或别无选择，只能继续收紧货币政策，直至美国国债收益率曲线出现倒挂，随后再被迫转向降息。这一判",
+   "comment": "",
+   "score": 70
   },
   {
    "group": "学术",
@@ -185,16 +195,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "实测阿里Qoder新功能：多个Bot互相挑刺，代码有问题直接打回重做",
-   "link": "https://wallstreetcn.com/articles/3787197",
-   "time": "12-02 12:02",
-   "summary": "我想了很久，关于该怎么写这篇文章的开头。 因为如果单纯从功能上来看，Qoder这次带来的 多Agent协作、云端虚拟机、7×24小时在线 ，对于经常关注或者折腾AI Agent的人来说，或许都不是什么陌生的概念。 但有时候，一款产品好不好用，往往就是一种很直接的感受。 这次内测Qoder， 我最大的感觉就是：舒适 。 举个例子，我平时用Codex和DeepSeek Harness比较多。遇到一个稍",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "ChatGPT四周年：44万亿美元市值与1.3万亿美元账单",
    "link": "https://wallstreetcn.com/articles/3787169",
    "time": "12-02 07:54",
@@ -215,12 +215,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "AI投资浪潮降温？华尔街预计：2027年美国经济增速将放缓至1.9%-2.5%",
-   "link": "https://wallstreetcn.com/articles/3787195",
-   "time": "12-02 11:59",
-   "summary": "华尔街对美国经济的乐观预期正在降温。尽管经济学家普遍预计2027年美国经济仍将保持增长，但随着AI相关商业投资逐步越过增速峰值，经济增长的主要动力可能减弱，GDP增速也将随之放缓。 12月2日，据彭博报道， 摩根大通、美国银行和摩根士丹利的经济学家预计，2027年美国GDP增速将在1.9%至2.5%之间，低于今年预期的2.6%。不过，机构并不认为AI投资将出现断崖式下滑，基准情景仍是投资增速回归常",
+   "title": "美国司法部向英伟达发出传票！",
+   "link": "https://wallstreetcn.com/articles/3787199",
+   "time": "12-02 12:42",
+   "summary": "当地时间周三，据彭博援引知情人士消息，美国司法部正加大对芯片出口管制合规问题的刑事调查力度， 并在近几周向英伟达发出传票，要求其协助配合相关调查。 不过， 英伟达本身并非调查对象，而是以证人身份协助检方调查涉嫌违反美国出口管制规定的行为。 知情人士称，部分信息调取要求可追溯至数月之前，另一些则是在英伟达应对相关风波期间发出的。检方索要的信息涉及超微电脑产品被指用于违规转运搭载英伟达芯片的服务器一事",
    "comment": "",
    "score": 29
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "实测阿里Qoder新功能：多个Bot互相挑刺，代码有问题直接打回重做",
+   "link": "https://wallstreetcn.com/articles/3787197",
+   "time": "12-02 12:02",
+   "summary": "我想了很久，关于该怎么写这篇文章的开头。 因为如果单纯从功能上来看，Qoder这次带来的 多Agent协作、云端虚拟机、7×24小时在线 ，对于经常关注或者折腾AI Agent的人来说，或许都不是什么陌生的概念。 但有时候，一款产品好不好用，往往就是一种很直接的感受。 这次内测Qoder， 我最大的感觉就是：舒适 。 举个例子，我平时用Codex和DeepSeek Harness比较多。遇到一个稍",
+   "comment": "",
+   "score": 28
   },
   {
    "group": "AI与数据",
@@ -233,14 +243,14 @@
    "score": 28
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Stock Market is Too Big to Fail",
-   "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-stock-market-is-too-big-to-fail/",
-   "time": "11-25 13:00",
-   "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI投资浪潮降温？华尔街预计：2027年美国经济增速将放缓至1.9%-2.5%",
+   "link": "https://wallstreetcn.com/articles/3787195",
+   "time": "12-02 11:59",
+   "summary": "华尔街对美国经济的乐观预期正在降温。尽管经济学家普遍预计2027年美国经济仍将保持增长，但随着AI相关商业投资逐步越过增速峰值，经济增长的主要动力可能减弱，GDP增速也将随之放缓。 12月2日，据彭博报道， 摩根大通、美国银行和摩根士丹利的经济学家预计，2027年美国GDP增速将在1.9%至2.5%之间，低于今年预期的2.6%。不过，机构并不认为AI投资将出现断崖式下滑，基准情景仍是投资增速回归常",
    "comment": "",
-   "score": 26
+   "score": 27
   },
   {
    "group": "AI与数据",
@@ -253,14 +263,14 @@
    "score": 26
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Meta 299美元“魅力”开卖：AI智能体硬件开始抢手机的活",
-   "link": "https://wallstreetcn.com/articles/3787188",
-   "time": "12-02 10:53",
-   "summary": "Meta正式推出名为Muse Charm（魅力）的AI硬件，试图将AI智能体从手机应用搬进专用设备。周二，这款售价299美元的产品通过Muse应用开售，美国用户已可下单，周四起进入线下门店，Meta称明年还可能在部分国家上市。 据彭博评测，Charm在为期一周的测试中，已经能够完成订餐、网购、预约理发、整理日历、查询航班和新闻比分等操作，还可以读取邮件、主动提醒重要事项并代发Instagram S",
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Stock Market is Too Big to Fail",
+   "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-stock-market-is-too-big-to-fail/",
+   "time": "11-25 13:00",
+   "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
    "comment": "",
-   "score": 24
+   "score": 25
   },
   {
    "group": "财经深度",
@@ -283,12 +293,12 @@
    "score": 23
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "PICO迈入万元时代，字节押注AI硬件",
-   "link": "https://wallstreetcn.com/articles/3787183",
-   "time": "12-02 09:56",
-   "summary": "12月2日，字节跳动旗下PICO正式发布新一代MR（混合现实）旗舰产品PICO Space Pro。256GB版本售价15999元，首发前五日每天限量1000台，优惠后到手价13499元。 距离原定9月2日的发布会推迟三个月后，PICO端出了一款在产品形态、芯片架构和内容生产方式上均有较大变化的旗舰产品。相比2024年售价4299元的PICO 4 Ultra，Space Pro的定价已达到上一代旗",
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Economy is Booming",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
+   "time": "12-02 13:00",
+   "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
    "comment": "",
    "score": 20
   },
@@ -300,17 +310,7 @@
    "time": "12-01 15:22",
    "summary": "The Costco cashier who is a millionaire. The post How to Build Wealth Slowly appeared first on A Wealth of Common Sense. ...",
    "comment": "",
-   "score": 20
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "The Most Powerful Force on Earth",
-   "link": "https://awealthofcommonsense.com/2026/11/the-most-powerful-force-on-earth/",
-   "time": "11-24 20:10",
-   "summary": "Is the stock market too big to fail? The post The Most Powerful Force on Earth appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 15
+   "score": 19
   }
  ]
 }
