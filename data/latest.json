@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 22:22",
+ "generated_at": "2026-12-03 00:22",
  "raw_total": 190,
  "items": [
   {
@@ -50,7 +50,7 @@
    "time": "12-02 12:49",
    "summary": "研究机构Variant Perception列出2027年十大可能让基金经理措手不及的十项“冷门交易”，核心判断是： 通胀比预期更黏、固定收益跑赢股票、日元大幅升值、英国股市与金矿股逆势走强。 报告最引人注目的预测是美联储的政策路径可能先紧后松。 当前美国消费者价格指数为3.7%，美联储主席沃什在通胀压力下或别无选择，只能继续收紧货币政策，直至美国国债收益率曲线出现倒挂，随后再被迫转向降息。这一判",
    "comment": "",
-   "score": 64
+   "score": 61
   },
   {
    "group": "学术",
@@ -123,6 +123,16 @@
    "score": 41
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达加入智能体安全运营联盟，推动AI安全运营架构标准化",
+   "link": "https://wallstreetcn.com/articles/3787211",
+   "time": "12-02 15:45",
+   "summary": "英伟达正式加入智能体安全运营中心联盟（Agentic SOC Alliance），成为该行业联盟的最新成员。这一动作表明，在自主AI智能体承担越来越多安全防御任务的背景下，AI安全正从附加功能变为安全架构的基础部分。 联盟于12月2日宣布了这一消息。 英伟达将与Armadin、CrowdStrike、LangChain、ReversingLabs等创始成员合作，共同定义开放、可互操作的AI驱动安全",
+   "comment": "",
+   "score": 40
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "AWS re:Invent, Structural Security, Containing Agents",
@@ -193,6 +203,16 @@
    "score": 30
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "黄仁勋听证风波扰动AI交易，英伟达跌超2%，美股科技普跌，黄金站上3660美元",
+   "link": "https://wallstreetcn.com/articles/3787163",
+   "time": "12-02 14:41",
+   "summary": "黄仁勋国会作证后的争议表态令英伟达承压，全球股市自感恩节前的反弹势头转为回落；美债收益率突破5%，油价因地缘冲突连续第二日上涨。 美国国会议员就英伟达首席执行官黄仁勋的闭门作证发表措辞严厉的评论，质疑人工智能板块的修复基础，此前由AI交易重燃热情推动的全球股市涨势随即开始动摇。 美股盘初，标普500指数跌0.18%，道琼斯工业平均指数涨0.03%，纳斯达克综合指数跌0.48%，纳斯达克100指数跌",
+   "comment": "",
+   "score": 28
+  },
+  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Thoughts on Verification Engineering in the Agentic SDLC",
@@ -201,16 +221,6 @@
    "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
    "comment": "",
    "score": 28
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "黄仁勋听证风波扰动AI交易，美股盘前科技股普跌，标普500涨0.2%，黄金站上3660美元",
-   "link": "https://wallstreetcn.com/articles/3787163",
-   "time": "12-02 13:36",
-   "summary": "黄仁勋国会作证后的争议表态令英伟达承压，全球股市自感恩节前的反弹势头转为回落；美债收益率突破5%，油价因地缘冲突连续第二日上涨。 美国国会议员就英伟达首席执行官黄仁勋的闭门作证发表措辞严厉的评论，质疑人工智能板块的修复基础，此前由AI交易重燃热情推动的全球股市涨势随即开始动摇。 美股盘前走势分化，标普500指数期货一度触及盘中高点，现涨0.2%，而科技股普遍承压。个股方面，英伟达跌超2%，Anth",
-   "comment": "",
-   "score": 27
   },
   {
    "group": "AI与数据",
@@ -243,16 +253,6 @@
    "score": 24
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国司法部向英伟达发出传票！",
-   "link": "https://wallstreetcn.com/articles/3787199",
-   "time": "12-02 12:42",
-   "summary": "当地时间周三，据彭博援引知情人士消息，美国司法部正加大对芯片出口管制合规问题的刑事调查力度， 并在近几周向英伟达发出传票，要求其协助配合相关调查。 不过， 英伟达本身并非调查对象，而是以证人身份协助检方调查涉嫌违反美国出口管制规定的行为。 知情人士称，部分信息调取要求可追溯至数月之前，另一些则是在英伟达应对相关风波期间发出的。检方索要的信息涉及超微电脑产品被指用于违规转运搭载英伟达芯片的服务器一事",
-   "comment": "",
-   "score": 23
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Do We Still Need Data Models?",
@@ -265,12 +265,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美国司法部向英伟达发出传票！",
+   "link": "https://wallstreetcn.com/articles/3787199",
+   "time": "12-02 12:42",
+   "summary": "当地时间周三，据彭博援引知情人士消息，美国司法部正加大对芯片出口管制合规问题的刑事调查力度， 并在近几周向英伟达发出传票，要求其协助配合相关调查。 不过， 英伟达本身并非调查对象，而是以证人身份协助检方调查涉嫌违反美国出口管制规定的行为。 知情人士称，部分信息调取要求可追溯至数月之前，另一些则是在英伟达应对相关风波期间发出的。检方索要的信息涉及超微电脑产品被指用于违规转运搭载英伟达芯片的服务器一事",
+   "comment": "",
+   "score": 20
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "实测阿里Qoder新功能：多个Bot互相挑刺，代码有问题直接打回重做",
    "link": "https://wallstreetcn.com/articles/3787197",
    "time": "12-02 12:02",
    "summary": "我想了很久，关于该怎么写这篇文章的开头。 因为如果单纯从功能上来看，Qoder这次带来的 多Agent协作、云端虚拟机、7×24小时在线 ，对于经常关注或者折腾AI Agent的人来说，或许都不是什么陌生的概念。 但有时候，一款产品好不好用，往往就是一种很直接的感受。 这次内测Qoder， 我最大的感觉就是：舒适 。 举个例子，我平时用Codex和DeepSeek Harness比较多。遇到一个稍",
    "comment": "",
-   "score": 22
+   "score": 20
   },
   {
    "group": "快讯",
@@ -279,16 +289,6 @@
    "link": "https://wallstreetcn.com/articles/3787195",
    "time": "12-02 11:59",
    "summary": "华尔街对美国经济的乐观预期正在降温。尽管经济学家普遍预计2027年美国经济仍将保持增长，但随着AI相关商业投资逐步越过增速峰值，经济增长的主要动力可能减弱，GDP增速也将随之放缓。 12月2日，据彭博报道， 摩根大通、美国银行和摩根士丹利的经济学家预计，2027年美国GDP增速将在1.9%至2.5%之间，低于今年预期的2.6%。不过，机构并不认为AI投资将出现断崖式下滑，基准情景仍是投资增速回归常",
-   "comment": "",
-   "score": 21
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Meta 299美元“魅力”开卖：AI智能体硬件开始抢手机的活",
-   "link": "https://wallstreetcn.com/articles/3787188",
-   "time": "12-02 10:53",
-   "summary": "Meta正式推出名为Muse Charm（魅力）的AI硬件，试图将AI智能体从手机应用搬进专用设备。周二，这款售价299美元的产品通过Muse应用开售，美国用户已可下单，周四起进入线下门店，Meta称明年还可能在部分国家上市。 据彭博评测，Charm在为期一周的测试中，已经能够完成订餐、网购、预约理发、整理日历、查询航班和新闻比分等操作，还可以读取邮件、主动提醒重要事项并代发Instagram S",
    "comment": "",
    "score": 20
   },
