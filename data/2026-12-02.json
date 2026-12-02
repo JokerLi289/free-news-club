@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02 09:28",
- "raw_total": 214,
+ "generated_at": "2026-12-02 10:28",
+ "raw_total": 194,
  "items": [
   {
    "group": "学术",
@@ -70,7 +70,7 @@
    "time": "12-01 22:38",
    "summary": "特朗普政府考虑入股英伟达的报道提振AI交易，美股连续第三个交易日上涨，英伟达等科技股领涨。 与此同时，强劲的经济数据与油价飙升强化了加息预期，推动10年期美债收益率升破5%，美元指数升至约18个月高位，现货黄金在日内冲高后转跌。 周二，标普500指数上涨0.83%，纳斯达克综合指数上涨1.33%，以科技股为主的纳斯达克100指数上涨1.7%。道琼斯工业平均指数上涨0.25%，连续第六日收高。芯片指",
    "comment": "",
-   "score": 51
+   "score": 50
   },
   {
    "group": "学术",
@@ -153,16 +153,6 @@
    "score": 37
   },
   {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-   "link": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-   "time": "11-02 14:30",
-   "summary": "What do LLMs think about vision models?",
-   "comment": "",
-   "score": 36
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Empirical Reset Pose Curriculum for Multi-Step Manipulation Task",
@@ -174,16 +164,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-   "link": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
-   "time": "10-12 12:30",
-   "summary": "Will we give robots the moon?",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
    "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
@@ -191,16 +171,6 @@
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
    "score": 33
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "影响一切！高盛周末电话会：“Token支出”增长在过去6周“趋于停滞”，这让市场对资本支出感到担忧",
-   "link": "https://wallstreetcn.com/articles/3787139",
-   "time": "12-02 00:54",
-   "summary": "AI算力需求持续复利增长的核心假设正面临严峻考验，高盛高管指出底层Token支出增速已出现停滞，这不仅动摇了科技巨头的资本支出预期，更成为左右美联储货币政策与大类资产定价的关键变量。 高盛FICC业务联席主管Anshul Sehgal在周末宏观电话会上表示， 过去六周，此前保持约10%月度增速的Token支出已“趋于停滞” 。这一变化直接引发市场对AI资本支出前景的担忧，进而拖累2027年经济增长",
-   "comment": "",
-   "score": 30
   },
   {
    "group": "快讯",
@@ -223,6 +193,16 @@
    "score": 30
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "OpenAI今年现金消耗预计将达450亿美元，明年营收有望飙升至1050亿美元",
+   "link": "https://wallstreetcn.com/articles/3787121",
+   "time": "12-01 20:29",
+   "summary": "12月1日，据美科技媒体The Information报道， 由于在人工智能领域与Anthropic等竞争对手展开激烈角逐，OpenAI今年的现金消耗预计将达到450亿美元。 在巨额支出的同时，OpenAI的销售增长势头正在重燃， 公司预计2027年营收大约1050亿美元，那将较2026年增长两倍。 与此同时 华尔街见闻提及 ，这家ChatGPT开发商新一轮融资遇冷， 目前正寻求以1.25万亿美元",
+   "comment": "",
+   "score": 30
+  },
+  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "The Self-Organizing Data Stack",
@@ -231,16 +211,6 @@
    "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
    "comment": "",
    "score": 30
-  },
-  {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-   "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-   "time": "11-23 14:11",
-   "summary": "Could the scientific method be emergent?",
-   "comment": "",
-   "score": 29
   },
   {
    "group": "学术",
