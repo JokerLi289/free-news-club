@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 10:28",
+ "generated_at": "2026-12-02 11:24",
  "raw_total": 194,
  "items": [
   {
@@ -83,6 +83,16 @@
    "score": 50
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指震荡回落，创业板早盘涨超1%后翻绿，太空算力、AI安全爆发，恒科指、恒指均跌超1%，科网股走低",
+   "link": "https://wallstreetcn.com/articles/3787149",
+   "time": "12-02 02:25",
+   "summary": "12月2日，A股早盘集体上涨，三大股指盘初普遍拉升，创业板涨1%，随后三大股指震荡回落，先后翻绿，科创综指、科创50涨幅收窄，太空算力、AI安全、卫星互联网等概念股集体大涨，航天军工、通信设备、半导体等板块走高，贵金属、稀土、医药、煤炭等陷入调整。 港股低开低走，恒指、恒科指盘初双双跌超1%，权重科网股普遍走低，美团、小米、京东等跌幅居前。光模块、芯片、光纤等科技股反弹。债市方面，国债期货震荡分化",
+   "comment": "",
+   "score": 46
+  },
+  {
    "group": "财经深度",
    "source": "Not Boring",
    "title": "Weekly Dose of Optimism #217",
@@ -115,6 +125,16 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "AI需求强劲，韩股连续第五天上涨，日股涨1.6%，铠侠大涨7%领涨存储股",
+   "link": "https://wallstreetcn.com/articles/3787150",
+   "time": "12-02 03:09",
+   "summary": "在人工智能（AI）板块重获买盘支撑的推动下，亚太股市连续第五个交易日走高，但美国国债收益率攀升以及大宗商品价格飙升引发的政策收紧预期，令市场情绪在乐观中保持克制。 周三早盘，日本日经225指数与韩国首尔综指双双显著走高。日经225指数涨1.6%，东证指数涨0.8%；韩国首尔综指涨幅一度扩大至3%，为连续第五个交易日上涨。 科技股是此轮上涨的核心。三星电子上涨2.3%，SK海力士上涨4.5%，二者合",
+   "comment": "",
+   "score": 40
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "Credo Q2财报超预期并上调指引，但毛利率预期逊色，股价盘后重挫｜财报见闻",
    "link": "https://wallstreetcn.com/articles/3787130",
    "time": "12-01 22:37",
@@ -131,6 +151,16 @@
    "summary": "November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with.",
    "comment": "",
    "score": 40
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "携程三季度营收增5%，住宿与度假业务支撑增长",
+   "link": "https://wallstreetcn.com/articles/3787154",
+   "time": "12-02 03:06",
+   "summary": "携程三季度的增长，更多来自住宿和旅游度假业务。 12月2日，携程集团公布2026年第三季度财报，净营业收入193亿元，同比增长5%；经调整EBITDA为63亿元，与上年同期基本持平。 当季净利润为49亿元，上年同期为199亿元。同比下降主要受到去年部分处置海外投资取得一次性收益、抬高比较基数的影响，不能直接等同于主营业务盈利能力的变化。 分业务看，住宿预订收入85亿元，同比增长6%，主要受国际酒店",
+   "comment": "",
+   "score": 39
   },
   {
    "group": "学术",
@@ -171,36 +201,6 @@
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
    "score": 33
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引低于分析师最高预期｜财报见闻",
-   "link": "https://wallstreetcn.com/articles/3787127",
-   "time": "12-01 21:50",
-   "summary": "美国芯片制造商Marvell Technology公布2027财年第三财季业绩， 营收同比增长52%至31.55亿美元，创历史新高，其中数据中心业务营收同比增长75%，成为推动业绩增长的核心动力。 公司同时给出了强劲的第四财季业绩指引，预计营收达到39亿美元，上下浮动5%，高于分析师平均预期的37.5亿美元，但低于分析师最高预期的39.3亿美元。 公司预计，第四财季数据中心业务营收将同比增长一倍以",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度提升5倍",
-   "link": "https://wallstreetcn.com/articles/3787118",
-   "time": "12-01 21:33",
-   "summary": "亚马逊正在加速构建自主AI技术体系，从基础模型到底层芯片同步发力。在年度大会上，亚马逊发布开放权重AI模型Ergo，并推出专为推理任务设计的新型芯片Trainium3SR，试图在AI模型、算力基础设施和企业应用市场建立更完整的竞争优势。 其中， Trainium3SR通过增加芯片内部存储能力，提升AI模型生成响应的速度。亚马逊称，新系统在特定模型上的Token生成速度较传统芯片配置快5倍。 新模型",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "OpenAI今年现金消耗预计将达450亿美元，明年营收有望飙升至1050亿美元",
-   "link": "https://wallstreetcn.com/articles/3787121",
-   "time": "12-01 20:29",
-   "summary": "12月1日，据美科技媒体The Information报道， 由于在人工智能领域与Anthropic等竞争对手展开激烈角逐，OpenAI今年的现金消耗预计将达到450亿美元。 在巨额支出的同时，OpenAI的销售增长势头正在重燃， 公司预计2027年营收大约1050亿美元，那将较2026年增长两倍。 与此同时 华尔街见闻提及 ，这家ChatGPT开发商新一轮融资遇冷， 目前正寻求以1.25万亿美元",
-   "comment": "",
-   "score": 30
   },
   {
    "group": "AI与数据",
