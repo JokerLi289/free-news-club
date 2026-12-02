@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 07:17",
+ "generated_at": "2026-12-02 08:45",
  "raw_total": 194,
  "items": [
   {
@@ -40,7 +40,7 @@
    "time": "12-01 22:37",
    "summary": "AI芯片巨头英伟达与对手Cerebras Systems宣布达成多年战略合作，将英伟达GPU与Cerebras晶圆级芯片整合，用于加速AI智能体推理。消息公布后，Cerebras股价1日周二大幅收涨逾17%，显示市场将这项合作视为对其技术路线和商业化前景的重要认可。 这项合作颇具看点：Cerebras长期被视为英伟达在AI计算领域的挑战者之一，如今双方却选择将各自擅长的硬件结合起来。英伟达GPU负",
    "comment": "",
-   "score": 68
+   "score": 61
   },
   {
    "group": "学术",
@@ -65,22 +65,12 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美国政府拟入股英伟达，科技股力撑标普三连涨，10年期美债收益率大涨重返5%，原油大涨",
+   "title": "英伟达三连涨！标普三连涨，VIX跌破20，10年期美债收益率大涨重返5%，原油大涨",
    "link": "https://wallstreetcn.com/articles/3787069",
    "time": "12-01 22:38",
    "summary": "特朗普政府考虑入股英伟达的报道提振AI交易，美股连续第三个交易日上涨，英伟达等科技股领涨。 与此同时，强劲的经济数据与油价飙升强化了加息预期，推动10年期美债收益率升破5%，美元指数升至约18个月高位，现货黄金在日内冲高后转跌。 周二，标普500指数上涨0.83%，纳斯达克综合指数上涨1.33%，以科技股为主的纳斯达克100指数上涨1.7%。道琼斯工业平均指数上涨0.25%，连续第六日收高。芯片指",
    "comment": "",
-   "score": 59
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "九阳股份，A股的“游戏驿站”",
-   "link": "https://wallstreetcn.com/articles/3787096",
-   "time": "12-01 12:13",
-   "summary": "过去不到两个月，科创50跌了两成，而卖豆浆机和电饭煲的九阳股份却涨了两倍多。从跌停拉到涨停，隔天从涨停砸回跌停，第三天再走一遍地天板。 这种剧情连续上演，在短线资金的讨论里， 九阳已经贴上了“类脑AI”“机器人”和“跨年龙”的标签。 同一轮行情里，九阳交出了2026年第三季度财报。单季营业收入15.63亿元，同比下降2.21%；归母净利润21.63万元，归母净利率仅0.014%。 拉长到前三季度，",
-   "comment": "",
-   "score": 50
+   "score": 52
   },
   {
    "group": "学术",
@@ -91,16 +81,6 @@
    "summary": "arXiv:2611.38268v1 Announce Type: new Abstract: Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an \"Aristotelian\" world of observable consequences, rather than only a \"Platonic\" world of abstract representations. Such a world model must simulate how actions change the world by reasoning about conceptual (e.g., what happens) and perceptual information (e.g., what it looks like) to produce predictions that can be checked against observations, letting an agent reason about the outcomes of its choices before acting. We build PAN 2, an open-source world model for these requirements, by combining a pretrained large language model (LLM), which predicts the next conceptual state as a structured, time-grounded description, with a latent diffusion model (LDM) we pretrain from scratch on large-scale visual data to predict the corresponding perceptual state, within a generative latent prediction (GLP) architecture. We examine six dimensions of physical intelligence (6D-PI) that faithful simulation requires, from physical consistency to viewpoint invariance, and the simulation of multi-step plans, checking every step. PAN 2 scores 84.5% on 6D-PI, exceeding or competitive with leading open-weight and proprietary baselines, and achieves the highest full-plan completion (34.0%, with 75.1% step completion). Full-plan completion follows a compounding curve that predicts rapid growth as per-step reliability improves. Both LLM-based conceptual and LDM-based perceptual reasoning prove essential: without either, full-plan completion drops to 0% and step completion collapses. PAN 2 also simulates conditions absent from its training data, enabling counterfactual reasoning, and supports agents that learn from simulated interaction. These findings point towards general-purpose world simulators that learn faithful, actionable physical reasoning from observed data and interaction.",
    "comment": "",
    "score": 50
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Credo Q2财报超预期并上调指引，但毛利率预期逊色，股价盘后重挫｜财报见闻",
-   "link": "https://wallstreetcn.com/articles/3787130",
-   "time": "12-01 22:37",
-   "summary": "Credo Technology第二财季业绩超预期并给出高于市场预期的收入指引，但毛利率展望不及预期，令股价在财报公布后承压。 周二美股盘后，AI数据中心连接设备厂商Credo Technology公布截至10月31日的第二财季业绩报告，调整后每股收益为1.36美元，营收5.402亿美元。 FactSet调查的分析师此前预期每股收益1.29美元、营收5.318亿美元。去年同期，公司调整后每股收益为",
-   "comment": "",
-   "score": 47
   },
   {
    "group": "财经深度",
@@ -135,10 +115,10 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "2020年以来首次转向，贝莱德看多美债：美联储加息空间或低于预期",
-   "link": "https://wallstreetcn.com/articles/3787102",
-   "time": "12-01 13:17",
-   "summary": "全球最大资产管理公司贝莱德自2020年以来首次对美国国债转为看多立场，认为当前高企的收益率已足以补偿投资者面临的利率风险，并判断美联储进一步加息的空间将低于市场预期。 据彭博报道，贝莱德在周二发布的2027年全球展望报告中指出， 美债收益率已重新成为\"有意义的收入来源和潜在回报\"，并对短期及中期美债持超配立场。该公司预计，随着人工智能基础设施投资增速放缓、借贷成本上升压制消费与房地产，美国经济增速",
+   "title": "Credo Q2财报超预期并上调指引，但毛利率预期逊色，股价盘后重挫｜财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787130",
+   "time": "12-01 22:37",
+   "summary": "Credo Technology第二财季业绩超预期并给出高于市场预期的收入指引，但毛利率展望不及预期，令股价在财报公布后承压。 周二美股盘后，AI数据中心连接设备厂商Credo Technology公布截至10月31日的第二财季业绩报告，调整后每股收益为1.36美元，营收5.402亿美元。 FactSet调查的分析师此前预期每股收益1.29美元、营收5.318亿美元。去年同期，公司调整后每股收益为",
    "comment": "",
    "score": 40
   },
@@ -173,14 +153,14 @@
    "score": 37
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引低于分析师最高预期｜财报见闻",
-   "link": "https://wallstreetcn.com/articles/3787127",
-   "time": "12-01 21:50",
-   "summary": "美国芯片制造商Marvell Technology公布2027财年第三财季业绩， 营收同比增长52%至31.55亿美元，创历史新高，其中数据中心业务营收同比增长75%，成为推动业绩增长的核心动力。 公司同时给出了强劲的第四财季业绩指引，预计营收达到39亿美元，上下浮动5%，高于分析师平均预期的37.5亿美元，但低于分析师最高预期的39.3亿美元。 公司预计，第四财季数据中心业务营收将同比增长一倍以",
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Empirical Reset Pose Curriculum for Multi-Step Manipulation Task",
+   "link": "https://arxiv.org/abs/2611.37967",
+   "time": "12-01 05:00",
+   "summary": "arXiv:2611.37967v1 Announce Type: new Abstract: In reinforcement learning for robotics, particularly for long-horizon manipulation tasks, a fixed reset distribution forces the agent to keep re-traversing already mastered stages before ever reaching the point where it is currently struggling, an inefficient experience that compounds training's usual instability. We introduce a curriculum that instead adapts an environment's reset pose to the agent's own empirical sub-task performance, concentrating experience at its current bottleneck rather than repeatedly performing solved stages. It is a seamless addition, requiring no change to the environment, reward, or learning algorithm. Using IsaacLab, we evaluate this curriculum across up to 16 seeds per environment on three multi-step manipulation tasks, reporting full results for Franka Cabinet, Franka Factory, and Franka Lift, and 11 ablation tests on the curriculum. Respectively, Cabinet, Factory, and Lift achieve Interquartile Mean (IQM) success rate absolute increases of 9.3 (70.7 $\\rightarrow$ 80.0), 2.2 (91.0 $\\rightarrow$ 93.2), and 62.7 (36.3 $\\rightarrow$ 99.0) points from their baselines. Factory's baseline is already tightly saturated near the ceiling, so this remaining gain is increasingly difficult to obtain. The curriculum is also more reliable: on Lift, it converges on 14 of 16 seeds compared to the baseline's 7 of 16, recovering runs that would otherwise collapse under the baseline.",
    "comment": "",
-   "score": 36
+   "score": 34
   },
   {
    "group": "AI与数据",
@@ -190,17 +170,37 @@
    "time": "11-26 23:02",
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
-   "score": 34
+   "score": 33
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Empirical Reset Pose Curriculum for Multi-Step Manipulation Task",
-   "link": "https://arxiv.org/abs/2611.37967",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2611.37967v1 Announce Type: new Abstract: In reinforcement learning for robotics, particularly for long-horizon manipulation tasks, a fixed reset distribution forces the agent to keep re-traversing already mastered stages before ever reaching the point where it is currently struggling, an inefficient experience that compounds training's usual instability. We introduce a curriculum that instead adapts an environment's reset pose to the agent's own empirical sub-task performance, concentrating experience at its current bottleneck rather than repeatedly performing solved stages. It is a seamless addition, requiring no change to the environment, reward, or learning algorithm. Using IsaacLab, we evaluate this curriculum across up to 16 seeds per environment on three multi-step manipulation tasks, reporting full results for Franka Cabinet, Franka Factory, and Franka Lift, and 11 ablation tests on the curriculum. Respectively, Cabinet, Factory, and Lift achieve Interquartile Mean (IQM) success rate absolute increases of 9.3 (70.7 $\\rightarrow$ 80.0), 2.2 (91.0 $\\rightarrow$ 93.2), and 62.7 (36.3 $\\rightarrow$ 99.0) points from their baselines. Factory's baseline is already tightly saturated near the ceiling, so this remaining gain is increasingly difficult to obtain. The curriculum is also more reliable: on Lift, it converges on 14 of 16 seeds compared to the baseline's 7 of 16, recovering runs that would otherwise collapse under the baseline.",
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达CFO：增长路线未受管理层风波影响，下财年营收指引不变，企业AI支出未见顶",
+   "link": "https://wallstreetcn.com/articles/3787115",
+   "time": "12-02 00:33",
+   "summary": "英伟达首席财务官（CFO）Colette Kress在最新讲话中强调，公司增长势头和产品路线图均未受到近期管理层风波影响，AI算力需求依然超过供应，下财年营收增长预期保持不变。 当地时间周二上午，Kress在亚利桑那州斯科茨代尔举行的瑞银全球科技与AI大会上接受瑞银半导体分析师Tim Arcuri提问，对话持续约半小时。她表示， 英伟达的增长计划“完全没有改变” ，大型科技公司的AI资本开支暂时看",
    "comment": "",
-   "score": 34
+   "score": 30
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "迈威尔科技Q3财季营收创历史新高，数据中心业务增长75%，Q4指引低于分析师最高预期｜财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787127",
+   "time": "12-01 21:50",
+   "summary": "美国芯片制造商Marvell Technology公布2027财年第三财季业绩， 营收同比增长52%至31.55亿美元，创历史新高，其中数据中心业务营收同比增长75%，成为推动业绩增长的核心动力。 公司同时给出了强劲的第四财季业绩指引，预计营收达到39亿美元，上下浮动5%，高于分析师平均预期的37.5亿美元，但低于分析师最高预期的39.3亿美元。 公司预计，第四财季数据中心业务营收将同比增长一倍以",
+   "comment": "",
+   "score": 30
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "亚马逊加码AI模型与芯片布局：推出开放权重模型Ergo，Trainium3SR推理速度提升5倍",
+   "link": "https://wallstreetcn.com/articles/3787118",
+   "time": "12-01 21:33",
+   "summary": "亚马逊正在加速构建自主AI技术体系，从基础模型到底层芯片同步发力。在年度大会上，亚马逊发布开放权重AI模型Ergo，并推出专为推理任务设计的新型芯片Trainium3SR，试图在AI模型、算力基础设施和企业应用市场建立更完整的竞争优势。 其中， Trainium3SR通过增加芯片内部存储能力，提升AI模型生成响应的速度。亚马逊称，新系统在特定模型上的Token生成速度较传统芯片配置快5倍。 新模型",
+   "comment": "",
+   "score": 30
   },
   {
    "group": "AI与数据",
@@ -233,22 +233,22 @@
    "score": 28
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
-   "link": "https://latent.space/p/canva/",
-   "time": "11-30 15:00",
-   "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
-   "comment": "",
-   "score": 27
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Stock Market is Too Big to Fail",
    "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-stock-market-is-too-big-to-fail/",
    "time": "11-25 13:00",
    "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
+   "comment": "",
+   "score": 26
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "How Canva Competes in the AI Era: Models, Evals & MCP",
+   "link": "https://latent.space/p/canva/",
+   "time": "11-30 15:00",
+   "summary": "We talk to Canva’s head of AI Research about its new AI models: Craft, which plans and generates images; and Brush, which edits designs.",
    "comment": "",
    "score": 26
   },
