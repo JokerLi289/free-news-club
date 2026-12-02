@@ -1,37 +1,7 @@
 {
- "generated_at": "2026-12-02 12:24",
- "raw_total": 194,
+ "generated_at": "2026-12-02 13:21",
+ "raw_total": 140,
  "items": [
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL",
-   "link": "https://arxiv.org/abs/2611.38297",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2611.38297v1 Announce Type: new Abstract: Enterprise retrieval-augmented generation (RAG) increasingly runs vector search inside geo-distributed SQL databases, where the corpus is fresh, transactional, and subject to data-residency rules. Where the vectors live relative to their users then decides retrieval latency, freshness, and compliance. We compare five placement strategies on a three-region deployment of a commercially available geo-distributed SQL database with emulated wide-area latency and its native vector index: a centralized table, follower reads, a global table, and home-region partitioning searched globally or locally. The workload is 20,963 SQuAD passages with real questions. Approximate nearest neighbor search amplifies network distance: a remote top-10 query costs 4.2 round trips beyond its local cost, so medians span 6.4 ms to over 700 ms (112x) across strategies that differ only in placement. Local strategies pay elsewhere, in staleness, write latency, or missed answers. We propose LARR, a locality-aware retrieval router that searches the home partition first and escalates to a cross-region fan-out only when the best local distance exceeds a calibrated threshold. With 90% of questions issued from the answer's home region, LARR matches the fan-out's hit@10 (70.7% vs. 70.5%; 95% CI of the difference [-1.4, +1.9] points) at 5.9x lower mean latency. The result holds live on held-out questions, with production-style three-node-per-region replication, and on three real cloud regions (6.1x). With a second, transformer-based embedding model, LARR matches the fan-out at 3.5x lower latency, and its throughput advantage persists under concurrent load. A replicated centroid sketch (LARR-S) sharpens escalation when locality is weaker. We also report a pitfall with partitioned vector indexes.",
-   "comment": "",
-   "score": 80
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search",
-   "link": "https://arxiv.org/abs/2611.40712",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2611.40712v1 Announce Type: new Abstract: Recent advances in multimodal retrieval-augmented generation (RAG) have increased the demand for efficient out-of-distribution (OOD) vector search, in which query and base vectors follow different distributions. Mainstream graph-based indexes perform well for in-distribution (ID) queries but often require substantially more distance computations for OOD queries to achieve the same recall. Although existing OOD methods use sampled queries to improve graph construction, searches still need to examine many candidates. In this paper, we propose Matrix, a graph-based index that learns how to adjust distances during graph construction. Specifically, we derive a unique symmetric positive definite matrix that matches the second moments of distance differences for transformed base vectors and OOD queries. We also prove that paired transformations preserve the original query distances during graph repair. To further improve search efficiency, we learn a binary tree from sampled OOD queries and their nearest neighbors to quickly select suitable entry vertices. Extensive experiments on four real-world OOD datasets show that, at matched Recall@10, Matrix achieves up to 2.97x the throughput of the fastest state-of-the-art OOD index and up to 43% fewer distance computations than the baseline with the lowest count, while maintaining a modest index cost.",
-   "comment": "",
-   "score": 75
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "MAP-Bench: Benchmarking Cross-Model Analytical Pipelines in Multi-Model Database Systems",
-   "link": "https://arxiv.org/abs/2611.38913",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2611.38913v1 Announce Type: new Abstract: Multi-model database systems are evolving to natively support relational, document, graph, and increasingly vector data. This trend is driven by applications like Retrieval-Augmented Generation (RAG), which require cross-model analytical pipelines. However, existing multi-model benchmarks lack vector integration, rely on synthetic data struggling to preserve cross-model semantic consistency, and organize workloads by application domains rather than execution characteristics. To bridge this gap, we present MAP-Bench, a benchmark for cross-model analytical pipelines over these data models. Derived from OpenAlex, an open scholarly dataset, MAP-Bench offers a semantically consistent dataset where entities are coherently represented across models and linked via global identifiers. Its workload suite organizes queries into four execution patterns, including hybrid-lookup, attribute-aggregation, vector-similarity, and graph-traversal to reflect realistic analytical workflows. Beyond latency, MAP-Bench also evaluates resource usage and query complexity. Results show that pattern-oriented workloads reveal distinct performance bottlenecks related to join strategies, parallelism, vector search placement, and graph traversal mechanisms. No single system dominates across all patterns, while polyglot orchestration requires an estimated 2-4 times the query-writing effort of unified multi-model query languages.",
-   "comment": "",
-   "score": 69
-  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -43,42 +13,12 @@
    "score": 60
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Coverage Is Not Redundancy: Maintenance Cost and Exposure of Query-Aware Admission Indexes in Vector Databases Under Workload Drift",
-   "link": "https://arxiv.org/abs/2608.16043",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2608.16043v2 Announce Type: replace Abstract: Sentinel-based admission gates reject documents retrieved by many reference queries. Maintaining such a gate under workload drift requires both sufficient witnesses and a policy for enforcing the resulting decisions. We distinguish query-region coverage from witness redundancy and derive served exposure $\\min(K,H+d)$ for an explicit fixed one-pass process, where $K$ counts potential hub-returning occurrences, $H$ detection hits and $d$ the witness deficit. Experiments on an 8.8M-vector store show that average ANN recall and containment have different orderings; a separate witness probe restores containment across the tested BGE, GTE and calibrated MiniLM sweeps. Exact lifecycle replays then reveal the quality cost of enforcement. On BGE TREC-COVID at a development-selected threshold, admission, revocation and their combination lose 27.4%, 45.4% and 45.3% of ungated nDCG@10 in the injected interleaved workload. Clean workloads also lose quality, and nearly 97% endpoint retention coexists with exclusion of 64% of baseline-relevant retrieval events. Cached-boundary checks are inexpensive in component microbenchmarks. The broader systems result is that witness acquisition, protection and retrieval quality must be evaluated together when maintaining a query-dependent admission policy.",
-   "comment": "",
-   "score": 60
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Mind the Trap As LLMs Guess the Data Model: Grain-Aware Guards Against Fan-out in Text-to-SQL and Its Benchmarks",
-   "link": "https://arxiv.org/abs/2611.29009",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2611.29009v2 Announce Type: replace Abstract: Text-to-SQL systems built on large language models (LLMs) often aggregate over one-to-many and many-to-many joins, a classic trap: when the joined rows repeat an entity, a SUM or COUNT counts it more than once, yet the query runs and returns a plausible number. We characterize these fan-out errors by one condition on the relation an aggregate reads, which depends on two facts a schema does not show: each measure's grain, and how many rows a join on each key repeats. An audit that tests the condition on the data finds distorted gold answers for 4.2% of the dev questions of BIRD, a widely used benchmark, and BIRD's later, independent revision changed 44% of the answers the audit flags as definite fan-out, against 16% of unflagged ones. On seven other benchmarks, distorted gold is no more common than in BIRD on public data, but affects 9-24% of golds in two enterprise databases. We release BIRD-FanOut, 486 BIRD questions with reviewed gold, and GrainTraps, synthetic questions that set this trap and related ones. Across eight LLM agents, functional dependencies (FDs) computed from the data help no more than per-column statistics on GrainTraps, but grain-aware FDs, which also state each measure's grain and the repetition per key, cut fan-out errors on BIRD from 18.4% of runs to about 13%, also on held-out questions and without LLM judges. Accuracy rises less, because most remaining errors are not fan-out and BIRD's hints often prescribe the over-count. Text-to-SQL models should be given the grain of the data, and benchmark gold should be audited on the data. Code, data and benchmarks are available at https://github.com/ahmed-mahran/misqal",
-   "comment": "",
-   "score": 60
-  },
-  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "英伟达三连涨！标普三连涨，VIX跌破20，10年期美债收益率大涨重返5%，原油大涨",
    "link": "https://wallstreetcn.com/articles/3787069",
    "time": "12-01 22:38",
    "summary": "特朗普政府考虑入股英伟达的报道提振AI交易，美股连续第三个交易日上涨，英伟达等科技股领涨。 与此同时，强劲的经济数据与油价飙升强化了加息预期，推动10年期美债收益率升破5%，美元指数升至约18个月高位，现货黄金在日内冲高后转跌。 周二，标普500指数上涨0.83%，纳斯达克综合指数上涨1.33%，以科技股为主的纳斯达克100指数上涨1.7%。道琼斯工业平均指数上涨0.25%，连续第六日收高。芯片指",
-   "comment": "",
-   "score": 50
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "PAN 2: Joint Conceptual and Perceptual Modeling Enables World Simulation and Simulative Reasoning",
-   "link": "https://arxiv.org/abs/2611.38268",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2611.38268v1 Announce Type: new Abstract: Physical intelligence, the understanding of the physical world necessary for acting within it, requires a model grounded in an \"Aristotelian\" world of observable consequences, rather than only a \"Platonic\" world of abstract representations. Such a world model must simulate how actions change the world by reasoning about conceptual (e.g., what happens) and perceptual information (e.g., what it looks like) to produce predictions that can be checked against observations, letting an agent reason about the outcomes of its choices before acting. We build PAN 2, an open-source world model for these requirements, by combining a pretrained large language model (LLM), which predicts the next conceptual state as a structured, time-grounded description, with a latent diffusion model (LDM) we pretrain from scratch on large-scale visual data to predict the corresponding perceptual state, within a generative latent prediction (GLP) architecture. We examine six dimensions of physical intelligence (6D-PI) that faithful simulation requires, from physical consistency to viewpoint invariance, and the simulation of multi-step plans, checking every step. PAN 2 scores 84.5% on 6D-PI, exceeding or competitive with leading open-weight and proprietary baselines, and achieves the highest full-plan completion (34.0%, with 75.1% step completion). Full-plan completion follows a compounding curve that predicts rapid growth as per-step reliability improves. Both LLM-based conceptual and LDM-based perceptual reasoning prove essential: without either, full-plan completion drops to 0% and step completion collapses. PAN 2 also simulates conditions absent from its training data, enabling counterfactual reasoning, and supports agents that learn from simulated interaction. These findings point towards general-purpose world simulators that learn faithful, actionable physical reasoning from observed data and interaction.",
    "comment": "",
    "score": 50
   },
@@ -143,16 +83,6 @@
    "score": 40
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Redefining the Pareto Frontier with AWX, a Swarm-Native Agent Orchestration with Cost-Aware Multi-Tier Intelligence",
-   "link": "https://arxiv.org/abs/2611.37962",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2611.37962v1 Announce Type: new Abstract: Production deployments of large language models face a cost-quality dilemma: frontier models are expensive at scale, while cheaper models fail unpredictably. We present Agent Weaver eXtreme (AWX), a domain-agnostic framework that coordinates heterogeneous LLMs through swarm-intelligence-inspired stigmergic signals. AWX attains accuracy comparable to state-of-the-art frontier LLMs at a fraction of their cost, redefining the Pareto frontier for multi-model systems.",
-   "comment": "",
-   "score": 38
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Amazon Earnings, The Chip Question, About Agents",
@@ -183,16 +113,6 @@
    "score": 35
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Empirical Reset Pose Curriculum for Multi-Step Manipulation Task",
-   "link": "https://arxiv.org/abs/2611.37967",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2611.37967v1 Announce Type: new Abstract: In reinforcement learning for robotics, particularly for long-horizon manipulation tasks, a fixed reset distribution forces the agent to keep re-traversing already mastered stages before ever reaching the point where it is currently struggling, an inefficient experience that compounds training's usual instability. We introduce a curriculum that instead adapts an environment's reset pose to the agent's own empirical sub-task performance, concentrating experience at its current bottleneck rather than repeatedly performing solved stages. It is a seamless addition, requiring no change to the environment, reward, or learning algorithm. Using IsaacLab, we evaluate this curriculum across up to 16 seeds per environment on three multi-step manipulation tasks, reporting full results for Franka Cabinet, Franka Factory, and Franka Lift, and 11 ablation tests on the curriculum. Respectively, Cabinet, Factory, and Lift achieve Interquartile Mean (IQM) success rate absolute increases of 9.3 (70.7 $\\rightarrow$ 80.0), 2.2 (91.0 $\\rightarrow$ 93.2), and 62.7 (36.3 $\\rightarrow$ 99.0) points from their baselines. Factory's baseline is already tightly saturated near the ceiling, so this remaining gain is increasingly difficult to obtain. The curriculum is also more reliable: on Lift, it converges on 14 of 16 seeds compared to the baseline's 7 of 16, recovering runs that would otherwise collapse under the baseline.",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -211,16 +131,6 @@
    "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
    "comment": "",
    "score": 30
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Structural Imagination Spaces: A Formal Theory of Layered Internal Structure",
-   "link": "https://arxiv.org/abs/2611.37961",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2611.37961v1 Announce Type: new Abstract: The Theory of Structural Imagination (TSI) proposes that an internal representation for reasoning and action should be specified by the structures it preserves and the transformations it supports, rather than by its storage format alone. This paper gives a consolidated formal core. A state is a typed relational functor on a finite presented schema, a simplicial complex and metric on a common tagged carrier, a monotone filtration, a full-support mass, and action-conditioned tracked transitions. We define structural isomorphism and five-layer survivor preservation, including the cross-layer compatibility axiom, under which we prove a quantitative capacity bound on the relational defect. We also prove equivalence and composition properties, a six-component zero criterion including turnover, a hard-label metric-measure triangle inequality, and a quotient-level rollout bound under explicit equivariance and Lipschitz assumptions. These are conditional mathematical results about the specified representation class; they do not establish that human cognition or an unconstrained neural network implements it.",
-   "comment": "",
-   "score": 29
   },
   {
    "group": "AI与数据",
@@ -289,16 +199,6 @@
    "link": "https://awealthofcommonsense.com/2026/12/how-to-build-wealth-slowly/",
    "time": "12-01 15:22",
    "summary": "The Costco cashier who is a millionaire. The post How to Build Wealth Slowly appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 20
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Uncertainty in Machine Learning: A Gente Introduction to Uncertainty Quantification for Neural Networks",
-   "link": "https://arxiv.org/abs/2611.37960",
-   "time": "12-01 05:00",
-   "summary": "arXiv:2611.37960v1 Announce Type: new Abstract: The topic of uncertainty in machine learning intersects both statistics and machine learning. Statistics is the art of data and uncertainty, while machine learning is the science of building models that learn from data and attempt to make correct predictions. The combination of both is uncertainty in machine learning, where the aim is to jointly make correct predictions and estimate their error. Uncertainty in machine learning is very relevant to society, with the rise of Large Language Models, Vision Language Models, and other types of machine learning models being used in tasks that affect humans, it is imperative for any model to estimate a confidence in its prediction, so humans are communicated if the model is making a random guess or a truthful prediction. These are the Lecture Notes for the course \"Uncertainty in Machine Learning\", designed for the Bachelor programme in Artificial Intelligence, at the Bernoulli Institute, Faculty of Science and Engineering, University of Groningen, in Groningen, The Netherlands. This course is aimed at advanced Bachelor (3rd year) and starting Master students in Artificial Intelligence and Machine Learning, or PhD students in non-AI majors. It covers the basics of Uncertainty Quantification in Machine Learning models, up to performing Out of Distribution Detection and some Applications. These Lecture Notes aim to expand the content in slides/lectures, including additional details, references, and mathematical derivations needed to understand the course material in-depth.",
    "comment": "",
    "score": 20
   },
