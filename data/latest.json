@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02 15:27",
- "raw_total": 190,
+ "generated_at": "2026-12-02 16:27",
+ "raw_total": 210,
  "items": [
   {
    "group": "学术",
@@ -43,16 +43,6 @@
    "score": 70
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Cerebras“化敌为友”、联手英伟达加速AI智能体推理，股价大涨17%",
-   "link": "https://wallstreetcn.com/articles/3787132",
-   "time": "12-01 22:37",
-   "summary": "AI芯片巨头英伟达与对手Cerebras Systems宣布达成多年战略合作，将英伟达GPU与Cerebras晶圆级芯片整合，用于加速AI智能体推理。消息公布后，Cerebras股价1日周二大幅收涨逾17%，显示市场将这项合作视为对其技术路线和商业化前景的重要认可。 这项合作颇具看点：Cerebras长期被视为英伟达在AI计算领域的挑战者之一，如今双方却选择将各自擅长的硬件结合起来。英伟达GPU负",
-   "comment": "",
-   "score": 60
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "DecideSQL: Probabilistic Semantic Query Processing with Decision Models",
@@ -93,6 +83,16 @@
    "score": 48
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "OpenAI拟在软银系数据中心部署300兆瓦自研芯片，加速摆脱英伟达依赖！",
+   "link": "https://wallstreetcn.com/articles/3787166",
+   "time": "12-02 07:24",
+   "summary": "OpenAI正推动自研芯片从设计走向规模化部署，试图削弱对英伟达GPU的依赖。据《The Information》周二援引知情人士报道， OpenAI正就在软银旗下SB Energy的一处数据中心安装约300兆瓦其自研Jalapeno定制芯片展开谈判。 若交易落地，这将成为定制AI芯片挑战GPU定价权的重要一步。 报道称，SB Energy正与贷款方洽谈借入数十亿美元用于建设该设施，讨论中的利率处",
+   "comment": "",
+   "score": 46
+  },
+  {
    "group": "财经深度",
    "source": "Not Boring",
    "title": "Weekly Dose of Optimism #217",
@@ -101,16 +101,6 @@
    "summary": "Anduril BlueChip, OpenAI Science, Anthropic Drugs, Robot Brain Surgery, Readwise Books, Reta, Neuralink VOICE + Extra Doses",
    "comment": "",
    "score": 45
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Credo Q2财季营收翻倍并上调指引，但毛利率预期逊色，股价盘后重挫｜财报见闻",
-   "link": "https://wallstreetcn.com/articles/3787130",
-   "time": "12-02 03:51",
-   "summary": "Credo Technology第二财季业绩超预期并给出高于市场预期的收入指引，但毛利率展望不及预期，令股价在财报公布后承压。 周二美股盘后，AI数据中心连接设备厂商Credo Technology公布截至10月31日的第二财季业绩报告， 实现营收5.402亿美元，同比增长101.5%，环比增长12.8%。 公司预计2027财年第三季度营收将进一步攀升至6.45亿至6.55亿美元区间，并重申全年营",
-   "comment": "",
-   "score": 43
   },
   {
    "group": "AI与数据",
@@ -143,6 +133,16 @@
    "score": 41
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Credo Q2财季营收翻倍并上调指引，但毛利率预期逊色，股价盘后重挫｜财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787130",
+   "time": "12-02 03:51",
+   "summary": "Credo Technology第二财季业绩超预期并给出高于市场预期的收入指引，但毛利率展望不及预期，令股价在财报公布后承压。 周二美股盘后，AI数据中心连接设备厂商Credo Technology公布截至10月31日的第二财季业绩报告， 实现营收5.402亿美元，同比增长101.5%，环比增长12.8%。 公司预计2027财年第三季度营收将进一步攀升至6.45亿至6.55亿美元区间，并重申全年营",
+   "comment": "",
+   "score": 40
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
@@ -173,6 +173,16 @@
    "score": 40
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "ChatGPT四周年：44万亿美元市值与1.3万亿美元账单",
+   "link": "https://wallstreetcn.com/articles/3787169",
+   "time": "12-02 07:54",
+   "summary": "ChatGPT上线四周年，美银Haim Israel团队发布题为“四年前的今天，世界变了”的主题报告，以60条数据和一张“转型图谱”勾勒出这场技术变革的经济代价。四年间， 全球股票市值增加44万亿美元 ，但支撑这一切的美国超大规模云厂商 资本开支到2027年将逼近1.3万亿美元 ，超过瑞士全年GDP。美银认为， 2022至2026年相当于把几十年压缩进了四年 。 美银这份由Haim Israel领",
+   "comment": "",
+   "score": 38
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Amazon Earnings, The Chip Question, About Agents",
@@ -181,6 +191,26 @@
    "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
    "comment": "",
    "score": 37
+  },
+  {
+   "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
+   "link": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
+   "time": "11-02 14:30",
+   "summary": "What do LLMs think about vision models?",
+   "comment": "",
+   "score": 36
+  },
+  {
+   "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
+   "link": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
+   "time": "10-12 12:30",
+   "summary": "Will we give robots the moon?",
+   "comment": "",
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -200,7 +230,7 @@
    "time": "12-02 03:27",
    "summary": "利率期权市场正在形成一笔巨大的头寸。如果美联储在一年内转向降息，该押注将为投资者带来丰厚的回报。 12月1日，据彭博报道，近期与担保隔夜融资利率（SOFR）挂钩的衍生品交易量出现激增。目前， 该头寸已大幅扩张至27万份期权合约，其代表的权利金总额约为4000万美元。 此次押注是通过SOFR中期曲线看涨期权价差进行的，目标是2028年6月期货合约的价格区间，如果2028年6月SOFR期货合约上涨至9",
    "comment": "",
-   "score": 31
+   "score": 30
   },
   {
    "group": "快讯",
@@ -213,16 +243,6 @@
    "score": 30
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "携程三季度营收增5%，住宿与度假业务支撑增长",
-   "link": "https://wallstreetcn.com/articles/3787154",
-   "time": "12-02 03:06",
-   "summary": "携程三季度的增长，更多来自住宿和旅游度假业务。 12月2日，携程集团公布2026年第三季度财报，净营业收入193亿元，同比增长5%；经调整EBITDA为63亿元，与上年同期基本持平。 当季净利润为49亿元，上年同期为199亿元。同比下降主要受到去年部分处置海外投资取得一次性收益、抬高比较基数的影响，不能直接等同于主营业务盈利能力的变化。 分业务看，住宿预订收入85亿元，同比增长6%，主要受国际酒店",
-   "comment": "",
-   "score": 30
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "The Self-Organizing Data Stack",
@@ -231,6 +251,16 @@
    "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
    "comment": "",
    "score": 30
+  },
+  {
+   "group": "AI与数据",
+   "source": "Import AI",
+   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
+   "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
+   "time": "11-23 14:11",
+   "summary": "Could the scientific method be emergent?",
+   "comment": "",
+   "score": 29
   },
   {
    "group": "AI与数据",
