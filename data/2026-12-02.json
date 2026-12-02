@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02 16:27",
- "raw_total": 210,
+ "generated_at": "2026-12-02 17:23",
+ "raw_total": 190,
  "items": [
   {
    "group": "学术",
@@ -53,16 +53,6 @@
    "score": 57
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "英伟达三连涨！标普三连涨，VIX跌破20，10年期美债收益率大涨重返5%，原油大涨",
-   "link": "https://wallstreetcn.com/articles/3787069",
-   "time": "12-01 22:38",
-   "summary": "特朗普政府考虑入股英伟达的报道提振AI交易，美股连续第三个交易日上涨，英伟达等科技股领涨。 与此同时，强劲的经济数据与油价飙升强化了加息预期，推动10年期美债收益率升破5%，美元指数升至约18个月高位，现货黄金在日内冲高后转跌。 周二，标普500指数上涨0.83%，纳斯达克综合指数上涨1.33%，以科技股为主的纳斯达克100指数上涨1.7%。道琼斯工业平均指数上涨0.25%，连续第六日收高。芯片指",
-   "comment": "",
-   "score": 50
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "SQL2SQLBench: A Benchmark for Database Dialect Translation",
@@ -81,16 +71,6 @@
    "summary": "arXiv:2612.00949v1 Announce Type: new Abstract: Semantic query processing engines (SQPEs) evaluate predicates written in natural language inside SQL by prompting large language models (LLMs), and many send the decisions a cheaper model is unsure of to a larger LLM. Yet a predicate often asks a question with a fixed set of answers, such as whether a review is positive, and a new kind of model targets such questions: decision models, small models that answer yes/no, choice and score questions with a probability for every answer. We present an experimental study of whether semantic query engines still need LLMs. Its key idea is to treat the reference as a variable. Every decision is scored against two references, the gold that people entered and what its text says, and every engine is calibrated with labels from the reference it is scored against. We run the study on SemBench and on DecideBench, a new benchmark whose answers combine many decisions through joins, quantifiers, negation and aggregates, in DecideSQL, a DuckDB-based engine in which decision models, LLMs, cascades and recorded decisions are interchangeable. Without labels, a 9B decision model matches or beats a 120B LLM on most of the SemBench queries it can answer, at a twelfth of the cost. With 200 labels per predicate, the best decision model answers DecideBench's queries more accurately than every open-weight LLM against the gold, and escalating its uncertain decisions to an LLM whose answers are taken as final mostly makes answers worse. Against the text, which engine wins depends on what a predicate is taken to mean.",
    "comment": "",
    "score": 48
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "OpenAI拟在软银系数据中心部署300兆瓦自研芯片，加速摆脱英伟达依赖！",
-   "link": "https://wallstreetcn.com/articles/3787166",
-   "time": "12-02 07:24",
-   "summary": "OpenAI正推动自研芯片从设计走向规模化部署，试图削弱对英伟达GPU的依赖。据《The Information》周二援引知情人士报道， OpenAI正就在软银旗下SB Energy的一处数据中心安装约300兆瓦其自研Jalapeno定制芯片展开谈判。 若交易落地，这将成为定制AI芯片挑战GPU定价权的重要一步。 报道称，SB Energy正与贷款方洽谈借入数十亿美元用于建设该设施，讨论中的利率处",
-   "comment": "",
-   "score": 46
   },
   {
    "group": "财经深度",
@@ -135,6 +115,16 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "OpenAI拟在软银系数据中心部署300兆瓦自研芯片，加速摆脱英伟达依赖！",
+   "link": "https://wallstreetcn.com/articles/3787166",
+   "time": "12-02 07:24",
+   "summary": "OpenAI正推动自研芯片从设计走向规模化部署，试图削弱对英伟达GPU的依赖。据《The Information》周二援引知情人士报道， OpenAI正就在软银旗下SB Energy的一处数据中心安装约300兆瓦其自研Jalapeno定制芯片展开谈判。 若交易落地，这将成为定制AI芯片挑战GPU定价权的重要一步。 报道称，SB Energy正与贷款方洽谈借入数十亿美元用于建设该设施，讨论中的利率处",
+   "comment": "",
+   "score": 40
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "Credo Q2财季营收翻倍并上调指引，但毛利率预期逊色，股价盘后重挫｜财报见闻",
    "link": "https://wallstreetcn.com/articles/3787130",
    "time": "12-02 03:51",
@@ -173,16 +163,6 @@
    "score": 40
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "ChatGPT四周年：44万亿美元市值与1.3万亿美元账单",
-   "link": "https://wallstreetcn.com/articles/3787169",
-   "time": "12-02 07:54",
-   "summary": "ChatGPT上线四周年，美银Haim Israel团队发布题为“四年前的今天，世界变了”的主题报告，以60条数据和一张“转型图谱”勾勒出这场技术变革的经济代价。四年间， 全球股票市值增加44万亿美元 ，但支撑这一切的美国超大规模云厂商 资本开支到2027年将逼近1.3万亿美元 ，超过瑞士全年GDP。美银认为， 2022至2026年相当于把几十年压缩进了四年 。 美银这份由Haim Israel领",
-   "comment": "",
-   "score": 38
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Amazon Earnings, The Chip Question, About Agents",
@@ -194,26 +174,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-   "link": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-   "time": "11-02 14:30",
-   "summary": "What do LLMs think about vision models?",
-   "comment": "",
-   "score": 36
-  },
-  {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-   "link": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
-   "time": "10-12 12:30",
-   "summary": "Will we give robots the moon?",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
    "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
@@ -221,6 +181,26 @@
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
    "score": 33
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "ChatGPT四周年：44万亿美元市值与1.3万亿美元账单",
+   "link": "https://wallstreetcn.com/articles/3787169",
+   "time": "12-02 07:54",
+   "summary": "ChatGPT上线四周年，美银Haim Israel团队发布题为“四年前的今天，世界变了”的主题报告，以60条数据和一张“转型图谱”勾勒出这场技术变革的经济代价。四年间， 全球股票市值增加44万亿美元 ，但支撑这一切的美国超大规模云厂商 资本开支到2027年将逼近1.3万亿美元 ，超过瑞士全年GDP。美银认为， 2022至2026年相当于把几十年压缩进了四年 。 美银这份由Haim Israel领",
+   "comment": "",
+   "score": 32
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "黄仁勋听证风波逆转AI交易，美股盘前科技股走低，闪迪跌超5%，金油齐涨",
+   "link": "https://wallstreetcn.com/articles/3787163",
+   "time": "12-02 09:09",
+   "summary": "黄仁勋国会作证后的争议表态令英伟达承压，全球股市自感恩节前的反弹势头转为回落；美债收益率突破5%，油价因地缘冲突连续第二日上涨。 美国国会议员就英伟达首席执行官黄仁勋的闭门作证发表措辞严厉的评论，质疑人工智能板块的修复基础，此前由AI交易重燃热情推动的全球股市涨势随即开始动摇。 美股盘前，科技股多数走低，英伟达跌超2%，Anthropic、美光科技跌近3%，英特尔跌超3%。迈威尔科技跌超8%，此前",
+   "comment": "",
+   "score": 30
   },
   {
    "group": "快讯",
@@ -251,16 +231,6 @@
    "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
    "comment": "",
    "score": 30
-  },
-  {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-   "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-   "time": "11-23 14:11",
-   "summary": "Could the scientific method be emergent?",
-   "comment": "",
-   "score": 29
   },
   {
    "group": "AI与数据",
