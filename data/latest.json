@@ -1,7 +1,47 @@
 {
- "generated_at": "2026-12-02 13:21",
- "raw_total": 140,
+ "generated_at": "2026-12-02 14:33",
+ "raw_total": 190,
  "items": [
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Large Language and Vision-Language Models as World Models: A Survey",
+   "link": "https://arxiv.org/abs/2612.00190",
+   "time": "12-02 05:00",
+   "summary": "arXiv:2612.00190v1 Announce Type: new Abstract: Recent advances have reframed Artificial Intelligence (AI) around world models, internal simulators that predict environmental dynamics and support general intelligence. This review surveys Large Language Models (LLMs) and Vision-Language Models (VLMs) not merely as text or vision processors, but as predictive systems capable of modeling state, causality, and dynamics. We organize the literature with a dual taxonomy: a theoretical taxonomy covering pixel-space generative simulators, latent-space predictive architectures, neuro-symbolic and code-coupled models, autoregressive foundation models, and hybrid mixtures of world models; and an application taxonomy covering autonomous driving, embodied robotics, interactive simulation and gaming, and social and agentic simulation. Synthesizing recent works, we conclude that although autoregressive transformers exhibit emergent topological and causal reasoning, robust physical world modeling requires moving beyond next-token prediction toward hybrid architectures that integrate generative diffusion models with symbolic grounding.",
+   "comment": "",
+   "score": 80
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Slate-ANN: A Scalable Locality-Aware Traversal Engine for Disk-Backed Approximate Nearest Neighbor Search",
+   "link": "https://arxiv.org/abs/2612.00002",
+   "time": "12-02 05:00",
+   "summary": "arXiv:2612.00002v1 Announce Type: new Abstract: Approximate nearest-neighbor (ANN) search is a core component of retrieval-augmented generation, recommendation, and semantic search. Widely used graph-based methods such as HNSW achieve high recall and low latency when indexes and vectors reside in memory, but their memory requirements can limit deployment at large scale and on resource-constrained devices. Moreover, conventional graph search optimizes traversal efficiency without explicitly accounting for heterogeneous storage-access costs, which can dominate latency when vectors are stored on secondary storage. We present Slate-ANN, a disk-backed ANN engine implemented from scratch in Rust and designed around storage-aware query execution. Slate-ANN combines a sequential block layout, an elevator-style I/O scheduler, graph-aware relabeling, narrow on-disk vector representations (float16 and int8), and a product-quantization fetch gate to reduce expensive storage accesses while preserving retrieval quality. On SIFT1M, containing one million 128-dimensional vectors, Slate-ANN keeps an approximately 247 MB graph resident in memory and streams approximately 132 MB of int8-quantized vectors from disk, achieving 0.97 recall. In comparison, FAISS HNSW uses approximately 660 MB of memory and achieves 0.9988 recall, while FAISS IVF-PQ uses approximately 90 MB but achieves 0.589 recall. We further observe that an identical query workload can run approximately 4000 times slower from cold disk than from warm memory despite unchanged traversal counts, demonstrating that graph traversal metrics alone are insufficient predictors of latency for disk-backed ANN. These results motivate storage-aware ANN designs for large-scale and on-device retrieval, where memory capacity is constrained and shared with increasingly large local models.",
+   "comment": "",
+   "score": 70
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Beyond Standalone Indexes: A Pairing Paradigm for Approximate Nearest Neighbor Search",
+   "link": "https://arxiv.org/abs/2612.00247",
+   "time": "12-02 05:00",
+   "summary": "arXiv:2612.00247v1 Announce Type: new Abstract: Similarity search is a core database operation, and large-scale deployments rely on approximate nearest neighbor search (ANNS) methods from four main families: graph, quantization, hashing, and tree methods. Each family offers distinct recall--search--construction trade-offs. Prior evaluations provide limited insight into how the results of different ANNS methods relate, or how stable they remain across datasets and parameter choices. Motivated by these gaps, we conduct an empirical study of representative ANNS methods on 20 real-world datasets that reveals substantial behavioral differences between methods and complementarity between their results. Guided by these observations, we investigate the effectiveness of combining ANNS results from different methods, and systematically compare the performance of ANNS index pairings against standalone methods. We demonstrate that index pairings attain accuracy comparable to, and often exceeding, that of tuned standalone indices under identical search and construction latency budgets, limiting the need for per-dataset parameter tuning. Furthermore, we demonstrate that shared vector storage substantially reduces storage overhead and improves query efficiency, with limited impact on construction time.",
+   "comment": "",
+   "score": 70
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search",
+   "link": "https://arxiv.org/abs/2611.40712",
+   "time": "12-02 05:00",
+   "summary": "arXiv:2611.40712v2 Announce Type: replace Abstract: Recent advances in multimodal retrieval-augmented generation (RAG) have increased the demand for efficient out-of-distribution (OOD) vector search, in which query and base vectors follow different distributions. Mainstream graph-based indexes perform well for in-distribution (ID) queries but often require substantially more distance computations for OOD queries to achieve the same recall. Despite using historical queries to improve graph construction, existing OOD indexes still lead to inefficient search paths. In this paper, we propose Matrix, a graph-based index that calibrates construction distances by matching the second moments of distance differences induced by base vectors and OOD queries. We derive a unique symmetric positive definite solution and prove that paired transformations preserve the original distances between queries and base vectors. To efficiently reach scattered nearest neighbors, we learn a binary tree from historical OOD queries and their nearest neighbors to quickly select suitable entry vertices. Extensive experiments on four real-world OOD datasets show that, at matched Recall@100, Matrix achieves up to 2.97x the throughput of the fastest state-of-the-art OOD index and up to 43% fewer distance computations than the baseline with the lowest count, while maintaining a modest index cost. With only 1/40 as many historical queries, Matrix outperforms all evaluated baselines on LAION.",
+   "comment": "",
+   "score": 70
+  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -11,6 +51,16 @@
    "summary": "AI芯片巨头英伟达与对手Cerebras Systems宣布达成多年战略合作，将英伟达GPU与Cerebras晶圆级芯片整合，用于加速AI智能体推理。消息公布后，Cerebras股价1日周二大幅收涨逾17%，显示市场将这项合作视为对其技术路线和商业化前景的重要认可。 这项合作颇具看点：Cerebras长期被视为英伟达在AI计算领域的挑战者之一，如今双方却选择将各自擅长的硬件结合起来。英伟达GPU负",
    "comment": "",
    "score": 60
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "DecideSQL: Probabilistic Semantic Query Processing with Decision Models",
+   "link": "https://arxiv.org/abs/2612.00962",
+   "time": "12-02 05:00",
+   "summary": "arXiv:2612.00962v1 Announce Type: new Abstract: Semantic query engines let SQL filter and aggregate rows by what their text says, by prompting a large language model (LLM) for every row they read. Most return the rows the model accepts without a probability for each answer, and those that bound their errors do so relative to an LLM or to labels collected for one query, not to a reading of the text that the user chooses. Decision models, small models that return the probability of a yes instead of generating text, make per-answer probabilities cheap, and probabilistic databases have long known how to query such probabilities. We present DecideSQL, a semantic query engine on DuckDB that treats a natural-language predicate as a probabilistic relation whose probabilities a model supplies on demand. A decision store keys every decision by its decider, question and text, so a stored decision is not requested again, and Explain counts the decisions a query needs before any model is called. Calibration maps turn a model's scores into the probability that a reference of the user's choice says yes, where the reference can be the labels that came with the data or what the text says. References are stored like deciders, so one SQL query yields both an answer and the reference's answer. Answer probabilities are SQL aggregates that implement the independent project of safe plans, and for the benchmark's queries a label planner follows each answer's lineage to the decisions whose labels would most reduce its expected error. DecideSQL is an open-source Python package with a web interface, and it served as the testbed of an experimental study of decision models. On that study's benchmark, it answers every query from its store in tens of milliseconds on a laptop, and Explain predicts exactly the decisions of every query that carries probabilities to its answers.",
+   "comment": "",
+   "score": 57
   },
   {
    "group": "快讯",
@@ -23,6 +73,26 @@
    "score": 50
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "SQL2SQLBench: A Benchmark for Database Dialect Translation",
+   "link": "https://arxiv.org/abs/2612.00785",
+   "time": "12-02 05:00",
+   "summary": "arXiv:2612.00785v1 Announce Type: new Abstract: SQL dialect translation refers to converting a SQL query from one dialect to its equivalent in another dialect. Automating this process is crucial for streamlining database migrations and ensuring cross-system compatibility. Although there are many rule-based and LLM-based dialect translators, the field lacks comprehensive benchmarks to evaluate their effectiveness across diverse real-world scenarios. To address this problem, we propose SQL2SQLBench, a comprehensive benchmark for database dialect translation. First, we generate a comprehensive dataset with broad coverage in schemas, data values, and diverse dialects, grounded in real-world sources. Second, we propose Translation Point Definition Language (TPDL) to break down translation behaviors into a sequence of translation points (i.e., atomic translation of individual SQL syntactic segments across dialects). Using TPDL, we generate a comprehensive set of SQL translation pairs with fine-grained coverage of translation points, mimicking real-world queries. Third, to evaluate whether SQL dialect translators can correctly translate a source query from one dialect to a target query in another dialect, we design a progressive translation equivalence verification pipeline that combines execution-based verification with dialect-adapted formal verification. Finally, we evaluate state-of-the-art dialect translators using our open-sourced testbed and provide detailed insights.",
+   "comment": "",
+   "score": 49
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Do Semantic Query Engines Need LLMs? An Experimental Study of Decision Models",
+   "link": "https://arxiv.org/abs/2612.00949",
+   "time": "12-02 05:00",
+   "summary": "arXiv:2612.00949v1 Announce Type: new Abstract: Semantic query processing engines (SQPEs) evaluate predicates written in natural language inside SQL by prompting large language models (LLMs), and many send the decisions a cheaper model is unsure of to a larger LLM. Yet a predicate often asks a question with a fixed set of answers, such as whether a review is positive, and a new kind of model targets such questions: decision models, small models that answer yes/no, choice and score questions with a probability for every answer. We present an experimental study of whether semantic query engines still need LLMs. Its key idea is to treat the reference as a variable. Every decision is scored against two references, the gold that people entered and what its text says, and every engine is calibrated with labels from the reference it is scored against. We run the study on SemBench and on DecideBench, a new benchmark whose answers combine many decisions through joins, quantifiers, negation and aggregates, in DecideSQL, a DuckDB-based engine in which decision models, LLMs, cascades and recorded decisions are interchangeable. Without labels, a 9B decision model matches or beats a 120B LLM on most of the SemBench queries it can answer, at a twelfth of the cost. With 200 labels per predicate, the best decision model answers DecideBench's queries more accurately than every open-weight LLM against the gold, and escalating its uncertain decisions to an LLM whose answers are taken as final mostly makes answers worse. Against the text, which engine wins depends on what a predicate is taken to mean.",
+   "comment": "",
+   "score": 48
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "A股三大股指午盘集体翻红，太空算力、AI安全爆发，恒科指、恒指均跌超1%，科网股走低",
@@ -30,7 +100,7 @@
    "time": "12-02 04:03",
    "summary": "12月2日，三大指数早间冲高回落又翻红，创业板指开盘后一度涨近2%，随后集体翻绿，临近午盘再度走强。太空算力、AI安全、卫星互联网等概念股集体大涨，航天军工、通信设备、半导体等板块走高，贵金属、稀土、医药、煤炭等陷入调整。 港股低开低走，恒指、恒科指盘初双双跌超1%，恒科指跌近2%，权重科网股普遍走低，美团、小米、京东、腾讯、阿里等跌幅居前。光模块、芯片、光纤等科技股局部反弹。债市方面，国债期货震",
    "comment": "",
-   "score": 49
+   "score": 46
   },
   {
    "group": "快讯",
@@ -40,7 +110,7 @@
    "time": "12-02 03:51",
    "summary": "Credo Technology第二财季业绩超预期并给出高于市场预期的收入指引，但毛利率展望不及预期，令股价在财报公布后承压。 周二美股盘后，AI数据中心连接设备厂商Credo Technology公布截至10月31日的第二财季业绩报告， 实现营收5.402亿美元，同比增长101.5%，环比增长12.8%。 公司预计2027财年第三季度营收将进一步攀升至6.45亿至6.55亿美元区间，并重申全年营",
    "comment": "",
-   "score": 48
+   "score": 45
   },
   {
    "group": "财经深度",
@@ -73,12 +143,42 @@
    "score": 42
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay",
+   "link": "https://arxiv.org/abs/2612.00078",
+   "time": "12-02 05:00",
+   "summary": "arXiv:2612.00078v1 Announce Type: new Abstract: On-policy distillation (OPD) trains a student on its own samples with dense supervision from a teacher, but for multi-turn agents every update must interact with the environment. Prefix replay avoids this cost. It replays histories recorded by the teacher, lets the student generate output for the current turn only, and queries the teacher at each token position. Each replayed state, however, joins two segments from different sources: the replayed history may be one the student would rarely reach, and the teacher may assign low probability to the tokens the student has already generated in that turn. We propose AdaOPD, an adaptive on-policy distillation method for multi-turn agents trained with prefix replay. Its adaptivity has two components: adaptive history sampling decides which replayed histories the student trains on, and adaptive token weighting scales supervision at each position in the student's output for the current turn. Both components follow from a KL projection over states that pair a replayed history with the tokens already generated in the current turn, whose solution factorizes into a history weight, a tempered student-to-teacher likelihood ratio on recorded teacher outputs, and a token-prefix weight, a tempered teacher-to-student ratio on the student's preceding tokens. The history weight decides which records are replayed and the token-prefix weight scales per-token KL supervision. We evaluate AdaOPD on mathematical reasoning with a Python interpreter, distilling Qwen3-30B-A3B-Instruct into Qwen3-8B. AdaOPD achieves a state-of-the-art macro-average accuracy across six benchmarks. Including the amortized cost of replay-pool scoring, AdaOPD reduces rollout time per update by an estimated 75% compared with fully online OPD.",
+   "comment": "",
+   "score": 41
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
    "link": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/",
    "time": "11-18 10:19",
    "summary": "November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with.",
+   "comment": "",
+   "score": 40
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Graph-Aware Token Coarsening for Efficient Transformer-Based Wireless Foundation Models",
+   "link": "https://arxiv.org/abs/2612.00256",
+   "time": "12-02 05:00",
+   "summary": "arXiv:2612.00256v1 Announce Type: new Abstract: Wireless foundation models (WFMs) support IoT applications such as localization, sensing, and radio-frequency (RF) classification, but their dense token sequences make inference costly for resource-constrained devices. Token merging can reduce this cost, yet conventional feature-similarity-based methods do not explicitly preserve the graph-structured relationships induced by wireless measurement layouts and may overlook distinctive local features. We therefore propose Wireless-aware Coarsening and Merging (WiCoM), a training-free graph-based token coarsening framework that exploits sparse measurement graphs and local signal information to guide representation reduction. WiCoM constructs row-path graphs connecting neighboring tokens within the original patch grid and performs successive edge contractions while preserving contiguous original-patch support. For CSI inputs, a graph-Laplacian-guided merging rule favors pairs that resemble both each other and their neighbors, helping retain locally distinctive features. For RF waterfall images, a signal-aware variant uses patch intensity and contrast to prioritize background-like pairs, discourage merges across signal-background transitions, and give signal-like features greater weight during fusion. By reducing token sequences, WiCoM lowers both attention and feed-forward computation without modifying model weights. Experiments on positioning, human activity sensing, and RF classification show improved performance-throughput tradeoffs over ToMe and PiToMe. At 20 merges per block, encoder computation decreases by 47.9%, while throughput increases by up to 69.2% relative to unmerged models. At 16 merges per block, positioning error decreases by 10.5% relative to PiToMe and 15.4% relative to ToMe. At 12 merges per block, sensing and RF mean per-class accuracy exceed PiToMe by 1.01 and 3.59 percentage points, respectively.",
+   "comment": "",
+   "score": 40
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Bilevel Optimization of Acyclicity Penalties for DAG Learning",
+   "link": "https://arxiv.org/abs/2612.00293",
+   "time": "12-02 05:00",
+   "summary": "arXiv:2612.00293v1 Announce Type: new Abstract: Continuous directed acyclic graph (DAG) structure learning replaces the combinatorial acyclicity constraint by a smooth, nonconvex penalty. The penalty's function family and hyperparameters weight closed walks of varying lengths differently, and thereby induce a broad swath of optimization geometries and failure modes. However, these are typically prescribed a priori rather than learned from data. To fully unlock this untapped potential, here we put forth a bilevel framework that treats the coefficients of an exact trace-polynomial acyclicity penalty as dataset-specific hyperparameters. An inner problem estimates a weighted adjacency matrix by penalized least squares for fixed coefficients, while an outer criterion tunes those coefficients using held-out fit, a complexity penalty, and a resampling-stability term. The latter measures disagreement between DAGs recovered from two independent subsamples, and we show it is an unbiased estimate of the subsampling dispersion. Because exact acyclicity holds for every positive coefficient vector, adaptivity never alters the feasible set; only the optimization landscape changes. Reproducible experiments on synthetic linear structural equation models show that the learned geometry recovers the best fixed coefficient profile across the tested benchmarks.",
    "comment": "",
    "score": 40
   },
@@ -100,17 +200,7 @@
    "time": "12-02 03:27",
    "summary": "利率期权市场正在形成一笔巨大的头寸。如果美联储在一年内转向降息，该押注将为投资者带来丰厚的回报。 12月1日，据彭博报道，近期与担保隔夜融资利率（SOFR）挂钩的衍生品交易量出现激增。目前， 该头寸已大幅扩张至27万份期权合约，其代表的权利金总额约为4000万美元。 此次押注是通过SOFR中期曲线看涨期权价差进行的，目标是2028年6月期货合约的价格区间，如果2028年6月SOFR期货合约上涨至9",
    "comment": "",
-   "score": 36
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "科技股回暖，韩股连续第五天上涨，日股涨1.6%，铠侠大涨7%领涨存储股",
-   "link": "https://wallstreetcn.com/articles/3787150",
-   "time": "12-02 03:09",
-   "summary": "在人工智能（AI）板块重获买盘支撑的推动下，亚太股市连续第五个交易日走高，但美国国债收益率攀升以及大宗商品价格飙升引发的政策收紧预期，令市场情绪在乐观中保持克制。 周三早盘，日本日经225指数与韩国首尔综指双双显著走高。日经225指数涨1.6%，东证指数涨0.8%；韩国首尔综指涨幅一度扩大至3%，为连续第五个交易日上涨。 科技股是此轮上涨的核心。三星电子上涨2.3%，SK海力士上涨4.5%，二者合",
-   "comment": "",
-   "score": 35
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -121,6 +211,16 @@
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
    "score": 33
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "科技股回暖，韩股连续第五天上涨，日股涨1.6%，铠侠大涨7%领涨存储股",
+   "link": "https://wallstreetcn.com/articles/3787150",
+   "time": "12-02 03:09",
+   "summary": "在人工智能（AI）板块重获买盘支撑的推动下，亚太股市连续第五个交易日走高，但美国国债收益率攀升以及大宗商品价格飙升引发的政策收紧预期，令市场情绪在乐观中保持克制。 周三早盘，日本日经225指数与韩国首尔综指双双显著走高。日经225指数涨1.6%，东证指数涨0.8%；韩国首尔综指涨幅一度扩大至3%，为连续第五个交易日上涨。 科技股是此轮上涨的核心。三星电子上涨2.3%，SK海力士上涨4.5%，二者合",
+   "comment": "",
+   "score": 32
   },
   {
    "group": "AI与数据",
