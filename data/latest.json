@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 21:21",
+ "generated_at": "2026-12-02 22:22",
  "raw_total": 190,
  "items": [
   {
@@ -11,16 +11,6 @@
    "summary": "arXiv:2612.00190v1 Announce Type: new Abstract: Recent advances have reframed Artificial Intelligence (AI) around world models, internal simulators that predict environmental dynamics and support general intelligence. This review surveys Large Language Models (LLMs) and Vision-Language Models (VLMs) not merely as text or vision processors, but as predictive systems capable of modeling state, causality, and dynamics. We organize the literature with a dual taxonomy: a theoretical taxonomy covering pixel-space generative simulators, latent-space predictive architectures, neuro-symbolic and code-coupled models, autoregressive foundation models, and hybrid mixtures of world models; and an application taxonomy covering autonomous driving, embodied robotics, interactive simulation and gaming, and social and agentic simulation. Synthesizing recent works, we conclude that although autoregressive transformers exhibit emergent topological and causal reasoning, robust physical world modeling requires moving beyond next-token prediction toward hybrid architectures that integrate generative diffusion models with symbolic grounding.",
    "comment": "",
    "score": 80
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储先加息再降息、AI资本开支收缩、日元升向140……机构列出2027年十大冷门交易",
-   "link": "https://wallstreetcn.com/articles/3787200",
-   "time": "12-02 12:49",
-   "summary": "研究机构Variant Perception列出2027年十大可能让基金经理措手不及的十项“冷门交易”，核心判断是： 通胀比预期更黏、固定收益跑赢股票、日元大幅升值、英国股市与金矿股逆势走强。 报告最引人注目的预测是美联储的政策路径可能先紧后松。 当前美国消费者价格指数为3.7%，美联储主席沃什在通胀压力下或别无选择，只能继续收紧货币政策，直至美国国债收益率曲线出现倒挂，随后再被迫转向降息。这一判",
-   "comment": "",
-   "score": 70
   },
   {
    "group": "学术",
@@ -51,6 +41,16 @@
    "summary": "arXiv:2611.40712v2 Announce Type: replace Abstract: Recent advances in multimodal retrieval-augmented generation (RAG) have increased the demand for efficient out-of-distribution (OOD) vector search, in which query and base vectors follow different distributions. Mainstream graph-based indexes perform well for in-distribution (ID) queries but often require substantially more distance computations for OOD queries to achieve the same recall. Despite using historical queries to improve graph construction, existing OOD indexes still lead to inefficient search paths. In this paper, we propose Matrix, a graph-based index that calibrates construction distances by matching the second moments of distance differences induced by base vectors and OOD queries. We derive a unique symmetric positive definite solution and prove that paired transformations preserve the original distances between queries and base vectors. To efficiently reach scattered nearest neighbors, we learn a binary tree from historical OOD queries and their nearest neighbors to quickly select suitable entry vertices. Extensive experiments on four real-world OOD datasets show that, at matched Recall@100, Matrix achieves up to 2.97x the throughput of the fastest state-of-the-art OOD index and up to 43% fewer distance computations than the baseline with the lowest count, while maintaining a modest index cost. With only 1/40 as many historical queries, Matrix outperforms all evaluated baselines on LAION.",
    "comment": "",
    "score": 70
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储先加息再降息、AI资本开支收缩、日元升向140……机构列出2027年十大冷门交易",
+   "link": "https://wallstreetcn.com/articles/3787200",
+   "time": "12-02 12:49",
+   "summary": "研究机构Variant Perception列出2027年十大可能让基金经理措手不及的十项“冷门交易”，核心判断是： 通胀比预期更黏、固定收益跑赢股票、日元大幅升值、英国股市与金矿股逆势走强。 报告最引人注目的预测是美联储的政策路径可能先紧后松。 当前美国消费者价格指数为3.7%，美联储主席沃什在通胀压力下或别无选择，只能继续收紧货币政策，直至美国国债收益率曲线出现倒挂，随后再被迫转向降息。这一判",
+   "comment": "",
+   "score": 64
   },
   {
    "group": "学术",
@@ -90,7 +90,7 @@
    "time": "10-30 12:58",
    "summary": "Anduril BlueChip, OpenAI Science, Anthropic Drugs, Robot Brain Surgery, Readwise Books, Reta, Neuralink VOICE + Extra Doses",
    "comment": "",
-   "score": 45
+   "score": 44
   },
   {
    "group": "AI与数据",
@@ -121,16 +121,6 @@
    "summary": "arXiv:2612.00078v1 Announce Type: new Abstract: On-policy distillation (OPD) trains a student on its own samples with dense supervision from a teacher, but for multi-turn agents every update must interact with the environment. Prefix replay avoids this cost. It replays histories recorded by the teacher, lets the student generate output for the current turn only, and queries the teacher at each token position. Each replayed state, however, joins two segments from different sources: the replayed history may be one the student would rarely reach, and the teacher may assign low probability to the tokens the student has already generated in that turn. We propose AdaOPD, an adaptive on-policy distillation method for multi-turn agents trained with prefix replay. Its adaptivity has two components: adaptive history sampling decides which replayed histories the student trains on, and adaptive token weighting scales supervision at each position in the student's output for the current turn. Both components follow from a KL projection over states that pair a replayed history with the tokens already generated in the current turn, whose solution factorizes into a history weight, a tempered student-to-teacher likelihood ratio on recorded teacher outputs, and a token-prefix weight, a tempered teacher-to-student ratio on the student's preceding tokens. The history weight decides which records are replayed and the token-prefix weight scales per-token KL supervision. We evaluate AdaOPD on mathematical reasoning with a Python interpreter, distilling Qwen3-30B-A3B-Instruct into Qwen3-8B. AdaOPD achieves a state-of-the-art macro-average accuracy across six benchmarks. Including the amortized cost of replay-pool scoring, AdaOPD reduces rollout time per update by an estimated 75% compared with fully online OPD.",
    "comment": "",
    "score": 41
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "OpenAI拟在软银系数据中心部署300兆瓦自研芯片，加速摆脱英伟达依赖！",
-   "link": "https://wallstreetcn.com/articles/3787166",
-   "time": "12-02 07:24",
-   "summary": "OpenAI正推动自研芯片从设计走向规模化部署，试图削弱对英伟达GPU的依赖。据《The Information》周二援引知情人士报道， OpenAI正就在软银旗下SB Energy的一处数据中心安装约300兆瓦其自研Jalapeno定制芯片展开谈判。 若交易落地，这将成为定制AI芯片挑战GPU定价权的重要一步。 报道称，SB Energy正与贷款方洽谈借入数十亿美元用于建设该设施，讨论中的利率处",
-   "comment": "",
-   "score": 40
   },
   {
    "group": "财经深度",
@@ -193,16 +183,6 @@
    "score": 33
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "ChatGPT四周年：44万亿美元市值与1.3万亿美元账单",
-   "link": "https://wallstreetcn.com/articles/3787169",
-   "time": "12-02 07:54",
-   "summary": "ChatGPT上线四周年，美银Haim Israel团队发布题为“四年前的今天，世界变了”的主题报告，以60条数据和一张“转型图谱”勾勒出这场技术变革的经济代价。四年间， 全球股票市值增加44万亿美元 ，但支撑这一切的美国超大规模云厂商 资本开支到2027年将逼近1.3万亿美元 ，超过瑞士全年GDP。美银认为， 2022至2026年相当于把几十年压缩进了四年 。 美银这份由Haim Israel领",
-   "comment": "",
-   "score": 30
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "The Self-Organizing Data Stack",
@@ -211,26 +191,6 @@
    "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
    "comment": "",
    "score": 30
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国司法部向英伟达发出传票！",
-   "link": "https://wallstreetcn.com/articles/3787199",
-   "time": "12-02 12:42",
-   "summary": "当地时间周三，据彭博援引知情人士消息，美国司法部正加大对芯片出口管制合规问题的刑事调查力度， 并在近几周向英伟达发出传票，要求其协助配合相关调查。 不过， 英伟达本身并非调查对象，而是以证人身份协助检方调查涉嫌违反美国出口管制规定的行为。 知情人士称，部分信息调取要求可追溯至数月之前，另一些则是在英伟达应对相关风波期间发出的。检方索要的信息涉及超微电脑产品被指用于违规转运搭载英伟达芯片的服务器一事",
-   "comment": "",
-   "score": 29
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "实测阿里Qoder新功能：多个Bot互相挑刺，代码有问题直接打回重做",
-   "link": "https://wallstreetcn.com/articles/3787197",
-   "time": "12-02 12:02",
-   "summary": "我想了很久，关于该怎么写这篇文章的开头。 因为如果单纯从功能上来看，Qoder这次带来的 多Agent协作、云端虚拟机、7×24小时在线 ，对于经常关注或者折腾AI Agent的人来说，或许都不是什么陌生的概念。 但有时候，一款产品好不好用，往往就是一种很直接的感受。 这次内测Qoder， 我最大的感觉就是：舒适 。 举个例子，我平时用Codex和DeepSeek Harness比较多。遇到一个稍",
-   "comment": "",
-   "score": 28
   },
   {
    "group": "AI与数据",
@@ -245,10 +205,10 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "AI投资浪潮降温？华尔街预计：2027年美国经济增速将放缓至1.9%-2.5%",
-   "link": "https://wallstreetcn.com/articles/3787195",
-   "time": "12-02 11:59",
-   "summary": "华尔街对美国经济的乐观预期正在降温。尽管经济学家普遍预计2027年美国经济仍将保持增长，但随着AI相关商业投资逐步越过增速峰值，经济增长的主要动力可能减弱，GDP增速也将随之放缓。 12月2日，据彭博报道， 摩根大通、美国银行和摩根士丹利的经济学家预计，2027年美国GDP增速将在1.9%至2.5%之间，低于今年预期的2.6%。不过，机构并不认为AI投资将出现断崖式下滑，基准情景仍是投资增速回归常",
+   "title": "黄仁勋听证风波扰动AI交易，美股盘前科技股普跌，标普500涨0.2%，黄金站上3660美元",
+   "link": "https://wallstreetcn.com/articles/3787163",
+   "time": "12-02 13:36",
+   "summary": "黄仁勋国会作证后的争议表态令英伟达承压，全球股市自感恩节前的反弹势头转为回落；美债收益率突破5%，油价因地缘冲突连续第二日上涨。 美国国会议员就英伟达首席执行官黄仁勋的闭门作证发表措辞严厉的评论，质疑人工智能板块的修复基础，此前由AI交易重燃热情推动的全球股市涨势随即开始动摇。 美股盘前走势分化，标普500指数期货一度触及盘中高点，现涨0.2%，而科技股普遍承压。个股方面，英伟达跌超2%，Anth",
    "comment": "",
    "score": 27
   },
@@ -283,6 +243,16 @@
    "score": 24
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国司法部向英伟达发出传票！",
+   "link": "https://wallstreetcn.com/articles/3787199",
+   "time": "12-02 12:42",
+   "summary": "当地时间周三，据彭博援引知情人士消息，美国司法部正加大对芯片出口管制合规问题的刑事调查力度， 并在近几周向英伟达发出传票，要求其协助配合相关调查。 不过， 英伟达本身并非调查对象，而是以证人身份协助检方调查涉嫌违反美国出口管制规定的行为。 知情人士称，部分信息调取要求可追溯至数月之前，另一些则是在英伟达应对相关风波期间发出的。检方索要的信息涉及超微电脑产品被指用于违规转运搭载英伟达芯片的服务器一事",
+   "comment": "",
+   "score": 23
+  },
+  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Do We Still Need Data Models?",
@@ -291,6 +261,36 @@
    "summary": "As agents build data systems, models must help us understand the decisions behind them.",
    "comment": "",
    "score": 23
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "实测阿里Qoder新功能：多个Bot互相挑刺，代码有问题直接打回重做",
+   "link": "https://wallstreetcn.com/articles/3787197",
+   "time": "12-02 12:02",
+   "summary": "我想了很久，关于该怎么写这篇文章的开头。 因为如果单纯从功能上来看，Qoder这次带来的 多Agent协作、云端虚拟机、7×24小时在线 ，对于经常关注或者折腾AI Agent的人来说，或许都不是什么陌生的概念。 但有时候，一款产品好不好用，往往就是一种很直接的感受。 这次内测Qoder， 我最大的感觉就是：舒适 。 举个例子，我平时用Codex和DeepSeek Harness比较多。遇到一个稍",
+   "comment": "",
+   "score": 22
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI投资浪潮降温？华尔街预计：2027年美国经济增速将放缓至1.9%-2.5%",
+   "link": "https://wallstreetcn.com/articles/3787195",
+   "time": "12-02 11:59",
+   "summary": "华尔街对美国经济的乐观预期正在降温。尽管经济学家普遍预计2027年美国经济仍将保持增长，但随着AI相关商业投资逐步越过增速峰值，经济增长的主要动力可能减弱，GDP增速也将随之放缓。 12月2日，据彭博报道， 摩根大通、美国银行和摩根士丹利的经济学家预计，2027年美国GDP增速将在1.9%至2.5%之间，低于今年预期的2.6%。不过，机构并不认为AI投资将出现断崖式下滑，基准情景仍是投资增速回归常",
+   "comment": "",
+   "score": 21
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Meta 299美元“魅力”开卖：AI智能体硬件开始抢手机的活",
+   "link": "https://wallstreetcn.com/articles/3787188",
+   "time": "12-02 10:53",
+   "summary": "Meta正式推出名为Muse Charm（魅力）的AI硬件，试图将AI智能体从手机应用搬进专用设备。周二，这款售价299美元的产品通过Muse应用开售，美国用户已可下单，周四起进入线下门店，Meta称明年还可能在部分国家上市。 据彭博评测，Charm在为期一周的测试中，已经能够完成订餐、网购、预约理发、整理日历、查询航班和新闻比分等操作，还可以读取邮件、主动提醒重要事项并代发Instagram S",
+   "comment": "",
+   "score": 20
   },
   {
    "group": "财经深度",
