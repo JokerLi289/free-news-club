@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02 14:33",
+ "generated_at": "2026-12-02 15:27",
  "raw_total": 190,
  "items": [
   {
@@ -93,14 +93,14 @@
    "score": 48
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指午盘集体翻红，太空算力、AI安全爆发，恒科指、恒指均跌超1%，科网股走低",
-   "link": "https://wallstreetcn.com/articles/3787149",
-   "time": "12-02 04:03",
-   "summary": "12月2日，三大指数早间冲高回落又翻红，创业板指开盘后一度涨近2%，随后集体翻绿，临近午盘再度走强。太空算力、AI安全、卫星互联网等概念股集体大涨，航天军工、通信设备、半导体等板块走高，贵金属、稀土、医药、煤炭等陷入调整。 港股低开低走，恒指、恒科指盘初双双跌超1%，恒科指跌近2%，权重科网股普遍走低，美团、小米、京东、腾讯、阿里等跌幅居前。光模块、芯片、光纤等科技股局部反弹。债市方面，国债期货震",
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Weekly Dose of Optimism #217",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-217",
+   "time": "10-30 12:58",
+   "summary": "Anduril BlueChip, OpenAI Science, Anthropic Drugs, Robot Brain Surgery, Readwise Books, Reta, Neuralink VOICE + Extra Doses",
    "comment": "",
-   "score": 46
+   "score": 45
   },
   {
    "group": "快讯",
@@ -110,17 +110,7 @@
    "time": "12-02 03:51",
    "summary": "Credo Technology第二财季业绩超预期并给出高于市场预期的收入指引，但毛利率展望不及预期，令股价在财报公布后承压。 周二美股盘后，AI数据中心连接设备厂商Credo Technology公布截至10月31日的第二财季业绩报告， 实现营收5.402亿美元，同比增长101.5%，环比增长12.8%。 公司预计2027财年第三季度营收将进一步攀升至6.45亿至6.55亿美元区间，并重申全年营",
    "comment": "",
-   "score": 45
-  },
-  {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #217",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-217",
-   "time": "10-30 12:58",
-   "summary": "Anduril BlueChip, OpenAI Science, Anthropic Drugs, Robot Brain Surgery, Readwise Books, Reta, Neuralink VOICE + Extra Doses",
-   "comment": "",
-   "score": 45
+   "score": 43
   },
   {
    "group": "AI与数据",
@@ -193,16 +183,6 @@
    "score": 37
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储“明年底开启降息”？有交易员下重注",
-   "link": "https://wallstreetcn.com/articles/3787146",
-   "time": "12-02 03:27",
-   "summary": "利率期权市场正在形成一笔巨大的头寸。如果美联储在一年内转向降息，该押注将为投资者带来丰厚的回报。 12月1日，据彭博报道，近期与担保隔夜融资利率（SOFR）挂钩的衍生品交易量出现激增。目前， 该头寸已大幅扩张至27万份期权合约，其代表的权利金总额约为4000万美元。 此次押注是通过SOFR中期曲线看涨期权价差进行的，目标是2028年6月期货合约的价格区间，如果2028年6月SOFR期货合约上涨至9",
-   "comment": "",
-   "score": 33
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -215,12 +195,32 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美联储“明年底开启降息”？有交易员下重注",
+   "link": "https://wallstreetcn.com/articles/3787146",
+   "time": "12-02 03:27",
+   "summary": "利率期权市场正在形成一笔巨大的头寸。如果美联储在一年内转向降息，该押注将为投资者带来丰厚的回报。 12月1日，据彭博报道，近期与担保隔夜融资利率（SOFR）挂钩的衍生品交易量出现激增。目前， 该头寸已大幅扩张至27万份期权合约，其代表的权利金总额约为4000万美元。 此次押注是通过SOFR中期曲线看涨期权价差进行的，目标是2028年6月期货合约的价格区间，如果2028年6月SOFR期货合约上涨至9",
+   "comment": "",
+   "score": 31
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "科技股回暖，韩股连续第五天上涨，日股涨1.6%，铠侠大涨7%领涨存储股",
    "link": "https://wallstreetcn.com/articles/3787150",
    "time": "12-02 03:09",
    "summary": "在人工智能（AI）板块重获买盘支撑的推动下，亚太股市连续第五个交易日走高，但美国国债收益率攀升以及大宗商品价格飙升引发的政策收紧预期，令市场情绪在乐观中保持克制。 周三早盘，日本日经225指数与韩国首尔综指双双显著走高。日经225指数涨1.6%，东证指数涨0.8%；韩国首尔综指涨幅一度扩大至3%，为连续第五个交易日上涨。 科技股是此轮上涨的核心。三星电子上涨2.3%，SK海力士上涨4.5%，二者合",
    "comment": "",
-   "score": 32
+   "score": 30
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "携程三季度营收增5%，住宿与度假业务支撑增长",
+   "link": "https://wallstreetcn.com/articles/3787154",
+   "time": "12-02 03:06",
+   "summary": "携程三季度的增长，更多来自住宿和旅游度假业务。 12月2日，携程集团公布2026年第三季度财报，净营业收入193亿元，同比增长5%；经调整EBITDA为63亿元，与上年同期基本持平。 当季净利润为49亿元，上年同期为199亿元。同比下降主要受到去年部分处置海外投资取得一次性收益、抬高比较基数的影响，不能直接等同于主营业务盈利能力的变化。 分业务看，住宿预订收入85亿元，同比增长6%，主要受国际酒店",
+   "comment": "",
+   "score": 30
   },
   {
    "group": "AI与数据",
