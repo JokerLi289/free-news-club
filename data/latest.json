@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-02 18:21",
- "raw_total": 210,
+ "generated_at": "2026-12-02 19:20",
+ "raw_total": 190,
  "items": [
   {
    "group": "学术",
@@ -133,6 +133,16 @@
    "score": 40
   },
   {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "AWS re:Invent, Structural Security, Containing Agents",
+   "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+   "time": "12-02 11:00",
+   "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+   "comment": "",
+   "score": 40
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
@@ -170,27 +180,7 @@
    "time": "11-23 11:00",
    "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
    "comment": "",
-   "score": 37
-  },
-  {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 479: Spacewar; low-latency tasks versus LLMs; Genie 4",
-   "link": "https://importai.substack.com/p/import-ai-479-spacewar-low-latency",
-   "time": "11-02 14:30",
-   "summary": "What do LLMs think about vision models?",
-   "comment": "",
    "score": 36
-  },
-  {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 476: Creativity and RSI; worse-than-China open weight models; AI goes to space",
-   "link": "https://importai.substack.com/p/import-ai-476-creativity-and-rsi",
-   "time": "10-12 12:30",
-   "summary": "Will we give robots the moon?",
-   "comment": "",
-   "score": 33
   },
   {
    "group": "AI与数据",
@@ -223,26 +213,6 @@
    "score": 30
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "科技股回暖，韩股连续第五天上涨，日股涨1.6%，铠侠大涨7%领涨存储股",
-   "link": "https://wallstreetcn.com/articles/3787150",
-   "time": "12-02 03:09",
-   "summary": "在人工智能（AI）板块重获买盘支撑的推动下，亚太股市连续第五个交易日走高，但美国国债收益率攀升以及大宗商品价格飙升引发的政策收紧预期，令市场情绪在乐观中保持克制。 周三早盘，日本日经225指数与韩国首尔综指双双显著走高。日经225指数涨1.6%，东证指数涨0.8%；韩国首尔综指涨幅一度扩大至3%，为连续第五个交易日上涨。 科技股是此轮上涨的核心。三星电子上涨2.3%，SK海力士上涨4.5%，二者合",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "携程三季度营收增5%，住宿与度假业务支撑增长",
-   "link": "https://wallstreetcn.com/articles/3787154",
-   "time": "12-02 03:06",
-   "summary": "携程三季度的增长，更多来自住宿和旅游度假业务。 12月2日，携程集团公布2026年第三季度财报，净营业收入193亿元，同比增长5%；经调整EBITDA为63亿元，与上年同期基本持平。 当季净利润为49亿元，上年同期为199亿元。同比下降主要受到去年部分处置海外投资取得一次性收益、抬高比较基数的影响，不能直接等同于主营业务盈利能力的变化。 分业务看，住宿预订收入85亿元，同比增长6%，主要受国际酒店",
-   "comment": "",
-   "score": 30
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "The Self-Organizing Data Stack",
@@ -253,14 +223,14 @@
    "score": 30
   },
   {
-   "group": "AI与数据",
-   "source": "Import AI",
-   "title": "Import AI 482: Huawei kernel benchmarks; airborne drone detection; and a national lab's AI science benchmark",
-   "link": "https://importai.substack.com/p/import-ai-482-huawei-kernel-benchmarks",
-   "time": "11-23 14:11",
-   "summary": "Could the scientific method be emergent?",
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Meta 299美元“魅力”开卖：AI智能体硬件开始抢手机的活",
+   "link": "https://wallstreetcn.com/articles/3787188",
+   "time": "12-02 10:53",
+   "summary": "Meta正式推出名为Muse Charm（魅力）的AI硬件，试图将AI智能体从手机应用搬进专用设备。周二，这款售价299美元的产品通过Muse应用开售，美国用户已可下单，周四起进入线下门店，Meta称明年还可能在部分国家上市。 据彭博评测，Charm在为期一周的测试中，已经能够完成订餐、网购、预约理发、整理日历、查询航班和新闻比分等操作，还可以读取邮件、主动提醒重要事项并代发Instagram S",
    "comment": "",
-   "score": 29
+   "score": 28
   },
   {
    "group": "AI与数据",
@@ -300,16 +270,6 @@
    "time": "11-20 11:00",
    "summary": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
    "comment": "",
-   "score": 25
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "An Interview With Eric Seufert About Agentic Commerce",
-   "link": "https://stratechery.com/2026/an-interview-with-eric-seufert-about-agentic-commerce/",
-   "time": "11-19 11:00",
-   "summary": "An interview with Eric Seufert about agentic commerce, including why he thinks ads will be the answer, and why I want retailers who cater to agents.",
-   "comment": "",
    "score": 24
   },
   {
@@ -321,6 +281,16 @@
    "summary": "As agents build data systems, models must help us understand the decisions behind them.",
    "comment": "",
    "score": 23
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "PICO迈入万元时代，字节押注AI硬件",
+   "link": "https://wallstreetcn.com/articles/3787183",
+   "time": "12-02 09:56",
+   "summary": "12月2日，字节跳动旗下PICO正式发布新一代MR（混合现实）旗舰产品PICO Space Pro。256GB版本售价15999元，首发前五日每天限量1000台，优惠后到手价13499元。 距离原定9月2日的发布会推迟三个月后，PICO端出了一款在产品形态、芯片架构和内容生产方式上均有较大变化的旗舰产品。相比2024年售价4299元的PICO 4 Ultra，Space Pro的定价已达到上一代旗",
+   "comment": "",
+   "score": 22
   },
   {
    "group": "财经深度",
