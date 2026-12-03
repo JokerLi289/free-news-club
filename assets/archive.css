@@ -1,0 +1,8 @@
+.archive-index{margin:0;background:#f3f0e8;color:#182738;font:16px/1.65 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+.archive-shell{width:min(100% - 32px,740px);margin:clamp(28px,8vw,84px) auto;padding:clamp(18px,5vw,48px);box-sizing:border-box;background:#fffdf8;border:1px solid #ded9ce;border-top:5px solid #8e522c}
+.archive-kicker{margin:0;color:#884825;font:700 .72rem/1.5 system-ui,sans-serif;letter-spacing:.17em}
+.archive-shell h1{margin:.3rem 0;color:#13253a;font-size:clamp(32px,6vw,56px);line-height:1.2}
+.archive-shell a{color:#274b68;text-underline-offset:.22em}
+.archive-shell a:focus-visible{outline:2px solid #a05e31;outline-offset:3px}
+.archive-shell ul{list-style:none;padding:0;margin:1.7rem 0 0}
+.archive-shell li{padding:.68rem 0;border-top:1px solid #ebe5d8;font-variant-numeric:tabular-nums}

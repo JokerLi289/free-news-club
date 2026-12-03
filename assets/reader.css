@@ -1,0 +1,63 @@
+/* Preserve the browser's [hidden] semantics when existing cards use display rules. */
+.wrap [hidden], .nav [hidden] { display: none !important; }
+
+.reader-controls {
+  display: grid;
+  gap: 10px;
+  margin: 20px 0 0;
+  padding: 16px 18px 12px;
+  border: 1px solid #dcd6c7;
+  border-top: 3px solid #b8860b;
+  border-radius: 12px;
+  background: #fffdf8;
+  color: #14253b;
+}
+.reader-label { display: flex; align-items: baseline; gap: 10px; }
+.reader-label strong { font-size: 17px; }
+.reader-kicker { color: #6f5314; font-size: 10px; font-weight: 800; letter-spacing: .12em; }
+.reader-fields {
+  display: grid;
+  grid-template-columns: minmax(13rem, 2fr) minmax(8rem, 1fr) minmax(9rem, 1fr) auto;
+  align-items: end;
+  gap: 10px;
+}
+.reader-fields label { display: grid; gap: 4px; min-width: 0; color: #425469; font-size: 12px; font-weight: 700; }
+.reader-fields input, .reader-fields select, .reader-fields button {
+  min-height: 44px;
+  min-width: 0;
+  width: 100%;
+  border: 1px solid #b4beca;
+  border-radius: 7px;
+  background: #fff;
+  color: #14253b;
+  font: inherit;
+  font-size: 15px;
+  padding: 6px 10px;
+}
+.reader-fields button { color: #fff; background: #16324f; border-color: #16324f; cursor: pointer; font-weight: 700; }
+.reader-fields button:hover { background: #234a71; }
+.reader-controls :focus-visible, .wrap :is(a, summary):focus-visible, .nav button:focus-visible {
+  outline: 2px solid #986b12;
+  outline-offset: 2px;
+}
+.reader-status { margin: 0; min-height: 1.65em; color: #425469; font-size: 13px; }
+.reader-empty { margin: 3px 0; padding: 12px; border-radius: 7px; background: #f2ead8; color: #443419; }
+
+.wrap .card, .wrap .hitem { overflow-wrap: anywhere; }
+@media (max-width: 740px) {
+  .reader-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .reader-query { grid-column: 1 / -1; }
+  .reader-fields button { grid-column: 1 / -1; justify-self: start; width: auto; }
+}
+@media (max-width: 440px) {
+  .reader-controls { padding: 12px; }
+  .reader-fields input, .reader-fields select { font-size: 16px; }
+  .wrap .shead { gap: 9px; padding: 10px 12px; flex-wrap: wrap; }
+  .wrap .shead > div:nth-child(3) { flex: 1; min-width: 9rem; }
+  .wrap .shead h2 { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .wrap .card { transition: none; }
+  .wrap .card:hover { transform: none; }
+}

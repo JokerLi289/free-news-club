@@ -1,0 +1,59 @@
+/* Free News Club | Editorial redesign. A flat, locally hosted reading surface. */
+:root{font-family:system-ui,-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;color-scheme:light;--fnc-paper:#f5f2eb;--fnc-ink:#17283a;--fnc-navy:#112a35;--fnc-copper:#ffbb7b;--fnc-muted:#50606e;--fnc-border:#d8d6cb}
+body{color:var(--fnc-ink);background:var(--fnc-paper);overflow-wrap:break-word}
+.masthead{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);align-items:center;column-gap:clamp(24px,5vw,76px);max-width:none;padding:clamp(28px,5vw,58px) max(24px,calc((100vw - 1120px)/2));text-align:left;background:radial-gradient(ellipse at 84% 35%,#1f4148 0%,#112a35 54%,#10222e 100%);border-bottom:1px solid #466067}
+.masthead .masthead-copy{grid-area:1/1;min-width:0}
+.masthead .hero-img{grid-area:1/2;width:100%;max-width:475px;max-height:267px;height:auto;margin:0;justify-self:end;object-fit:contain;border-radius:0;box-shadow:none}
+.masthead h1{font-family:Georgia,"Songti SC",SimSun,serif;font-weight:700;font-size:clamp(37px,6.2vw,76px);line-height:.98;letter-spacing:-.065em;text-wrap:balance;color:#fffaf1}
+.masthead h1 .accent{color:var(--fnc-copper)}
+.masthead .rule{width:46px;height:2px;margin:18px 0 13px;background:var(--fnc-copper)}
+.masthead .sub{max-width:43ch;color:#d4e0df;font-size:clamp(13px,1.6vw,16px);line-height:1.55;margin:0 0 16px}
+.masthead .chips{justify-content:flex-start;gap:6px}
+.masthead .chip{display:inline-flex;align-items:center;font-size:11px;line-height:1.5;font-variant-numeric:tabular-nums;padding:4px 8px;background:#1a3840;border-color:#4a6266;color:#eff4ef}
+.masthead .chip.update{color:#102a32;background:#ffcb97;border-color:#ffcb97;font-weight:750}
+.masthead .chip a{color:inherit;text-underline-offset:2px}
+.masthead .chip a:hover{text-decoration:underline}
+.nav{padding:9px 14px;background:rgba(255,253,248,.97);border-bottom:1px solid var(--fnc-border);gap:6px;align-items:center}
+.nav button{min-height:36px;border:1px solid #cbcfc9!important;background:#fffdf8!important;color:#1d3944!important;font-size:12px;font-weight:750;padding:6px 13px;box-shadow:none}
+.nav button:first-child{border-color:#23484f!important;background:#23484f!important;color:#fff8eb!important}
+.nav button:hover{filter:none;box-shadow:0 0 0 1px #648386}
+.wrap{max-width:1170px;padding-inline:clamp(16px,4vw,26px)}
+.reader-controls{margin-top:22px;background:#fffdf8;border:1px solid var(--fnc-border);border-top:3px solid #a96935;border-radius:12px}
+.reader-kicker{letter-spacing:.17em;color:#79502c}
+.reader-fields button{background:#28535a;border-color:#28535a}
+.reader-fields button:hover{background:#193d45}
+.reader-empty{color:#654119;background:#fbefe0}
+.wrap section{scroll-margin-top:68px}
+.hl{background:#15313b;box-shadow:none;border-radius:15px;padding:18px 19px 9px;border:1px solid #21434d}
+.hl h2{font-family:inherit;font-weight:800;font-size:20px;letter-spacing:.035em}
+.hl .hsub{color:#c1d0d1;margin-bottom:12px}
+.hl .hitem{border-color:#476269;border-left:3px solid #ffa974;background:#213e48;box-shadow:none}
+.hl .hitem:hover{background:#2b4a56}
+.hl .ht{font-size:16px}
+.hl .hsum,.hl .stag,.hl .time{color:#dce8e7}
+.hl .gtag{color:#142932;background:#ffb77c}
+.shead{background:#fffdf8!important;color:#142d39;box-shadow:none;border:1px solid var(--fnc-border);border-left:4px solid var(--ac,#253d48);border-radius:12px;padding:12px 16px}
+.shead .no{color:var(--ac,#3b6260);opacity:.78;font-size:24px;font-variant-numeric:tabular-nums}
+.shead img.thumb{width:53px;height:53px;border:0;border-radius:10px;object-fit:contain}
+.shead h2{font-family:inherit;font-weight:800;letter-spacing:.035em}
+.shead .tag{color:#53646d;opacity:1}
+.shead .cnt{border:1px solid #d5d9d2;color:#36555a;background:#eef3ef}
+.submod{margin-top:24px}
+.subhead{border-bottom:1px solid var(--fnc-border);align-items:center;padding-bottom:7px}
+.subhead .sname{font-family:inherit;letter-spacing:.015em}
+.subhead .sdesc,.card .time,footer{color:#57646d}
+.subhead .scnt{background:#e9eeea;color:#36535a;border-radius:5px}
+.grid{gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,315px),1fr))}
+.card{background:#fffdf9;border:1px solid #dddacf;border-left:3px solid var(--ac,#28535a);border-radius:10px;box-shadow:none;padding:14px 15px 12px;transition:border-color .16s,background .16s}
+.card:hover{transform:none;box-shadow:none;border-color:#758e91;background:#fff}
+.card a{font-size:16px;font-weight:740;line-height:1.45;color:#172d3c}
+.card a:hover{text-decoration:underline;text-underline-offset:3px}
+.card .sum{color:var(--fnc-muted);line-height:1.65}
+footer a{color:#28535a}
+:where(.masthead,.nav,.wrap,footer) :focus-visible{outline:3px solid #aa6027;outline-offset:3px}
+.masthead :focus-visible,.hl :focus-visible{outline-color:#ffbb7b}
+@media(max-width:820px){.masthead{grid-template-columns:minmax(0,1fr) minmax(0,.66fr);padding-inline:clamp(16px,4vw,44px);column-gap:16px}.masthead h1{font-size:clamp(36px,8vw,58px)}}
+@media(max-width:545px){.masthead{position:relative;overflow:hidden;display:block;padding:27px 16px 25px;isolation:isolate}.masthead .masthead-copy{position:relative;z-index:1}.masthead .hero-img{position:absolute;inset:0 -42px auto auto;width:240px;height:auto;opacity:.35;z-index:-1;pointer-events:none}.masthead h1{font-size:clamp(32px,9.4vw,45px);text-wrap:nowrap}.masthead .sub{font-size:13px}.masthead .rule{margin:10px 0}.masthead .chip{font-size:10px}.nav{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:thin}.nav button{flex:0 0 auto;white-space:nowrap;min-height:38px}.wrap section{scroll-margin-top:68px}.hl{padding-inline:12px}.shead{padding:10px 11px}.shead .no{display:none}.shead img.thumb{width:44px;height:44px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+.masthead .masthead-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:#ffbb7b;margin:0 0 11px}
+@media(max-width:545px){.masthead .masthead-kicker{margin-bottom:8px}}

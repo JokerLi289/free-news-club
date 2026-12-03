@@ -4,50 +4,60 @@ Free News Club 生成器（GitHub Actions 每小时运行）
 - 每源抓最新 30 条作候选 → 关键词重要性打分 → 每源配额精选 → 跨源同事件去重
 - 产出：index.html（最新一期）、archive/<日期>.html（当日快照）、archive.html（存档索引）
         data/<日期>.json（当日存档）、data/latest.json
-- 若本期链接集合与上一期完全相同，则不改动任何文件（避免无意义提交）
+- 若同日文章和信源状态没有变化，则不重复提交
 离线测试：FNC_OFFLINE_ITEMS=<items.json 路径> FNC_RAW_TOTAL=<n> python3 scripts/fetch.py
 """
 import html as h
 import json
 import os
 import re
-import socket
 import sys
 from collections import OrderedDict
+from concurrent.futures import ThreadPoolExecutor
+from time import time
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.request import Request, urlopen
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = ZoneInfo("Asia/Shanghai")
+FORMAT_VERSION = 3
+MAX_FEED_BYTES = 8 * 1024 * 1024
 
 FEEDS = [
     ("快讯", "华尔街见闻", "https://dedicated.wallstreetcn.com/rss.xml"),
+    ("快讯", "国家统计局", "https://www.stats.gov.cn/sj/zxfb/rss.xml"),
+    ("快讯", "美联储货币政策", "https://www.federalreserve.gov/feeds/press_monetary.xml"),
     ("财经深度", "Stratechery", "https://stratechery.com/feed/"),
     ("财经深度", "Not Boring", "https://www.notboring.co/feed"),
     ("财经深度", "A Wealth of Common Sense", "https://awealthofcommonsense.com/feed/"),
     ("AI与数据", "Lil'Log", "https://lilianweng.github.io/index.xml"),
-    ("AI与数据", "Import AI", "https://importai.substack.com/feed"),
     ("AI与数据", "Latent Space", "https://www.latent.space/feed"),
     ("AI与数据", "Data Engineering Weekly", "https://www.dataengineeringweekly.com/feed"),
+    ("AI与数据", "Google DeepMind", "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/rss/"),
     ("学术", "arXiv cs.LG", "https://rss.arxiv.org/rss/cs.LG"),
     ("学术", "arXiv cs.DB", "https://rss.arxiv.org/rss/cs.DB"),
 ]
 QUOTA = {"华尔街见闻": 6, "Stratechery": 3, "Not Boring": 3, "A Wealth of Common Sense": 3,
-         "Lil'Log": 2, "Import AI": 3, "Latent Space": 3, "Data Engineering Weekly": 3,
+         "Lil'Log": 2, "Latent Space": 3, "Data Engineering Weekly": 3,
+         "国家统计局": 3, "美联储货币政策": 2, "Google DeepMind": 3,
          "arXiv cs.LG": 5, "arXiv cs.DB": 5}
 THEMES = {
-    "快讯":    dict(icon="⚡", c1="#d32f2f", c2="#f4511e", tag="7×24 全球市场与政策动态", anchor="news", img="sec-news.jpg", no="01"),
-    "财经深度": dict(icon="📈", c1="#16324f", c2="#b8860b", tag="长文 · Newsletter · 深度分析", anchor="finance", img="sec-finance.jpg", no="02"),
-    "AI与数据": dict(icon="🤖", c1="#4527a0", c2="#00838f", tag="AI 研究 · 数据工程 · 工程实践", anchor="ai", img="sec-ai.jpg", no="03"),
-    "学术":    dict(icon="🎓", c1="#004d40", c2="#689f38", tag="论文 · 预印本 · 期刊", anchor="academic", img="sec-academic.jpg", no="04"),
+    "快讯":    dict(icon="⚡", c1="#d32f2f", c2="#f4511e", tag="7×24 全球市场与政策动态", anchor="news", img="editorial-news.svg", no="01"),
+    "财经深度": dict(icon="📈", c1="#16324f", c2="#b8860b", tag="长文 · Newsletter · 深度分析", anchor="finance", img="editorial-finance.svg", no="02"),
+    "AI与数据": dict(icon="🤖", c1="#4527a0", c2="#00838f", tag="AI 研究 · 数据工程 · 工程实践", anchor="ai", img="editorial-ai.svg", no="03"),
+    "学术":    dict(icon="🎓", c1="#004d40", c2="#689f38", tag="论文 · 预印本 · 期刊", anchor="academic", img="editorial-academic.svg", no="04"),
 }
 SOURCE_DESC = {
     "华尔街见闻": "全球财经快讯 · 市场与政策动态",
+    "国家统计局": "中国宏观经济数据 · 官方发布",
+    "美联储货币政策": "货币政策、利率与公开市场操作 · 官方发布",
+    "Google DeepMind": "模型、科研与工程进展 · 官方博客",
     "Stratechery": "Ben Thompson · 科技商业战略分析",
     "Not Boring": "Packy McCormick · 科技公司与趋势长文",
     "A Wealth of Common Sense": "Ben Carlson · 个人理财与市场常识",
     "Lil'Log": "Lilian Weng · AI 研究学习笔记",
-    "Import AI": "Jack Clark · AI 进展与政策周报",
     "Latent Space": "AI 工程师社区 · 产品动态与访谈",
     "Data Engineering Weekly": "数据工程周刊 · 工具、架构与实践",
     "arXiv cs.LG": "机器学习论文预印本",
@@ -119,6 +129,12 @@ details.abs summary{cursor:pointer;color:var(--ac);font-size:12px;font-weight:70
 details.abs p{color:#5b6675;font-size:13px;margin:6px 0 0}
 .meta{margin-top:8px}
 .time{font-size:12px;color:#8a94a3}
+.feed-health{background:#fff;border:1px solid #cdd5dd;border-radius:10px;color:#304764;font-size:14px;margin:14px 0;padding:10px 14px}
+.feed-health>summary{cursor:pointer;font-weight:650}
+.feed-health>p{margin:8px 0 0}
+.feed-health>ul{margin:6px 0;padding-left:24px;columns:2}
+.feed-health>ul>li{break-inside:avoid}
+@media(max-width:600px){.feed-health>ul{columns:1}}
 footer{color:#8a94a3;font-size:12px;text-align:center;padding:26px 16px 34px}
 @media (max-width:560px){.masthead h1{font-size:30px}.grid{grid-template-columns:1fr}.shead img.thumb{width:48px;height:48px}}
 """
@@ -140,9 +156,15 @@ def kw_for(group, source):
     return KW_FIN + KW_AI
 
 
+def keyword_hit(text, kw):
+    if kw.isascii():
+        return bool(re.search(r"(?<![a-z0-9])" + re.escape(kw) + r"(?![a-z0-9])", text))
+    return kw in text
+
+
 def score(item, group, source, idx):
     text = (item["title"] + " " + (item.get("summary") or "")).lower()
-    hits = sum(1 for kw in kw_for(group, source) if kw.lower() in text)
+    hits = sum(keyword_hit(text, kw.lower()) for kw in kw_for(group, source))
     s = hits * 10 + max(0, 10 - idx)
     if source.startswith("arXiv"):
         c = (item.get("comment") or "").lower()
@@ -159,75 +181,153 @@ def tokens(title):
     return words | grams
 
 
-def fetch_candidates():
+def valid_link(url):
+    try:
+        p = urlsplit(url)
+        return p.scheme.lower() in ("http", "https") and bool(p.hostname) and not p.username
+    except ValueError:
+        return False
+
+
+def link_key(url):
+    p = urlsplit(url)
+    query = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
+             if not k.lower().startswith("utm_") and k.lower() not in ("fbclid", "gclid")]
+    return urlunsplit(("", p.netloc.lower(), p.path or "/", urlencode(sorted(query)), ""))
+
+
+def fetch_feed(config):
     import feedparser
-    socket.setdefaulttimeout(25)
-    cand = {}
-    raw_total = 0
-    for group, source, url in FEEDS:
-        items = []
-        try:
-            feed = feedparser.parse(url)
-            for e in feed.entries[:30]:
-                summ = clean_text(e.get("summary", ""))
-                items.append({
-                    "group": group, "source": source,
-                    "title": clean_text(e.get("title", "")),
-                    "link": e.get("link", ""),
-                    "time": fmt_time(e),
-                    "summary": summ if source.startswith("arXiv") else summ[:200],
-                    "comment": e.get("arxiv_comment", "") or "",
-                })
-        except Exception as ex:  # 单个源失败不拖垮整站
-            print(f"[warn] {source} fetch failed: {ex}", file=sys.stderr)
-        cand[source] = (group, items)
-        raw_total += len(items)
+    group, source, url = config
+    items = []
+    try:
+        request = Request(url, headers={"User-Agent": "Free-News-Club/2.0",
+                                       "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
+        with urlopen(request, timeout=10) as response:
+            raw = response.read(MAX_FEED_BYTES + 1)
+            final_url = response.geturl()
+            content_type = response.headers.get("Content-Type", "")
+        if len(raw) > MAX_FEED_BYTES:
+            raise ValueError("feed exceeds size limit")
+        feed = feedparser.parse(raw, response_headers={"content-location": final_url, "content-type": content_type})
+        for entry in feed.entries[:30]:
+            title = clean_text(entry.get("title", ""))
+            link = urljoin(final_url, entry.get("link") or "") if entry.get("link") else ""
+            if not title or not valid_link(link):
+                continue
+            summary = clean_text(entry.get("summary", ""))
+            published = entry.get("published_parsed") or entry.get("updated_parsed")
+            published_at = publication_time(entry, source, published)
+            items.append({
+                "group": group, "source": source, "title": title, "link": link,
+                "time": fmt_time(entry, published_at), "published_at": published_at,
+                "summary": summary if source.startswith("arXiv") else summary[:200],
+                "comment": entry.get("arxiv_comment", "") or "",
+            })
+        if not items:
+            raise ValueError("no valid entries")
         print(f"{source}: {len(items)} candidates")
-    return cand, raw_total
+    except Exception as ex:
+        print(f"[warn] {source} fetch failed: {ex}", file=sys.stderr)
+        return group, source, []
+    return group, source, items
 
 
-def fmt_time(e):
-    tp = e.get("published_parsed") or e.get("updated_parsed")
-    if tp:
-        return f"{tp.tm_mon:02d}-{tp.tm_mday:02d} {tp.tm_hour:02d}:{tp.tm_min:02d}"
-    return clean_text(e.get("published", ""))[:16]
+def fetch_candidates(previous_items=()):
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        results = list(pool.map(fetch_feed, FEEDS))
+    candidates, status = {}, {}
+    raw_total = 0
+    for group, source, items in results:
+        raw_total += len(items)
+        if items:
+            status[source] = "ok"
+        else:
+            items = [dict(it, cached=True) for it in previous_items
+                     if it.get("source") == source and valid_link(it.get("link", ""))]
+            status[source] = "cached" if items else "error"
+        candidates[source] = (group, items)
+    return candidates, raw_total, status
 
 
-def select(cand):
-    picked = []
+def publication_time(entry, source, parsed):
+    if source == "国家统计局":
+        raw = entry.get("published") or entry.get("updated") or ""
+        if re.fullmatch(r"\d{4}-\d{2}-\d{2} \d{2}:\d{2}:\d{2}", raw):
+            try:
+                return datetime.fromisoformat(raw).replace(tzinfo=TZ).isoformat()
+            except ValueError:
+                return None
+    if not parsed:
+        return None
+    try:
+        return datetime(*parsed[:6], tzinfo=ZoneInfo("UTC")).isoformat()
+    except ValueError:
+        return None
+
+
+def fmt_time(entry, published_at=None):
+    if published_at:
+        return datetime.fromisoformat(published_at).astimezone(TZ).strftime("%Y-%m-%d %H:%M")
+    return clean_text(entry.get("published", ""))[:32]
+
+
+def age_days(item, now):
+    try:
+        return max(0, (now - datetime.fromisoformat(item["published_at"]).timestamp()) / 86400)
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
+def select(cand, now=None):
+    now = time() if now is None else now
+    ranked = []
     for source, (group, items) in cand.items():
-        scored = [(score(it, group, source, i), i, it) for i, it in enumerate(items)]
-        scored.sort(key=lambda x: (-x[0], x[1]))
-        keep = sorted(scored[:QUOTA.get(source, 3)], key=lambda x: x[1])
-        for s, _, it in keep:
-            it = dict(it)
-            it["score"] = s
-            picked.append(it)
-    kept, seen = [], []
-    for it in sorted(picked, key=lambda x: -x["score"]):
-        tk = tokens(it["title"])
-        if any(len(tk & p) / (len(tk | p) or 1) >= 0.45 for p in seen):
+        for idx, item in enumerate(items):
+            days = age_days(item, now)
+            freshness = (14 if days <= 1 else 6 if days <= 7 else
+                         -12 if days <= 30 else -30) if days is not None else -7
+            value = score(item, group, source, idx) + freshness
+            ranked.append(dict(item, score=value))
+    kept, titles, links, counts = [], [], set(), {}
+    ranked.sort(key=lambda it: (bool(it.get("cached")), -it["score"]))
+    for it in ranked:
+        src = it["source"]
+        if counts.get(src, 0) >= QUOTA.get(src, 3) or not valid_link(it["link"]):
             continue
-        seen.append(tk)
+        key = link_key(it["link"])
+        tk = tokens(it["title"])
+        if key in links or any(len(tk & p) / (len(tk | p) or 1) >= 0.45 for p in titles):
+            continue
+        links.add(key)
+        titles.append(tk)
         kept.append(it)
+        counts[src] = counts.get(src, 0) + 1
     return kept
 
 
-def highlights_of(items):
-    ranked = sorted(items, key=lambda x: -(x.get("score", 0) + GROUP_PRIOR.get(x["group"], 0)))
-    hl, per = [], {}
-    nb = next((it for it in ranked if it["group"] == "快讯"), None)
-    if nb is not None:
-        hl.append(nb)
+def highlights_of(items, now=None):
+    now = time() if now is None else now
+    def recent(it):
+        age = age_days(it, now)
+        return age is not None and age <= 7
+
+    ranked = sorted(
+        items, key=lambda it: (bool(it.get("cached")), not recent(it),
+                               -(it.get("score", 0) + GROUP_PRIOR.get(it["group"], 0))))
+    best_news = next((it for it in ranked if it["group"] == "快讯" and not it.get("cached")
+                      and recent(it)), None)
+    highlights, per = ([best_news] if best_news else []), {}
+    if best_news:
         per["快讯"] = 1
     for it in ranked:
-        if len(hl) >= 5:
+        if len(highlights) >= 5:
             break
-        if it in hl or per.get(it["group"], 0) >= 2:
+        if it in highlights or per.get(it["group"], 0) >= 2:
             continue
-        hl.append(it)
+        highlights.append(it)
         per[it["group"]] = per.get(it["group"], 0) + 1
-    return hl
+    return highlights
 
 
 def card(it):
@@ -238,10 +338,19 @@ def card(it):
             s += f'<details class="abs"><summary>展开摘要</summary><p>{h.escape(summ)}</p></details>'
         else:
             s += f'<p class="sum">{h.escape(summ)}</p>'
-    return s + f'<div class="meta"><span class="time">{h.escape(it["time"])}</span></div></div>'
+    cached = " · 沿用上期" if it.get("cached") else ""
+    return s + f'<div class="meta"><span class="time">{h.escape(it["time"])}{cached}</span></div></div>'
 
 
-def build_html(items, raw_total, gen_time, asset_prefix="assets/"):
+def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href="archive.html", source_status=None):
+    source_status = source_status or {}
+    labels = {"ok": "已抓取", "cached": "暂不可用 · 沿用上期", "error": "暂不可用"}
+    health = ""
+    if source_status:
+        ok = sum(state == "ok" for state in source_status.values())
+        rows = "".join(f"<li>{h.escape(src)}：{labels[state]}</li>" for src, state in source_status.items())
+        health = (f'<details class="feed-health"><summary>信源：{ok}/{len(source_status)} 正常</summary>'
+                  f'<p>以下状态对应本期抓取，不代表信源此刻在线。</p><ul>{rows}</ul></details>')
     groups = OrderedDict()
     for g in GROUP_ORDER:
         bs = OrderedDict()
@@ -253,31 +362,33 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/"):
     total = len(items)
     o = ["<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">",
          "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
-         f"<title>Free News Club · {gen_time}</title><style>{CSS}</style><script>{JS}</script></head><body>",
-         '<div class="masthead">',
-         f'<img class="hero-img" src="{asset_prefix}hero.jpg" alt="Free News Club">',
-         '<h1>Free News <span class="accent">Club</span></h1><div class="rule"></div>',
-         '<p class="sub">独立静态页，离线可打开</p>',
+         f'<title>Free News Club · {gen_time}</title><style>{CSS}</style><script>{JS}</script>'
+         f'<link rel="stylesheet" href="{asset_prefix}reader.css"><link rel="stylesheet" href="{asset_prefix}editorial.css"><script defer src="{asset_prefix}reader.js"></script></head><body>',
+         '<header class="masthead">',
+         f'<img class="hero-img" src="{asset_prefix}editorial-hero.svg" alt="" width="470" height="255">',
+         '<div class="masthead-copy"><p class="masthead-kicker">THE DAILY BRIEF</p><h1>Free News <span class="accent">Club</span></h1><div class="rule"></div>',
+         '<p class="sub">全球市场 · AI 与数据 · 研究精选</p>',
          '<div class="chips">'
          f'<span class="chip update">● 已更新 {total} 条</span>'
          f'<span class="chip">从 {raw_total} 条候选中精选</span>'
          f'<span class="chip">更新时间（北京时间）：{gen_time}</span>'
-         '<span class="chip"><a href="archive.html">📚 历史存档</a></span></div></div>']
+         f'<span class="chip"><a href="{archive_href}">历史存档 ↗</a></span></div></div></header>']
     btns = '<button onclick="goNav(\'top\')" style="background:#0d1b2e;border:1px solid #e8b64c;color:#e8b64c">⭐ 本期重点</button>'
     btns += "".join(
         f'<button onclick="goNav(\'{THEMES[n]["anchor"]}\')" style="background:linear-gradient(120deg,{THEMES[n]["c1"]},{THEMES[n]["c2"]})">{THEMES[n]["icon"]} {n}</button>'
         for n in groups)
-    o.append(f'<div class="nav">{btns}</div><div class="wrap">')
+    o.append(f'<div class="nav">{btns}</div><div class="wrap">{health}')
     o.append('<section id="top" style="margin-top:22px"><div class="hl"><h2>⭐ 本期重点</h2>'
-             '<div class="hsub">按重要性打分从全部条目中挑出的 5 条，先看这里，再决定要不要往下翻</div>')
+             '<div class="hsub">兼顾发布时间与重要性，优先展示本期抓取的内容</div>')
     for it in highlights_of(items):
         summ = (it.get("summary") or "").strip()
         sh = f'<span class="hsum">{h.escape(summ)}</span>' if summ else ""
+        cached = " · 沿用上期" if it.get("cached") else ""
         o.append(f'<a class="hitem" href="{h.escape(it["link"])}" target="_blank" rel="noopener">'
                  f'<span class="ht">{h.escape(it["title"])}</span>{sh}'
                  f'<span class="hmeta"><span class="gtag">{it["group"]}</span>'
                  f'<span class="stag">{h.escape(it["source"])}</span>'
-                 f'<span class="time">{h.escape(it["time"])}</span></span></a>')
+                 f'<span class="time">{h.escape(it["time"])}{cached}</span></span></a>')
     o.append("</div></section>")
     for name, by_source in groups.items():
         t = THEMES[name]
@@ -294,7 +405,8 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/"):
                      f'<span class="scnt">精选 {len(its)} 条</span></div>')
             o.append('<div class="grid">' + "".join(card(it) for it in its) + "</div></div>")
         o.append("</section>")
-    o.append("</div><footer>Free News Club · 每期按关键词重要性精选并跨源去重，摘要来自各源 RSS，标题链接指向原文，内容以原文为准 · <a href=\"archive.html\">历史存档</a></footer>")
+    o.append(f'</div><footer>Free News Club · 按时效与重要性精选并跨源去重，摘要来自各源 RSS，'
+             f'标题链接指向原文 · <a href="{archive_href}">历史存档</a></footer>')
     o.append("</body></html>")
     return "".join(o)
 
@@ -306,10 +418,10 @@ def build_archive_index(dates):
     return ("<!DOCTYPE html>\n<html lang=\"zh-CN\"><head><meta charset=\"utf-8\">"
             "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">"
             "<title>Free News Club · 历史存档</title>"
-            "<style>body{font-family:-apple-system,'PingFang SC',sans-serif;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.9;color:#1c2430;background:#f4f1ea}"
-            "h1{font-family:Georgia,serif}li{margin:6px 0}a{color:#1565c0}</style></head><body>"
-            "<h1>Free News Club · 历史存档</h1><p>每天抓取到的资讯按日期存档，最新一期在<a href=\"index.html\">首页</a>。</p>"
-            f"<ul>{rows}</ul></body></html>")
+            '<link rel="stylesheet" href="assets/archive.css"></head><body class="archive-index">'
+            '<main class="archive-shell"><p class="archive-kicker">FREE NEWS CLUB / ARCHIVE</p>'
+            '<h1>历史存档</h1><p>每天保留最近一期资讯。<a href="index.html">返回首页 ↗</a></p>'
+            f'<ul>{rows}</ul></main></body></html>')
 
 
 def main():
@@ -317,39 +429,45 @@ def main():
     gen_time = now.strftime("%Y-%m-%d %H:%M")
     day = now.strftime("%Y-%m-%d")
     offline = os.environ.get("FNC_OFFLINE_ITEMS")
+    latest_path = os.path.join(ROOT, "data", "latest.json")
+    try:
+        with open(latest_path, encoding="utf-8") as f:
+            previous = json.load(f)
+    except (OSError, ValueError):
+        previous = {}
     if offline:
-        items = json.load(open(offline, encoding="utf-8"))
+        with open(offline, encoding="utf-8") as f:
+            items = json.load(f)
         raw_total = int(os.environ.get("FNC_RAW_TOTAL", len(items)))
-        for it in items:
-            it.setdefault("comment", "")
+        source_status = {}
     else:
-        cand, raw_total = fetch_candidates()
-        items = select(cand)
+        cand, raw_total, source_status = fetch_candidates(previous.get("items", []))
+        if not raw_total:
+            print("all feeds failed; keeping the published edition", file=sys.stderr)
+            return 1
+        items = select(cand, now.timestamp())
     if not items:
         print("no items selected; abort without changes", file=sys.stderr)
         return 1
-    latest_path = os.path.join(ROOT, "data", "latest.json")
-    new_links = sorted(it["link"] for it in items)
-    if os.path.exists(latest_path) and not offline:
-        try:
-            prev = json.load(open(latest_path, encoding="utf-8"))
-            if sorted(it["link"] for it in prev.get("items", [])) == new_links:
-                print("no change in selected links; skip write")
-                return 0
-        except Exception:
-            pass
-    payload = {"generated_at": gen_time, "raw_total": raw_total, "items": items}
+    payload = {"format_version": FORMAT_VERSION, "generated_at": gen_time, "raw_total": raw_total,
+               "source_status": source_status, "items": items}
+    if (not offline and previous.get("format_version") == FORMAT_VERSION
+            and previous.get("generated_at", "")[:10] == day
+            and items == previous.get("items") and source_status == previous.get("source_status")):
+        print("no change in edition and source status; skip write")
+        return 0
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
     os.makedirs(os.path.join(ROOT, "archive"), exist_ok=True)
     with open(os.path.join(ROOT, "data", f"{day}.json"), "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
     with open(latest_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
-    page = build_html(items, raw_total, gen_time)
+    page = build_html(items, raw_total, gen_time, source_status=source_status)
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
     with open(os.path.join(ROOT, "archive", f"{day}.html"), "w", encoding="utf-8") as f:
-        f.write(build_html(items, raw_total, gen_time, asset_prefix="../assets/"))
+        f.write(build_html(items, raw_total, gen_time, asset_prefix="../assets/",
+                           archive_href="../archive.html", source_status=source_status))
     dates = [fn[:-5] for fn in os.listdir(os.path.join(ROOT, "data"))
              if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", fn)]
     with open(os.path.join(ROOT, "archive.html"), "w", encoding="utf-8") as f:

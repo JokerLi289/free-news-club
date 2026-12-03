@@ -1,316 +1,472 @@
 {
- "generated_at": "2026-12-03 13:22",
- "raw_total": 188,
+ "format_version": 3,
+ "generated_at": "2026-12-03 14:14",
+ "raw_total": 253,
+ "source_status": {
+  "华尔街见闻": "ok",
+  "国家统计局": "ok",
+  "美联储货币政策": "ok",
+  "Stratechery": "ok",
+  "Not Boring": "ok",
+  "A Wealth of Common Sense": "ok",
+  "Lil'Log": "ok",
+  "Latent Space": "ok",
+  "Data Engineering Weekly": "ok",
+  "Google DeepMind": "ok",
+  "arXiv cs.LG": "ok",
+  "arXiv cs.DB": "ok"
+ },
  "items": [
   {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays",
    "link": "https://arxiv.org/abs/2612.02918",
-   "time": "12-03 05:00",
+   "time": "2026-12-03 13:00",
+   "published_at": "2026-12-03T05:00:00+00:00",
    "summary": "arXiv:2612.02918v1 Announce Type: new Abstract: Semantic database systems extend SQL with foundation-model inference over unstructured data, but scaling mixed relational-semantic queries remains bottlenecked by a massive time-scale gap: relational operators run in nanoseconds to microseconds, whereas frontier LLMs take seconds per call at high monetary cost. Existing engines apply over-parameterized generative models to discrete relational predicates (Booleans, Enums, and Scores) and optimize semantic operators in isolation without global quality control. We present UniBays, a scalable semantic database system that couples high-throughput, non-generative decision models with principled pruning and global optimization. Because decision models still lag relational operators and output uncalibrated raw scores, UniBays executes queries in three stages: (1) Yannakakis-inspired relational reduction over the query skeleton to eliminate unqualified tuples before semantic evaluation; (2) a reusable, proposition-based semantic index that derives record-level necessary conditions to screen candidates across queries and data snapshots; and (3) a quality-aware global optimizer over Boolean query lineage that uses online score-bin calibration, batched inference, and selective frontier-LLM escalation to jointly minimize cost and latency under query-level precision and recall targets. Evaluated on SemBench and two new workloads (Shelob-Maintenance and Shelob-Ops built on TPC-DS) against Palimpzest, LOTUS, and SEMA, UniBays achieves the lowest latency on all 21 SemBench queries (56.8x-82.4x faster, 3.2x-7.9x cheaper, and highest mean quality at 0.858). On Shelob--whose multi-join candidate spaces reach over a billion combinations and where baselines hit the 2,000 s timeout on most queries--UniBays completes all 27 query instances in 5.8-209.4 s with F1 scores of 0.77-1.00.",
    "comment": "",
-   "score": 69
+   "score": 83
   },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Rewind-HNSW: Memory-Efficient Rewindable HNSW",
    "link": "https://arxiv.org/abs/2612.03064",
-   "time": "12-03 05:00",
+   "time": "2026-12-03 13:00",
+   "published_at": "2026-12-03T05:00:00+00:00",
    "summary": "arXiv:2612.03064v1 Announce Type: new Abstract: Hierarchical navigable small world (HNSW) indexes are widely used for in-memory approximate nearest neighbor search. Increasingly, many applications also require support for querying earlier states of an evolving vector collection, such as agent memory services whose revisions need to be inspected or rolled back. However, providing such versioning support in HNSW is non-trivial: search follows graph topology which is rewired by vector inserts and replacements, so searching for an earlier version requires that version's topology, not only visible vectors. Existing approaches often keep a full index per version or per update, which bloat memory usage and add non-trivial performance overhead. We present Rewind-HNSW, a memory-efficient, multi-version HNSW index that retains high query performance. The key idea is to version the graph at the granularity of individual adjacency lists. Rewind-HNSW stores each vector and its latest adjacency list only once, and rolls back to older versions on demand using reverse deltas that store older adjacency lists as differences from newer ones. Each historical query traverses exactly the graph of its target version. Rewind-HNSW uses on average 86.9% less memory than prior approaches on various datasets, while retaining high performance for querying the latest index version.",
    "comment": "",
-   "score": 67
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Supporting Time Series and Tabular Foundation Models in BigQuery",
-   "link": "https://arxiv.org/abs/2612.03125",
-   "time": "12-03 05:00",
-   "summary": "arXiv:2612.03125v1 Announce Type: new Abstract: Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, resource-intensive training phases, and artifact-management overhead. Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. However, integrating multi-hundred-million-parameter models into a distributed query engine like BigQuery presents severe challenges in worker memory consumption, quadratic O(n^2 + nm^2) attention complexity, and distributed execution alignment. In this paper, we present the design and production deployment of native TimesFM (AI.FORECAST) and TabFM (AI.PREDICT) in BigQuery. To address their distinct computational bottlenecks, we develop tailored execution architectures and systems optimizations: for TabFM, a decoupled two-stage prefill-decode architecture with 1 MB chunked Key-Value cache broadcast, stage-scoped shared-memory reuse, and deterministic class-balanced subsampling eliminates redundant in-context learning across workers and bounds per-worker decode memory; for TimesFM, a one-stage hash-partitioned C++ TFLite runtime delivers a 2.29x speedup over Python PyTorch, while 8-bit integer quantization provides an additional 2.53x resident memory reduction (4.15x combined) and 3.58x faster cold initialization with a -0.29% mean MASE shift. We evaluate our system across 56 GIFT-Eval time series benchmarks, enterprise forecasting workloads scaling to 10 million time series, and 51 TabArena tabular tasks. Our results prove the effectiveness of the integration, demonstrating that zero-shot foundation models scale to billions of rows and match or outperform fully trained models like XGBoost without manual training pipelines.",
-   "comment": "",
-   "score": 66
+   "score": 81
   },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval",
    "link": "https://arxiv.org/abs/2612.02602",
-   "time": "12-03 05:00",
+   "time": "2026-12-03 13:00",
+   "published_at": "2026-12-03T05:00:00+00:00",
    "summary": "arXiv:2612.02602v1 Announce Type: cross Abstract: Multi-vector models such as ColBERT represent queries and documents as sets of token vectors, scored by Chamfer similarity, and achieve excellent retrieval accuracy. Multi-vector retrieval systems like PLAID and WARP rely on token-level inverted indexes (IVF). In single-vector search, by contrast, proximity graphs are the standard because they reach high recall while comparing far fewer candidates than IVF. This matters even more under Chamfer, which scores thousands of token pairs per comparison. However, Vamana-style graph building is very slow here because each insertion searches the partial graph using costly Chamfer scores. At query time, naive graph search remains slow under Chamfer even though it scores far fewer documents than IVF. We present ColPiPNN, a native multi-vector graph index. To avoid document-level search at build, ColPiPNN extends PiPNN by partitioning token embeddings into overlapping leaves, aggregating (lifting) within-leaf matches into per-document shortlists, and pruning each with full-token Chamfer scores. At query time, it navigates on 1-bit codes of token-pooled documents with a coarse summary filter and reranks only the final candidates with high-precision Chamfer. We evaluate ColPiPNN on 12 datasets against 8 baselines. To isolate our algorithmic gains, we re-engineered the baselines, speeding up builds by over 17$\\times$ and queries by 13$\\times$ on average. Against these strengthened baselines, ColPiPNN still builds 2.2$\\times$ faster than the fastest competitor on average and achieves 4.5$\\times$ higher query throughput at 90\\% recall. On MSMARCOv2 (7.95B tokens), which no unmodified baseline can index within our memory or 12hr limit, ColPiPNN builds in 18.6 min on one machine and serves 7500 QPS at 90\\% recall. ColPiPNN shows that native proximity graphs are a scalable foundation for billion-token multi-vector retrieval.",
    "comment": "",
-   "score": 61
+   "score": 75
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争",
    "link": "https://wallstreetcn.com/articles/3787241",
-   "time": "12-03 03:59",
+   "time": "2026-12-03 11:59",
+   "published_at": "2026-12-03T03:59:11+00:00",
    "summary": "当地时间12月1日，AWS首席执行官Matt Garman在拉斯维加斯2026年re:Invent全球大会上宣布推出推理加速芯片系统Trainium3SR，更新了2027年下半年量产的Trainium4路线图，并发布了全新开源权重推理模型Amazon Ergo。 追风交易台消息，随后花旗、摩根大通与野村证券在12月2日相继发布研报指出， 随着推理成本下降及投资回报周期缩短，AWS正通过芯片、模型与",
    "comment": "",
-   "score": 57
+   "score": 70
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Supporting Time Series and Tabular Foundation Models in BigQuery",
+   "link": "https://arxiv.org/abs/2612.03125",
+   "time": "2026-12-03 13:00",
+   "published_at": "2026-12-03T05:00:00+00:00",
+   "summary": "arXiv:2612.03125v1 Announce Type: new Abstract: Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, resource-intensive training phases, and artifact-management overhead. Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. However, integrating multi-hundred-million-parameter models into a distributed query engine like BigQuery presents severe challenges in worker memory consumption, quadratic O(n^2 + nm^2) attention complexity, and distributed execution alignment. In this paper, we present the design and production deployment of native TimesFM (AI.FORECAST) and TabFM (AI.PREDICT) in BigQuery. To address their distinct computational bottlenecks, we develop tailored execution architectures and systems optimizations: for TabFM, a decoupled two-stage prefill-decode architecture with 1 MB chunked Key-Value cache broadcast, stage-scoped shared-memory reuse, and deterministic class-balanced subsampling eliminates redundant in-context learning across workers and bounds per-worker decode memory; for TimesFM, a one-stage hash-partitioned C++ TFLite runtime delivers a 2.29x speedup over Python PyTorch, while 8-bit integer quantization provides an additional 2.53x resident memory reduction (4.15x combined) and 3.58x faster cold initialization with a -0.29% mean MASE shift. We evaluate our system across 56 GIFT-Eval time series benchmarks, enterprise forecasting workloads scaling to 10 million time series, and 51 TabArena tabular tasks. Our results prove the effectiveness of the integration, demonstrating that zero-shot foundation models scale to billions of rows and match or outperform fully trained models like XGBoost without manual training pipelines.",
+   "comment": "",
+   "score": 70
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "黄仁勋听证风波扰动AI交易，英伟达跌3%，美股科技普跌，道指逆势七连涨，金价走V",
    "link": "https://wallstreetcn.com/articles/3787163",
-   "time": "12-02 22:47",
+   "time": "2026-12-03 06:47",
+   "published_at": "2026-12-02T22:47:37+00:00",
    "summary": "AI与大型科技股回落压制纳指和标普500，道指则连续第七个交易日上涨。资金从芯片和高估值科技股转向医疗保健，公用事业，消费必需品等板块。 11月ADP私人就业温和增加，美债收益率曲线整体走势平稳，日内波动幅度仅4个基点，最终基本持平。美元指数微涨，油价盘中冲高后回落。 12月2日，黄仁勋出席参议院公开听证前一天，前一日大涨的AI股票遭遇获利了结，资金流向波动较小的医疗、公用事业和必需消费行业。道指",
    "comment": "",
-   "score": 50
+   "score": 64
   },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
-   "title": "GenDB-V: AI-Generated and Formally Verified Database Systems",
-   "link": "https://arxiv.org/abs/2611.02779",
-   "time": "12-03 05:00",
-   "summary": "arXiv:2611.02779v2 Announce Type: replace Abstract: For over 50 years, the database community has developed many successful engines to answer two questions: how can database systems run faster, and how to ensure their correctness? Our experience shows that performance depends on hardware and workloads. As both change over time, we repeatedly redesign and rebuild database systems, a time-consuming and expensive process. Correctness remains another challenge: recent studies continue to uncover wrong-answer bugs even in mature engines, despite years of development and testing. We present GenDB-V, a system that enables AI agents to synthesize database engines specialized to hardware and workloads for performance, and formally verified for correctness. It supports specialized implementations of SQL templates and general-purpose engines. First, we develop SQLSpec to formalize SQL semantics and deterministically construct fixed, implementation-agnostic synthesis targets. Second, we enable joint synthesis of fast code and formal proofs through storage-execution co-optimization, performance-first exploration, three-layer modular proofs that bridge low-level execution to SQLSpec semantics, and robust code synthesis that generalizes verified code beyond the given database state. Third, we verify the synthesized code and proofs against the fixed synthesis targets in an isolated pipeline, proving SQL correctness and program safety. We evaluate GenDB-V on TPC-H and SEC-EDGAR. On TPC-H SF100, the robust verified code is 5.69x faster than DuckDB and 2.22x faster than Umbra, and it remains the fastest system on attack databases built by the agents and on held-out databases built independently. Joint storage and query optimization raises the speedups to 22.0-61.3x, and a verified general-purpose engine outperforms both systems by 1.09-5.02x. Our experiments expose incorrect answers in both a human-built engine and a testing-based LLM synthesis method.",
+   "title": "Rethinking Document Indexing for LLM-based Analysis",
+   "link": "https://arxiv.org/abs/2611.31679",
+   "time": "2026-12-03 13:00",
+   "published_at": "2026-12-03T05:00:00+00:00",
+   "summary": "arXiv:2611.31679v2 Announce Type: replace Abstract: Documents such as clinical records, legal contracts, and scientific papers are increasingly analyzed with large language models (LLMs). The na\\\"ive approach of prompting the model with the full text for every question is slow, expensive, prone to hallucination on long inputs, and reuses no work across questions. Retrieval-augmented generation (RAG) systems build reusable state to address this, but they store it as embedded chunks: slicing text into fragments can lose the meaning that spans them, and the resulting index is tied to one embedding model, so it must be rebuilt whenever that model changes. Answering many questions over a large body of data without a full rescan, however, is not a new problem: it is the problem database indexes have been solving for decades, and we argue that this accumulated index design knowledge is waiting to be revisited for LLM access. As a concrete starting point, we propose Periplus, a hierarchical plain-text index inspired by the classic B+ tree. It arranges a document into pages running from general summaries at the root to specific ones at the leaves, so that each level guides the search into the next. But it departs from the B+ tree in three ways suited to LLM access: content lives at every level, the pages are plain text rather than attribute values, and navigation follows the relevance of a page summary to the question rather than a key comparison. The structure itself is discovered per document by the LLM rather than hand-designed in advance. In a preliminary evaluation on narrative and contract corpora, Periplus comes within 0.1--0.9 percentage points of the strongest baseline's accuracy while consuming 70--72\\% fewer total tokens. These early results are encouraging, and they offer only a glimpse of what index design can bring to LLM-based analysis.",
    "comment": "",
-   "score": 50
-  },
-  {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #217",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-217",
-   "time": "10-30 12:58",
-   "summary": "Anduril BlueChip, OpenAI Science, Anthropic Drugs, Robot Brain Surgery, Readwise Books, Reta, Neuralink VOICE + Extra Doses",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "AI与数据",
-   "source": "Lil'Log",
-   "title": "Adversarial Attacks on LLMs",
-   "link": "https://lilianweng.github.io/posts/2023-10-25-adv-attack-llm/",
-   "time": "10-25 00:00",
-   "summary": "The use of large language models in the real world has strongly accelerated by the launch of ChatGPT. We (including my team at OpenAI, shoutout to them) have invested a lot of effort to build default ",
-   "comment": "",
-   "score": 43
-  },
-  {
-   "group": "AI与数据",
-   "source": "Lil'Log",
-   "title": "LLM Powered Autonomous Agents",
-   "link": "https://lilianweng.github.io/posts/2023-06-23-agent/",
-   "time": "06-23 00:00",
-   "summary": "Building agents with LLM (large language model) as its core controller is a cool concept. Several proof-of-concepts demos, such as AutoGPT , GPT-Engineer and BabyAGI , serve as inspiring examples. The",
-   "comment": "",
-   "score": 42
+   "score": 64
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "Instinct创始人谈Personal Agent：“手感”比能力重要、越用越信任、坚持免费、成本很快“忽略不计”",
    "link": "https://wallstreetcn.com/articles/3787236",
-   "time": "12-03 00:43",
+   "time": "2026-12-03 08:43",
+   "published_at": "2026-12-03T00:43:07+00:00",
    "summary": "随着Meta旗下Muse等产品的爆发式增长，Personal Agent（个人智能体）正取代通用大模型，成为硅谷巨头与风投机构疯狂角逐的新战场。然而，在这个算力消耗惊人、巨头生态壁垒森严的赛道里，一家估值百亿的初创公司Instinct却显得格格不入：它没有独立App，仅寄生于iMessage等短信通道；它至今保持严苛的邀请制；面对大厂的频频抛来的收购橄榄枝，其创始人选择悉数拒绝。 12月2日，In",
    "comment": "",
-   "score": 40
+   "score": 54
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "华尔街见闻早餐FM-Radio | 2026年12月3日",
    "link": "https://wallstreetcn.com/articles/3787227",
-   "time": "12-02 23:14",
+   "time": "2026-12-03 07:14",
+   "published_at": "2026-12-02T23:14:36+00:00",
    "summary": "华见早安之声 要闻精选 中国 李强 会见 世行、IMF和世贸组织负责人 ： 加强逆周期调节，扩大内需与开放。 市场监管总局 ： 强化重点领域反垄断监管执法 ，加强算法共谋、“全网最低价”“扼杀式收购”等新型行为研究，规制各类违法违规行为。 工信部 拟制定人形机器人伦理强制国标： 禁止诱导用户产生情感依赖。 DeepSeek 披露， 昇腾950DT推理性能约为B200四成。 海外 美国11月ADP就",
    "comment": "",
-   "score": 40
+   "score": 54
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "Snowflake大涨！Q3营收增长43%，Q4指引超预期，扩大与微软合作｜财报见闻",
    "link": "https://wallstreetcn.com/articles/3787223",
-   "time": "12-02 22:11",
+   "time": "2026-12-03 06:11",
+   "published_at": "2026-12-02T22:11:35+00:00",
    "summary": "AI需求持续推动企业数据平台支出增长，Snowflake交出了一份营收强劲、盈利承压的季度成绩单。 当地时间12月2日， Snowflake公布2027财年第三季度业绩，总营收同比增长43%至17.4亿美元，超过市场预期的16.5亿美元；产品收入同比增长45%至16.82亿美元，连续第四个季度加速增长 。 不过，AI业务扩张也带来了成本压力。公司第三季度调整后每股收益为0.57美元，低于分析师预期",
    "comment": "",
-   "score": 40
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "AWS re:Invent, Structural Security, Containing Agents",
-   "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-   "time": "12-02 11:00",
-   "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
-   "comment": "",
-   "score": 40
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] GPT-6.2 Astra, the #2 Frontier Model is better and 20%-600% cheaper, but has mixed reviews; 6.2 Sol likely main workhorse",
-   "link": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/",
-   "time": "11-18 10:19",
-   "summary": "November 17, 2026 — GPT-6.2 Astra and Sol lower benchmark costs. Early testers disagree on what Astra is like to work with.",
-   "comment": "",
-   "score": 40
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "Amazon Earnings, The Chip Question, About Agents",
-   "link": "https://stratechery.com/2026/amazon-earnings-the-chip-question-about-agents/",
-   "time": "11-23 11:00",
-   "summary": "Amazon makes the case they are not like other compute providers, even as they signal the willingness to give up margin to serve the frontier.",
-   "comment": "",
-   "score": 36
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
-   "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
-   "time": "11-26 23:02",
-   "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
-   "comment": "",
-   "score": 32
+   "score": 54
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股三大股指午后震荡下跌，量子技术异动，化工爆发，GPU调整，恒指、恒科指齐跌1%，生物医药拉升",
-   "link": "https://wallstreetcn.com/articles/3787246",
-   "time": "12-03 05:15",
-   "summary": "12月3日，A股午后震荡下跌，沪指、创业板先后转跌，量子科技概念股拉升，科大国创20CM涨停，化工、民爆板块集体爆发，江南化工等多股涨停，此前国务院国资委发布公告，组建中国特种化工集团有限公司。此外，网络安全、AI安全概念股再度爆发，生物科技、贵金属等板块走强。GPU、稀土等概念股调整。 港股午后跌幅加剧，恒指、恒科指双双下跌1%，恒生生物科技指数逆势活跃，康方生物涨8%。权重科网股多数下跌，腾讯",
+   "title": "C3.ai第二财季收入同比下滑29%，撤回全年指引，盘后股价重挫16% | 财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787226",
+   "time": "2026-12-03 06:00",
+   "published_at": "2026-12-02T22:00:37+00:00",
+   "summary": "企业AI软件公司C3 AI公布截至2026年10月31日的2027财年第二季度业绩，季度收入5324.5万美元，订阅收入5073.2万美元，占总收入95%。 但从同比看，公司仍处在明显收缩中， 季度营收较上年同期7514.7万美元下降约29%，订阅收入同比下降约28%。 C3 AI本季度GAAP净亏损8411.1万美元，较上年同期亏损1.05亿美元有所收窄 ；GAAP每股亏损0.52美元，非GAA",
    "comment": "",
-   "score": 30
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
-   "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
-   "time": "12-03 02:15",
-   "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks ",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "The Self-Organizing Data Stack",
-   "link": "https://www.dataengineeringweekly.com/p/the-self-organizing-data-stack",
-   "time": "10-14 10:41",
-   "summary": "When agents answer the questions, they can maintain the data model. Here is what that demands from the orchestration engine.",
-   "comment": "",
-   "score": 30
+   "score": 44
   },
   {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Bipartite Edge Recovery in Formalized Mathematics",
    "link": "https://arxiv.org/abs/2612.02458",
-   "time": "12-03 05:00",
+   "time": "2026-12-03 13:00",
+   "published_at": "2026-12-03T05:00:00+00:00",
    "summary": "arXiv:2612.02458v1 Announce Type: new Abstract: Several major recent breakthroughs in mathematics were enabled by machine-driven, large-scale autoformalization of mathematics, with the translation of whole papers and textbooks into machine-checked libraries. However, there remains an open problem of verifying that the two representations, a natural-language (NL) source and a formal-language (FL) library, are equivalent. We model the pairing as a bipartite knowledge graph (KG) whose cross-edges, labeled \\emph{formalizes}, link NL statement(s) to the corresponding FL declaration(s). We study the recovery and generation of these cross-edges as a link-prediction problem. Recovery predicts human-labeled cross-edges between existing NL-FL corpora; generation is autoformalization of NL that produces these cross-edges together with the formal declarations. These problems are particularly challenging as they may be sparse and many-to-many: a statement may be split into several declarations, a declaration may serve several statements, and many vertices may have no counterpart. We leverage community-developed projects with labeled \\LaTeX{} (NL) and Lean (FL) cross-edges to train a model combining gradient-boosted edge scores, a global assignment that may leave a statement unmatched, and deferral of uncertain edges to an LLM. Across six projects, our pipeline improves edge precision and $F_1$ over an LLM-only baseline at less than half of its API cost, and it transfers to improved formalization of research mathematics.",
    "comment": "",
-   "score": 30
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Predicting End-to-End Fine-Tuning Time for Generative Language Models",
-   "link": "https://arxiv.org/abs/2612.02766",
-   "time": "12-03 05:00",
-   "summary": "arXiv:2612.02766v1 Announce Type: new Abstract: As organizations increasingly adopt the AI Factory paradigm, in which GPU-accelerated environments serve as production infrastructure for fine-tuning generative language models (GLMs), including large language models (LLMs) and small language models (SLMs), unpredictable training duration becomes an operational bottleneck. Under GPU scarcity and prohibitive compute costs, accurate estimation of end-to-end training time becomes critical for efficient resource utilization. However, estimating GLM fine-tuning duration is a multifactorial problem. Real-world pipelines also add orchestration overheads, such as model loading, periodic evaluation, and checkpointing, that affect wall-clock time. Existing analytical estimates fail to capture the end-to-end duration of full jobs running on a shared, multi-tenant production cluster. We present a machine learning-based methodology for predicting GLM fine-tuning job duration on GPU clusters, built on a feature set encompassing model, dataset, hardware, and fine-tuning configurations known before job dispatch, including engineered features that expose these overheads. Using production executions lasting 1.6 to 172.4 h (mean 23.43 h), we compare analytical baselines with linear and gradient-boosting regressors. The best analytical baseline reaches $R^2 = 0.31$ (MAE = 12.41 h), whereas the best predictor, based on CatBoost, achieved a mean absolute error (MAE) of 1.71 h, a median absolute error of 0.51 h, and a coefficient of determination ($R^2$) of 0.98 in 5-fold cross-validation.",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "ReAgent: Closed-Loop Self-Healing for Open-Weight Tool-Calling Agents, from Structural Hallucinations to Decision Errors",
-   "link": "https://arxiv.org/abs/2612.02795",
-   "time": "12-03 05:00",
-   "summary": "arXiv:2612.02795v1 Announce Type: new Abstract: When language-model agents can modify databases, hallucinations manifest as erroneous actions. Untuned, Aya Expanse 32B solves 14.5% of {\\tau} 2-bench's customer-service test tasks, and 95% of its conversations invoke an unavailable tool, fabricate an argument or repeat a failed call. We present ReAgent, a closed loop in which a rule-based classifier localises failures, an open-weight teacher supplies corrections verified by the benchmark, QLoRA retrains the student, and a pre-registered gate decides whether the updated adapter is deployed. On held-out tasks, hallucinated conversations fall from 95% to 10% and task success rises to 51.5%; run autonomously, the gate rejects an adapter that hallucinates less but solves no additional tasks. The residual failures are decision errors, which neither our detectors nor reinforcement learning corrected. Extending training on the same verified data did: task success reached 60.0% (+9.9 points, 95% CI +3.9 to +16.0), comparable to GPT-4.1 (61.5%) at under a third of its cost per conversation, while state changes made without the customer's consent fell from 0.152 to 0.010 per conversation and general capability was preserved. Code, data and adapters are linked above.",
-   "comment": "",
-   "score": 30
+   "score": 44
   },
   {
    "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "Thoughts on Verification Engineering in the Agentic SDLC",
-   "link": "https://www.dataengineeringweekly.com/p/thoughts-on-verification-engineering",
-   "time": "11-18 21:59",
-   "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
+   "source": "Latent Space",
+   "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+   "link": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/",
+   "time": "2026-11-27 07:02",
+   "published_at": "2026-11-26T23:02:48+00:00",
+   "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
-   "score": 28
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Stock Market is Too Big to Fail",
-   "link": "https://awealthofcommonsense.com/2026/11/animal-spirits-the-stock-market-is-too-big-to-fail/",
-   "time": "11-25 13:00",
-   "summary": "On today’s show we discuss last week’s stock market crash, an AI fire drill for your portfolio, the AI trade blew up, valuations are crashing, the Anthropic IPO, Jensen is back, the growing importance",
-   "comment": "",
-   "score": 25
+   "score": 37
   },
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Sharp Tech on Video: Jensen’s Not Coming Back, AI Shopping, The iPhone Duo",
-   "link": "https://stratechery.com/2026/sharp-tech-on-video-jensens-not-coming-back-ai-shopping-the-iphone-duo/",
-   "time": "11-20 11:00",
-   "summary": "Sharp Tech is, for the first time, available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+   "title": "AWS re:Invent, Structural Security, Containing Agents",
+   "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+   "time": "2026-12-02 19:00",
+   "published_at": "2026-12-02T11:00:00+00:00",
+   "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
    "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "Do We Still Need Data Models?",
-   "link": "https://www.dataengineeringweekly.com/p/do-we-still-need-data-models",
-   "time": "10-28 04:22",
-   "summary": "As agents build data systems, models must help us understand the decisions behind them.",
-   "comment": "",
-   "score": 23
+   "score": 34
   },
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Economy is Booming",
    "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
-   "time": "12-02 13:00",
+   "time": "2026-12-02 21:00",
+   "published_at": "2026-12-02T13:00:52+00:00",
    "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
    "comment": "",
-   "score": 20
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+   "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+   "time": "2026-12-03 14:03",
+   "published_at": "2026-12-03T06:03:43+00:00",
+   "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Identifiability of LLaMA-style decoders",
    "link": "https://arxiv.org/abs/2612.02679",
-   "time": "12-03 05:00",
+   "time": "2026-12-03 13:00",
+   "published_at": "2026-12-03T05:00:00+00:00",
    "summary": "arXiv:2612.02679v1 Announce Type: new Abstract: We prove that a LLaMA-style decoder, with pre-norm RMSNorm, skip connections, rotary positions, grouped-query attention, a causal mask, SwiGLU feed-forward layers and a tied or untied unembedding, is determined by the function it computes on soft tokens, up to an explicit gauge group, for all parameters outside a proper algebraic subset. The group consists of one orthogonal change of frame of the residual stream, a torus and a general linear group for each key-value group, a scaling for each neuron, and permutations. For Mistral-7B its orbits have dimension $1.3\\cdot10^{7}$, which is 0.18% of the parameters. For $\\varepsilon>0$ and contexts longer than three times the head dimension, the function also determines each of the 2D sublayers at non-generic parameters and against wider networks, whenever every block has a head whose attention pattern occurs in no other block. A tied unembedding fixes the frame of the residual stream up to signed permutations. The method treats exponentials of attention scores and gate pre-activations as coordinates on a torus, shows that the partition function of a head that sees three positions is prime, and isolates heads and neurons by residues of an expansion at large input norm. We then test what exact equality leaves open in practice. In six released checkpoints of up to $7.2\\cdot10^{9}$ parameters, the assumptions of the long-context corollary hold, and random gauge transformations move the weights by more than their norm while changing the logits by at most $5\\cdot10^{-13}$. On small decoders, all 580 students that converge to their teacher lie on its orbit, or agree with it sublayer by sublayer when they are wider. At the trained weights of small decoders the differential of the parameter map has rank equal to the number of parameters minus the dimension of the group, on soft tokens and on sequences of hard tokens in which every token occurs.",
    "comment": "",
-   "score": 20
+   "score": 34
   },
   {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Interpretable generative graph attention for representation learning and reconstruction of multimodal neuroimaging data",
    "link": "https://arxiv.org/abs/2612.02691",
-   "time": "12-03 05:00",
+   "time": "2026-12-03 13:00",
+   "published_at": "2026-12-03T05:00:00+00:00",
    "summary": "arXiv:2612.02691v1 Announce Type: new Abstract: Deep generative architectures offer a means of learning low-dimensional representations for reconstruction and prediction from multimodal neuroimaging data. Here, we study how condition-specific information from structural and functional brain features is represented across a reconstruction architecture and visualized biologically. We develop a multimodal GATv2 framework using structural gray matter volumes and static functional network connectivity graphs. The framework systematically analyzes how condition-specific group differences and predictability evolve from input embeddings through latent representations to attention maps. To enhance interpretability, representations are aggregated across functional brain subdomains, linking model behavior to higher-order brain network interactions. Using biological sex as the target condition in a large neuroimaging cohort, the framework achieves robust multimodal reconstruction and strong sex discriminability. Overall, this work highlights the potential of deep generative architectures as interpretable tools for characterizing the effects of biological and clinical variables through relevant brain representations.",
    "comment": "",
-   "score": 20
+   "score": 34
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms",
+   "link": "https://arxiv.org/abs/2612.02739",
+   "time": "2026-12-03 13:00",
+   "published_at": "2026-12-03T05:00:00+00:00",
+   "summary": "arXiv:2612.02739v1 Announce Type: new Abstract: Operational early-warning systems must forecast rare, high-consequence regime transitions across multi-site longitudinal panels under strict false-alarm budgets. Although chronological train-test splits are widely treated as sufficient protection against look-ahead bias, multi-table operational pipelines routinely violate decision-time filtration measurability ($\\mathcal{F}_{s,t-h}$) during iterative or automated model search. We conduct a forensic audit and causal re-benchmarking across 14 development rounds and six ML paradigms (spatiotemporal GBDTs, simplex ensembles, automated feature-search boosters, slope-specialist stacks, hybrid state-space stacks, and graph/sequence neural networks) on a 6.8-year, 72-site, 23,589-site-week marine production panel (131,799 log records), paired with an open-source synthetic benchmark (SynthFleet-72). First, we formalize seven operational pathologies that survive chronological splitting and unit tests, revealing a two-sided audit bias: subtle measurability leaks (target-period denominator shrinkage, reactive-as-scheduled logs, legacy-feature concatenation, ex-post threshold calibration, and ongoing-episode persistence) inflate tree and ensemble scores, while silent bugs (single-step neural ODEs, unmasked inactive units, holdout scale breaks, and curriculum mismatches) starve neural baselines. Second, we introduce TEP-Audit, a four-stage verification protocol flagging 2.5% to 34.4% leaking features pre-audit and 0.0% post-fix. Third, under zero-leak rescoring on uncensored opening-stock outbreak onsets ($N=46$), spatiotemporal lag-climatology GBDT (ST-Panel-GBDT) achieves 54.3% recall at matched 5.0% false alarms vs. 32.6% for persistence (McNemar $p=0.021$, $\\mathrm{pAUC}_{[0.01,0.10]} = 0.525$ vs. $0.327$), driven by 16-week lag-climatology context, native missingness routing, and 5-20 km spatial contagion.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning",
+   "link": "https://arxiv.org/abs/2612.02746",
+   "time": "2026-12-03 13:00",
+   "published_at": "2026-12-03T05:00:00+00:00",
+   "summary": "arXiv:2612.02746v1 Announce Type: new Abstract: Diffusion Policy Policy Optimization (DPPO) treats the denoising chain as an inner MDP, but its on-policy updates discard every chain after one iteration. This is costly when environment interaction is scarce: on robomimic TRANSPORT with 10 parallel environments, DPPO collapses to 0.05 success. We introduce CHORD (Chain-Held Off-policy Replay for DPPO), which retains the last $H$ iterations of denoising-chain transitions, uses stored per-step log-probabilities as the behavior policy, re-baselines their advantages with the current critic, and stops updates at a KL threshold. CHORD adds no environment interaction or denoising-rollout value estimation. With one fixed configuration across four domains, it reaches 0.52 success on TRANSPORT, improves both scarce SQUARE cells, and raises mean Kitchen-COMPLETE performance at the scarcest budget from 2.02 to 4.00 of 4 subtasks; all three scarce robomimic cells replicate on pre-registered fresh seeds. The remaining completed comparisons show no statistically resolved difference, including dense locomotion. For an ideal importance-weighted estimator, the MSE bound has a roughly $1/H$ variance term and an $(H-1)^2$ squared-staleness term; its large-$H$ stationary approximation gives $H^\\star \\propto (N\\delta)^{-1/3}$ in batch size $N$ and policy drift $\\delta$. This ordering is qualitatively supported by depth ablations and diagnostics. CHORD costs $1.24\\times$ DPPO wall-clock on TRANSPORT while using identical environment data.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant",
+   "link": "https://latent.space/p/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant/",
+   "time": "2026-12-03 10:15",
+   "published_at": "2026-12-03T02:15:24+00:00",
+   "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks ",
+   "comment": "",
+   "score": 33
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
+   "link": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
+   "time": "2026-12-01 19:00",
+   "published_at": "2026-12-01T11:00:00+00:00",
+   "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "My Essay on Michael Levin in LIFE",
+   "link": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
+   "time": "2026-12-02 21:57",
+   "published_at": "2026-12-02T13:57:37+00:00",
+   "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
+   "time": "2026-11-27 09:30",
+   "published_at": "2026-11-27T09:30:01+08:00",
+   "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。 1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "《中国妇女发展纲要（2021—2030年）》中期统计监测报告",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965972.html",
+   "time": "2026-11-30 03:00",
+   "published_at": "2026-11-30T03:00:01+08:00",
+   "summary": "国家统计局 2026年11月 为保障妇女合法权益、促进男女平等和妇女全面发展，我国于2021年颁布实施《中国妇女发展纲要（2021—2030年）》（以下简称《纲要》）。在《纲要》实施中期节点，国家统计局根据《纲要》规定，汇总相关部门数据资料，从妇女健康、教育、经济、决策和管理、社会保障、家庭建设、环境、法律等...",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "Data Engineering Weekly #298",
+   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-298",
+   "time": "2026-11-30 12:30",
+   "published_at": "2026-11-30T04:30:06+00:00",
+   "summary": "The Weekly Data Engineering Newsletter",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+   "time": "2026-12-02 01:00",
+   "published_at": "2026-12-01T17:00:00+00:00",
+   "summary": "CellGemma",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Weekly Dose of Optimism #221",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-221",
+   "time": "2026-11-27 21:37",
+   "published_at": "2026-11-27T13:37:26+00:00",
+   "summary": "Riemann and quantum gravity, Elonverse Bonus, BAAJA, Hadrian SF, Capable, Pig Kidney + Extra Doses",
+   "comment": "",
+   "score": 15
   },
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "How to Build Wealth Slowly",
    "link": "https://awealthofcommonsense.com/2026/12/how-to-build-wealth-slowly/",
-   "time": "12-01 15:22",
+   "time": "2026-12-01 23:22",
+   "published_at": "2026-12-01T15:22:58+00:00",
    "summary": "The Costco cashier who is a millionaire. The post How to Build Wealth Slowly appeared first on A Wealth of Common Sense. ...",
    "comment": "",
-   "score": 19
+   "score": 15
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "How agents are reshaping software engineering",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+   "time": "2026-12-01 01:00",
+   "published_at": "2026-11-30T17:00:00+00:00",
+   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
+   "comment": "",
+   "score": 15
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年11月中国采购经理指数运行情况",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965955.html",
+   "time": "2026-11-30 09:30",
+   "published_at": "2026-11-30T09:30:01+08:00",
+   "summary": "国家统计局服务业调查中心中国物流与采购联合会 一、中国制造业采购经理指数运行情况 11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，制造业景气水平略有回升。 从企业规模看，大型企业PMI为49.6%，比上月下降0.6个百分点；中、小型企业PMI分别为49.8%和47.8%，比上月上升1.4个和0...",
+   "comment": "",
+   "score": 14
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Agentic Commerce and Cart Construction",
+   "link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
+   "time": "2026-11-30 19:00",
+   "published_at": "2026-11-30T11:00:00+00:00",
+   "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
+   "comment": "",
+   "score": 14
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Talk Your Book: From Bonds to Buffers",
+   "link": "https://awealthofcommonsense.com/2026/11/talk-your-book-from-bonds-to-buffers/",
+   "time": "2026-11-30 21:00",
+   "published_at": "2026-11-30T13:00:27+00:00",
+   "summary": "On today’s show we speak to Andrew Nelson of Innovator from Goldman Sachs Asset Management about the boom in structured product ETFs, how buffer ETFs were born, why income funds are in such high deman",
+   "comment": "",
+   "score": 14
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "Thoughts on Verification Engineering in the Agentic SDLC",
+   "link": "https://www.dataengineeringweekly.com/p/thoughts-on-verification-engineering",
+   "time": "2026-11-19 05:59",
+   "published_at": "2026-11-18T21:59:55+00:00",
+   "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
+   "comment": "",
+   "score": 6
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+   "time": "2026-11-25 03:30",
+   "published_at": "2026-11-24T19:30:00+00:00",
+   "summary": "Google launches Humanity’s First Exam to test LLM reliability across 544 prompts.",
+   "comment": "",
+   "score": 6
+  },
+  {
+   "group": "AI与数据",
+   "source": "Lil'Log",
+   "title": "LLM Powered Autonomous Agents",
+   "link": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+   "time": "2023-06-23 08:00",
+   "published_at": "2023-06-23T00:00:00+00:00",
+   "summary": "Building agents with LLM (large language model) as its core controller is a cool concept. Several proof-of-concepts demos, such as AutoGPT , GPT-Engineer and BabyAGI , serve as inspiring examples. The",
+   "comment": "",
+   "score": 2
+  },
+  {
+   "group": "AI与数据",
+   "source": "Lil'Log",
+   "title": "Large Transformer Model Inference Optimization",
+   "link": "https://lilianweng.github.io/posts/2023-01-10-inference-optimization/",
+   "time": "2023-01-11 01:00",
+   "published_at": "2023-01-10T17:00:00+00:00",
+   "summary": "[Updated on 2023-01-24: add a small section on Distillation .] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to t",
+   "comment": "",
+   "score": 0
+  },
+  {
+   "group": "快讯",
+   "source": "美联储货币政策",
+   "title": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+   "time": "2026-11-25 03:00",
+   "published_at": "2026-11-24T19:00:00+00:00",
+   "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+   "comment": "",
+   "score": -2
+  },
+  {
+   "group": "快讯",
+   "source": "美联储货币政策",
+   "title": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261118a.htm",
+   "time": "2026-11-19 03:00",
+   "published_at": "2026-11-18T19:00:00+00:00",
+   "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
+   "comment": "",
+   "score": -3
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Of Miracles and Moats",
+   "link": "https://www.notboring.co/p/of-miracles-and-moats",
+   "time": "2026-11-11 21:53",
+   "published_at": "2026-11-11T13:53:22+00:00",
+   "summary": "Cycles, Bubbles, and the Golden Age of Consumer Surplus",
+   "comment": "",
+   "score": -6
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "How Open Is Open? Iceberg, Catalogs, and User Choice",
+   "link": "https://www.dataengineeringweekly.com/p/how-open-is-open-iceberg-catalogs",
+   "time": "2026-11-12 04:50",
+   "published_at": "2026-11-11T20:50:33+00:00",
+   "summary": "The next test of openness: giving users the freedom to choose engines, control their catalogs, and change providers.",
+   "comment": "",
+   "score": -6
   }
  ]
 }

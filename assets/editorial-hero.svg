@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="255" viewBox="0 0 470 255" fill="none">
+<defs><linearGradient id="panel" x1="30" y1="0" x2="450" y2="255" gradientUnits="userSpaceOnUse"><stop stop-color="#2A5358"/><stop offset="1" stop-color="#142C39"/></linearGradient><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0v20" stroke="#94B4AD" stroke-opacity=".12"/></pattern></defs>
+<rect x="8" y="8" width="454" height="239" rx="17" fill="url(#panel)" stroke="#456A69"/><rect x="9" y="9" width="452" height="237" rx="16" fill="url(#grid)"/>
+<text x="31" y="35" fill="#BAD2CD" font-family="monospace" font-size="10" letter-spacing="3">FREE NEWS CLUB // SIGNAL DESK</text>
+<circle cx="422" cy="31" r="4" fill="#FFB879"/><circle cx="436" cy="31" r="4" fill="#799F98" opacity=".8"/>
+<g stroke="#83AFAA" stroke-width="1" opacity=".65"><circle cx="301" cy="135" r="72"/><circle cx="301" cy="135" r="49"/><circle cx="301" cy="135" r="26"/><path d="M301 59v152m-76-76h152m-130-54 108 108m0-108L247 189"/></g>
+<path d="m301 135 59-41a72 72 0 0 1-13 98Z" fill="#76C2AF" opacity=".21"/><path d="m301 135 59-41" stroke="#B5E2CC" stroke-width="1.7"/>
+<circle cx="301" cy="135" r="3" fill="#B5E2CC"/><circle cx="337" cy="153" r="4" fill="#FFB879"/><circle cx="269" cy="104" r="3" fill="#90D7C0"/><circle cx="313" cy="181" r="3" fill="#90D7C0"/>
+<path d="M35 186h33l15-26 19 13 19-43 20 32 21-22 18 9 23-41h18" stroke="#FFA96E" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="203" cy="108" r="3" fill="#FFA96E"/>
+<path d="M35 199h172M35 148h143M35 108h143" stroke="#8CAFA8" stroke-opacity=".4" stroke-dasharray="2 6"/>
+<g fill="#9DC9BF" font-family="monospace" font-size="9" letter-spacing="1.2"><text x="35" y="93">01  /  SIGNAL INTAKE</text><text x="35" y="221">SELECT · VERIFY · READ</text><text x="379" y="221">FNC / 01</text></g>
+<path d="M396 95h30m-30 11h16m-16 11h22m-22 54h21m-21 11h25" stroke="#9DC9BF" stroke-width="2" stroke-linecap="round" opacity=".65"/>
+</svg>

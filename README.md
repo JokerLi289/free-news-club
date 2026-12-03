@@ -1,11 +1,27 @@
 # Free News Club
 
-免费资讯聚合站：从 10 个免费 RSS 源（华尔街见闻、Stratechery、Not Boring、A Wealth of Common Sense、Lil'Log、Import AI、Latent Space、Data Engineering Weekly、arXiv cs.LG / cs.DB）抓取候选，按关键词重要性打分精选、跨源去重后发布。
+免费的中文资讯聚合站。每小时从 12 个 RSS 源抓取候选，综合发布时间与关键词评分，跨源去重后生成静态页面。
 
 - 🌐 站点：https://jokerli289.github.io/free-news-club/
-- 🗂 分组：快讯 / 财经深度 / AI与数据 / 学术（10 个源各为子模块）
-- ⭐ 每期顶部「本期重点」5 条；每条带原文摘要，arXiv 附可展开的全文摘要
-- ⏱ GitHub Actions 每小时自动更新一期（内容无变化时不产生新提交）
-- 📚 历史存档：`archive.html` 索引；每日页面快照在 `archive/`，结构化数据在 `data/<日期>.json`
+- 🗂 分组：快讯 / 财经深度 / AI 与数据 / 学术
+- 🔍 输入标题或摘要关键词，并按栏目和信源筛选本期内容。不启用 JavaScript 时仍可浏览完整页面。
+- ⭐ 每期最多 5 条重点，优先展示近期抓取内容；arXiv 摘要可展开。
+- 🏛 除原有媒体、作者与论文源外，收录[国家统计局最新发布](https://www.stats.gov.cn/sj/zxfb/)、
+  [美联储货币政策公告](https://www.federalreserve.gov/newsevents/pressreleases.htm)及
+  [Google DeepMind 官方博客](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)。
+- ⏱ GitHub Actions 每小时更新。同日没有内容或信源状态变化时不重复提交；单个信源失败时标明是否沿用上期，全部失败时保留线上上一期。
+- 📚 历史存档：`archive.html` 索引；每日最近一期快照在 `archive/`，结构化数据在 `data/<日期>.json`。
 
-生成器：`scripts/fetch.py`（抓取 → 打分 → 配额 → 去重 → 渲染）。本站为静态页面，标题链接指向各源原文，内容以原文为准。
+生成器在 `scripts/fetch.py`，阅读筛选器在 `assets/reader.js`，版式与原创配图在 `assets/editorial*`。摘要来自各源 RSS，标题指向原文。站点沿用仓库的 GitHub Pages，不需要新服务或 API 密钥。
+
+## 本地验证
+
+```sh
+python3 -m pip install feedparser
+python3 -m unittest discover -s tests
+python3 scripts/fetch.py
+python3 -m http.server 8000
+```
+
+打开 `http://localhost:8000/` 查看。采集会重写当前工作树的生成页面和 JSON；如果只做预览，请在单独的工作树中运行。
+若要用已有条目离线渲染，将其数组保存为 JSON 后设置 `FNC_OFFLINE_ITEMS`，再运行生成器。
