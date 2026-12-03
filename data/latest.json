@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-03 22:22",
+ "generated_at": "2026-12-03 23:21",
  "raw_total": 253,
  "source_status": {
   "华尔街见闻": "ok",
@@ -62,17 +62,6 @@
    "score": 70
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "德银：DeepSeek在昇腾上推理毛利率或达80%",
-   "link": "https://wallstreetcn.com/articles/3787259",
-   "time": "2026-12-03 14:12",
-   "published_at": "2026-12-03T06:12:01+00:00",
-   "summary": "德意志银行首次对昇腾推理经济性给出量化估算，将国产芯片采购迁移从方向性讨论推进至利润层面的验证。 据追风交易台消息，德银分析师Tenny Song在最新发布的研报《China AI Models: DeepSeek Paves the Way for Faster Adoption of Domestic Chips》中估算， DeepSeek V4.1 Flash在华为昇腾950DT上运行，推理",
-   "comment": "",
-   "score": 64
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Rethinking Document Indexing for LLM-based Analysis",
@@ -82,17 +71,6 @@
    "summary": "arXiv:2611.31679v2 Announce Type: replace Abstract: Documents such as clinical records, legal contracts, and scientific papers are increasingly analyzed with large language models (LLMs). The na\\\"ive approach of prompting the model with the full text for every question is slow, expensive, prone to hallucination on long inputs, and reuses no work across questions. Retrieval-augmented generation (RAG) systems build reusable state to address this, but they store it as embedded chunks: slicing text into fragments can lose the meaning that spans them, and the resulting index is tied to one embedding model, so it must be rebuilt whenever that model changes. Answering many questions over a large body of data without a full rescan, however, is not a new problem: it is the problem database indexes have been solving for decades, and we argue that this accumulated index design knowledge is waiting to be revisited for LLM access. As a concrete starting point, we propose Periplus, a hierarchical plain-text index inspired by the classic B+ tree. It arranges a document into pages running from general summaries at the root to specific ones at the leaves, so that each level guides the search into the next. But it departs from the B+ tree in three ways suited to LLM access: content lives at every level, the pages are plain text rather than attribute values, and navigation follows the relevance of a page summary to the question rather than a key comparison. The structure itself is discovered per document by the LLM rather than hand-designed in advance. In a preliminary evaluation on narrative and contract corpora, Periplus comes within 0.1--0.9 percentage points of the strongest baseline's accuracy while consuming 70--72\\% fewer total tokens. These early results are encouraging, and they offer only a glimpse of what index design can bring to LLM-based analysis.",
    "comment": "",
    "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "DeepSeek公布AI系统性风险管理政策，聚焦网络攻击、生化风险等四大领域",
-   "link": "https://wallstreetcn.com/articles/3787303",
-   "time": "2026-12-03 21:55",
-   "published_at": "2026-12-03T13:55:34+00:00",
-   "summary": "DeepSeek正将开源模型安全管理纳入制度化框架，首次系统披露覆盖模型全生命周期的系统性风险管理政策。 据界面12月3日报道，DeepSeek官网对外披露《DeepSeek AI系统性风险管理政策摘要》，发布日期为2026年12月。 该政策首次系统梳理模型全生命周期可能面临的风险，将网络攻击、化学与生物风险、有害操纵、失控列为四大重点风险，并建立相应的风险评估、缓解及发布审批机制。 DeepSe",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "快讯",
@@ -141,13 +119,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "DeepSeek公布AI系统性风险管理政策，聚焦网络攻击、生化风险等四大领域",
+   "link": "https://wallstreetcn.com/articles/3787303",
+   "time": "2026-12-03 21:55",
+   "published_at": "2026-12-03T13:55:34+00:00",
+   "summary": "DeepSeek正将开源模型安全管理纳入制度化框架，首次系统披露覆盖模型全生命周期的系统性风险管理政策。 据界面12月3日报道，DeepSeek官网对外披露《DeepSeek AI系统性风险管理政策摘要》，发布日期为2026年12月。 该政策首次系统梳理模型全生命周期可能面临的风险，将网络攻击、化学与生物风险、有害操纵、失控列为四大重点风险，并建立相应的风险评估、缓解及发布审批机制。 DeepSe",
+   "comment": "",
+   "score": 41
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
    "link": "https://wallstreetcn.com/articles/3787298",
    "time": "2026-12-03 21:20",
    "published_at": "2026-12-03T13:20:26+00:00",
    "summary": "美股2027年的走势，可能不再只是科技巨头驱动的单边行情，货币政策转向、行业盈利分化与估值重估，将共同决定市场能否打开新一轮上涨空间。 12月3日，据报道， 花旗集团预计，标普500指数未来12个月将升至8300点，较当前水平高约12%。该行认为，美联储紧缩周期有望在上半年见顶、下半年转向宽松，此前大幅调整的半导体股也可能因悲观预期得到充分释放而迎来反弹。 这一判断的依据在于，部分股票的跌幅已经明",
    "comment": "",
-   "score": 41
+   "score": 39
   },
   {
    "group": "AI与数据",
@@ -159,6 +148,17 @@
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
    "score": 37
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "量子加密取得突破！Quantum X借助IBM、IonQ技术验证抗量子攻击方案，盘前暴涨257%！",
+   "link": "https://wallstreetcn.com/articles/3787304",
+   "time": "2026-12-03 22:31",
+   "published_at": "2026-12-03T14:31:18+00:00",
+   "summary": "美股市场又出现量子科技概念股异动。 Quantum X Labs宣布其量子网络安全业务QuantumQ Security在量子原生加密技术上取得里程碑式进展，从数学上确定了单一密钥可加密的相位编码量子消息副本数量上限，为“先存后解”这一长期威胁提供了一条区别于后量子密码算法的技术路径。 该成果已在IBM Heron r2量子处理器上获得实验验证，并借助IonQ Aria-2量子计算机的噪声模型完成",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "财经深度",
