@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-03 16:27",
+ "generated_at": "2026-12-03 17:23",
  "raw_total": 253,
  "source_status": {
   "华尔街见闻": "ok",
@@ -51,17 +51,6 @@
    "score": 75
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "德银：DeepSeek在昇腾上推理毛利率或达80%",
-   "link": "https://wallstreetcn.com/articles/3787259",
-   "time": "2026-12-03 14:12",
-   "published_at": "2026-12-03T06:12:01+00:00",
-   "summary": "德意志银行首次对昇腾推理经济性给出量化估算，将国产芯片采购迁移从方向性讨论推进至利润层面的验证。 据追风交易台消息，德银分析师Tenny Song在最新发布的研报《China AI Models: DeepSeek Paves the Way for Faster Adoption of Domestic Chips》中估算， DeepSeek V4.1 Flash在华为昇腾950DT上运行，推理",
-   "comment": "",
-   "score": 70
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Supporting Time Series and Tabular Foundation Models in BigQuery",
@@ -75,13 +64,35 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "德银：DeepSeek在昇腾上推理毛利率或达80%",
+   "link": "https://wallstreetcn.com/articles/3787259",
+   "time": "2026-12-03 14:12",
+   "published_at": "2026-12-03T06:12:01+00:00",
+   "summary": "德意志银行首次对昇腾推理经济性给出量化估算，将国产芯片采购迁移从方向性讨论推进至利润层面的验证。 据追风交易台消息，德银分析师Tenny Song在最新发布的研报《China AI Models: DeepSeek Paves the Way for Faster Adoption of Domestic Chips》中估算， DeepSeek V4.1 Flash在华为昇腾950DT上运行，推理",
+   "comment": "",
+   "score": 65
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "黄仁勋再赴国会作证前，美股期指涨跌不一，AI安全恐慌蔓延，量子计算、网络安全盘前普涨，比特币大跌",
+   "link": "https://wallstreetcn.com/articles/3787263",
+   "time": "2026-12-03 17:15",
+   "published_at": "2026-12-03T09:15:31+00:00",
+   "summary": "英伟达CEO黄仁勋将再次出席国会听证会，多项影响利率前景的关键经济数据也即将公布，市场观望情绪升温。 周四，美股盘前，明星科技股涨跌不一，存储芯片概念小幅上涨，SK海力士涨超2%，美光科技涨约1.5%，闪迪涨超1%；Anthropic涨超3%，英伟达跌0.81%。 美股量子计算概念股盘前走高，IonQ涨超9%，D-Wave Quantum涨超7%，IBM涨近4%。网络安全板块同步走强，Cloudf",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争",
    "link": "https://wallstreetcn.com/articles/3787241",
    "time": "2026-12-03 11:59",
    "published_at": "2026-12-03T03:59:11+00:00",
    "summary": "当地时间12月1日，AWS首席执行官Matt Garman在拉斯维加斯2026年re:Invent全球大会上宣布推出推理加速芯片系统Trainium3SR，更新了2027年下半年量产的Trainium4路线图，并发布了全新开源权重推理模型Amazon Ergo。 追风交易台消息，随后花旗、摩根大通与野村证券在12月2日相继发布研报指出， 随着推理成本下降及投资回报周期缩短，AWS正通过芯片、模型与",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "快讯",
@@ -124,17 +135,6 @@
    "time": "2026-12-03 07:14",
    "published_at": "2026-12-02T23:14:36+00:00",
    "summary": "华见早安之声 要闻精选 中国 李强 会见 世行、IMF和世贸组织负责人 ： 加强逆周期调节，扩大内需与开放。 市场监管总局 ： 强化重点领域反垄断监管执法 ，加强算法共谋、“全网最低价”“扼杀式收购”等新型行为研究，规制各类违法违规行为。 工信部 拟制定人形机器人伦理强制国标： 禁止诱导用户产生情感依赖。 DeepSeek 披露， 昇腾950DT推理性能约为B200四成。 海外 美国11月ADP就",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Snowflake大涨！Q3营收增长43%，Q4指引超预期，扩大与微软合作｜财报见闻",
-   "link": "https://wallstreetcn.com/articles/3787223",
-   "time": "2026-12-03 06:11",
-   "published_at": "2026-12-02T22:11:35+00:00",
-   "summary": "AI需求持续推动企业数据平台支出增长，Snowflake交出了一份营收强劲、盈利承压的季度成绩单。 当地时间12月2日， Snowflake公布2027财年第三季度业绩，总营收同比增长43%至17.4亿美元，超过市场预期的16.5亿美元；产品收入同比增长45%至16.82亿美元，连续第四个季度加速增长 。 不过，AI业务扩张也带来了成本压力。公司第三季度调整后每股收益为0.57美元，低于分析师预期",
    "comment": "",
    "score": 54
   },
