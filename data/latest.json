@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 11:25",
+ "generated_at": "2026-12-03 12:23",
  "raw_total": 190,
  "items": [
   {
@@ -43,6 +43,16 @@
    "score": 70
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争",
+   "link": "https://wallstreetcn.com/articles/3787241",
+   "time": "12-03 03:59",
+   "summary": "当地时间12月1日，AWS首席执行官Matt Garman在拉斯维加斯2026年re:Invent全球大会上宣布推出推理加速芯片系统Trainium3SR，更新了2027年下半年量产的Trainium4路线图，并发布了全新开源权重推理模型Amazon Ergo。 追风交易台消息，随后花旗、摩根大通与野村证券在12月2日相继发布研报指出， 随着推理成本下降及投资回报周期缩短，AWS正通过芯片、模型与",
+   "comment": "",
+   "score": 58
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "DecideSQL: Probabilistic Semantic Query Processing with Decision Models",
@@ -51,16 +61,6 @@
    "summary": "arXiv:2612.00962v1 Announce Type: new Abstract: Semantic query engines let SQL filter and aggregate rows by what their text says, by prompting a large language model (LLM) for every row they read. Most return the rows the model accepts without a probability for each answer, and those that bound their errors do so relative to an LLM or to labels collected for one query, not to a reading of the text that the user chooses. Decision models, small models that return the probability of a yes instead of generating text, make per-answer probabilities cheap, and probabilistic databases have long known how to query such probabilities. We present DecideSQL, a semantic query engine on DuckDB that treats a natural-language predicate as a probabilistic relation whose probabilities a model supplies on demand. A decision store keys every decision by its decider, question and text, so a stored decision is not requested again, and Explain counts the decisions a query needs before any model is called. Calibration maps turn a model's scores into the probability that a reference of the user's choice says yes, where the reference can be the labels that came with the data or what the text says. References are stored like deciders, so one SQL query yields both an answer and the reference's answer. Answer probabilities are SQL aggregates that implement the independent project of safe plans, and for the benchmark's queries a label planner follows each answer's lineage to the decisions whose labels would most reduce its expected error. DecideSQL is an open-source Python package with a web interface, and it served as the testbed of an experimental study of decision models. On that study's benchmark, it answers every query from its store in tens of milliseconds on a laptop, and Explain predicts exactly the decisions of every query that carries probabilities to its answers.",
    "comment": "",
    "score": 57
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股早盘震荡上涨，网络安全再度爆发，GPU调整，恒指、恒科指齐跌，生物医药大涨",
-   "link": "https://wallstreetcn.com/articles/3787246",
-   "time": "12-03 02:05",
-   "summary": "12月3日，A股早盘震荡上涨，三大股指盘初低开高走，深成指、创业板率先转涨，网络安全、AI安全概念股再度爆发，算力硬件局部拉升，电路板再度上涨，生物科技、贵金属等板块走强。GPU、稀土等概念股调整。 港股震荡盘整，恒指下跌，恒科指微涨，恒生生物科技指数大涨3%，权重科网股局部活跃，快手、联想、网易等走高，腾讯、美团、阿里等承压，芯片半导体、光模块等科技股拉升，AI大模型股同样上涨，MINIMAX涨",
-   "comment": "",
-   "score": 55
   },
   {
    "group": "快讯",
@@ -123,16 +123,6 @@
    "score": 42
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Instinct创始人谈Personal Agent：“手感”比能力重要、越用越信任、坚持免费、成本很快“忽略不计”",
-   "link": "https://wallstreetcn.com/articles/3787236",
-   "time": "12-03 00:43",
-   "summary": "随着Meta旗下Muse等产品的爆发式增长，Personal Agent（个人智能体）正取代通用大模型，成为硅谷巨头与风投机构疯狂角逐的新战场。然而，在这个算力消耗惊人、巨头生态壁垒森严的赛道里，一家估值百亿的初创公司Instinct却显得格格不入：它没有独立App，仅寄生于iMessage等短信通道；它至今保持严苛的邀请制；面对大厂的频频抛来的收购橄榄枝，其创始人选择悉数拒绝。 12月2日，In",
-   "comment": "",
-   "score": 41
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "AdaOPD: Multi-Turn Adaptive On-Policy Distillation of LLM Agents with Prefix Replay",
@@ -141,6 +131,16 @@
    "summary": "arXiv:2612.00078v1 Announce Type: new Abstract: On-policy distillation (OPD) trains a student on its own samples with dense supervision from a teacher, but for multi-turn agents every update must interact with the environment. Prefix replay avoids this cost. It replays histories recorded by the teacher, lets the student generate output for the current turn only, and queries the teacher at each token position. Each replayed state, however, joins two segments from different sources: the replayed history may be one the student would rarely reach, and the teacher may assign low probability to the tokens the student has already generated in that turn. We propose AdaOPD, an adaptive on-policy distillation method for multi-turn agents trained with prefix replay. Its adaptivity has two components: adaptive history sampling decides which replayed histories the student trains on, and adaptive token weighting scales supervision at each position in the student's output for the current turn. Both components follow from a KL projection over states that pair a replayed history with the tokens already generated in the current turn, whose solution factorizes into a history weight, a tempered student-to-teacher likelihood ratio on recorded teacher outputs, and a token-prefix weight, a tempered teacher-to-student ratio on the student's preceding tokens. The history weight decides which records are replayed and the token-prefix weight scales per-token KL supervision. We evaluate AdaOPD on mathematical reasoning with a Python interpreter, distilling Qwen3-30B-A3B-Instruct into Qwen3-8B. AdaOPD achieves a state-of-the-art macro-average accuracy across six benchmarks. Including the amortized cost of replay-pool scoring, AdaOPD reduces rollout time per update by an estimated 75% compared with fully online OPD.",
    "comment": "",
    "score": 41
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Instinct创始人谈Personal Agent：“手感”比能力重要、越用越信任、坚持免费、成本很快“忽略不计”",
+   "link": "https://wallstreetcn.com/articles/3787236",
+   "time": "12-03 00:43",
+   "summary": "随着Meta旗下Muse等产品的爆发式增长，Personal Agent（个人智能体）正取代通用大模型，成为硅谷巨头与风投机构疯狂角逐的新战场。然而，在这个算力消耗惊人、巨头生态壁垒森严的赛道里，一家估值百亿的初创公司Instinct却显得格格不入：它没有独立App，仅寄生于iMessage等短信通道；它至今保持严苛的邀请制；面对大厂的频频抛来的收购橄榄枝，其创始人选择悉数拒绝。 12月2日，In",
+   "comment": "",
+   "score": 40
   },
   {
    "group": "快讯",
@@ -203,6 +203,16 @@
    "score": 40
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股早盘震荡上涨，化工爆发，网络安全活跃，GPU调整，恒指、恒科指齐跌，生物医药拉升",
+   "link": "https://wallstreetcn.com/articles/3787246",
+   "time": "12-03 04:06",
+   "summary": "12月3日，A股早盘横盘震荡，三大股指小幅上涨，化工、民爆板块集体爆发，江南化工等多股涨停，此前国务院国资委发布公告，组建中国特种化工集团有限公司。此外，网络安全、AI安全概念股再度爆发，生物科技、贵金属等板块走强。GPU、稀土等概念股调整。 港股震荡盘整，恒指、恒科指双双下跌，恒生生物科技指数逆势活跃，康方生物涨8%。权重科网股多数下跌，腾讯、美团、阿里等承压，芯片半导体、光模块等科技股活跃，A",
+   "comment": "",
+   "score": 39
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Amazon Earnings, The Chip Question, About Agents",
@@ -221,16 +231,6 @@
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
    "score": 32
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "高盛：十年期美债收益率重回5%上方，对本轮AI反弹保持谨慎",
-   "link": "https://wallstreetcn.com/articles/3787251",
-   "time": "12-03 03:14",
-   "summary": "12月2日，高盛EMEA Delta One交易主管Rich Privorotsky在最新笔记中提示，人工智能板块反弹的同时，利率环境正在反向施压。十年期美债收益率重新站上5%，两年期实际利率升至年内新高2.72%，他认为利率脉冲已转为负向，眼下应对本轮反弹保持谨慎。 Privorotsky写道： “防御性板块相对债券已经显得昂贵，美元接近21个月高位，利率脉冲越来越难以忽视。波动率还能让反弹延续",
-   "comment": "",
-   "score": 30
   },
   {
    "group": "AI与数据",
