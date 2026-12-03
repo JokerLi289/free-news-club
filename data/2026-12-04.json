@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-04 04:19",
+ "generated_at": "2026-12-04 05:17",
  "raw_total": 253,
  "source_status": {
   "华尔街见闻": "ok",
@@ -75,13 +75,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "获逾百亿美元资金认购，CoreWeave下调其43亿美元贷款的融资成本",
+   "link": "https://wallstreetcn.com/articles/3787321",
+   "time": "2026-12-04 05:12",
+   "published_at": "2026-12-03T21:12:58+00:00",
+   "summary": "受投资者强劲认购需求推动，人工智能云服务商CoreWeave下调了一笔43亿美元投资级贷款的借贷成本 ，凸显出资本市场对绑定科技巨头合约的AI基础设施资产依然抱有高度热情。 12月3日，据彭博援引知情人士消息称， 投资者为这笔六年期融资提交了超过100亿美元的认购订单，使交易获得超额认购。 在此背景下， CoreWeave将贷款利率下调了25个基点，发行价格定为每美元面值98.75美分。 此前 华",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "挑战英伟达！Majestic获超6亿美元AI服务器订单，不用HBM改用LPDDR",
    "link": "https://wallstreetcn.com/articles/3787306",
    "time": "2026-12-03 22:35",
    "published_at": "2026-12-03T14:35:32+00:00",
    "summary": "AI智能体的持续运行正在改变算力基础设施的需求，内存容量与使用效率有望成为下一轮竞争的关键，而这也给英伟达GPU之外的技术路线提供了切入机会。 12月3日，据彭博报道， 总部位于加州洛斯阿托斯的初创公司Majestic Labs联合创始人兼CEO Ofer Shacham表示，公司已获得超过6亿美元的客户订单，客户包括AI实验室、云计算服务商和金融机构等大型企业。 公司预计将于2027年下半年开始",
    "comment": "",
-   "score": 47
+   "score": 44
   },
   {
    "group": "快讯",
@@ -106,17 +117,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "“加密安全”恐慌席卷市场，量子计算大涨，比特币重挫，纳指下跌，黄金涨近3%",
-   "link": "https://wallstreetcn.com/articles/3787263",
-   "time": "2026-12-03 22:45",
-   "published_at": "2026-12-03T14:45:43+00:00",
-   "summary": "一场围绕加密货币安全性的恐慌迅速演变为跨资产抛售，投资者撤出风险资产、涌入避险资产，比特币单日暴跌、带动全球股市承压。 周四美股盘初，标普500指数跌0.60%，道琼斯工业平均指数跌0.79%，纳斯达克综合指数跌0.49%。 量子计算概念股Quantum X Labs涨212.5%， Quantum eMotion、Quantinuum、D-Wave Quantum、Quantum Computi",
-   "comment": "",
-   "score": 38
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -130,11 +130,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "Nscale据报将IPO推迟至2027年，融资压力加剧：Anthropic合同需筹资300亿美元",
-   "link": "https://wallstreetcn.com/articles/3787315",
-   "time": "2026-12-04 03:32",
-   "published_at": "2026-12-03T19:32:35+00:00",
-   "summary": "英国新型云服务商Nscale Plc已将其首次公开募股（IPO）推迟至明年，该公司正面临更大压力，需要确保融资以履行对Anthropic PBC和微软等数据中心客户的承诺。 据彭博援引知情人士透露， Nscale正考虑在明年第一季度进行IPO，其中3月是最有可能的窗口。 他们表示，谈判仍在进行中，时间安排仍可能改变或提前。 这一推迟凸显出， 在投资者对全球人工智能基础设施建设的信心动摇之际，即便是",
+   "title": "“加密安全”恐慌席卷市场，量子计算大涨，比特币重挫，纳指下跌，黄金涨近3%",
+   "link": "https://wallstreetcn.com/articles/3787263",
+   "time": "2026-12-03 22:45",
+   "published_at": "2026-12-03T14:45:43+00:00",
+   "summary": "一场围绕加密货币安全性的恐慌迅速演变为跨资产抛售，投资者撤出风险资产、涌入避险资产，比特币单日暴跌、带动全球股市承压。 周四美股盘初，标普500指数跌0.60%，道琼斯工业平均指数跌0.79%，纳斯达克综合指数跌0.49%。 量子计算概念股Quantum X Labs涨212.5%， Quantum eMotion、Quantinuum、D-Wave Quantum、Quantum Computi",
    "comment": "",
    "score": 34
   },
