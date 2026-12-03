@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-03 14:14",
+ "generated_at": "2026-12-03 14:34",
  "raw_total": 253,
  "source_status": {
   "华尔街见闻": "ok",
@@ -53,13 +53,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争",
-   "link": "https://wallstreetcn.com/articles/3787241",
-   "time": "2026-12-03 11:59",
-   "published_at": "2026-12-03T03:59:11+00:00",
-   "summary": "当地时间12月1日，AWS首席执行官Matt Garman在拉斯维加斯2026年re:Invent全球大会上宣布推出推理加速芯片系统Trainium3SR，更新了2027年下半年量产的Trainium4路线图，并发布了全新开源权重推理模型Amazon Ergo。 追风交易台消息，随后花旗、摩根大通与野村证券在12月2日相继发布研报指出， 随着推理成本下降及投资回报周期缩短，AWS正通过芯片、模型与",
+   "title": "德银：DeepSeek在昇腾上推理毛利率或达80%",
+   "link": "https://wallstreetcn.com/articles/3787259",
+   "time": "2026-12-03 14:12",
+   "published_at": "2026-12-03T06:12:01+00:00",
+   "summary": "德意志银行首次对昇腾推理经济性给出量化估算，将国产芯片采购迁移从方向性讨论推进至利润层面的验证。 据追风交易台消息，德银分析师Tenny Song在最新发布的研报《China AI Models: DeepSeek Paves the Way for Faster Adoption of Domestic Chips》中估算， DeepSeek V4.1 Flash在华为昇腾950DT上运行，推理",
    "comment": "",
-   "score": 70
+   "score": 74
   },
   {
    "group": "学术",
@@ -71,6 +71,17 @@
    "summary": "arXiv:2612.03125v1 Announce Type: new Abstract: Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, resource-intensive training phases, and artifact-management overhead. Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. However, integrating multi-hundred-million-parameter models into a distributed query engine like BigQuery presents severe challenges in worker memory consumption, quadratic O(n^2 + nm^2) attention complexity, and distributed execution alignment. In this paper, we present the design and production deployment of native TimesFM (AI.FORECAST) and TabFM (AI.PREDICT) in BigQuery. To address their distinct computational bottlenecks, we develop tailored execution architectures and systems optimizations: for TabFM, a decoupled two-stage prefill-decode architecture with 1 MB chunked Key-Value cache broadcast, stage-scoped shared-memory reuse, and deterministic class-balanced subsampling eliminates redundant in-context learning across workers and bounds per-worker decode memory; for TimesFM, a one-stage hash-partitioned C++ TFLite runtime delivers a 2.29x speedup over Python PyTorch, while 8-bit integer quantization provides an additional 2.53x resident memory reduction (4.15x combined) and 3.58x faster cold initialization with a -0.29% mean MASE shift. We evaluate our system across 56 GIFT-Eval time series benchmarks, enterprise forecasting workloads scaling to 10 million time series, and 51 TabArena tabular tasks. Our results prove the effectiveness of the integration, demonstrating that zero-shot foundation models scale to billions of rows and match or outperform fully trained models like XGBoost without manual training pipelines.",
    "comment": "",
    "score": 70
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争",
+   "link": "https://wallstreetcn.com/articles/3787241",
+   "time": "2026-12-03 11:59",
+   "published_at": "2026-12-03T03:59:11+00:00",
+   "summary": "当地时间12月1日，AWS首席执行官Matt Garman在拉斯维加斯2026年re:Invent全球大会上宣布推出推理加速芯片系统Trainium3SR，更新了2027年下半年量产的Trainium4路线图，并发布了全新开源权重推理模型Amazon Ergo。 追风交易台消息，随后花旗、摩根大通与野村证券在12月2日相继发布研报指出， 随着推理成本下降及投资回报周期缩短，AWS正通过芯片、模型与",
+   "comment": "",
+   "score": 69
   },
   {
    "group": "快讯",
@@ -126,17 +137,6 @@
    "summary": "AI需求持续推动企业数据平台支出增长，Snowflake交出了一份营收强劲、盈利承压的季度成绩单。 当地时间12月2日， Snowflake公布2027财年第三季度业绩，总营收同比增长43%至17.4亿美元，超过市场预期的16.5亿美元；产品收入同比增长45%至16.82亿美元，连续第四个季度加速增长 。 不过，AI业务扩张也带来了成本压力。公司第三季度调整后每股收益为0.57美元，低于分析师预期",
    "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "C3.ai第二财季收入同比下滑29%，撤回全年指引，盘后股价重挫16% | 财报见闻",
-   "link": "https://wallstreetcn.com/articles/3787226",
-   "time": "2026-12-03 06:00",
-   "published_at": "2026-12-02T22:00:37+00:00",
-   "summary": "企业AI软件公司C3 AI公布截至2026年10月31日的2027财年第二季度业绩，季度收入5324.5万美元，订阅收入5073.2万美元，占总收入95%。 但从同比看，公司仍处在明显收缩中， 季度营收较上年同期7514.7万美元下降约29%，订阅收入同比下降约28%。 C3 AI本季度GAAP净亏损8411.1万美元，较上年同期亏损1.05亿美元有所收窄 ；GAAP每股亏损0.52美元，非GAA",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "学术",
