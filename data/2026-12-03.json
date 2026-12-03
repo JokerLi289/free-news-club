@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-03 20:29",
+ "generated_at": "2026-12-03 21:22",
  "raw_total": 253,
  "source_status": {
   "华尔街见闻": "ok",
@@ -73,17 +73,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "亚马逊云技术大会要点：明年AI迎来“生产拐点”，抢占智能体“控制枢纽”，开源模型重返竞争",
-   "link": "https://wallstreetcn.com/articles/3787241",
-   "time": "2026-12-03 11:59",
-   "published_at": "2026-12-03T03:59:11+00:00",
-   "summary": "当地时间12月1日，AWS首席执行官Matt Garman在拉斯维加斯2026年re:Invent全球大会上宣布推出推理加速芯片系统Trainium3SR，更新了2027年下半年量产的Trainium4路线图，并发布了全新开源权重推理模型Amazon Ergo。 追风交易台消息，随后花旗、摩根大通与野村证券在12月2日相继发布研报指出， 随着推理成本下降及投资回报周期缩短，AWS正通过芯片、模型与",
-   "comment": "",
-   "score": 64
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Rethinking Document Indexing for LLM-based Analysis",
@@ -103,7 +92,18 @@
    "published_at": "2026-12-03T11:29:41+00:00",
    "summary": "欧洲央行12月进一步加息的可能性正在上升，但对于此后的政策方向，决策层仍存在明显分歧。通胀回落尚不足以消除价格压力，经济前景的不确定性也让欧洲央行难以提前确定紧缩节奏。 欧洲央行管理委员会成员Yannis Stournaras周四接受彭博采访时表示， 12月加息25个基点的概率较高，但之后的政策走向难以判断，主要原因是存在太多不确定性。他强调，欧洲央行将坚持数据依赖原则，不再提供前瞻性指引，并密切",
    "comment": "",
-   "score": 51
+   "score": 46
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
+   "link": "https://wallstreetcn.com/articles/3787298",
+   "time": "2026-12-03 21:20",
+   "published_at": "2026-12-03T13:20:26+00:00",
+   "summary": "美股2027年的走势，可能不再只是科技巨头驱动的单边行情，货币政策转向、行业盈利分化与估值重估，将共同决定市场能否打开新一轮上涨空间。 12月3日，据报道， 花旗集团预计，标普500指数未来12个月将升至8300点，较当前水平高约12%。该行认为，美联储紧缩周期有望在上半年见顶、下半年转向宽松，此前大幅调整的半导体股也可能因悲观预期得到充分释放而迎来反弹。 这一判断的依据在于，部分股票的跌幅已经明",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "快讯",
@@ -139,17 +139,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美元强势还能持续多久？美联储决议前，外汇市场加紧对冲",
-   "link": "https://wallstreetcn.com/articles/3787288",
-   "time": "2026-12-03 19:19",
-   "published_at": "2026-12-03T11:19:39+00:00",
-   "summary": "美国经济数据与美联储政策决议密集来袭，美元强势能否延续正面临检验，外汇市场也开始为潜在的剧烈波动支付更高成本。 据彭博报道， 交易员正以八个月来最高成本买入美元波动保护。衡量美元兑主要货币未来一周预期波动率的指标升破8%，为今年4月以来首次，单日涨幅创7月以来最大。 与此同时，交易员为对冲波动支付的溢价相对于近期实际波动率升至近两年高位，显示市场对短期汇率剧烈波动的担忧明显升温。 值得注意的是，彭",
-   "comment": "",
-   "score": 40
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -161,6 +150,17 @@
    "score": 37
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美元强势还能持续多久？美联储决议前，外汇市场加紧对冲",
+   "link": "https://wallstreetcn.com/articles/3787288",
+   "time": "2026-12-03 19:19",
+   "published_at": "2026-12-03T11:19:39+00:00",
+   "summary": "美国经济数据与美联储政策决议密集来袭，美元强势能否延续正面临检验，外汇市场也开始为潜在的剧烈波动支付更高成本。 据彭博报道， 交易员正以八个月来最高成本买入美元波动保护。衡量美元兑主要货币未来一周预期波动率的指标升破8%，为今年4月以来首次，单日涨幅创7月以来最大。 与此同时，交易员为对冲波动支付的溢价相对于近期实际波动率升至近两年高位，显示市场对短期汇率剧烈波动的担忧明显升温。 值得注意的是，彭",
+   "comment": "",
+   "score": 35
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
@@ -168,17 +168,6 @@
    "time": "2026-12-03 19:00",
    "published_at": "2026-12-03T11:00:00+00:00",
    "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Economy is Booming",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
-   "time": "2026-12-02 21:00",
-   "published_at": "2026-12-02T13:00:52+00:00",
-   "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
    "comment": "",
    "score": 34
   },
@@ -247,6 +236,17 @@
    "summary": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks ",
    "comment": "",
    "score": 33
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Economy is Booming",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
+   "time": "2026-12-02 21:00",
+   "published_at": "2026-12-02T13:00:52+00:00",
+   "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "财经深度",
