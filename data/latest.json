@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-04 00:24",
+ "generated_at": "2026-12-04 04:19",
  "raw_total": 253,
  "source_status": {
   "华尔街见闻": "ok",
@@ -81,7 +81,7 @@
    "published_at": "2026-12-03T14:35:32+00:00",
    "summary": "AI智能体的持续运行正在改变算力基础设施的需求，内存容量与使用效率有望成为下一轮竞争的关键，而这也给英伟达GPU之外的技术路线提供了切入机会。 12月3日，据彭博报道， 总部位于加州洛斯阿托斯的初创公司Majestic Labs联合创始人兼CEO Ofer Shacham表示，公司已获得超过6亿美元的客户订单，客户包括AI实验室、云计算服务商和金融机构等大型企业。 公司预计将于2027年下半年开始",
    "comment": "",
-   "score": 50
+   "score": 47
   },
   {
    "group": "快讯",
@@ -91,17 +91,6 @@
    "time": "2026-12-03 19:29",
    "published_at": "2026-12-03T11:29:41+00:00",
    "summary": "欧洲央行12月进一步加息的可能性正在上升，但对于此后的政策方向，决策层仍存在明显分歧。通胀回落尚不足以消除价格压力，经济前景的不确定性也让欧洲央行难以提前确定紧缩节奏。 欧洲央行管理委员会成员Yannis Stournaras周四接受彭博采访时表示， 12月加息25个基点的概率较高，但之后的政策走向难以判断，主要原因是存在太多不确定性。他强调，欧洲央行将坚持数据依赖原则，不再提供前瞻性指引，并密切",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指集体收跌，化工、量子技术爆发，恒指、恒科指齐跌1%，MINIMAX午后暴涨20%",
-   "link": "https://wallstreetcn.com/articles/3787246",
-   "time": "2026-12-03 16:26",
-   "published_at": "2026-12-03T08:26:01+00:00",
-   "summary": "12月3日，A股午后震荡下跌，三大股指集体收跌，量子科技概念股拉升，科大国创20CM涨停，化工集体爆发，江南化工等多股涨停，此前国务院国资委发布公告，组建中国特种化工集团有限公司。此外，网络安全、AI安全概念股继续活跃。科创50跌1%，受到算力硬件、芯片半导体等科技股的拖累。 港股全天低开低走，午后跌幅一度加剧，恒指、恒科指双双下跌1%，恒生生物科技指数逆势活跃，康方生物涨超10%。权重科网股多数",
    "comment": "",
    "score": 44
   },
@@ -125,7 +114,7 @@
    "published_at": "2026-12-03T14:45:43+00:00",
    "summary": "一场围绕加密货币安全性的恐慌迅速演变为跨资产抛售，投资者撤出风险资产、涌入避险资产，比特币单日暴跌、带动全球股市承压。 周四美股盘初，标普500指数跌0.60%，道琼斯工业平均指数跌0.79%，纳斯达克综合指数跌0.49%。 量子计算概念股Quantum X Labs涨212.5%， Quantum eMotion、Quantinuum、D-Wave Quantum、Quantum Computi",
    "comment": "",
-   "score": 41
+   "score": 38
   },
   {
    "group": "AI与数据",
@@ -141,13 +130,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "Nscale据报将IPO推迟至2027年，融资压力加剧：Anthropic合同需筹资300亿美元",
+   "link": "https://wallstreetcn.com/articles/3787315",
+   "time": "2026-12-04 03:32",
+   "published_at": "2026-12-03T19:32:35+00:00",
+   "summary": "英国新型云服务商Nscale Plc已将其首次公开募股（IPO）推迟至明年，该公司正面临更大压力，需要确保融资以履行对Anthropic PBC和微软等数据中心客户的承诺。 据彭博援引知情人士透露， Nscale正考虑在明年第一季度进行IPO，其中3月是最有可能的窗口。 他们表示，谈判仍在进行中，时间安排仍可能改变或提前。 这一推迟凸显出， 在投资者对全球人工智能基础设施建设的信心动摇之际，即便是",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "DeepSeek公布AI系统性风险管理政策，聚焦网络攻击、生化风险等四大领域",
    "link": "https://wallstreetcn.com/articles/3787303",
    "time": "2026-12-03 21:55",
    "published_at": "2026-12-03T13:55:34+00:00",
    "summary": "DeepSeek正将开源模型安全管理纳入制度化框架，首次系统披露覆盖模型全生命周期的系统性风险管理政策。 据界面12月3日报道，DeepSeek官网对外披露《DeepSeek AI系统性风险管理政策摘要》，发布日期为2026年12月。 该政策首次系统梳理模型全生命周期可能面临的风险，将网络攻击、化学与生物风险、有害操纵、失控列为四大重点风险，并建立相应的风险评估、缓解及发布审批机制。 DeepSe",
    "comment": "",
-   "score": 36
+   "score": 34
   },
   {
    "group": "快讯",
@@ -158,7 +158,7 @@
    "published_at": "2026-12-03T13:20:26+00:00",
    "summary": "美股2027年的走势，可能不再只是科技巨头驱动的单边行情，货币政策转向、行业盈利分化与估值重估，将共同决定市场能否打开新一轮上涨空间。 12月3日，据报道， 花旗集团预计，标普500指数未来12个月将升至8300点，较当前水平高约12%。该行认为，美联储紧缩周期有望在上半年见顶、下半年转向宽松，此前大幅调整的半导体股也可能因悲观预期得到充分释放而迎来反弹。 这一判断的依据在于，部分股票的跌幅已经明",
    "comment": "",
-   "score": 35
+   "score": 34
   },
   {
    "group": "财经深度",
@@ -239,17 +239,6 @@
   },
   {
    "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Economy is Booming",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
-   "time": "2026-12-02 21:00",
-   "published_at": "2026-12-02T13:00:52+00:00",
-   "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
-   "comment": "",
-   "score": 26
-  },
-  {
-   "group": "财经深度",
    "source": "Stratechery",
    "title": "AWS re:Invent, Structural Security, Ergo",
    "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
@@ -261,12 +250,34 @@
   },
   {
    "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Economy is Booming",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
+   "time": "2026-12-02 21:00",
+   "published_at": "2026-12-02T13:00:52+00:00",
+   "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "财经深度",
    "source": "Stratechery",
    "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
    "link": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
    "time": "2026-12-01 19:00",
    "published_at": "2026-12-01T11:00:00+00:00",
    "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Do Retirees Have Too Much Money in the Stock Market?",
+   "link": "https://awealthofcommonsense.com/2026/12/do-retirees-have-too-much-money-in-the-stock-market/",
+   "time": "2026-12-04 03:28",
+   "published_at": "2026-12-03T19:28:12+00:00",
+   "summary": "Why stock market allocations are are all time highs (and why that's here to stay). The post Do Retirees Have Too Much Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 24
   },
@@ -337,17 +348,6 @@
    "score": 15
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "How to Build Wealth Slowly",
-   "link": "https://awealthofcommonsense.com/2026/12/how-to-build-wealth-slowly/",
-   "time": "2026-12-01 23:22",
-   "published_at": "2026-12-01T15:22:58+00:00",
-   "summary": "The Costco cashier who is a millionaire. The post How to Build Wealth Slowly appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 15
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "How agents are reshaping software engineering",
@@ -372,11 +372,11 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: From Bonds to Buffers",
-   "link": "https://awealthofcommonsense.com/2026/11/talk-your-book-from-bonds-to-buffers/",
-   "time": "2026-11-30 21:00",
-   "published_at": "2026-11-30T13:00:27+00:00",
-   "summary": "On today’s show we speak to Andrew Nelson of Innovator from Goldman Sachs Asset Management about the boom in structured product ETFs, how buffer ETFs were born, why income funds are in such high deman",
+   "title": "How to Build Wealth Slowly",
+   "link": "https://awealthofcommonsense.com/2026/12/how-to-build-wealth-slowly/",
+   "time": "2026-12-01 23:22",
+   "published_at": "2026-12-01T15:22:58+00:00",
+   "summary": "The Costco cashier who is a millionaire. The post How to Build Wealth Slowly appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 14
   },
