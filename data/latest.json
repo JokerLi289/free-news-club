@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-03 21:22",
+ "generated_at": "2026-12-03 22:22",
  "raw_total": 253,
  "source_status": {
   "华尔街见闻": "ok",
@@ -86,22 +86,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "DeepSeek公布AI系统性风险管理政策，聚焦网络攻击、生化风险等四大领域",
+   "link": "https://wallstreetcn.com/articles/3787303",
+   "time": "2026-12-03 21:55",
+   "published_at": "2026-12-03T13:55:34+00:00",
+   "summary": "DeepSeek正将开源模型安全管理纳入制度化框架，首次系统披露覆盖模型全生命周期的系统性风险管理政策。 据界面12月3日报道，DeepSeek官网对外披露《DeepSeek AI系统性风险管理政策摘要》，发布日期为2026年12月。 该政策首次系统梳理模型全生命周期可能面临的风险，将网络攻击、化学与生物风险、有害操纵、失控列为四大重点风险，并建立相应的风险评估、缓解及发布审批机制。 DeepSe",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "央行管委：欧央行12月加息25基点可能性很高，明年走势仍难判断",
    "link": "https://wallstreetcn.com/articles/3787289",
    "time": "2026-12-03 19:29",
    "published_at": "2026-12-03T11:29:41+00:00",
    "summary": "欧洲央行12月进一步加息的可能性正在上升，但对于此后的政策方向，决策层仍存在明显分歧。通胀回落尚不足以消除价格压力，经济前景的不确定性也让欧洲央行难以提前确定紧缩节奏。 欧洲央行管理委员会成员Yannis Stournaras周四接受彭博采访时表示， 12月加息25个基点的概率较高，但之后的政策走向难以判断，主要原因是存在太多不确定性。他强调，欧洲央行将坚持数据依赖原则，不再提供前瞻性指引，并密切",
-   "comment": "",
-   "score": 46
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
-   "link": "https://wallstreetcn.com/articles/3787298",
-   "time": "2026-12-03 21:20",
-   "published_at": "2026-12-03T13:20:26+00:00",
-   "summary": "美股2027年的走势，可能不再只是科技巨头驱动的单边行情，货币政策转向、行业盈利分化与估值重估，将共同决定市场能否打开新一轮上涨空间。 12月3日，据报道， 花旗集团预计，标普500指数未来12个月将升至8300点，较当前水平高约12%。该行认为，美联储紧缩周期有望在上半年见顶、下半年转向宽松，此前大幅调整的半导体股也可能因悲观预期得到充分释放而迎来反弹。 这一判断的依据在于，部分股票的跌幅已经明",
    "comment": "",
    "score": 44
   },
@@ -139,6 +139,17 @@
    "score": 44
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "花旗展望2027年美股：标普500看至8300点，周期股将接棒、芯片股“最坏时刻已过”",
+   "link": "https://wallstreetcn.com/articles/3787298",
+   "time": "2026-12-03 21:20",
+   "published_at": "2026-12-03T13:20:26+00:00",
+   "summary": "美股2027年的走势，可能不再只是科技巨头驱动的单边行情，货币政策转向、行业盈利分化与估值重估，将共同决定市场能否打开新一轮上涨空间。 12月3日，据报道， 花旗集团预计，标普500指数未来12个月将升至8300点，较当前水平高约12%。该行认为，美联储紧缩周期有望在上半年见顶、下半年转向宽松，此前大幅调整的半导体股也可能因悲观预期得到充分释放而迎来反弹。 这一判断的依据在于，部分股票的跌幅已经明",
+   "comment": "",
+   "score": 41
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
@@ -148,17 +159,6 @@
    "summary": "How $1,500 could qualify every company in the world, why customers hate the model selector, and how Clay is building go-to-market infrastructure for every agent",
    "comment": "",
    "score": 37
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美元强势还能持续多久？美联储决议前，外汇市场加紧对冲",
-   "link": "https://wallstreetcn.com/articles/3787288",
-   "time": "2026-12-03 19:19",
-   "published_at": "2026-12-03T11:19:39+00:00",
-   "summary": "美国经济数据与美联储政策决议密集来袭，美元强势能否延续正面临检验，外汇市场也开始为潜在的剧烈波动支付更高成本。 据彭博报道， 交易员正以八个月来最高成本买入美元波动保护。衡量美元兑主要货币未来一周预期波动率的指标升破8%，为今年4月以来首次，单日涨幅创7月以来最大。 与此同时，交易员为对冲波动支付的溢价相对于近期实际波动率升至近两年高位，显示市场对短期汇率剧烈波动的担忧明显升温。 值得注意的是，彭",
-   "comment": "",
-   "score": 35
   },
   {
    "group": "财经深度",
@@ -271,17 +271,6 @@
    "score": 24
   },
   {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "My Essay on Michael Levin in LIFE",
-   "link": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
-   "time": "2026-12-02 21:57",
-   "published_at": "2026-12-02T13:57:37+00:00",
-   "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
@@ -300,6 +289,17 @@
    "time": "2026-11-30 03:00",
    "published_at": "2026-11-30T03:00:01+08:00",
    "summary": "国家统计局 2026年11月 为保障妇女合法权益、促进男女平等和妇女全面发展，我国于2021年颁布实施《中国妇女发展纲要（2021—2030年）》（以下简称《纲要》）。在《纲要》实施中期节点，国家统计局根据《纲要》规定，汇总相关部门数据资料，从妇女健康、教育、经济、决策和管理、社会保障、家庭建设、环境、法律等...",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "My Essay on Michael Levin in LIFE",
+   "link": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
+   "time": "2026-12-02 21:57",
+   "published_at": "2026-12-02T13:57:37+00:00",
+   "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
    "comment": "",
    "score": 16
   },
