@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-03 18:21",
+ "generated_at": "2026-12-03 19:20",
  "raw_total": 253,
  "source_status": {
   "华尔街见闻": "ok",
@@ -108,24 +108,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月3日",
-   "link": "https://wallstreetcn.com/articles/3787227",
-   "time": "2026-12-03 07:14",
-   "published_at": "2026-12-02T23:14:36+00:00",
-   "summary": "华见早安之声 要闻精选 中国 李强 会见 世行、IMF和世贸组织负责人 ： 加强逆周期调节，扩大内需与开放。 市场监管总局 ： 强化重点领域反垄断监管执法 ，加强算法共谋、“全网最低价”“扼杀式收购”等新型行为研究，规制各类违法违规行为。 工信部 拟制定人形机器人伦理强制国标： 禁止诱导用户产生情感依赖。 DeepSeek 披露， 昇腾950DT推理性能约为B200四成。 海外 美国11月ADP就",
+   "title": "A股三大股指集体收跌，化工、量子技术爆发，恒指、恒科指齐跌1%，MINIMAX午后暴涨20%",
+   "link": "https://wallstreetcn.com/articles/3787246",
+   "time": "2026-12-03 16:26",
+   "published_at": "2026-12-03T08:26:01+00:00",
+   "summary": "12月3日，A股午后震荡下跌，三大股指集体收跌，量子科技概念股拉升，科大国创20CM涨停，化工集体爆发，江南化工等多股涨停，此前国务院国资委发布公告，组建中国特种化工集团有限公司。此外，网络安全、AI安全概念股继续活跃。科创50跌1%，受到算力硬件、芯片半导体等科技股的拖累。 港股全天低开低走，午后跌幅一度加剧，恒指、恒科指双双下跌1%，恒生生物科技指数逆势活跃，康方生物涨超10%。权重科网股多数",
    "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "黄仁勋再赴国会作证前，纳指期货下跌，AI颠覆密码学恐慌，量子计算盘前普涨，比特币暴跌11%带崩加密货币板块，黄金再上3700美元",
-   "link": "https://wallstreetcn.com/articles/3787263",
-   "time": "2026-12-03 18:06",
-   "published_at": "2026-12-03T10:06:40+00:00",
-   "summary": "英伟达CEO黄仁勋将再次出席国会听证会，多项影响利率前景的关键经济数据也即将公布，市场观望情绪升温。 周四，美股三大股指期货短线跳水，纳指期货跌约0.7%，标普500指数期货跌超0.7%。 美股量子计算概念股盘前走高，IonQ涨超9%，D-Wave Quantum涨超7%，IBM涨近4%。网络安全板块同步走强，Cloudflare涨近10%，派拓网络涨超7%，CrowdStrike涨超6%。加密货",
-   "comment": "",
-   "score": 53
+   "score": 44
   },
   {
    "group": "快讯",
@@ -136,7 +125,7 @@
    "published_at": "2026-12-03T07:40:36+00:00",
    "summary": "大模型竞争正从参数规模和文本生成能力，进一步延伸至复杂任务执行与多模态内容创作，模型迭代带来的技术想象空间也持续影响AI公司的市场估值。 12月3日，MiniMax港股午后一度上涨近22%，市场对其新一代大模型M4的关注迅速升温。据彭博援引交易员称，X平台上多个用户发帖表示提前获得MiniMax M4模型的使用权限，多名不同用户发布的帖文对该模型给予积极评价，尤其肯定其3D生成能力。 这些用户普遍",
    "comment": "",
-   "score": 46
+   "score": 44
   },
   {
    "group": "学术",
@@ -148,6 +137,17 @@
    "summary": "arXiv:2612.02458v1 Announce Type: new Abstract: Several major recent breakthroughs in mathematics were enabled by machine-driven, large-scale autoformalization of mathematics, with the translation of whole papers and textbooks into machine-checked libraries. However, there remains an open problem of verifying that the two representations, a natural-language (NL) source and a formal-language (FL) library, are equivalent. We model the pairing as a bipartite knowledge graph (KG) whose cross-edges, labeled \\emph{formalizes}, link NL statement(s) to the corresponding FL declaration(s). We study the recovery and generation of these cross-edges as a link-prediction problem. Recovery predicts human-labeled cross-edges between existing NL-FL corpora; generation is autoformalization of NL that produces these cross-edges together with the formal declarations. These problems are particularly challenging as they may be sparse and many-to-many: a statement may be split into several declarations, a declaration may serve several statements, and many vertices may have no counterpart. We leverage community-developed projects with labeled \\LaTeX{} (NL) and Lean (FL) cross-edges to train a model combining gradient-boosted edge scores, a global assignment that may leave a statement unmatched, and deferral of uncertain edges to an LLM. Across six projects, our pipeline improves edge precision and $F_1$ over an LLM-only baseline at less than half of its API cost, and it transfers to improved formalization of research mathematics.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "黄仁勋再战国会，纳指期货下跌，AI恐颠覆密码学，量子计算盘前普涨，比特币重挫，黄金再上3700美元",
+   "link": "https://wallstreetcn.com/articles/3787263",
+   "time": "2026-12-03 18:31",
+   "published_at": "2026-12-03T10:31:07+00:00",
+   "summary": "英伟达CEO黄仁勋将再次出席国会听证会，多项影响利率前景的关键经济数据也即将公布，市场观望情绪升温。 周四，美股三大股指期货短线跳水，纳指期货跌约0.7%，标普500指数期货跌超0.7%。 美股量子计算概念股盘前走高，IonQ涨超9%，D-Wave Quantum涨超7%，IBM涨近4%。网络安全板块同步走强，Cloudflare涨近10%，派拓网络涨超7%，CrowdStrike涨超6%。加密货",
+   "comment": "",
+   "score": 43
   },
   {
    "group": "AI与数据",
@@ -163,11 +163,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "AWS re:Invent, Structural Security, Ergo",
-   "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-   "time": "2026-12-02 19:00",
-   "published_at": "2026-12-02T11:00:00+00:00",
-   "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+   "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+   "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+   "time": "2026-12-03 19:00",
+   "published_at": "2026-12-03T11:00:00+00:00",
+   "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
    "comment": "",
    "score": 34
   },
@@ -251,13 +251,24 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
+   "title": "AWS re:Invent, Structural Security, Ergo",
+   "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+   "time": "2026-12-02 19:00",
+   "published_at": "2026-12-02T11:00:00+00:00",
+   "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
    "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
    "link": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
    "time": "2026-12-01 19:00",
    "published_at": "2026-12-01T11:00:00+00:00",
    "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
    "comment": "",
-   "score": 25
+   "score": 24
   },
   {
    "group": "财经深度",
@@ -355,17 +366,6 @@
    "time": "2026-11-30 09:30",
    "published_at": "2026-11-30T09:30:01+08:00",
    "summary": "国家统计局服务业调查中心中国物流与采购联合会 一、中国制造业采购经理指数运行情况 11月份，制造业采购经理指数（PMI）为49.4%，比上月上升0.1个百分点，制造业景气水平略有回升。 从企业规模看，大型企业PMI为49.6%，比上月下降0.6个百分点；中、小型企业PMI分别为49.8%和47.8%，比上月上升1.4个和0...",
-   "comment": "",
-   "score": 14
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "Agentic Commerce and Cart Construction",
-   "link": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/",
-   "time": "2026-11-30 19:00",
-   "published_at": "2026-11-30T11:00:00+00:00",
-   "summary": "Agentic commerce is misunderstood: the purchase isn't the point; having a partner who solves problems — and constructs carts — is the future, and Meta's big opportunity.",
    "comment": "",
    "score": 14
   },
