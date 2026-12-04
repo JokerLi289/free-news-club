@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-04 14:24",
+ "generated_at": "2026-12-04 15:17",
  "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
@@ -59,7 +59,7 @@
    "published_at": "2026-12-04T05:46:51+00:00",
    "summary": "AI大模型股MiniMax延续周四大涨势头，早盘一度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。 12月5日，A股三大股指盘初集体上涨，创业板涨超1%，盘中纷纷回落转跌，创业板一度跌超2%，午后进一步下跌，创业板跌超3%，白酒、稳定币概念、农业、半导体等少数板块逆势走强，AI硬件冲高下跌，光模块、光芯片、存储芯片等集体下跌，化工、基本金属、",
    "comment": "",
-   "score": 72
+   "score": 71
   },
   {
    "group": "快讯",
@@ -70,7 +70,7 @@
    "published_at": "2026-12-04T05:23:04+00:00",
    "summary": "信贷利差走阔、金属价格下跌、收益率曲线趋平，多项软数据指标同步承压，将美联储推至历史上曾多次触发政策转向的关口。这意味着继续加息的空间可能正在收窄：联储至少需要考虑暂停加息，并警惕在经济与市场压力持续恶化时转向降息。 彭博宏观策略师Simon White指出，一项追踪软数据压力的信号已于近期触发。历史数据显示，该信号激活后，联邦基金利率通常在1至2个月内见顶并开始下行。 2025年的情形提供了最近",
    "comment": "",
-   "score": 69
+   "score": 68
   },
   {
    "group": "学术",
@@ -82,6 +82,17 @@
    "summary": "arXiv:2612.04893v1 Announce Type: new Abstract: Dynamic graph search combines property selection with traversal and ranking while vertices, edges, and properties change. Adjacency-oriented storage supports efficient neighbor lookup, but selective queries need additional access paths whose construction and maintenance can be costly. We present Graph Learned Index (GLI), which builds learned indexes for graph-wide selection and vertex-local edge filtering. Piecewise-linear models predict property-entry positions within each index to narrow lookup. Buffered changes remain searchable to keep results current as graph connections and values change. To support traversal and exact graph-distance k-nearest-neighbor (kNN) search, GLI uses element identifiers to connect property entries to current graph data in hybrid edge/vertex storage. Experiments on basic graphs, an LDBC property graph, and road networks show gains in selective search and index construction. GLI returns complete adjacency lists 1.45 to 3.24 times faster than AsterDB. It reduces LDBC edge-range and two-hop query latency by up to 118.6 times and 15.5 times relative to Neo4j. On the large USA road network, its graph-distance kNN index builds 27.4 times faster with 6.06 times lower peak memory use than KNN-Index.",
    "comment": "",
    "score": 68
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI信仰松动、比特币血崩、加息预期升温，全球市场突然变天",
+   "link": "https://wallstreetcn.com/articles/3787355",
+   "time": "2026-12-04 14:29",
+   "published_at": "2026-12-04T06:29:10+00:00",
+   "summary": "多重利空共振之下，全球股市近期的反弹戛然而止。受OpenAI营收失速、加密货币惨烈抛售以及美联储加息预期再度升温的联合冲击，投资者对人工智能交易的持久性及宏观经济稳定性的担忧被重新点燃。 周五亚洲交易时段，美国股指期货与亚洲股市大幅下挫。以科技股为主的Nasdaq 100指数期货下跌2.6%，标普500指数期货下跌1.3%。在亚洲市场，韩国Kospi指数重挫5%，回吐了此前一度将其推入技术性牛市的",
+   "comment": "",
+   "score": 64
   },
   {
    "group": "学术",
@@ -125,18 +136,7 @@
    "published_at": "2026-12-04T05:48:40+00:00",
    "summary": "11月美国非农就业报告即将发布，市场正面临华尔街降温预期与特朗普极度乐观表态之间的巨大落差。作为美联储12月利率决议前的最后一份关键数据，今夜的非农表现将直接决定市场的近期走向与美联储未来的政策路径。 据《华尔街日报》报道，特朗普周四透露，美联储主席沃什在当天的通话中对其赞叹经济与就业数据的强劲。特朗普称，沃什向其表示当前的经济状况“百年未见”，并暗示即将公布的就业数据将达到“前所未见”的水平。 ",
    "comment": "",
-   "score": 53
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
-   "link": "https://wallstreetcn.com/articles/3787342",
-   "time": "2026-12-04 14:02",
-   "published_at": "2026-12-04T06:02:24+00:00",
-   "summary": "据《华尔街日报》12月3日报道，OpenAI 11月的年化收入约为500亿美元，与9月底的水平基本持平，较公司自己为第四季度设定的内部预期低近20%。这一财务表现使其在筹备潜在上市之际，面临着改善财务状况的巨大压力。 据报道，知情人士透露， 若以500亿美元约为内部目标的八成倒推，OpenAI第四季度的内部预期应在620亿美元左右。 导致销售放缓的主要原因是最新模型GPT-6.2的市场反响平淡。今",
-   "comment": "",
-   "score": 44
+   "score": 52
   },
   {
    "group": "快讯",
@@ -185,13 +185,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "AI编程独角兽Cognition完成新一轮融资，3个月内估值从480亿飙至780亿美元",
-   "link": "https://wallstreetcn.com/articles/3787344",
-   "time": "2026-12-04 12:35",
-   "published_at": "2026-12-04T04:35:06+00:00",
-   "summary": "人工智能编程初创公司Cognition宣布完成超30亿美元的新一轮融资，估值达到780亿美元，正式跻身全球最具价值的初创企业第一梯队。 综合TechCrunch、彭博社报道，这一估值较三个月前的480亿美元实现了大幅跃升。在此期间， 该公司的年化营收运转率（ARR）从近9亿美元激增至14亿美元以上 ，强劲的商业化表现成为支撑其估值飙升的核心动力。 此次融资凸显了资本市场对AI软件开发工具的强烈追捧",
+   "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
+   "link": "https://wallstreetcn.com/articles/3787342",
+   "time": "2026-12-04 14:02",
+   "published_at": "2026-12-04T06:02:24+00:00",
+   "summary": "据《华尔街日报》12月3日报道，OpenAI 11月的年化收入约为500亿美元，与9月底的水平基本持平，较公司自己为第四季度设定的内部预期低近20%。这一财务表现使其在筹备潜在上市之际，面临着改善财务状况的巨大压力。 据报道，知情人士透露， 若以500亿美元约为内部目标的八成倒推，OpenAI第四季度的内部预期应在620亿美元左右。 导致销售放缓的主要原因是最新模型GPT-6.2的市场反响平淡。今",
    "comment": "",
-   "score": 37
+   "score": 43
   },
   {
    "group": "财经深度",
