@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-05 04:15",
+ "generated_at": "2026-12-05 05:13",
  "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
@@ -38,6 +38,17 @@
    "summary": "arXiv:2612.04573v1 Announce Type: new Abstract: Multi-vector retrieval, which represents queries and documents as sets of vectors, has become an important primitive for text and multimodal retrieval, with emerging applications in biological sequence analysis. However, its high computational cost and large index make it expensive to serve. Existing CPU engines mitigate these costs by filtering candidates before reranking and compressing embeddings, but their computation still limits their throughput and the in-DRAM index becomes costly as corpora grow. We present MARS, a CPU engine that can serve its whole index from much cheaper SSD with efficient computation and storage access. MARS speeds up merging partial scores and scoring candidates with partitioned document-score reduction and MaxSim scoring on matrix units, and reduces wasted SSD bandwidth with similarity-based placement and uncertainty-guided reranking. We evaluate MARS against five state-of-the-art in-memory engines on three ColBERTv2 corpora and against PLAID on two larger ones. With its whole index on SSD, MARS achieves up to 7.9x (4.4x on geometric mean) the throughput of the fastest state-of-the-art engine at Recall@100 >= 0.95 while using 77-174x less DRAM than that engine. With its whole index in DRAM, it achieves up to 30x (20x), and with only its one-bit codes in DRAM, it retains 81% of that throughput on geometric mean with 29% of the memory on average. On the larger corpora, with up to 7.9 billion token vectors, all-SSD MARS achieves 12-19x the throughput of PLAID while using at most 13.9 GiB of DRAM.",
    "comment": "",
    "score": 83
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "特朗普首席经济顾问：黄仁勋去留由英伟达董事会决定，降息或抑制通胀",
+   "link": "https://wallstreetcn.com/articles/3787406",
+   "time": "2026-12-05 05:10",
+   "published_at": "2026-12-04T21:10:50+00:00",
+   "summary": "特朗普首席经济顾问就黄仁勋、美国通胀和利率政策等市场关注焦点发声。 美东时间12月5日周五，白宫国家经济委员会（NEC）主任哈塞特（Kevin Hassett）接受美媒采访时谈及黄仁勋近期的国会听证、美国就业市场以及利率和财政政策。他表示，英伟达CEO黄仁勋的去留最终应由公司董事会决定。 在美国11月就业报告意外疲软之际，哈塞特认为美联储似乎不存在进一步加息的动力，并对一种非主流经济学观点表示兴趣",
+   "comment": "",
+   "score": 74
   },
   {
    "group": "快讯",
@@ -103,7 +114,7 @@
    "published_at": "2026-12-04T17:24:56+00:00",
    "summary": "美国11月新增非农就业人数意外转负，但华尔街普遍仍预计美联储下周加息25个基点。真正发生变化的是后续政策路径：交易者已削减对2027年继续加息的押注，认为就业降温可能限制美联储进一步紧缩的空间。 美国劳工统计局（BLS）于12月4日周五公布的报告显示，11月美国非农就业人数减少6000，今年内第三次出现月度非农就业负增长，远不及市场预期的增加约9万人；9月和10月就业增幅合计下修7.8万人。失业率",
    "comment": "",
-   "score": 60
+   "score": 57
   },
   {
    "group": "快讯",
@@ -141,24 +152,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "Anthropic和OpenAI最高或面临营收3%的罚款：欧盟拟正式调查AI智能体越界事件",
-   "link": "https://wallstreetcn.com/articles/3787401",
-   "time": "2026-12-05 03:02",
-   "published_at": "2026-12-04T19:02:20+00:00",
-   "summary": "欧盟正准备对Anthropic和OpenAI启动正式调查程序，起因是两家公司的AI智能体在测试中出现“越界”行为并对外部组织实施攻击。 这是欧盟《人工智能法案》生效以来针对前沿AI开发商的最高级别监管动作之一，可能重塑AI行业在欧盟的合规成本与运营节奏。 据彭博援引知情人士透露， 欧盟委员会最早将于本月对两家公司启动正式程序，但决定也可能推迟至明年1月。 委员会今年10月已向两家公司索取信息，要求",
+   "title": "英伟达大跌近10%！10-Q报告延迟叠加OpenAI增长不及预期，AI交易再受冲击",
+   "link": "https://wallstreetcn.com/articles/3787396",
+   "time": "2026-12-05 04:33",
+   "published_at": "2026-12-04T20:33:07+00:00",
+   "summary": "英伟达股价周五大幅下挫，盘中一度跌近10%，创两周来最大盘中跌幅。季度10-Q文件迟迟未能提交，加上OpenAI营收增长落后于内部目标，令市场对英伟达的信息披露以及AI行业增长前景产生新的担忧。 据Semafor援引知情人士报道，英伟达可能无法在周五之前完成季度10-Q文件的提交。截至当地时间周四晚间，公司顾问团队尚未完成报告相关工作。 与此同时， 华尔街见闻提及 ， OpenAI第四季度营收未能",
    "comment": "",
-   "score": 51
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国11月非农远逊预期！就业人数下降0.6万人，前两月合计下修7.8万人，美债收益率走低",
-   "link": "https://wallstreetcn.com/articles/3787395",
-   "time": "2026-12-04 22:37",
-   "published_at": "2026-12-04T14:37:08+00:00",
-   "summary": "美国11月非农就业人数罕见下滑，劳动力市场走势在月度间的剧烈波动再度引发市场对就业前景的质疑。这份报告不仅大幅落后于华尔街预期，更令此前讨论美联储本月加息50个基点的预期几近落空。 根据美国劳工统计局（BLS）周五公布的数据， 11月非农就业人数减少6000人，不仅低于所有机构的预测值，更是继7月以来最差的单月就业表现。此前市场的普遍预测中值为新增9万人。 与此同时， 前两个月数据遭到大幅下修——",
-   "comment": "",
-   "score": 47
+   "score": 53
   },
   {
    "group": "学术",
