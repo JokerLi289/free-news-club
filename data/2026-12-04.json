@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-04 13:16",
- "raw_total": 223,
+ "generated_at": "2026-12-04 14:24",
+ "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -13,53 +13,86 @@
   "Latent Space": "ok",
   "Data Engineering Weekly": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "cached",
+  "arXiv cs.LG": "ok",
   "arXiv cs.DB": "ok"
  },
  "items": [
   {
    "group": "学术",
    "source": "arXiv cs.DB",
-   "title": "Prune First, Optimize Globally: Scalable Semantic Query Processing with UniBays",
-   "link": "https://arxiv.org/abs/2612.02918",
+   "title": "ReGenSQL: A Hybrid Query Rewrite Framework with Genetic Improvement and Large Language Models",
+   "link": "https://arxiv.org/abs/2612.04539",
    "time": "2026-12-04 13:00",
    "published_at": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.02918v1 Announce Type: new Abstract: Semantic database systems extend SQL with foundation-model inference over unstructured data, but scaling mixed relational-semantic queries remains bottlenecked by a massive time-scale gap: relational operators run in nanoseconds to microseconds, whereas frontier LLMs take seconds per call at high monetary cost. Existing engines apply over-parameterized generative models to discrete relational predicates (Booleans, Enums, and Scores) and optimize semantic operators in isolation without global quality control. We present UniBays, a scalable semantic database system that couples high-throughput, non-generative decision models with principled pruning and global optimization. Because decision models still lag relational operators and output uncalibrated raw scores, UniBays executes queries in three stages: (1) Yannakakis-inspired relational reduction over the query skeleton to eliminate unqualified tuples before semantic evaluation; (2) a reusable, proposition-based semantic index that derives record-level necessary conditions to screen candidates across queries and data snapshots; and (3) a quality-aware global optimizer over Boolean query lineage that uses online score-bin calibration, batched inference, and selective frontier-LLM escalation to jointly minimize cost and latency under query-level precision and recall targets. Evaluated on SemBench and two new workloads (Shelob-Maintenance and Shelob-Ops built on TPC-DS) against Palimpzest, LOTUS, and SEMA, UniBays achieves the lowest latency on all 21 SemBench queries (56.8x-82.4x faster, 3.2x-7.9x cheaper, and highest mean quality at 0.858). On Shelob--whose multi-join candidate spaces reach over a billion combinations and where baselines hit the 2,000 s timeout on most queries--UniBays completes all 27 query instances in 5.8-209.4 s with F1 scores of 0.77-1.00.",
+   "summary": "arXiv:2612.04539v1 Announce Type: new Abstract: Optimising SQL query execution remains a core challenge in relational database systems, as semantically equivalent queries can differ in runtime by several orders of magnitude. Traditional optimisers often misestimate costs and fail to explore the full transformation space, while recent Large Language Model (LLM)-based approaches generate promising rewrites but typically settle on a single candidate without systematic search. This work presents ReGenSQL, a hybrid framework that integrates Genetic Improvement (GI) with retrieval-augmented LLM guidance to explore query rewrites more effectively. ReGenSQL leverages Apache Calcite's verified transformation rules to ensure semantic correctness, uses R-Bot to seed diverse LLM-informed candidates, and applies evolutionary search to refine rewrites under fitness functions based on either estimated or actual execution cost. Evaluation on the TPC-H benchmark demonstrates that ReGenSQL achieves a clear trade-off between efficiency and effectiveness. In effectiveness-focused settings, the LLM+GI variant with execution latency fitness reduces execution time by 50.5% on average, with 39.7% median and 91.0% 75th-percentile latency, surpassing state-of-the-art systems in both query coverage and number of improvements. In efficiency-focused settings, the GI-only configuration attains a mean rewrite latency of just 5s, nearly 36x faster than the baseline, while still delivering competitive performance gains without the computational and monetary overhead of LLMs. Evaluations on DSB and JOB further demonstrate transfer beyond TPC-H, with ReGenSQL improving up to 50.0% and 23.0% of queries, respectively, versus 13.16% and 3.54% for the baseline. Overall, our findings demonstrate that GI alone is a strong optimisation strategy and that LLM guidance provides situational benefits, making ReGenSQL a robust and adaptable approach to SQL query rewriting.",
+   "comment": "",
+   "score": 84
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "MARS: Multi-Vector Retrieval with Fine-Grained Filtering on CPUs and SSDs",
+   "link": "https://arxiv.org/abs/2612.04573",
+   "time": "2026-12-04 13:00",
+   "published_at": "2026-12-04T05:00:00+00:00",
+   "summary": "arXiv:2612.04573v1 Announce Type: new Abstract: Multi-vector retrieval, which represents queries and documents as sets of vectors, has become an important primitive for text and multimodal retrieval, with emerging applications in biological sequence analysis. However, its high computational cost and large index make it expensive to serve. Existing CPU engines mitigate these costs by filtering candidates before reranking and compressing embeddings, but their computation still limits their throughput and the in-DRAM index becomes costly as corpora grow. We present MARS, a CPU engine that can serve its whole index from much cheaper SSD with efficient computation and storage access. MARS speeds up merging partial scores and scoring candidates with partitioned document-score reduction and MaxSim scoring on matrix units, and reduces wasted SSD bandwidth with similarity-based placement and uncertainty-guided reranking. We evaluate MARS against five state-of-the-art in-memory engines on three ColBERTv2 corpora and against PLAID on two larger ones. With its whole index on SSD, MARS achieves up to 7.9x (4.4x on geometric mean) the throughput of the fastest state-of-the-art engine at Recall@100 >= 0.95 while using 77-174x less DRAM than that engine. With its whole index in DRAM, it achieves up to 30x (20x), and with only its one-bit codes in DRAM, it retains 81% of that throughput on geometric mean with 29% of the memory on average. On the larger corpora, with up to 7.9 billion token vectors, all-SSD MARS achieves 12-19x the throughput of PLAID while using at most 13.9 GiB of DRAM.",
    "comment": "",
    "score": 83
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Where Should the Vectors Live? Locality-Aware Retrieval for RAG on Geo-Distributed SQL",
+   "link": "https://arxiv.org/abs/2611.38297",
+   "time": "2026-12-04 13:00",
+   "published_at": "2026-12-04T05:00:00+00:00",
+   "summary": "arXiv:2611.38297v2 Announce Type: replace Abstract: Enterprise retrieval-augmented generation (RAG) increasingly runs vector search inside geo-distributed SQL databases, where the corpus is fresh, transactional, and subject to data-residency rules. Where the vectors live relative to their users then decides retrieval latency, freshness, and compliance. We compare five placement strategies on a three-region deployment of a commercially available geo-distributed SQL database with emulated wide-area latency and its native vector index: a centralized table, follower reads, a global table, and home-region partitioning searched globally or locally. The workload is 20,963 SQuAD passages with real questions. Approximate nearest neighbor search amplifies network distance: a remote top-10 query costs 4.2 round trips beyond its local cost, so medians span 6.4 ms to over 700 ms (112x) across strategies that differ only in placement. Local strategies pay elsewhere, in staleness, write latency, or missed answers. We propose LARR, a locality-aware retrieval router that searches the home partition first and escalates to a cross-region fan-out only when the best local distance exceeds a calibrated threshold. With 90% of questions issued from the answer's home region, LARR matches the fan-out's hit@10 (70.7% vs. 70.5%; 95% CI of the difference [-1.4, +1.9] points) at 5.9x lower mean latency. The result holds live on held-out questions, with production-style three-node-per-region replication, and on three real cloud regions (6.1x). With a second, transformer-based embedding model, LARR matches the fan-out at 3.5x lower latency, and its throughput advantage persists under concurrent load. A replicated centroid sketch (LARR-S) sharpens escalation when locality is weaker. We also report a pitfall with partitioned vector indexes.",
+   "comment": "",
+   "score": 74
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股盘中集体下跌，创业板跌近2%，白酒大涨，算力硬件齐跌，恒科指跌近1%，MiniMax暴涨30%",
+   "title": "A股午后进一步下跌，创业板跌4%，白酒大涨，算力硬件齐跌，恒科指跌超1%，MiniMax涨幅收窄至15%",
    "link": "https://wallstreetcn.com/articles/3787338",
-   "time": "2026-12-04 12:08",
-   "published_at": "2026-12-04T04:08:37+00:00",
-   "summary": "AI大模型股MiniMax延续周四大涨势头，早盘一度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。 12月5日，A股早盘高开低开，三大股指盘初集体上涨，创业板涨超1%，盘中纷纷回落转跌，创业板一度跌超2%，白酒、稳定币概念、农业、半导体等少数板块逆势走强，AI硬件冲高下跌，光模块、光芯片、存储芯片等集体下跌，化工、基本金属、电池产业链等纷纷下",
+   "time": "2026-12-04 13:46",
+   "published_at": "2026-12-04T05:46:51+00:00",
+   "summary": "AI大模型股MiniMax延续周四大涨势头，早盘一度飙涨超40%，此前新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。 12月5日，A股三大股指盘初集体上涨，创业板涨超1%，盘中纷纷回落转跌，创业板一度跌超2%，午后进一步下跌，创业板跌超3%，白酒、稳定币概念、农业、半导体等少数板块逆势走强，AI硬件冲高下跌，光模块、光芯片、存储芯片等集体下跌，化工、基本金属、",
    "comment": "",
-   "score": 81
+   "score": 72
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储面临终极抉择 ！现在转向，还是眼看美股暴跌33%？",
+   "link": "https://wallstreetcn.com/articles/3787349",
+   "time": "2026-12-04 13:23",
+   "published_at": "2026-12-04T05:23:04+00:00",
+   "summary": "信贷利差走阔、金属价格下跌、收益率曲线趋平，多项软数据指标同步承压，将美联储推至历史上曾多次触发政策转向的关口。这意味着继续加息的空间可能正在收窄：联储至少需要考虑暂停加息，并警惕在经济与市场压力持续恶化时转向降息。 彭博宏观策略师Simon White指出，一项追踪软数据压力的信号已于近期触发。历史数据显示，该信号激活后，联邦基金利率通常在1至2个月内见顶并开始下行。 2025年的情形提供了最近",
+   "comment": "",
+   "score": 69
   },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
-   "title": "Rewind-HNSW: Memory-Efficient Rewindable HNSW",
-   "link": "https://arxiv.org/abs/2612.03064",
+   "title": "GLI: Graph Learned Index for Dynamic Graph Search",
+   "link": "https://arxiv.org/abs/2612.04893",
    "time": "2026-12-04 13:00",
    "published_at": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.03064v1 Announce Type: new Abstract: Hierarchical navigable small world (HNSW) indexes are widely used for in-memory approximate nearest neighbor search. Increasingly, many applications also require support for querying earlier states of an evolving vector collection, such as agent memory services whose revisions need to be inspected or rolled back. However, providing such versioning support in HNSW is non-trivial: search follows graph topology which is rewired by vector inserts and replacements, so searching for an earlier version requires that version's topology, not only visible vectors. Existing approaches often keep a full index per version or per update, which bloat memory usage and add non-trivial performance overhead. We present Rewind-HNSW, a memory-efficient, multi-version HNSW index that retains high query performance. The key idea is to version the graph at the granularity of individual adjacency lists. Rewind-HNSW stores each vector and its latest adjacency list only once, and rolls back to older versions on demand using reverse deltas that store older adjacency lists as differences from newer ones. Each historical query traverses exactly the graph of its target version. Rewind-HNSW uses on average 86.9% less memory than prior approaches on various datasets, while retaining high performance for querying the latest index version.",
+   "summary": "arXiv:2612.04893v1 Announce Type: new Abstract: Dynamic graph search combines property selection with traversal and ranking while vertices, edges, and properties change. Adjacency-oriented storage supports efficient neighbor lookup, but selective queries need additional access paths whose construction and maintenance can be costly. We present Graph Learned Index (GLI), which builds learned indexes for graph-wide selection and vertex-local edge filtering. Piecewise-linear models predict property-entry positions within each index to narrow lookup. Buffered changes remain searchable to keep results current as graph connections and values change. To support traversal and exact graph-distance k-nearest-neighbor (kNN) search, GLI uses element identifiers to connect property entries to current graph data in hybrid edge/vertex storage. Experiments on basic graphs, an LDBC property graph, and road networks show gains in selective search and index construction. GLI returns complete adjacency lists 1.45 to 3.24 times faster than AsterDB. It reduces LDBC edge-range and two-hop query latency by up to 118.6 times and 15.5 times relative to Neo4j. On the large USA road network, its graph-distance kNN index builds 27.4 times faster with 6.06 times lower peak memory use than KNN-Index.",
    "comment": "",
-   "score": 81
+   "score": 68
   },
   {
    "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "ColPiPNN: Lifting Partition-Based Graph Construction for Scalable Multi-Vector Retrieval",
-   "link": "https://arxiv.org/abs/2612.02602",
+   "source": "arXiv cs.LG",
+   "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
+   "link": "https://arxiv.org/abs/2612.04367",
    "time": "2026-12-04 13:00",
    "published_at": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.02602v1 Announce Type: cross Abstract: Multi-vector models such as ColBERT represent queries and documents as sets of token vectors, scored by Chamfer similarity, and achieve excellent retrieval accuracy. Multi-vector retrieval systems like PLAID and WARP rely on token-level inverted indexes (IVF). In single-vector search, by contrast, proximity graphs are the standard because they reach high recall while comparing far fewer candidates than IVF. This matters even more under Chamfer, which scores thousands of token pairs per comparison. However, Vamana-style graph building is very slow here because each insertion searches the partial graph using costly Chamfer scores. At query time, naive graph search remains slow under Chamfer even though it scores far fewer documents than IVF. We present ColPiPNN, a native multi-vector graph index. To avoid document-level search at build, ColPiPNN extends PiPNN by partitioning token embeddings into overlapping leaves, aggregating (lifting) within-leaf matches into per-document shortlists, and pruning each with full-token Chamfer scores. At query time, it navigates on 1-bit codes of token-pooled documents with a coarse summary filter and reranks only the final candidates with high-precision Chamfer. We evaluate ColPiPNN on 12 datasets against 8 baselines. To isolate our algorithmic gains, we re-engineered the baselines, speeding up builds by over 17$\\times$ and queries by 13$\\times$ on average. Against these strengthened baselines, ColPiPNN still builds 2.2$\\times$ faster than the fastest competitor on average and achieves 4.5$\\times$ higher query throughput at 90\\% recall. On MSMARCOv2 (7.95B tokens), which no unmodified baseline can index within our memory or 12hr limit, ColPiPNN builds in 18.6 min on one machine and serves 7500 QPS at 90\\% recall. ColPiPNN shows that native proximity graphs are a scalable foundation for billion-token multi-vector retrieval.",
+   "summary": "arXiv:2612.04367v1 Announce Type: new Abstract: Preparing fMRI for foundation model training usually involves computationally expensive data cleaning and alignment steps, including nonlinear deformation of brains to a shared anatomical template. We test a minimalist approach that preserves brains' native shape and greatly simplifies the preprocessing pipeline, placing more burden on the foundation model. Our pipeline prepares the median participant's data in less than 16 minutes on one CPU core, enabling us to train the first fMRI foundation model on most of OpenNeuro's eligible data: 22,373 recording hours from 837 studies and approximately 30,000 participants. We evaluate the resulting model on seven classification tasks from the Brainmarks benchmark suite. We hypothesized that native-space pretraining would trail template-space pretraining at matched data scale and that scaling to more data would close the gap. Surprisingly, the two perform roughly on par, and at a fixed training budget, more data gives modest gains. Our work is an initial step toward large-scale native-space pretraining. We release our code, training-ready data shards, and pretrained weights. Code and data: https://github.com/SophontAI/native-fmri-pretraining. Weights: https://huggingface.co/medarc/native-fmri-pretraining.",
    "comment": "",
-   "score": 75
+   "score": 64
   },
   {
    "group": "学术",
@@ -68,29 +101,40 @@
    "link": "https://arxiv.org/abs/2612.03125",
    "time": "2026-12-04 13:00",
    "published_at": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2612.03125v2 Announce Type: new Abstract: Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, resource-intensive training phases, and artifact-management overhead. Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. However, integrating multi-hundred-million-parameter models into a distributed query engine like BigQuery presents severe challenges in worker memory consumption, quadratic O(n^2 + nm^2) attention complexity, and distributed execution alignment. In this paper, we present the design and production deployment of native TimesFM (AI$.$FORECAST) and TabFM (AI$.$PREDICT) in BigQuery. To address their distinct computational bottlenecks, we develop tailored execution architectures and systems optimizations: for TabFM, a decoupled two-stage prefill-decode architecture with 1 MB chunked Key-Value cache broadcast, stage-scoped shared-memory reuse, and deterministic class-balanced subsampling eliminates redundant in-context learning across workers and bounds per-worker decode memory; for TimesFM, a one-stage hash-partitioned C++ TFLite runtime delivers a 2.29x speedup over Python PyTorch, while 8-bit integer quantization provides an additional 2.53x resident memory reduction (4.15x combined) and 3.58x faster cold initialization with a -0.29% mean MASE shift. We evaluate our system across 56 GIFT-Eval time series benchmarks, enterprise forecasting workloads scaling to 10 million time series, and 51 TabArena tabular tasks. Our results prove the effectiveness of the integration, demonstrating that zero-shot foundation models scale to billions of rows and match or outperform fully trained models like XGBoost without manual training pipelines.",
-   "comment": "",
-   "score": 70
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Rethinking Document Indexing for LLM-based Analysis",
-   "link": "https://arxiv.org/abs/2611.31679",
-   "time": "2026-12-04 13:00",
-   "published_at": "2026-12-04T05:00:00+00:00",
-   "summary": "arXiv:2611.31679v2 Announce Type: replace Abstract: Documents such as clinical records, legal contracts, and scientific papers are increasingly analyzed with large language models (LLMs). The na\\\"ive approach of prompting the model with the full text for every question is slow, expensive, prone to hallucination on long inputs, and reuses no work across questions. Retrieval-augmented generation (RAG) systems build reusable state to address this, but they store it as embedded chunks: slicing text into fragments can lose the meaning that spans them, and the resulting index is tied to one embedding model, so it must be rebuilt whenever that model changes. Answering many questions over a large body of data without a full rescan, however, is not a new problem: it is the problem database indexes have been solving for decades, and we argue that this accumulated index design knowledge is waiting to be revisited for LLM access. As a concrete starting point, we propose Periplus, a hierarchical plain-text index inspired by the classic B+ tree. It arranges a document into pages running from general summaries at the root to specific ones at the leaves, so that each level guides the search into the next. But it departs from the B+ tree in three ways suited to LLM access: content lives at every level, the pages are plain text rather than attribute values, and navigation follows the relevance of a page summary to the question rather than a key comparison. The structure itself is discovered per document by the LLM rather than hand-designed in advance. In a preliminary evaluation on narrative and contract corpora, Periplus comes within 0.1--0.9 percentage points of the strongest baseline's accuracy while consuming 70--72\\% fewer total tokens. These early results are encouraging, and they offer only a glimpse of what index design can bring to LLM-based analysis.",
+   "summary": "arXiv:2612.03125v2 Announce Type: replace Abstract: Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, resource-intensive training phases, and artifact-management overhead. Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. However, integrating multi-hundred-million-parameter models into a distributed query engine like BigQuery presents severe challenges in worker memory consumption, quadratic O(n^2 + nm^2) attention complexity, and distributed execution alignment. In this paper, we present the design and production deployment of native TimesFM (AI$.$FORECAST) and TabFM (AI$.$PREDICT) in BigQuery. To address their distinct computational bottlenecks, we develop tailored execution architectures and systems optimizations: for TabFM, a decoupled two-stage prefill-decode architecture with 1 MB chunked Key-Value cache broadcast, stage-scoped shared-memory reuse, and deterministic class-balanced subsampling eliminates redundant in-context learning across workers and bounds per-worker decode memory; for TimesFM, a one-stage hash-partitioned C++ TFLite runtime delivers a 2.29x speedup over Python PyTorch, while 8-bit integer quantization provides an additional 2.53x resident memory reduction (4.15x combined) and 3.58x faster cold initialization with a -0.29% mean MASE shift. We evaluate our system across 56 GIFT-Eval time series benchmarks, enterprise forecasting workloads scaling to 10 million time series, and 51 TabArena tabular tasks. Our results prove the effectiveness of the integration, demonstrating that zero-shot foundation models scale to billions of rows and match or outperform fully trained models like XGBoost without manual training pipelines.",
    "comment": "",
    "score": 64
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "The Agent Amendments: Repairing exams for trustworthy evaluation",
+   "link": "https://arxiv.org/abs/2612.04609",
+   "time": "2026-12-04 13:00",
+   "published_at": "2026-12-04T05:00:00+00:00",
+   "summary": "arXiv:2612.04609v1 Announce Type: new Abstract: Rapid LLM releases have created an urgent need for specialized benchmarks to outpace model capabilities that have saturated older tests. To meet this need, recent benchmarks such as Agents' Last Exam (ALE) test multi-step reasoning, agentic tool use, long-context windows, and real-world coding and safety constraints within complex self-contained task completion pipelines. While existing benchmark audits typically target single pipeline components (e.g., only grader, or environment), we discover that pipeline flaws can span multiple components. We introduce the Agent Amendments, repairing hidden flaws uncovered on all components in the task pipeline that skew benchmark results and undermine trust, such as errors erasing context during compaction, causing agents to forget progress; and allowing agents to access the internet when a task disallows it. These repairs lift models' ALE benchmark scores, and significantly boosted some smaller models'. Qwen3.8-27B sees a dramatic 8.4 percentage points gain (scoring 67.4\\\\%) for Linux tasks run on the ALE-Claw harness, reaching the GPT-6.1 Terra frontier model's (67.8\\\\%). Consequently, our discoveries and results reshape perceptions of model capabilities.",
+   "comment": "",
+   "score": 54
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "AI编程独角兽Cognition完成新一轮融资，3个月内估值从480亿飙至780亿美元",
-   "link": "https://wallstreetcn.com/articles/3787344",
-   "time": "2026-12-04 12:35",
-   "published_at": "2026-12-04T04:35:06+00:00",
-   "summary": "人工智能编程初创公司Cognition宣布完成超30亿美元的新一轮融资，估值达到780亿美元，正式跻身全球最具价值的初创企业第一梯队。 综合TechCrunch、彭博社报道，这一估值较三个月前的480亿美元实现了大幅跃升。在此期间， 该公司的年化营收运转率（ARR）从近9亿美元激增至14亿美元以上 ，强劲的商业化表现成为支撑其估值飙升的核心动力。 此次融资凸显了资本市场对AI软件开发工具的强烈追捧",
+   "title": "今夜非农悬念拉满！华尔街预期降温，特朗普却暗示数据将“前所未见”",
+   "link": "https://wallstreetcn.com/articles/3787350",
+   "time": "2026-12-04 13:48",
+   "published_at": "2026-12-04T05:48:40+00:00",
+   "summary": "11月美国非农就业报告即将发布，市场正面临华尔街降温预期与特朗普极度乐观表态之间的巨大落差。作为美联储12月利率决议前的最后一份关键数据，今夜的非农表现将直接决定市场的近期走向与美联储未来的政策路径。 据《华尔街日报》报道，特朗普周四透露，美联储主席沃什在当天的通话中对其赞叹经济与就业数据的强劲。特朗普称，沃什向其表示当前的经济状况“百年未见”，并暗示即将公布的就业数据将达到“前所未见”的水平。 ",
+   "comment": "",
+   "score": 53
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
+   "link": "https://wallstreetcn.com/articles/3787342",
+   "time": "2026-12-04 14:02",
+   "published_at": "2026-12-04T06:02:24+00:00",
+   "summary": "据《华尔街日报》12月3日报道，OpenAI 11月的年化收入约为500亿美元，与9月底的水平基本持平，较公司自己为第四季度设定的内部预期低近20%。这一财务表现使其在筹备潜在上市之际，面临着改善财务状况的巨大压力。 据报道，知情人士透露， 若以500亿美元约为内部目标的八成倒推，OpenAI第四季度的内部预期应在620亿美元左右。 导致销售放缓的主要原因是最新模型GPT-6.2的市场反响平淡。今",
    "comment": "",
    "score": 44
   },
@@ -106,37 +150,48 @@
    "score": 44
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Generalized Residual Closure: A Unified Theory of Continual Learning and Recursive Self-Improvement",
+   "link": "https://arxiv.org/abs/2612.04596",
+   "time": "2026-12-04 13:00",
+   "published_at": "2026-12-04T05:00:00+00:00",
+   "summary": "arXiv:2612.04596v1 Announce Type: new Abstract: Continual learning becomes a single mathematical problem when a learning system is treated as a causal process that must keep its future-relevant relations usable while incorporating new interaction. We introduce Generalized Residual Closure (GRC), whose primitive is a contract-relative residual between a predicted joint continuation and the continuation returned by the world. A recursive semi-closed system maintains a callable relation kernel, an active expansion ring, a compressed closure memory, a recurrent state, and a representation language. Its memory stores closure-continuation kernels that preserve outputs, effects, successors, feedback, and the next update. The update is one minimal lawful closure operation. It transforms an existing relation, carries the system to a finer representation, or performs both. Task boundaries are optional metadata, and training, inference, memory, control, and architecture change are instances of one process. We give GRC-Continual, an implementation that wraps gradient, replay, retrieval, Bayesian, energy, diffusion, reinforcement-learning, and control solvers inside the same residual-routing and authorization loop. Existing methods arise as restricted coordinate, scale, or memory sectors of this kernel. The resulting theory supplies a direct contract-relative foundation for persistent learning, certified causal transport, and recursive self-improvement across model classes and system scales.",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Confidence-Driven Incremental Modality Selection for Efficient Inference with Large Multimodal Models",
+   "link": "https://arxiv.org/abs/2612.04662",
+   "time": "2026-12-04 13:00",
+   "published_at": "2026-12-04T05:00:00+00:00",
+   "summary": "arXiv:2612.04662v1 Announce Type: new Abstract: The performance of Large Multimodal Models (LMMs) remains inconsistent across data domains and model architectures, with no single model demonstrating clear superiority. Furthermore, the integration of modality-specific encoders (e.g., vision encoders) makes transformer-based multimodal models computationally expensive and prone to high inference latency. Interestingly, many LMMs exhibit strong performance even when operating solely on textual inputs, particularly in tasks where text carries substantial information. Motivated by this observation, we propose a cost-aware, incremental modality selection framework that adaptively determines when to incorporate higher-cost modalities. The approach begins with a low-cost input (text) and adds the costlier modality (the image) only when necessary. Central to our method is the use of model-derived next-token probabilities to assess prediction confidence: if the model is sufficiently confident using text alone, the prediction is accepted; otherwise, the image is incorporated to refine it. Across six classification datasets and five LMMs, a threshold learned from training data improves balanced accuracy over text+image input by 3.0% on average while reducing inference cost by 26.3%, with gains concentrated in datasets where the image adds little or hurts; in the remaining cases, the method falls back to using both modalities.",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
+   "link": "https://arxiv.org/abs/2612.04716",
+   "time": "2026-12-04 13:00",
+   "published_at": "2026-12-04T05:00:00+00:00",
+   "summary": "arXiv:2612.04716v1 Announce Type: new Abstract: Ensuring safety guarantees in offline reinforcement learning remains challenging, especially when safety constraints must hold almost surely. Moreover, as pre-specifying a single safety budget (constraint threshold) is often challenging, it is desirable to learn a foundation policy that can be deployed across a broad range of budgets. We introduce AEGIS (Almost-sure Epigraph-Guided Implicit Safety), a safe offline RL framework that can guide diffusion policy training via critics that account for almost-sure constraints across various feasible budgets. AEGIS characterizes the feasible set of initial state-budget pairs as the epigraph of a feasibility critic updated via the worst-case backup. Building on the proposed characterization, we extend implicit Q-learning (IQL) to train both feasibility and reward critics. We use these critics to bias a diffusion policy toward high-value feasible actions. Consequently, AEGIS turns diffusion from a generative prior into a safety-aware controller, enabling a single general policy to respect various budgets without further tuning. Empirical results on the DSRL benchmark and humanoid locomotion tasks show that AEGIS achieves high feasibility with competitive returns, generalizing across feasible constraint thresholds.",
+   "comment": "",
+   "score": 44
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "营收增长失速！OpenAI 11月年化收入500亿美元，比预期少20%",
-   "link": "https://wallstreetcn.com/articles/3787342",
-   "time": "2026-12-04 10:54",
-   "published_at": "2026-12-04T02:54:06+00:00",
-   "summary": "OpenAI的营收增长失去速度， 其11月年化收入维持在500亿美元，较第四季度内部预期低近20% 。这一财务表现使其在筹备潜在上市之际，面临着改善财务状况的巨大压力。 据《华尔街日报》12月3日报道， 导致销售放缓的主要原因是最新模型GPT-6.2的市场反响平淡 。知情人士透露，自第三季度末以来，无论是消费者还是企业用户，其支出增长均未达到公司预期， 导致11月的年化收入与两个月前相比几乎没有增",
+   "title": "AI编程独角兽Cognition完成新一轮融资，3个月内估值从480亿飙至780亿美元",
+   "link": "https://wallstreetcn.com/articles/3787344",
+   "time": "2026-12-04 12:35",
+   "published_at": "2026-12-04T04:35:06+00:00",
+   "summary": "人工智能编程初创公司Cognition宣布完成超30亿美元的新一轮融资，估值达到780亿美元，正式跻身全球最具价值的初创企业第一梯队。 综合TechCrunch、彭博社报道，这一估值较三个月前的480亿美元实现了大幅跃升。在此期间， 该公司的年化营收运转率（ARR）从近9亿美元激增至14亿美元以上 ，强劲的商业化表现成为支撑其估值飙升的核心动力。 此次融资凸显了资本市场对AI软件开发工具的强烈追捧",
    "comment": "",
    "score": 37
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普称沃什来电称赞美国经济与就业，频繁沟通引美联储独立性审视",
-   "link": "https://wallstreetcn.com/articles/3787328",
-   "time": "2026-12-04 08:04",
-   "published_at": "2026-12-04T00:04:06+00:00",
-   "summary": "12月3日，据彭博报道，特朗普在华盛顿内政部出席一项法案签署仪式时透露，他 当天早些时候接到了美联储主席沃什的电话，沃什在通话中高度评价了美国经济的强劲表现，盛赞了美国预计将实现的高就业增长以及制造业工厂的快速建设。 特朗普同时 借此机会再次公开施压要求降低借贷成本 ，并 坦言双方在货币政策走向上存在分歧 。 市场普遍预计， 美联储官员在12月8日至9日于华盛顿举行的议息会议上将加息25个基点 ，",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "“密码安全”惊魂，比特币一度暴跌14%，网安、量子计算与黄金大涨，科技股领涨纳指",
-   "link": "https://wallstreetcn.com/articles/3787263",
-   "time": "2026-12-04 06:59",
-   "published_at": "2026-12-03T22:59:37+00:00",
-   "summary": "美国国家安全局与多家科技公司先后就密码体系发出警告，引发加密货币恐慌抛售，股市承压，避险资金转向黄金和白银。 标普500收于7406.41点，涨0.07%，盘中一度跌破200日均线后收复；纳斯达克综合指数收于24773.02点，涨0.34%，涨幅居三大指数首位；道琼斯工业平均指数收于51156.87点，跌0.20%，终结七连涨。网络安全、量子计算和半导体板块领涨，银行股走弱。 12月3日，一场围绕",
-   "comment": "",
-   "score": 34
   },
   {
    "group": "财经深度",
@@ -170,17 +225,6 @@
    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
    "comment": "",
    "score": 34
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-   "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-   "time": "2026-12-03 14:03",
-   "published_at": "2026-12-03T06:03:43+00:00",
-   "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-   "comment": "",
-   "score": 32
   },
   {
    "group": "财经深度",
@@ -223,6 +267,17 @@
    "time": "2026-12-04 03:28",
    "published_at": "2026-12-03T19:28:12+00:00",
    "summary": "Why stock market allocations are are all time highs (and why that's here to stay). The post Do Retirees Have Too Much Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+   "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+   "time": "2026-12-03 14:03",
+   "published_at": "2026-12-03T06:03:43+00:00",
+   "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
    "comment": "",
    "score": 24
   },
@@ -412,66 +467,6 @@
    "summary": "The next test of openness: giving users the freedom to choose engines, control their catalogs, and change providers.",
    "comment": "",
    "score": -6
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Bipartite Edge Recovery in Formalized Mathematics",
-   "link": "https://arxiv.org/abs/2612.02458",
-   "time": "2026-12-03 13:00",
-   "published_at": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02458v1 Announce Type: new Abstract: Several major recent breakthroughs in mathematics were enabled by machine-driven, large-scale autoformalization of mathematics, with the translation of whole papers and textbooks into machine-checked libraries. However, there remains an open problem of verifying that the two representations, a natural-language (NL) source and a formal-language (FL) library, are equivalent. We model the pairing as a bipartite knowledge graph (KG) whose cross-edges, labeled \\emph{formalizes}, link NL statement(s) to the corresponding FL declaration(s). We study the recovery and generation of these cross-edges as a link-prediction problem. Recovery predicts human-labeled cross-edges between existing NL-FL corpora; generation is autoformalization of NL that produces these cross-edges together with the formal declarations. These problems are particularly challenging as they may be sparse and many-to-many: a statement may be split into several declarations, a declaration may serve several statements, and many vertices may have no counterpart. We leverage community-developed projects with labeled \\LaTeX{} (NL) and Lean (FL) cross-edges to train a model combining gradient-boosted edge scores, a global assignment that may leave a statement unmatched, and deferral of uncertain edges to an LLM. Across six projects, our pipeline improves edge precision and $F_1$ over an LLM-only baseline at less than half of its API cost, and it transfers to improved formalization of research mathematics.",
-   "comment": "",
-   "score": 36,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Identifiability of LLaMA-style decoders",
-   "link": "https://arxiv.org/abs/2612.02679",
-   "time": "2026-12-03 13:00",
-   "published_at": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02679v1 Announce Type: new Abstract: We prove that a LLaMA-style decoder, with pre-norm RMSNorm, skip connections, rotary positions, grouped-query attention, a causal mask, SwiGLU feed-forward layers and a tied or untied unembedding, is determined by the function it computes on soft tokens, up to an explicit gauge group, for all parameters outside a proper algebraic subset. The group consists of one orthogonal change of frame of the residual stream, a torus and a general linear group for each key-value group, a scaling for each neuron, and permutations. For Mistral-7B its orbits have dimension $1.3\\cdot10^{7}$, which is 0.18% of the parameters. For $\\varepsilon>0$ and contexts longer than three times the head dimension, the function also determines each of the 2D sublayers at non-generic parameters and against wider networks, whenever every block has a head whose attention pattern occurs in no other block. A tied unembedding fixes the frame of the residual stream up to signed permutations. The method treats exponentials of attention scores and gate pre-activations as coordinates on a torus, shows that the partition function of a head that sees three positions is prime, and isolates heads and neurons by residues of an expansion at large input norm. We then test what exact equality leaves open in practice. In six released checkpoints of up to $7.2\\cdot10^{9}$ parameters, the assumptions of the long-context corollary hold, and random gauge transformations move the weights by more than their norm while changing the logits by at most $5\\cdot10^{-13}$. On small decoders, all 580 students that converge to their teacher lie on its orbit, or agree with it sublayer by sublayer when they are wider. At the trained weights of small decoders the differential of the parameter map has rank equal to the number of parameters minus the dimension of the group, on soft tokens and on sequences of hard tokens in which every token occurs.",
-   "comment": "",
-   "score": 35,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Interpretable generative graph attention for representation learning and reconstruction of multimodal neuroimaging data",
-   "link": "https://arxiv.org/abs/2612.02691",
-   "time": "2026-12-03 13:00",
-   "published_at": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02691v1 Announce Type: new Abstract: Deep generative architectures offer a means of learning low-dimensional representations for reconstruction and prediction from multimodal neuroimaging data. Here, we study how condition-specific information from structural and functional brain features is represented across a reconstruction architecture and visualized biologically. We develop a multimodal GATv2 framework using structural gray matter volumes and static functional network connectivity graphs. The framework systematically analyzes how condition-specific group differences and predictability evolve from input embeddings through latent representations to attention maps. To enhance interpretability, representations are aggregated across functional brain subdomains, linking model behavior to higher-order brain network interactions. Using biological sex as the target condition in a large neuroimaging cohort, the framework achieves robust multimodal reconstruction and strong sex discriminability. Overall, this work highlights the potential of deep generative architectures as interpretable tools for characterizing the effects of biological and clinical variables through relevant brain representations.",
-   "comment": "",
-   "score": 34,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Automated Machine Learning for Time-Series Early Warning Systems: Separating Signal from Mirage Alarms",
-   "link": "https://arxiv.org/abs/2612.02739",
-   "time": "2026-12-03 13:00",
-   "published_at": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02739v1 Announce Type: new Abstract: Operational early-warning systems must forecast rare, high-consequence regime transitions across multi-site longitudinal panels under strict false-alarm budgets. Although chronological train-test splits are widely treated as sufficient protection against look-ahead bias, multi-table operational pipelines routinely violate decision-time filtration measurability ($\\mathcal{F}_{s,t-h}$) during iterative or automated model search. We conduct a forensic audit and causal re-benchmarking across 14 development rounds and six ML paradigms (spatiotemporal GBDTs, simplex ensembles, automated feature-search boosters, slope-specialist stacks, hybrid state-space stacks, and graph/sequence neural networks) on a 6.8-year, 72-site, 23,589-site-week marine production panel (131,799 log records), paired with an open-source synthetic benchmark (SynthFleet-72). First, we formalize seven operational pathologies that survive chronological splitting and unit tests, revealing a two-sided audit bias: subtle measurability leaks (target-period denominator shrinkage, reactive-as-scheduled logs, legacy-feature concatenation, ex-post threshold calibration, and ongoing-episode persistence) inflate tree and ensemble scores, while silent bugs (single-step neural ODEs, unmasked inactive units, holdout scale breaks, and curriculum mismatches) starve neural baselines. Second, we introduce TEP-Audit, a four-stage verification protocol flagging 2.5% to 34.4% leaking features pre-audit and 0.0% post-fix. Third, under zero-leak rescoring on uncensored opening-stock outbreak onsets ($N=46$), spatiotemporal lag-climatology GBDT (ST-Panel-GBDT) achieves 54.3% recall at matched 5.0% false alarms vs. 32.6% for persistence (McNemar $p=0.021$, $\\mathrm{pAUC}_{[0.01,0.10]} = 0.525$ vs. $0.327$), driven by 16-week lag-climatology context, native missingness routing, and 5-20 km spatial contagion.",
-   "comment": "",
-   "score": 33,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "CHORD: Rollout-Free Off-Policy Replay of the Denoising Chain for Sample-Efficient Diffusion-Policy Reinforcement Learning",
-   "link": "https://arxiv.org/abs/2612.02746",
-   "time": "2026-12-03 13:00",
-   "published_at": "2026-12-03T05:00:00+00:00",
-   "summary": "arXiv:2612.02746v1 Announce Type: new Abstract: Diffusion Policy Policy Optimization (DPPO) treats the denoising chain as an inner MDP, but its on-policy updates discard every chain after one iteration. This is costly when environment interaction is scarce: on robomimic TRANSPORT with 10 parallel environments, DPPO collapses to 0.05 success. We introduce CHORD (Chain-Held Off-policy Replay for DPPO), which retains the last $H$ iterations of denoising-chain transitions, uses stored per-step log-probabilities as the behavior policy, re-baselines their advantages with the current critic, and stops updates at a KL threshold. CHORD adds no environment interaction or denoising-rollout value estimation. With one fixed configuration across four domains, it reaches 0.52 success on TRANSPORT, improves both scarce SQUARE cells, and raises mean Kitchen-COMPLETE performance at the scarcest budget from 2.02 to 4.00 of 4 subtasks; all three scarce robomimic cells replicate on pre-registered fresh seeds. The remaining completed comparisons show no statistically resolved difference, including dense locomotion. For an ideal importance-weighted estimator, the MSE bound has a roughly $1/H$ variance term and an $(H-1)^2$ squared-staleness term; its large-$H$ stationary approximation gives $H^\\star \\propto (N\\delta)^{-1/3}$ in batch size $N$ and policy drift $\\delta$. This ordering is qualitatively supported by depth ablations and diagnostics. CHORD costs $1.24\\times$ DPPO wall-clock on TRANSPORT while using identical environment data.",
-   "comment": "",
-   "score": 32,
-   "cached": true
   }
  ]
 }
