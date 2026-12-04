@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-04 20:21",
+ "generated_at": "2026-12-04 21:16",
  "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
@@ -48,7 +48,7 @@
    "published_at": "2026-12-04T11:52:25+00:00",
    "summary": "一份弱于预期的就业报告，可能成为债券市场利率波动的新触发点，迫使交易员重新评估对美联储2027年政策路径的判断。市场已充分定价下周加息25个基点，但真正的博弈焦点已转向明年。 交易员正越来越多地为美联储最终转向降息进行对冲。周五非农数据若显示劳动力市场走弱，将在12月议息会议前强化这一情绪。规模达32万亿美元的美国国债市场同时等待美联储官员更新经济预测，其中包括反映利率路径预测的“点阵图”。 目前",
    "comment": "",
-   "score": 82
+   "score": 79
   },
   {
    "group": "学术",
@@ -71,17 +71,6 @@
    "summary": "arXiv:2612.04893v1 Announce Type: new Abstract: Dynamic graph search combines property selection with traversal and ranking while vertices, edges, and properties change. Adjacency-oriented storage supports efficient neighbor lookup, but selective queries need additional access paths whose construction and maintenance can be costly. We present Graph Learned Index (GLI), which builds learned indexes for graph-wide selection and vertex-local edge filtering. Piecewise-linear models predict property-entry positions within each index to narrow lookup. Buffered changes remain searchable to keep results current as graph connections and values change. To support traversal and exact graph-distance k-nearest-neighbor (kNN) search, GLI uses element identifiers to connect property entries to current graph data in hybrid edge/vertex storage. Experiments on basic graphs, an LDBC property graph, and road networks show gains in selective search and index construction. GLI returns complete adjacency lists 1.45 to 3.24 times faster than AsterDB. It reduces LDBC edge-range and two-hop query latency by up to 118.6 times and 15.5 times relative to Neo4j. On the large USA road network, its graph-distance kNN index builds 27.4 times faster with 6.06 times lower peak memory use than KNN-Index.",
    "comment": "",
    "score": 68
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储面临终极抉择 ！现在转向，还是眼看美股暴跌33%？",
-   "link": "https://wallstreetcn.com/articles/3787349",
-   "time": "2026-12-04 13:23",
-   "published_at": "2026-12-04T05:23:04+00:00",
-   "summary": "信贷利差走阔、金属价格下跌、收益率曲线趋平，多项软数据指标同步承压，将美联储推至历史上曾多次触发政策转向的关口。这意味着继续加息的空间可能正在收窄：联储至少需要考虑暂停加息，并警惕在经济与市场压力持续恶化时转向降息。 彭博宏观策略师Simon White指出，一项追踪软数据压力的信号已于近期触发。历史数据显示，该信号激活后，联邦基金利率通常在1至2个月内见顶并开始下行。 2025年的情形提供了最近",
-   "comment": "",
-   "score": 64
   },
   {
    "group": "学术",
@@ -157,6 +146,17 @@
    "time": "2026-12-04 17:35",
    "published_at": "2026-12-04T09:35:55+00:00",
    "summary": "一笔被视为亚洲AI芯片融资中结构最“干净”的交易，正在成为检验英伟达担保可信度的试金石。 据彭博稍早前报道， 印尼AI基础设施初创公司Zankore的31亿美元贷款，原定10月底完成银团分销，但一个多月后仍未完成，五家初始承销行可能被迫继续持有超出计划的份额。 这笔贷款的特殊之处在于，它几乎具备所有“应该顺利”的条件：客户是美国金融科技公司，股东是Indosat与卡塔尔Ooredoo，英伟达既是合",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "今夜非农悬念拉满！华尔街预期降温，特朗普却暗示数据将“前所未见”",
+   "link": "https://wallstreetcn.com/articles/3787350",
+   "time": "2026-12-04 13:48",
+   "published_at": "2026-12-04T05:48:40+00:00",
+   "summary": "11月美国非农就业报告即将发布，市场正面临华尔街降温预期与特朗普极度乐观表态之间的巨大落差。作为美联储12月利率决议前的最后一份关键数据，今夜的非农表现将直接决定市场的近期走向与美联储未来的政策路径。 据《华尔街日报》报道，特朗普周四透露，美联储主席沃什在当天的通话中对其赞叹经济与就业数据的强劲。特朗普称，沃什向其表示当前的经济状况“百年未见”，并暗示即将公布的就业数据将达到“前所未见”的水平。 ",
    "comment": "",
    "score": 44
   },
