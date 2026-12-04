@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-05 01:14",
+ "generated_at": "2026-12-05 02:18",
  "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
@@ -73,6 +73,17 @@
    "score": 68
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "非农负增长未改下周加息预判、但华尔街下调明年押注！“新美联储通讯社”：就业令人困惑，通胀仍是焦点",
+   "link": "https://wallstreetcn.com/articles/3787400",
+   "time": "2026-12-05 01:24",
+   "published_at": "2026-12-04T17:24:56+00:00",
+   "summary": "美国11月新增非农就业人数意外转负，但华尔街普遍仍预计美联储下周加息25个基点。真正发生变化的是后续政策路径：交易者已削减对2027年继续加息的押注，认为就业降温可能限制美联储进一步紧缩的空间。 美国劳工统计局（BLS）于12月4日周五公布的报告显示，11月美国非农就业人数减少6000，今年内第三次出现月度非农就业负增长，远不及市场预期的增加约9万人；9月和10月就业增幅合计下修7.8万人。失业率",
+   "comment": "",
+   "score": 64
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Scaling fMRI Foundation Models with Native-Space Data from Heterogeneous Public Studies",
@@ -103,7 +114,7 @@
    "published_at": "2026-12-04T13:05:46+00:00",
    "summary": "近日华为乾崑生态大会上，国泰海通证券成为鸿蒙座舱的财经类Agent内容提供方。 国泰海通灵犀大模型业务主管熊仁杰近日与华尔街见闻的独家对话中表示，团队此前调研过投资者在车里听财经的需求，看中的是早晚通勤和中长途自驾。目前，国泰海通证券提供财经垂域专业内容，鸿蒙座舱提供小艺智能体平台化能力，回答车主提出的相关问题。 国泰海通2026年半年报显示，今年上半年，君弘、通财两款App去重后的平均月活达16",
    "comment": "",
-   "score": 59
+   "score": 58
   },
   {
    "group": "快讯",
@@ -147,18 +158,7 @@
    "published_at": "2026-12-04T14:37:08+00:00",
    "summary": "美国11月非农就业人数罕见下滑，劳动力市场走势在月度间的剧烈波动再度引发市场对就业前景的质疑。这份报告不仅大幅落后于华尔街预期，更令此前讨论美联储本月加息50个基点的预期几近落空。 根据美国劳工统计局（BLS）周五公布的数据， 11月非农就业人数减少6000人，不仅低于所有机构的预测值，更是继7月以来最差的单月就业表现。此前市场的普遍预测中值为新增9万人。 与此同时， 前两个月数据遭到大幅下修——",
    "comment": "",
-   "score": 52
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "“AI央行”的兜底不灵了？一笔31亿美元英伟达担保贷款停摆，银团分销了一个月仍未完成",
-   "link": "https://wallstreetcn.com/articles/3787374",
-   "time": "2026-12-04 17:35",
-   "published_at": "2026-12-04T09:35:55+00:00",
-   "summary": "一笔被视为亚洲AI芯片融资中结构最“干净”的交易，正在成为检验英伟达担保可信度的试金石。 据彭博稍早前报道， 印尼AI基础设施初创公司Zankore的31亿美元贷款，原定10月底完成银团分销，但一个多月后仍未完成，五家初始承销行可能被迫继续持有超出计划的份额。 这笔贷款的特殊之处在于，它几乎具备所有“应该顺利”的条件：客户是美国金融科技公司，股东是Indosat与卡塔尔Ooredoo，英伟达既是合",
-   "comment": "",
-   "score": 44
+   "score": 51
   },
   {
    "group": "学术",
@@ -194,6 +194,17 @@
    "score": 44
   },
   {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.49: Agent Questions",
+   "link": "https://stratechery.com/2026/agent-questions/",
+   "time": "2026-12-05 02:00",
+   "published_at": "2026-12-04T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+   "comment": "",
+   "score": 34
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
@@ -216,17 +227,6 @@
    "score": 26
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
-   "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
-   "time": "2026-12-03 19:00",
-   "published_at": "2026-12-03T11:00:00+00:00",
-   "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
-   "comment": "",
-   "score": 25
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
@@ -240,22 +240,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
-   "link": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
-   "time": "2026-12-04 19:34",
-   "published_at": "2026-12-04T11:34:51+00:00",
-   "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "AWS re:Invent, Structural Security, Ergo",
-   "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-   "time": "2026-12-02 19:00",
-   "published_at": "2026-12-02T11:00:00+00:00",
-   "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+   "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+   "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+   "time": "2026-12-03 19:00",
+   "published_at": "2026-12-03T11:00:00+00:00",
+   "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
    "comment": "",
    "score": 24
   },
@@ -302,6 +291,17 @@
    "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
    "comment": "",
    "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+   "link": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+   "time": "2026-12-04 19:34",
+   "published_at": "2026-12-04T11:34:51+00:00",
+   "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+   "comment": "",
+   "score": 23
   },
   {
    "group": "财经深度",
