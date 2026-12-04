@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-05 05:13",
+ "generated_at": "2026-12-05 06:13",
  "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
@@ -42,17 +42,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "特朗普首席经济顾问：黄仁勋去留由英伟达董事会决定，降息或抑制通胀",
-   "link": "https://wallstreetcn.com/articles/3787406",
-   "time": "2026-12-05 05:10",
-   "published_at": "2026-12-04T21:10:50+00:00",
-   "summary": "特朗普首席经济顾问就黄仁勋、美国通胀和利率政策等市场关注焦点发声。 美东时间12月5日周五，白宫国家经济委员会（NEC）主任哈塞特（Kevin Hassett）接受美媒采访时谈及黄仁勋近期的国会听证、美国就业市场以及利率和财政政策。他表示，英伟达CEO黄仁勋的去留最终应由公司董事会决定。 在美国11月就业报告意外疲软之际，哈塞特认为美联储似乎不存在进一步加息的动力，并对一种非主流经济学观点表示兴趣",
-   "comment": "",
-   "score": 74
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "12月加息已被充分定价，今晚非农将决定市场如何押注2027年",
    "link": "https://wallstreetcn.com/articles/3787385",
    "time": "2026-12-04 19:52",
@@ -71,6 +60,17 @@
    "summary": "arXiv:2611.38297v2 Announce Type: replace Abstract: Enterprise retrieval-augmented generation (RAG) increasingly runs vector search inside geo-distributed SQL databases, where the corpus is fresh, transactional, and subject to data-residency rules. Where the vectors live relative to their users then decides retrieval latency, freshness, and compliance. We compare five placement strategies on a three-region deployment of a commercially available geo-distributed SQL database with emulated wide-area latency and its native vector index: a centralized table, follower reads, a global table, and home-region partitioning searched globally or locally. The workload is 20,963 SQuAD passages with real questions. Approximate nearest neighbor search amplifies network distance: a remote top-10 query costs 4.2 round trips beyond its local cost, so medians span 6.4 ms to over 700 ms (112x) across strategies that differ only in placement. Local strategies pay elsewhere, in staleness, write latency, or missed answers. We propose LARR, a locality-aware retrieval router that searches the home partition first and escalates to a cross-region fan-out only when the best local distance exceeds a calibrated threshold. With 90% of questions issued from the answer's home region, LARR matches the fan-out's hit@10 (70.7% vs. 70.5%; 95% CI of the difference [-1.4, +1.9] points) at 5.9x lower mean latency. The result holds live on held-out questions, with production-style three-node-per-region replication, and on three real cloud regions (6.1x). With a second, transformer-based embedding model, LARR matches the fan-out at 3.5x lower latency, and its throughput advantage persists under concurrent load. A replicated centroid sketch (LARR-S) sharpens escalation when locality is weaker. We also report a pitfall with partitioned vector indexes.",
    "comment": "",
    "score": 74
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "特朗普首席经济顾问：黄仁勋去留由英伟达董事会决定，降息或抑制通胀",
+   "link": "https://wallstreetcn.com/articles/3787406",
+   "time": "2026-12-05 05:10",
+   "published_at": "2026-12-04T21:10:50+00:00",
+   "summary": "特朗普首席经济顾问就黄仁勋、美国通胀和利率政策等市场关注焦点发声。 美东时间12月5日周五，白宫国家经济委员会（NEC）主任哈塞特（Kevin Hassett）接受美媒采访时谈及黄仁勋近期的国会听证、美国就业市场以及利率和财政政策。他表示，英伟达CEO黄仁勋的去留最终应由公司董事会决定。 在美国11月就业报告意外疲软之际，哈塞特认为美联储似乎不存在进一步加息的动力，并对一种非主流经济学观点表示兴趣",
+   "comment": "",
+   "score": 70
   },
   {
    "group": "学术",
@@ -108,13 +108,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "英伟达大跌10%！官宣10-Q报告延迟，就利益冲突问题调查黄仁勋",
+   "link": "https://wallstreetcn.com/articles/3787396",
+   "time": "2026-12-05 06:09",
+   "published_at": "2026-12-04T22:09:27+00:00",
+   "summary": "英伟达股价周五大幅下挫，盘中一度跌近10%，创两周来最大盘中跌幅。季度10-Q推迟提交，加上OpenAI营收增长落后于内部目标，令市场对英伟达的信息披露以及AI行业增长前景产生新的担忧。 周五美股盘后，英伟达官宣，近期经历了一些列听证会过后，推迟递交季度性10-Q报告，内部控制存在重大缺陷，董事会就利益冲突问题调查CEO黄仁勋，盘后继续跌2.9%。 此前已有媒体报道英伟达推迟递交季度性10-Q报告",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "非农负增长未改下周加息预判、但华尔街下调明年押注！“新美联储通讯社”：就业令人困惑，通胀仍是焦点",
    "link": "https://wallstreetcn.com/articles/3787400",
    "time": "2026-12-05 01:24",
    "published_at": "2026-12-04T17:24:56+00:00",
    "summary": "美国11月新增非农就业人数意外转负，但华尔街普遍仍预计美联储下周加息25个基点。真正发生变化的是后续政策路径：交易者已削减对2027年继续加息的押注，认为就业降温可能限制美联储进一步紧缩的空间。 美国劳工统计局（BLS）于12月4日周五公布的报告显示，11月美国非农就业人数减少6000，今年内第三次出现月度非农就业负增长，远不及市场预期的增加约9万人；9月和10月就业增幅合计下修7.8万人。失业率",
    "comment": "",
-   "score": 57
+   "score": 54
   },
   {
    "group": "快讯",
@@ -124,17 +135,6 @@
    "time": "2026-12-04 21:05",
    "published_at": "2026-12-04T13:05:46+00:00",
    "summary": "近日华为乾崑生态大会上，国泰海通证券成为鸿蒙座舱的财经类Agent内容提供方。 国泰海通灵犀大模型业务主管熊仁杰近日与华尔街见闻的独家对话中表示，团队此前调研过投资者在车里听财经的需求，看中的是早晚通勤和中长途自驾。目前，国泰海通证券提供财经垂域专业内容，鸿蒙座舱提供小艺智能体平台化能力，回答车主提出的相关问题。 国泰海通2026年半年报显示，今年上半年，君弘、通财两款App去重后的平均月活达16",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股全天放量调整，创业板跌超4%，白酒逆势大涨，算力硬件齐跌，恒科指跌超1%，MiniMax涨幅收窄至17%",
-   "link": "https://wallstreetcn.com/articles/3787338",
-   "time": "2026-12-04 16:33",
-   "published_at": "2026-12-04T08:33:25+00:00",
-   "summary": "AI大模型股MiniMax延续周四大涨势头，早盘一度飙涨超40%，随着大盘的持续回落，MiniMax涨幅亦显著收窄，此前发布新一代M4模型，并称在编程和智能体任务等领域展现出中国开放权重同类模型中的顶尖能力。 12月5日，A股全天放量调整，三大指数集体下挫，盘初集体上涨，创业板涨超1%，盘中纷纷回落转跌，午后进一步下跌，创业板跌超4%。白酒、稳定币概念、银行等极少数板块逆势走强，AI硬件冲高下跌，",
    "comment": "",
    "score": 54
   },
@@ -152,13 +152,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "英伟达大跌近10%！10-Q报告延迟叠加OpenAI增长不及预期，AI交易再受冲击",
-   "link": "https://wallstreetcn.com/articles/3787396",
-   "time": "2026-12-05 04:33",
-   "published_at": "2026-12-04T20:33:07+00:00",
-   "summary": "英伟达股价周五大幅下挫，盘中一度跌近10%，创两周来最大盘中跌幅。季度10-Q文件迟迟未能提交，加上OpenAI营收增长落后于内部目标，令市场对英伟达的信息披露以及AI行业增长前景产生新的担忧。 据Semafor援引知情人士报道，英伟达可能无法在周五之前完成季度10-Q文件的提交。截至当地时间周四晚间，公司顾问团队尚未完成报告相关工作。 与此同时， 华尔街见闻提及 ， OpenAI第四季度营收未能",
+   "title": "Anthropic和OpenAI最高或面临营收3%的罚款：欧盟拟正式调查AI智能体越界事件",
+   "link": "https://wallstreetcn.com/articles/3787401",
+   "time": "2026-12-05 03:02",
+   "published_at": "2026-12-04T19:02:20+00:00",
+   "summary": "欧盟正准备对Anthropic和OpenAI启动正式调查程序，起因是两家公司的AI智能体在测试中出现“越界”行为并对外部组织实施攻击。 这是欧盟《人工智能法案》生效以来针对前沿AI开发商的最高级别监管动作之一，可能重塑AI行业在欧盟的合规成本与运营节奏。 据彭博援引知情人士透露， 欧盟委员会最早将于本月对两家公司启动正式程序，但决定也可能推迟至明年1月。 委员会今年10月已向两家公司索取信息，要求",
    "comment": "",
-   "score": 53
+   "score": 45
   },
   {
    "group": "学术",
@@ -284,22 +284,11 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: Remembering Warren Buffett",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-remembering-warren-buffett/",
-   "time": "2026-12-04 21:00",
-   "published_at": "2026-12-04T13:00:20+00:00",
-   "summary": "On today’s show, we discuss: Berkshire Hathaway Shareholder Letters Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96 Listen here: Charts: Tweets/BlueSky: In many ways, Berkshire is/was the world’s be",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Economy is Booming",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
-   "time": "2026-12-02 21:00",
-   "published_at": "2026-12-02T13:00:52+00:00",
-   "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
+   "title": "Are Baby Boomers Recession-Resistant?",
+   "link": "https://awealthofcommonsense.com/2026/12/are-baby-boomers-recession-resistant/",
+   "time": "2026-12-05 05:30",
+   "published_at": "2026-12-04T21:30:01+00:00",
+   "summary": "Making the case for a K-shaped recession. The post Are Baby Boomers Recession-Resistant? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 24
   },
@@ -311,6 +300,28 @@
    "time": "2026-12-04 19:34",
    "published_at": "2026-12-04T11:34:51+00:00",
    "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: Remembering Warren Buffett",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-remembering-warren-buffett/",
+   "time": "2026-12-04 21:00",
+   "published_at": "2026-12-04T13:00:20+00:00",
+   "summary": "On today’s show, we discuss: Berkshire Hathaway Shareholder Letters Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96 Listen here: Charts: Tweets/BlueSky: In many ways, Berkshire is/was the world’s be",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Economy is Booming",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
+   "time": "2026-12-02 21:00",
+   "published_at": "2026-12-02T13:00:52+00:00",
+   "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
    "comment": "",
    "score": 23
   },
@@ -344,17 +355,6 @@
    "time": "2026-12-02 21:57",
    "published_at": "2026-12-02T13:57:37+00:00",
    "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
-   "comment": "",
-   "score": 15
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Do Retirees Have Too Much Money in the Stock Market?",
-   "link": "https://awealthofcommonsense.com/2026/12/do-retirees-have-too-much-money-in-the-stock-market/",
-   "time": "2026-12-04 03:28",
-   "published_at": "2026-12-03T19:28:12+00:00",
-   "summary": "Why stock market allocations are are all time highs (and why that's here to stay). The post Do Retirees Have Too Much Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 15
   },
