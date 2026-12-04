@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-05 03:13",
+ "generated_at": "2026-12-05 04:15",
  "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
@@ -161,17 +161,6 @@
    "score": 47
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-   "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-   "time": "2026-12-05 02:24",
-   "published_at": "2026-12-04T18:24:42+00:00",
-   "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Generalized Residual Closure: A Unified Theory of Continual Learning and Recursive Self-Improvement",
@@ -205,6 +194,17 @@
    "score": 44
   },
   {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+   "time": "2026-12-05 02:24",
+   "published_at": "2026-12-04T18:24:42+00:00",
+   "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
+   "comment": "",
+   "score": 43
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.49: Agent Questions",
@@ -218,13 +218,24 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "time": "2026-12-05 03:48",
+   "published_at": "2026-12-04T19:48:56+00:00",
+   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
    "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
    "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
    "time": "2026-12-04 12:47",
    "published_at": "2026-12-04T04:47:10+00:00",
    "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
    "comment": "",
-   "score": 33
+   "score": 32
   },
   {
    "group": "AI与数据",
@@ -304,28 +315,6 @@
    "score": 23
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Do Retirees Have Too Much Money in the Stock Market?",
-   "link": "https://awealthofcommonsense.com/2026/12/do-retirees-have-too-much-money-in-the-stock-market/",
-   "time": "2026-12-04 03:28",
-   "published_at": "2026-12-03T19:28:12+00:00",
-   "summary": "Why stock market allocations are are all time highs (and why that's here to stay). The post Do Retirees Have Too Much Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
-   "link": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-   "time": "2026-12-03 14:03",
-   "published_at": "2026-12-03T06:03:43+00:00",
-   "summary": "December 2, 2026 — Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle on transition to post-quantum cryptography based on Private AI disclosures prompt an urgent encryption advisory.",
-   "comment": "",
-   "score": 23
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Data Engineering Weekly #298",
@@ -355,6 +344,17 @@
    "time": "2026-12-02 21:57",
    "published_at": "2026-12-02T13:57:37+00:00",
    "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
+   "comment": "",
+   "score": 15
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Do Retirees Have Too Much Money in the Stock Market?",
+   "link": "https://awealthofcommonsense.com/2026/12/do-retirees-have-too-much-money-in-the-stock-market/",
+   "time": "2026-12-04 03:28",
+   "published_at": "2026-12-03T19:28:12+00:00",
+   "summary": "Why stock market allocations are are all time highs (and why that's here to stay). The post Do Retirees Have Too Much Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 15
   },
