@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-04 19:14",
+ "generated_at": "2026-12-04 20:21",
  "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
@@ -38,6 +38,17 @@
    "summary": "arXiv:2612.04573v1 Announce Type: new Abstract: Multi-vector retrieval, which represents queries and documents as sets of vectors, has become an important primitive for text and multimodal retrieval, with emerging applications in biological sequence analysis. However, its high computational cost and large index make it expensive to serve. Existing CPU engines mitigate these costs by filtering candidates before reranking and compressing embeddings, but their computation still limits their throughput and the in-DRAM index becomes costly as corpora grow. We present MARS, a CPU engine that can serve its whole index from much cheaper SSD with efficient computation and storage access. MARS speeds up merging partial scores and scoring candidates with partitioned document-score reduction and MaxSim scoring on matrix units, and reduces wasted SSD bandwidth with similarity-based placement and uncertainty-guided reranking. We evaluate MARS against five state-of-the-art in-memory engines on three ColBERTv2 corpora and against PLAID on two larger ones. With its whole index on SSD, MARS achieves up to 7.9x (4.4x on geometric mean) the throughput of the fastest state-of-the-art engine at Recall@100 >= 0.95 while using 77-174x less DRAM than that engine. With its whole index in DRAM, it achieves up to 30x (20x), and with only its one-bit codes in DRAM, it retains 81% of that throughput on geometric mean with 29% of the memory on average. On the larger corpora, with up to 7.9 billion token vectors, all-SSD MARS achieves 12-19x the throughput of PLAID while using at most 13.9 GiB of DRAM.",
    "comment": "",
    "score": 83
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "12月加息已被充分定价，今晚非农将决定市场如何押注2027年",
+   "link": "https://wallstreetcn.com/articles/3787385",
+   "time": "2026-12-04 19:52",
+   "published_at": "2026-12-04T11:52:25+00:00",
+   "summary": "一份弱于预期的就业报告，可能成为债券市场利率波动的新触发点，迫使交易员重新评估对美联储2027年政策路径的判断。市场已充分定价下周加息25个基点，但真正的博弈焦点已转向明年。 交易员正越来越多地为美联储最终转向降息进行对冲。周五非农数据若显示劳动力市场走弱，将在12月议息会议前强化这一情绪。规模达32万亿美元的美国国债市场同时等待美联储官员更新经济预测，其中包括反映利率路径预测的“点阵图”。 目前",
+   "comment": "",
+   "score": 82
   },
   {
    "group": "学术",
@@ -147,17 +158,6 @@
    "published_at": "2026-12-04T09:35:55+00:00",
    "summary": "一笔被视为亚洲AI芯片融资中结构最“干净”的交易，正在成为检验英伟达担保可信度的试金石。 据彭博稍早前报道， 印尼AI基础设施初创公司Zankore的31亿美元贷款，原定10月底完成银团分销，但一个多月后仍未完成，五家初始承销行可能被迫继续持有超出计划的份额。 这笔贷款的特殊之处在于，它几乎具备所有“应该顺利”的条件：客户是美国金融科技公司，股东是Indosat与卡塔尔Ooredoo，英伟达既是合",
    "comment": "",
-   "score": 48
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "今夜非农悬念拉满！华尔街预期降温，特朗普却暗示数据将“前所未见”",
-   "link": "https://wallstreetcn.com/articles/3787350",
-   "time": "2026-12-04 13:48",
-   "published_at": "2026-12-04T05:48:40+00:00",
-   "summary": "11月美国非农就业报告即将发布，市场正面临华尔街降温预期与特朗普极度乐观表态之间的巨大落差。作为美联储12月利率决议前的最后一份关键数据，今夜的非农表现将直接决定市场的近期走向与美联储未来的政策路径。 据《华尔街日报》报道，特朗普周四透露，美联储主席沃什在当天的通话中对其赞叹经济与就业数据的强劲。特朗普称，沃什向其表示当前的经济状况“百年未见”，并暗示即将公布的就业数据将达到“前所未见”的水平。 ",
-   "comment": "",
    "score": 44
   },
   {
@@ -224,17 +224,6 @@
    "published_at": "2026-12-03T11:00:00+00:00",
    "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
    "comment": "",
-   "score": 26
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "AWS re:Invent, Structural Security, Ergo",
-   "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-   "time": "2026-12-02 19:00",
-   "published_at": "2026-12-02T11:00:00+00:00",
-   "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
-   "comment": "",
    "score": 25
   },
   {
@@ -262,11 +251,22 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Eero Enterprise, The AI Software Paradigm, The Middle Way of AI Software Disruption",
-   "link": "https://stratechery.com/2026/eero-enterprise-the-ai-software-paradigm-the-middle-way-of-ai-software-disruption/",
-   "time": "2026-12-01 19:00",
-   "published_at": "2026-12-01T11:00:00+00:00",
-   "summary": "AI software will be fundamentally different than human-written software; the real market opportunity for the frontier labs is in being the first to deliver it.",
+   "title": "Sharp Tech on Video: The Future of Shopping, The Amazon Obstacle, Cryptography Concerns",
+   "link": "https://stratechery.com/2026/sharp-tech-on-video-the-future-of-shopping-the-amazon-obstacle-cryptography-concerns/",
+   "time": "2026-12-04 19:34",
+   "published_at": "2026-12-04T11:34:51+00:00",
+   "summary": "Sharp Tech is available on video. You have three ways to consume it: YouTube, Spotify, and here on Stratechery",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "AWS re:Invent, Structural Security, Ergo",
+   "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
+   "time": "2026-12-02 19:00",
+   "published_at": "2026-12-02T11:00:00+00:00",
+   "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
    "comment": "",
    "score": 24
   },
