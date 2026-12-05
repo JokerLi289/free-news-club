@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-05 10:19",
+ "generated_at": "2026-12-05 11:16",
  "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
@@ -202,7 +202,7 @@
    "published_at": "2026-12-04T18:24:42+00:00",
    "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
    "comment": "",
-   "score": 43
+   "score": 42
   },
   {
    "group": "财经深度",
@@ -224,7 +224,7 @@
    "published_at": "2026-12-04T19:48:56+00:00",
    "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
    "comment": "",
-   "score": 34
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -235,7 +235,7 @@
    "published_at": "2026-12-04T04:47:10+00:00",
    "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
    "comment": "",
-   "score": 32
+   "score": 31
   },
   {
    "group": "AI与数据",
