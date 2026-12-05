@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-05 11:16",
+ "generated_at": "2026-12-05 12:16",
  "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
@@ -114,7 +114,18 @@
    "published_at": "2026-12-04T23:14:51+00:00",
    "summary": "华见早安之声 要闻精选 中国 事关“老鼠仓” ， 证监会 公开征求意见。 特斯拉 FSD在中国大陆正式推送 ，首批适配10款车型，售价6.4万元的辅助驾驶套件仍标注为待推出。 海外 美国11月非农 远逊预期 ， 就业人数下降0.6万人，前两月合计下修7.8万人， 美债收益率走低。非农负增长未改下周加息预判、但华尔街下调明年押注。“ 新美联储通讯社 ”： 就业令人困惑，通胀仍是焦点。 美国12月密歇",
    "comment": "",
-   "score": 57
+   "score": 56
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "呼吁AI踩刹车！比尔·盖茨警告：未来几年，恐怕每周都有重大网络攻击",
+   "link": "https://wallstreetcn.com/articles/3787423",
+   "time": "2026-12-05 12:00",
+   "published_at": "2026-12-05T04:00:53+00:00",
+   "summary": "本周三，美国国家安全局要求政府最敏感系统的管理者“立即加速”向抗量子加密迁移，亚马逊、Anthropic、苹果等八家科技巨头随即联合表态支持。受此刺激，网络安全股全周涨幅超过18%并创历史新高。比特币因这则加密警告暴跌，周四单日最大跌幅达14%。 就在加密与安全议题剧烈搅动资本市场之际，近日，微软联合创始人、盖茨基金会主席比尔·盖茨登上Axios Live舞台，对人工智能的风险发出极其罕见的严厉警",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -148,17 +159,6 @@
    "summary": "arXiv:2612.04609v1 Announce Type: new Abstract: Rapid LLM releases have created an urgent need for specialized benchmarks to outpace model capabilities that have saturated older tests. To meet this need, recent benchmarks such as Agents' Last Exam (ALE) test multi-step reasoning, agentic tool use, long-context windows, and real-world coding and safety constraints within complex self-contained task completion pipelines. While existing benchmark audits typically target single pipeline components (e.g., only grader, or environment), we discover that pipeline flaws can span multiple components. We introduce the Agent Amendments, repairing hidden flaws uncovered on all components in the task pipeline that skew benchmark results and undermine trust, such as errors erasing context during compaction, causing agents to forget progress; and allowing agents to access the internet when a task disallows it. These repairs lift models' ALE benchmark scores, and significantly boosted some smaller models'. Qwen3.8-27B sees a dramatic 8.4 percentage points gain (scoring 67.4\\\\%) for Linux tasks run on the ALE-Claw harness, reaching the GPT-6.1 Terra frontier model's (67.8\\\\%). Consequently, our discoveries and results reshape perceptions of model capabilities.",
    "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "非农数据意外爆冷，Yardeni放弃美联储下周加息50基点预测",
-   "link": "https://wallstreetcn.com/articles/3787415",
-   "time": "2026-12-05 08:47",
-   "published_at": "2026-12-05T00:47:33+00:00",
-   "summary": "受美国11月非农就业数据大幅低于预期影响，华尔街资深策略师Ed Yardeni正式放弃了此前关于美联储将在下周加息50个基点的预测，转而预计政策路径将转向温和。 据华尔街见闻 ，周五美国劳工部公布的数据显示，11月非农就业人数意外减少6000人，远逊于经济学家预期的增加9万人。 Yardeni Research总裁兼首席投资策略师Ed Yardeni 坦言对这一数据“惊呆了”，称其为职业生涯中遇到",
-   "comment": "",
-   "score": 49
   },
   {
    "group": "学术",
