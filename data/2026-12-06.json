@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-06 03:12",
+ "generated_at": "2026-12-06 04:14",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -95,17 +95,6 @@
    "score": 34
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-   "time": "2026-12-05 03:48",
-   "published_at": "2026-12-04T19:48:56+00:00",
-   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-   "comment": "",
-   "score": 33
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.49: Agent Questions",
@@ -126,6 +115,17 @@
    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
    "comment": "",
    "score": 26
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "time": "2026-12-05 03:48",
+   "published_at": "2026-12-04T19:48:56+00:00",
+   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
+   "comment": "",
+   "score": 25
   },
   {
    "group": "财经深度",
