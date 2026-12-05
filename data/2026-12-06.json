@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-06 05:12",
+ "generated_at": "2026-12-06 06:13",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -139,17 +139,6 @@
    "score": 24
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Are Baby Boomers Recession-Resistant?",
-   "link": "https://awealthofcommonsense.com/2026/12/are-baby-boomers-recession-resistant/",
-   "time": "2026-12-05 05:30",
-   "published_at": "2026-12-04T21:30:01+00:00",
-   "summary": "Making the case for a K-shaped recession. The post Are Baby Boomers Recession-Resistant? appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
@@ -201,6 +190,17 @@
    "time": "2026-12-04 21:59",
    "published_at": "2026-12-04T13:59:21+00:00",
    "summary": "CellGemma, BAJAA, Kyber Galaxy, Samsung River DC, Amazon Ergo, Euler + Strategy Case + Extra Doses",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Are Baby Boomers Recession-Resistant?",
+   "link": "https://awealthofcommonsense.com/2026/12/are-baby-boomers-recession-resistant/",
+   "time": "2026-12-05 05:30",
+   "published_at": "2026-12-04T21:30:01+00:00",
+   "summary": "Making the case for a K-shaped recession. The post Are Baby Boomers Recession-Resistant? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 16
   },
