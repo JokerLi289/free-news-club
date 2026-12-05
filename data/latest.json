@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-05 07:13",
+ "generated_at": "2026-12-05 08:35",
  "raw_total": 258,
  "source_status": {
   "华尔街见闻": "ok",
@@ -62,17 +62,6 @@
    "score": 74
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普首席经济顾问：黄仁勋去留由英伟达董事会决定，降息或抑制通胀",
-   "link": "https://wallstreetcn.com/articles/3787406",
-   "time": "2026-12-05 05:10",
-   "published_at": "2026-12-04T21:10:50+00:00",
-   "summary": "特朗普首席经济顾问就黄仁勋、美国通胀和利率政策等市场关注焦点发声。 美东时间12月5日周五，白宫国家经济委员会（NEC）主任哈塞特（Kevin Hassett）接受美媒采访时谈及黄仁勋近期的国会听证、美国就业市场以及利率和财政政策。他表示，英伟达CEO黄仁勋的去留最终应由公司董事会决定。 在美国11月就业报告意外疲软之际，哈塞特认为美联储似乎不存在进一步加息的动力，并对一种非主流经济学观点表示兴趣",
-   "comment": "",
-   "score": 68
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "GLI: Graph Learned Index for Dynamic Graph Search",
@@ -82,6 +71,17 @@
    "summary": "arXiv:2612.04893v1 Announce Type: new Abstract: Dynamic graph search combines property selection with traversal and ranking while vertices, edges, and properties change. Adjacency-oriented storage supports efficient neighbor lookup, but selective queries need additional access paths whose construction and maintenance can be costly. We present Graph Learned Index (GLI), which builds learned indexes for graph-wide selection and vertex-local edge filtering. Piecewise-linear models predict property-entry positions within each index to narrow lookup. Buffered changes remain searchable to keep results current as graph connections and values change. To support traversal and exact graph-distance k-nearest-neighbor (kNN) search, GLI uses element identifiers to connect property entries to current graph data in hybrid edge/vertex storage. Experiments on basic graphs, an LDBC property graph, and road networks show gains in selective search and index construction. GLI returns complete adjacency lists 1.45 to 3.24 times faster than AsterDB. It reduces LDBC edge-range and two-hop query latency by up to 118.6 times and 15.5 times relative to Neo4j. On the large USA road network, its graph-distance kNN index builds 27.4 times faster with 6.06 times lower peak memory use than KNN-Index.",
    "comment": "",
    "score": 68
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "特朗普首席经济顾问：黄仁勋去留由英伟达董事会决定，降息或抑制通胀",
+   "link": "https://wallstreetcn.com/articles/3787406",
+   "time": "2026-12-05 05:10",
+   "published_at": "2026-12-04T21:10:50+00:00",
+   "summary": "特朗普首席经济顾问就黄仁勋、美国通胀和利率政策等市场关注焦点发声。 美东时间12月5日周五，白宫国家经济委员会（NEC）主任哈塞特（Kevin Hassett）接受美媒采访时谈及黄仁勋近期的国会听证、美国就业市场以及利率和财政政策。他表示，英伟达CEO黄仁勋的去留最终应由公司董事会决定。 在美国11月就业报告意外疲软之际，哈塞特认为美联储似乎不存在进一步加息的动力，并对一种非主流经济学观点表示兴趣",
+   "comment": "",
+   "score": 66
   },
   {
    "group": "学术",
@@ -104,6 +104,17 @@
    "summary": "arXiv:2612.03125v2 Announce Type: replace Abstract: Traditional database machine learning (DBMS-ML) systems rely on task-specific model training, which introduces operational complexity, resource-intensive training phases, and artifact-management overhead. Foundation Models (FMs) for time series (e.g., TimesFM) and tabular data (e.g., TabFM) enable training-free SQL inference -- via zero-shot forecasting and in-context learning -- directly on database tables. However, integrating multi-hundred-million-parameter models into a distributed query engine like BigQuery presents severe challenges in worker memory consumption, quadratic O(n^2 + nm^2) attention complexity, and distributed execution alignment. In this paper, we present the design and production deployment of native TimesFM (AI$.$FORECAST) and TabFM (AI$.$PREDICT) in BigQuery. To address their distinct computational bottlenecks, we develop tailored execution architectures and systems optimizations: for TabFM, a decoupled two-stage prefill-decode architecture with 1 MB chunked Key-Value cache broadcast, stage-scoped shared-memory reuse, and deterministic class-balanced subsampling eliminates redundant in-context learning across workers and bounds per-worker decode memory; for TimesFM, a one-stage hash-partitioned C++ TFLite runtime delivers a 2.29x speedup over Python PyTorch, while 8-bit integer quantization provides an additional 2.53x resident memory reduction (4.15x combined) and 3.58x faster cold initialization with a -0.29% mean MASE shift. We evaluate our system across 56 GIFT-Eval time series benchmarks, enterprise forecasting workloads scaling to 10 million time series, and 51 TabArena tabular tasks. Our results prove the effectiveness of the integration, demonstrating that zero-shot foundation models scale to billions of rows and match or outperform fully trained models like XGBoost without manual training pipelines.",
    "comment": "",
    "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月5日",
+   "link": "https://wallstreetcn.com/articles/3787411",
+   "time": "2026-12-05 07:14",
+   "published_at": "2026-12-04T23:14:51+00:00",
+   "summary": "华见早安之声 要闻精选 中国 事关“老鼠仓” ， 证监会 公开征求意见。 特斯拉 FSD在中国大陆正式推送 ，首批适配10款车型，售价6.4万元的辅助驾驶套件仍标注为待推出。 海外 美国11月非农 远逊预期 ， 就业人数下降0.6万人，前两月合计下修7.8万人， 美债收益率走低。非农负增长未改下周加息预判、但华尔街下调明年押注。“ 新美联储通讯社 ”： 就业令人困惑，通胀仍是焦点。 美国12月密歇",
+   "comment": "",
+   "score": 63
   },
   {
    "group": "快讯",
@@ -147,18 +158,7 @@
    "published_at": "2026-12-04T22:48:53+00:00",
    "summary": "英伟达推迟季度申报文件，叠加OpenAI第四季度营收落后内部目标的报道，两大AI风向标同时出现负面消息，令投资者对这场万亿级资本开支能否兑现回报的疑虑急剧升温。 周五美股三大指数集体收跌， 标普500指数 下跌108.91点，跌幅1.47%，收于7297.07点； 纳斯达克综合指数 下跌585.84点，跌幅2.36%，收于24187.18点； 纳斯达克100指数 跌2.6%，为两周来最大单日跌幅；",
    "comment": "",
-   "score": 53
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "英伟达大跌！官宣10-Q报告延迟，称内控存在重大缺陷",
-   "link": "https://wallstreetcn.com/articles/3787396",
-   "time": "2026-12-05 06:44",
-   "published_at": "2026-12-04T22:44:14+00:00",
-   "summary": "英伟达股价周五大幅下挫，收跌7.8%，盘后继续跌近3%。季度10-Q推迟提交，加上OpenAI营收增长落后于内部目标，令市场对英伟达的信息披露以及AI行业增长前景产生新的担忧。 周五美股盘后，英伟达官宣，在近期听证会后重新审查信息披露事项，推迟递交季度性10-Q报告，内部控制存在重大缺陷；董事会就利益冲突问题调查CEO黄仁勋，同时调查前执行副总裁Ajay Puri与超微电脑一名前销售主管的关系，英",
-   "comment": "",
-   "score": 52
+   "score": 51
   },
   {
    "group": "学术",
