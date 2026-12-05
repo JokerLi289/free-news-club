@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-06 00:15",
+ "generated_at": "2026-12-06 02:16",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -95,17 +95,6 @@
    "score": 42
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.49: Agent Questions",
-   "link": "https://stratechery.com/2026/agent-questions/",
-   "time": "2026-12-05 02:00",
-   "published_at": "2026-12-04T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
@@ -115,6 +104,17 @@
    "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
    "comment": "",
    "score": 33
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.49: Agent Questions",
+   "link": "https://stratechery.com/2026/agent-questions/",
+   "time": "2026-12-05 02:00",
+   "published_at": "2026-12-04T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "AI与数据",
