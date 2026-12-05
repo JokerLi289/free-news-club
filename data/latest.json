@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-05 20:19",
+ "generated_at": "2026-12-05 21:13",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -185,17 +185,6 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: Remembering Warren Buffett",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-remembering-warren-buffett/",
-   "time": "2026-12-04 21:00",
-   "published_at": "2026-12-04T13:00:20+00:00",
-   "summary": "On today’s show, we discuss: Berkshire Hathaway Shareholder Letters Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96 Listen here: Charts: Tweets/BlueSky: In many ways, Berkshire is/was the world’s be",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Economy is Booming",
    "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-economy-is-booming/",
    "time": "2026-12-02 21:00",
@@ -245,6 +234,17 @@
    "time": "2026-12-02 21:57",
    "published_at": "2026-12-02T13:57:37+00:00",
    "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
+   "comment": "",
+   "score": 15
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: Remembering Warren Buffett",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-remembering-warren-buffett/",
+   "time": "2026-12-04 21:00",
+   "published_at": "2026-12-04T13:00:20+00:00",
+   "summary": "On today’s show, we discuss: Berkshire Hathaway Shareholder Letters Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96 Listen here: Charts: Tweets/BlueSky: In many ways, Berkshire is/was the world’s be",
    "comment": "",
    "score": 15
   },
