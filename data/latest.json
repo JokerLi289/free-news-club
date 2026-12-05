@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-06 02:16",
+ "generated_at": "2026-12-06 03:12",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -92,7 +92,7 @@
    "published_at": "2026-12-04T18:24:42+00:00",
    "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
    "comment": "",
-   "score": 42
+   "score": 34
   },
   {
    "group": "AI与数据",
