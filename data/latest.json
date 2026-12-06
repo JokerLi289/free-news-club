@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-06 10:20",
+ "generated_at": "2026-12-06 11:18",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -20,24 +20,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "下周重磅日程：美联储决议、美政府停摆倒计时、中国CPI与进出口",
+   "link": "https://wallstreetcn.com/articles/3787359",
+   "time": "2026-12-06 11:08",
+   "published_at": "2026-12-06T03:08:08+00:00",
+   "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨",
+   "comment": "",
+   "score": 73
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
    "link": "https://wallstreetcn.com/articles/3787443",
    "time": "2026-12-06 10:16",
    "published_at": "2026-12-06T02:16:28+00:00",
    "summary": "全球金融市场的定价逻辑正发生根本性重塑，传统宏观经济指标的权重显著退居次席，AI商业化进程已成为主导全球股票、债券、汇率乃至央行政策路径的核心锚点。 高盛伦敦固定收益、外汇及大宗商品（FICC）与股票交易台策略师Cosimo Codacci-Pisanelli与Rikin Shah在最新周度宏观报告中直言， 当前整个宏观市场已演变为“一场大型AI交易”，股票市场牢牢占据主导地位。 尽管美国11月非",
    "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普首席经济顾问：黄仁勋去留由英伟达董事会决定，降息或抑制通胀",
-   "link": "https://wallstreetcn.com/articles/3787406",
-   "time": "2026-12-05 05:10",
-   "published_at": "2026-12-04T21:10:50+00:00",
-   "summary": "特朗普首席经济顾问就黄仁勋、美国通胀和利率政策等市场关注焦点发声。 美东时间12月5日周五，白宫国家经济委员会（NEC）主任哈塞特（Kevin Hassett）接受美媒采访时谈及黄仁勋近期的国会听证、美国就业市场以及利率和财政政策。他表示，英伟达CEO黄仁勋的去留最终应由公司董事会决定。 在美国11月就业报告意外疲软之际，哈塞特认为美联储似乎不存在进一步加息的动力，并对一种非主流经济学观点表示兴趣",
-   "comment": "",
-   "score": 56
+   "score": 61
   },
   {
    "group": "快讯",
@@ -47,17 +47,6 @@
    "time": "2026-12-05 19:23",
    "published_at": "2026-12-05T11:23:39+00:00",
    "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行",
-   "comment": "",
-   "score": 50
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市",
-   "link": "https://wallstreetcn.com/articles/3787432",
-   "time": "2026-12-05 17:31",
-   "published_at": "2026-12-05T09:31:52+00:00",
-   "summary": "日本央行行长植田和男本周的讲话被市场解读为12月加息的明确信号，但日元并未因此止跌。美元兑日元本周突破160，并快速升至161，迫使日本财务大臣片山皋月与美国财政部长贝森特在周四举行线上会谈。 野村在12月5日发布的日元周报中判断，美方似乎已为日本财务省单独干预汇市开了绿灯，但在当前时点，美方再次以联合干预形式支持日本的可能性较低。 会谈后，片山皋月表示，日美双方“对汇率问题有着相同的认识”，并称",
    "comment": "",
    "score": 47
   },
@@ -75,13 +64,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "跨越“摩尔之墙”！高盛：2028年后，这些技术瓶颈才是半导体的“黄金赛道”",
-   "link": "https://wallstreetcn.com/articles/3787430",
-   "time": "2026-12-05 16:20",
-   "published_at": "2026-12-05T08:20:02+00:00",
-   "summary": "高盛最新一份半导体行业报告提出，投资者盯着2028年以后的AI资本支出会不会掉下来，方向可能看偏了。 真正决定钱往哪赚的是芯片厂接下来要把钱花在哪里——单颗芯片缩小的路快走完了， 接下来的竞争在封装、供电、材料和系统设计上。该行认为，谁能卡住这些技术瓶颈，谁就有利润空间和股价空间。 跨越“摩尔之墙”，从“把芯片做得更小”变成“把芯片搭得更聪明” “摩尔定律”这四个字，很多人听过但未必清楚。几十年来",
+   "title": "顶尖英伟达GPU价格首次“环比下跌”，需求崩了吗？马斯克：现在有2个“算力市场”",
+   "link": "https://wallstreetcn.com/articles/3787445",
+   "time": "2026-12-06 11:08",
+   "published_at": "2026-12-06T03:08:36+00:00",
+   "summary": "半导体研究机构SemiAnalysis最新数据显示，英伟达顶级芯片B300和GB300的租赁合同价格在11月出现首次环比下跌，跌幅达10%，引发市场对人工智能算力需求见顶的担忧。 然而，机构数据与行业一线反馈均显示，这一价格回调是新供给集中释放以及算力市场结构性分化的结果。 SpaceX首席执行官马斯克随后在社交平台X上回应称， 当前算力市场已明显分裂为两个截然不同的定价体系 ： 大规模高速互联集",
    "comment": "",
-   "score": 45
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "“明示”加息都挡不住日元下跌！野村：美财政部或已默许日本单独干预汇市",
+   "link": "https://wallstreetcn.com/articles/3787432",
+   "time": "2026-12-05 17:31",
+   "published_at": "2026-12-05T09:31:52+00:00",
+   "summary": "日本央行行长植田和男本周的讲话被市场解读为12月加息的明确信号，但日元并未因此止跌。美元兑日元本周突破160，并快速升至161，迫使日本财务大臣片山皋月与美国财政部长贝森特在周四举行线上会谈。 野村在12月5日发布的日元周报中判断，美方似乎已为日本财务省单独干预汇市开了绿灯，但在当前时点，美方再次以联合干预形式支持日本的可能性较低。 会谈后，片山皋月表示，日美双方“对汇率问题有着相同的认识”，并称",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "AI与数据",
@@ -139,17 +139,6 @@
    "score": 24
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
-   "link": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
-   "time": "2026-12-05 10:53",
-   "published_at": "2026-12-05T02:53:58+00:00",
-   "summary": "December 4, 2026 — Is this loss?",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "AWS re:Invent, Structural Security, Ergo",
@@ -168,6 +157,17 @@
    "time": "2026-12-02 21:00",
    "published_at": "2026-12-02T13:00:52+00:00",
    "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
+   "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+   "time": "2026-12-04 12:47",
+   "published_at": "2026-12-04T04:47:10+00:00",
+   "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
    "comment": "",
    "score": 23
   },
