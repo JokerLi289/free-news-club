@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-06 13:14",
+ "generated_at": "2026-12-06 14:22",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -26,7 +26,7 @@
    "published_at": "2026-12-06T03:08:08+00:00",
    "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒下周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨",
    "comment": "",
-   "score": 72
+   "score": 71
   },
   {
    "group": "快讯",
@@ -37,18 +37,7 @@
    "published_at": "2026-12-06T02:16:28+00:00",
    "summary": "全球金融市场的定价逻辑正发生根本性重塑，传统宏观经济指标的权重显著退居次席，AI商业化进程已成为主导全球股票、债券、汇率乃至央行政策路径的核心锚点。 高盛伦敦固定收益、外汇及大宗商品（FICC）与股票交易台策略师Cosimo Codacci-Pisanelli与Rikin Shah在最新周度宏观报告中直言， 当前整个宏观市场已演变为“一场大型AI交易”，股票市场牢牢占据主导地位。 尽管美国11月非",
    "comment": "",
-   "score": 60
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！",
-   "link": "https://wallstreetcn.com/articles/3787435",
-   "time": "2026-12-05 19:23",
-   "published_at": "2026-12-05T11:23:39+00:00",
-   "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行",
-   "comment": "",
-   "score": 46
+   "score": 59
   },
   {
    "group": "快讯",
@@ -64,13 +53,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "从建设AI到防御AI！Citrini：加密危机或引发一场堪比“千年虫”的硬件升级潮",
-   "link": "https://wallstreetcn.com/articles/3787447",
-   "time": "2026-12-06 11:17",
-   "published_at": "2026-12-06T03:17:50+00:00",
-   "summary": "AI算力与数学能力的快速突破正在动摇现有网络安全基石，市场焦点正从“如何建设AI”转向“如何防御AI”。 独立研究机构Citrini Research在最新报告中指出， AI对数学和密码学的能力提升，可能加速现有加密体系的更新，推动企业提前更换服务器、网络安全设备和安全芯片。这场潜在的硬件升级周期，或将成为AI基础设施投资之外的一条新主线。 （ 后量子密码相关投资组合 ） 报告认为，市场过去更多关",
+   "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！",
+   "link": "https://wallstreetcn.com/articles/3787435",
+   "time": "2026-12-05 19:23",
+   "published_at": "2026-12-05T11:23:39+00:00",
+   "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行",
    "comment": "",
-   "score": 44
+   "score": 45
   },
   {
    "group": "快讯",
@@ -84,6 +73,28 @@
    "score": 44
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "跨越“摩尔之墙”！高盛：2028年后，这些技术瓶颈才是半导体的“黄金赛道”",
+   "link": "https://wallstreetcn.com/articles/3787430",
+   "time": "2026-12-05 16:20",
+   "published_at": "2026-12-05T08:20:02+00:00",
+   "summary": "高盛最新一份半导体行业报告提出，投资者盯着2028年以后的AI资本支出会不会掉下来，方向可能看偏了。 真正决定钱往哪赚的是芯片厂接下来要把钱花在哪里——单颗芯片缩小的路快走完了， 接下来的竞争在封装、供电、材料和系统设计上。该行认为，谁能卡住这些技术瓶颈，谁就有利润空间和股价空间。 跨越“摩尔之墙”，从“把芯片做得更小”变成“把芯片搭得更聪明” “摩尔定律”这四个字，很多人听过但未必清楚。几十年来",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "Top 100 Papers of 2026 — NeurIPS 2026 Preview with alphaXiv",
+   "link": "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv/",
+   "time": "2026-12-06 13:37",
+   "published_at": "2026-12-06T05:37:01+00:00",
+   "summary": "Which AI papers from 2026 are worth reading in full? We asked five people to bring one pick each. We got four papers. Daniel and swyx both picked Recursive Language Models. Explore all 100 papers in o",
+   "comment": "",
+   "score": 34
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
@@ -92,7 +103,7 @@
    "published_at": "2026-12-04T18:24:42+00:00",
    "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
    "comment": "",
-   "score": 34
+   "score": 33
   },
   {
    "group": "财经深度",
@@ -117,17 +128,6 @@
    "score": 26
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-   "time": "2026-12-05 03:48",
-   "published_at": "2026-12-04T19:48:56+00:00",
-   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
-   "comment": "",
-   "score": 25
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
@@ -135,6 +135,17 @@
    "time": "2026-12-03 19:00",
    "published_at": "2026-12-03T11:00:00+00:00",
    "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
+   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+   "time": "2026-12-05 03:48",
+   "published_at": "2026-12-04T19:48:56+00:00",
+   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
    "comment": "",
    "score": 24
   },
@@ -157,17 +168,6 @@
    "time": "2026-12-02 21:00",
    "published_at": "2026-12-02T13:00:52+00:00",
    "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Bots drive Cognition to $78B, Baseten at $30B — Bots are Hot!",
-   "link": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-   "time": "2026-12-04 12:47",
-   "published_at": "2026-12-04T04:47:10+00:00",
-   "summary": "December 3, 2026 — More than $6B for the company behind Devin and one of its inference providers.",
    "comment": "",
    "score": 23
   },
