@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-07 03:12",
+ "generated_at": "2026-12-07 06:13",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -86,13 +86,24 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
+   "title": "The Case for AI Systems Engineering",
+   "link": "https://latent.space/p/aisys/",
+   "time": "2026-12-07 05:52",
+   "published_at": "2026-12-06T21:52:58+00:00",
+   "summary": "A systems thinking approach to AI Engineering",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
    "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
    "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
    "time": "2026-12-06 13:37",
    "published_at": "2026-12-06T05:37:01+00:00",
    "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team abou",
    "comment": "",
-   "score": 34
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -103,7 +114,7 @@
    "published_at": "2026-12-04T18:24:42+00:00",
    "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
    "comment": "",
-   "score": 33
+   "score": 32
   },
   {
    "group": "财经深度",
@@ -135,17 +146,6 @@
    "time": "2026-12-03 19:00",
    "published_at": "2026-12-03T11:00:00+00:00",
    "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel & Hugh Wimberly",
-   "link": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-   "time": "2026-12-05 03:48",
-   "published_at": "2026-12-04T19:48:56+00:00",
-   "summary": "What happens when code gets cheap, their approach to picking projects, keeping teams small, and pricing the work.",
    "comment": "",
    "score": 24
   },
