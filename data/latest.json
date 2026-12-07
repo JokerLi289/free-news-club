@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 05:14",
+ "generated_at": "2026-12-08 06:14",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -81,7 +81,7 @@
    "published_at": "2026-12-07T19:00:11+00:00",
    "summary": "欧洲央行下周再次加息的预期进一步得到政策制定者支持。欧洲央行下任行长热门人选、前西班牙央行行长德科斯（Pablo Hernández de Cos）表示，支持欧洲央行采取“审慎”的货币政策收紧步伐，认为当前通胀环境与2022年俄乌冲突爆发后的情况存在明显差异。 德科斯周一在欧洲议会确认听证会上表示， 他对欧洲央行目前采取的渐进式政策路径“完全满意且充满信心”。 欧洲央行预计将在下周再次上调利率，这",
    "comment": "",
-   "score": 57
+   "score": 56
   },
   {
    "group": "快讯",
@@ -92,7 +92,7 @@
    "published_at": "2026-12-07T17:56:29+00:00",
    "summary": "美国消费者的通胀忧虑正在消退，但对个人就业的担忧却悄然升温。 纽约联储周一发布的调查显示，11月一年期通胀预期出现18个月来最大单月降幅，主因汽油价格回落——这一效果连美联储连续加息都未能实现。与此同时，受访者对自身失业风险的担忧升至2025年3月以来最高水平，折射出当前劳动力市场\"低招聘、低解雇\"格局下消费者心态的深层矛盾。 具体而言， 一年期通胀预期中位数环比下降0.42个百分点至3.49%，",
    "comment": "",
-   "score": 56
+   "score": 55
   },
   {
    "group": "快讯",
@@ -125,7 +125,7 @@
    "published_at": "2026-12-07T21:06:31+00:00",
    "summary": "美国债券市场的结构性版图正在被人工智能改写。投资级公司债在彭博美国综合指数中的存量已反超抵押贷款支持证券（MBS），这是1986年以来首次。科技巨头为建设数据中心大举发债，正在从整个经济体中虹吸资本，并可能推高美国政府与购房者的融资成本。 据彭博数据，今年以来科技企业数百亿美元的巨量发行， 推动投资级公司债在该指数中的面值规模升至约8.2万亿美元；受房贷高利率压制，MBS规模约为8.1万亿美元。 ",
    "comment": "",
-   "score": 53
+   "score": 52
   },
   {
    "group": "快讯",
@@ -136,7 +136,7 @@
    "published_at": "2026-12-07T16:43:11+00:00",
    "summary": "美联储即将释放的政策信号，正成为左右美股与黄金走势的关键变量。市场眼下最大的悬念，不只是美联储是否继续加息，而是沃什会不会比投资者预想的更加鹰派。 瑞银交易台最新报告指出，当前市场正处于一种罕见的“双峰分布”之中：企业对经济和AI需求保持乐观，投资者却普遍转向悲观。两种情绪的巨大落差，使得美联储的政策表态成为决定市场下一步方向的重要分水岭。 瑞银给出了两种截然不同的市场情景： 如果美联储的鹰派程度",
    "comment": "",
-   "score": 45
+   "score": 44
   },
   {
    "group": "快讯",
@@ -206,17 +206,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "The Case for AI Systems Engineering",
-   "link": "https://latent.space/p/aisys/",
-   "time": "2026-12-07 05:52",
-   "published_at": "2026-12-06T21:52:58+00:00",
-   "summary": "A systems thinking approach to AI Engineering",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -236,6 +225,17 @@
    "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
    "comment": "",
    "score": 32
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "The Case for AI Systems Engineering",
+   "link": "https://latent.space/p/aisys/",
+   "time": "2026-12-07 05:52",
+   "published_at": "2026-12-06T21:52:58+00:00",
+   "summary": "A systems thinking approach to AI Engineering",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "财经深度",
