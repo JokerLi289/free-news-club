@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-07 23:15",
+ "generated_at": "2026-12-08 00:17",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -51,17 +51,6 @@
    "score": 73
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "印度加息周期未完？通胀突破容忍上限，市场预计利率明年4月升至6.25%",
-   "link": "https://wallstreetcn.com/articles/3787529",
-   "time": "2026-12-07 22:33",
-   "published_at": "2026-12-07T14:33:27+00:00",
-   "summary": "印度通胀压力再度升温，进一步加息的可能性正在上升。尽管印度央行上周已超预期加息50个基点，但通胀仍突破6%的政策容忍上限，令市场开始讨论下一轮紧缩何时到来。目前，经济学家对于2月是否再次加息存在明显分歧，但主流预期指向明年4月将利率上调至6.25%。 12月7日，据彭博在上周五政策决议后对经济学家的最新调查， 印度储备银行（RBI）预计将在明年2月维持基准利率于6%不变，4月再加息25个基点至6.",
-   "comment": "",
-   "score": 64
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Vector Joins in a GPU SQL Engine",
@@ -71,6 +60,17 @@
    "summary": "arXiv:2612.06699v1 Announce Type: new Abstract: Vectors are becoming a standard data type in databases. While database engines typically serve vector search as a lookup of one query vector or a small batch, a growing class of workloads require joining two columns of vectors within a query, such as semantic deduplication, entity resolution, and offline recommendation. We call this operation a vector join. It resembles a relational join but is far more compute-intensive due to performing hundreds to thousands of multiply-adds per vector pair. Therefore, this computation pattern suits a GPU better than a CPU. We present a GPU-optimized vector join operator, its exact and approximate variants, and integrate it into Sirius, a GPU-native analytics engine. Vector join can be expressed in SQL and integrated into a query plan mixed with conventional SQL operators. We build vector joins using a new abstraction, the in-GPU vector join kernel, which joins two batches of vectors that fit in GPU memory. Our kernel is implemented using NVIDIA cuVS brute-force search, with two additional optimizations: (1) a fused per-row threshold filter and (2) vector quantization without sacrificing exactness; together they speed up the join kernel by 7.2-9.7x. Built on top of the join kernel, the Sirius exact join is 10-91x and 400-7,400x faster than Faiss and DuckDB on the CPU, respectively; the Sirius partition-based approximate join is 3.0-18x faster than an index join over a GPU vector index (IVF-SQ) and 102-178x faster than DuckDB's HNSW index join on the CPU (index build time included). On complex SQL queries with integrated vector joins, Sirius is 48-2,600x faster than DuckDB and 4.2-87x faster than MaxVec.",
    "comment": "",
    "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "印度加息周期未完？通胀突破容忍上限，市场预计利率明年4月升至6.25%",
+   "link": "https://wallstreetcn.com/articles/3787529",
+   "time": "2026-12-07 22:33",
+   "published_at": "2026-12-07T14:33:27+00:00",
+   "summary": "印度通胀压力再度升温，进一步加息的可能性正在上升。尽管印度央行上周已超预期加息50个基点，但通胀仍突破6%的政策容忍上限，令市场开始讨论下一轮紧缩何时到来。目前，经济学家对于2月是否再次加息存在明显分歧，但主流预期指向明年4月将利率上调至6.25%。 12月7日，据彭博在上周五政策决议后对经济学家的最新调查， 印度储备银行（RBI）预计将在明年2月维持基准利率于6%不变，4月再加息25个基点至6.",
+   "comment": "",
+   "score": 63
   },
   {
    "group": "学术",
@@ -169,7 +169,7 @@
    "published_at": "2026-12-07T13:42:05+00:00",
    "summary": "过去两周，MiniMax的股价从低点一路狂飙。 11月25日，MiniMax股价一度跌至86.8港元，创下上市以来新低。8天后，新一代旗舰模型M4发布，次日盘中大涨超40%。 从参数规模、架构创新、国产算力适配到定价策略，国内外顶尖投行从各个角度对 M4 进行了\"花式夸夸\"。 “重回国模前沿”“多模态能力突出”“国产算力适配有望减轻高端芯片约束”等评价频频出现在国内机构研报中；摩根士丹利等海外投行",
    "comment": "",
-   "score": 42
+   "score": 41
   },
   {
    "group": "学术",
@@ -191,7 +191,7 @@
    "published_at": "2026-12-07T13:06:56+00:00",
    "summary": "“我自己要粗略算下来，可能得200亿。”长城汽车董事长魏建军近日在一次讲演中，给自己造车36年间做错的决策估了个价。 魏建军管这200亿叫“培训费”。回想长城车卖得好、利润也厚的那些年，他说，好成绩反倒“掩盖了很多问题”。 这场谈话赶在长城利润承压的时候。今年前三季度，长城营收同比增长4.09%，归母净利润却来到38.26亿元。 魏建军也提到，长城曾是自主品牌“一哥”，如今排到了第九。台下有年轻人",
    "comment": "",
-   "score": 39
+   "score": 38
   },
   {
    "group": "财经深度",
