@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-07 15:21",
+ "generated_at": "2026-12-07 16:22",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -75,13 +75,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "本周美联储决议最大焦点：2027年加息几次？",
-   "link": "https://wallstreetcn.com/articles/3787487",
-   "time": "2026-12-07 14:28",
-   "published_at": "2026-12-07T06:28:50+00:00",
-   "summary": "美联储本周料将宣布加息25个基点，但全球市场的真正焦点已越过眼前的决议，直指2027年的利率路径。 据追风交易台消息，高盛在12月6日的研报中预计， 最新公布的点阵图中位数将显示明年仅有一次加息 ，这或将标志着本轮紧缩周期正步入尾声。 高盛认为，面对连续三个月超预期的通胀数据，美联储近期的内部表态已明显趋于鹰派。尽管本周的政策声明大概率将维持现状，但 部分官员已显露更激进的倾向 ，理事沃勒甚至可能",
+   "title": "日本央行“放风”：12月拟加息25个基点，政府据称表态支持，但对加息50基点保持谨慎",
+   "link": "https://wallstreetcn.com/articles/3787496",
+   "time": "2026-12-07 16:12",
+   "published_at": "2026-12-07T08:12:05+00:00",
+   "summary": "日本央行计划在12月17日至18日的货币政策会议上将政策利率从1.25%上调至1.5%，这将是1995年以来的最高利率水平，也是今年内的第三次加息。 7日，据路透援引四位知情人士消息，央行内部对此次行动已有共识，但对明年1月是否连续加息持谨慎态度。市场对12月加息的定价已接近充分，而日本政府据称不会阻挠这一决定，但希望央行此后步伐放缓。 知情人士称， 除非出现严重市场动荡迫使美联储搁置本周的加息计",
    "comment": "",
-   "score": 62
+   "score": 63
   },
   {
    "group": "学术",
@@ -95,6 +95,17 @@
    "score": 62
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "本周美联储决议最大焦点：2027年加息几次？",
+   "link": "https://wallstreetcn.com/articles/3787487",
+   "time": "2026-12-07 14:28",
+   "published_at": "2026-12-07T06:28:50+00:00",
+   "summary": "美联储本周料将宣布加息25个基点，但全球市场的真正焦点已越过眼前的决议，直指2027年的利率路径。 据追风交易台消息，高盛在12月6日的研报中预计， 最新公布的点阵图中位数将显示明年仅有一次加息 ，这或将标志着本轮紧缩周期正步入尾声。 高盛认为，面对连续三个月超预期的通胀数据，美联储近期的内部表态已明显趋于鹰派。尽管本周的政策声明大概率将维持现状，但 部分官员已显露更激进的倾向 ，理事沃勒甚至可能",
+   "comment": "",
+   "score": 58
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Laal: An Architecture for Causally-Grounded Generative Agent Simulation",
@@ -104,39 +115,6 @@
    "summary": "arXiv:2612.06607v1 Announce Type: new Abstract: We introduce Laal, an architecture that couples validated system dynamics (SD) models with large language model (LLM) generative agents through a bidirectional interface. Laal is the implementation of an LLM-SD hybrid architecture in which SD model state constrains what agents perceive and which actions are feasible, while aggregated agent behavior drives SD flows, with information exchanged in both directions at every simulation time step. The architecture addresses the critical 'system-blindness' gap in agent evaluation: assessing generative models on static datasets rather than in dynamic environments where decisions produce cascading downstream consequences. Laal resolves this by grounding and evaluating agents within validated system dynamics models that supply the formal temporal, structural, and causal constraints such environments require. We describe the architecture, a runtime equation engine (the SD Bridge), a five-module agent system, and condensed context summaries for long-horizon simulation. We validate the architecture on the Beer Distribution Game, the canonical structural-validation case in system dynamics. Across twenty 52-week runs Laal reproduces the bullwhip effect, in which agent behavior generates increasingly large order swings upstream. Supplying agents with an explicit statement of the game's canonical role theory amplified that behavior further while leaving almost no trace in the agents' written reasoning. The runs surface a failure mode we term coordinated rational shutdown (a sustained period in which at least three supply-chain stages simultaneously place zero orders for most of the remaining simulation horizon), and show that LLM agents that explicitly verbalize the bullwhip hazard produce it anyway. We highlight empirical evidence that domain vocabulary in traces does not entail structural awareness in behavior.",
    "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指午后齐跌，创业板一度跌3%，地产股爆发、万科触及涨停，AI硬件大幅回落，恒科指涨近2%，MINIMAX再涨17%",
-   "link": "https://wallstreetcn.com/articles/3787471",
-   "time": "2026-12-07 14:22",
-   "published_at": "2026-12-07T06:22:37+00:00",
-   "summary": "12月7日，A股午后跌势加剧，三大股指一度扩大跌幅，创业板跌3%，随后跌幅收窄，沪指跌0.5%，此前一度跌超1%。地产股爆发，万科A触及涨停。黄金珠宝、汽车整车、航空运输等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势，光模块、电路板跌幅居前。 港股午后持续拉升，恒指、恒科指再度双双上涨，恒科指涨超2%，权重科网股多数活跃，腾讯",
-   "comment": "",
-   "score": 51
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
-   "link": "https://wallstreetcn.com/articles/3787443",
-   "time": "2026-12-06 10:16",
-   "published_at": "2026-12-06T02:16:28+00:00",
-   "summary": "全球金融市场的定价逻辑正发生根本性重塑，传统宏观经济指标的权重显著退居次席，AI商业化进程已成为主导全球股票、债券、汇率乃至央行政策路径的核心锚点。 高盛伦敦固定收益、外汇及大宗商品（FICC）与股票交易台策略师Cosimo Codacci-Pisanelli与Rikin Shah在最新周度宏观报告中直言， 当前整个宏观市场已演变为“一场大型AI交易”，股票市场牢牢占据主导地位。 尽管美国11月非",
-   "comment": "",
-   "score": 46
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
-   "link": "https://wallstreetcn.com/articles/3787451",
-   "time": "2026-12-06 15:58",
-   "published_at": "2026-12-06T07:58:08+00:00",
-   "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "学术",
@@ -185,11 +163,33 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "MiniMax M4性能翻身，低价API却未必带来低成本！摩根大通：变现与融资仍是关键",
-   "link": "https://wallstreetcn.com/articles/3787488",
-   "time": "2026-12-07 15:14",
-   "published_at": "2026-12-07T07:14:41+00:00",
-   "summary": "摩根大通认为，M4让MiniMax重回中国开放权重模型第一梯队，但单Token低价不等于单任务低成本，收入与资本能否支撑自给自足，才是决定股价能走多远的关键变量。分析师维持MiniMax“中性”评级，目标价200港元。 M4发布后，MiniMax股价连续两日大涨。在12月3日收涨19%后，12月4日再涨18%。摩根大通在12月6日的报告中称，这一表现说明市场对“MiniMax模型能力落后”的担忧已",
+   "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
+   "link": "https://wallstreetcn.com/articles/3787451",
+   "time": "2026-12-06 15:58",
+   "published_at": "2026-12-06T07:58:08+00:00",
+   "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show",
+   "comment": "",
+   "score": 36
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指齐跌，双创指数均跌超2%，地产股午后异动、万科一度涨停，AI硬件大幅回落，恒科指涨近1%，MINIMAX再涨超10%",
+   "link": "https://wallstreetcn.com/articles/3787471",
+   "time": "2026-12-07 16:19",
+   "published_at": "2026-12-07T08:19:46+00:00",
+   "summary": "12月7日，A股全天低开调整，三大指数集体下挫，且创业板和科创50均跌超2%，沪指险守3600点。白酒、酒店餐饮、食品饮料等大消费板块逆势走强，地产股午后一度拉升，万科曾触及涨停，算力硬件集体下挫，光模块、电路板等概念股大幅下跌。航天军工、半导体等板块调整。 港股全天震荡上涨，午后一度显著拉升，恒指、恒科指双双上涨，恒科指盘中涨超2%，权重科网股多数活跃，腾讯、百度、阿里、美团、京东、携程等上涨，",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "知名科技投资者Gavin Baker称“许多公司出价高于11月还租不到”，马斯克“大集群算力价格高的令人咋舌”",
+   "link": "https://wallstreetcn.com/articles/3787469",
+   "time": "2026-12-07 10:56",
+   "published_at": "2026-12-07T02:56:22+00:00",
+   "summary": "全球人工智能算力租赁市场正经历剧烈的结构性分化， 大规模、高性能GPU集群的租赁溢价持续飙升，成为当前科技巨头与AI实验室争夺的核心资产 。 Atreides Management首席投资官Gavin Baker最新透露， 许多寻求1024个以上GPU集群的公司愿意支付高于11月的价格，但依然“什么都找不到” 。 特斯拉及SpaceX首席执行官马斯克对此予以证实，他感叹 具备出色网络连接的大型连贯",
    "comment": "",
    "score": 34
   },
