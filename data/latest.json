@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-07 13:17",
+ "generated_at": "2026-12-07 14:33",
  "raw_total": 215,
  "source_status": {
   "华尔街见闻": "cached",
@@ -141,17 +141,6 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-   "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-   "time": "2026-12-06 13:37",
-   "published_at": "2026-12-06T05:37:01+00:00",
-   "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team abou",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
    "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
    "time": "2026-12-05 02:24",
@@ -181,6 +170,17 @@
    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
    "comment": "",
    "score": 26
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
+   "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
+   "time": "2026-12-06 13:37",
+   "published_at": "2026-12-06T05:37:01+00:00",
+   "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team abou",
+   "comment": "",
+   "score": 25
   },
   {
    "group": "财经深度",
@@ -435,19 +435,7 @@
    "published_at": "2026-12-06T07:58:08+00:00",
    "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show",
    "comment": "",
-   "score": 51,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒科指冲高回落涨0.5%，MINIMAX再涨近10%",
-   "link": "https://wallstreetcn.com/articles/3787471",
-   "time": "2026-12-07 12:09",
-   "published_at": "2026-12-07T04:09:32+00:00",
-   "summary": "12月7日，A股早盘震荡下跌，三大股指盘中集体走低，创业板一度跌超1%，黄金珠宝、汽车整车、航空运输等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势，光模块、电路板跌幅居前。 港股早盘冲高回落，恒指、恒科指盘初双双上涨，恒指盘中回落翻绿，恒科指盘中一度涨超1%，随后震荡收窄涨幅，权重科网股多数活跃，腾讯、百度、阿里、美团等上涨，",
-   "comment": "",
-   "score": 42,
+   "score": 52,
    "cached": true
   },
   {
@@ -458,6 +446,18 @@
    "time": "2026-12-05 19:23",
    "published_at": "2026-12-05T11:23:39+00:00",
    "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行",
+   "comment": "",
+   "score": 42,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒科指冲高回落涨0.5%，MINIMAX再涨近10%",
+   "link": "https://wallstreetcn.com/articles/3787471",
+   "time": "2026-12-07 12:09",
+   "published_at": "2026-12-07T04:09:32+00:00",
+   "summary": "12月7日，A股早盘震荡下跌，三大股指盘中集体走低，创业板一度跌超1%，黄金珠宝、汽车整车、航空运输等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势，光模块、电路板跌幅居前。 港股早盘冲高回落，恒指、恒科指盘初双双上涨，恒指盘中回落翻绿，恒科指盘中一度涨超1%，随后震荡收窄涨幅，权重科网股多数活跃，腾讯、百度、阿里、美团等上涨，",
    "comment": "",
    "score": 41,
    "cached": true
@@ -471,7 +471,7 @@
    "published_at": "2026-12-07T02:56:22+00:00",
    "summary": "全球人工智能算力租赁市场正经历剧烈的结构性分化， 大规模、高性能GPU集群的租赁溢价持续飙升，成为当前科技巨头与AI实验室争夺的核心资产 。 Atreides Management首席投资官Gavin Baker最新透露， 许多寻求1024个以上GPU集群的公司愿意支付高于11月的价格，但依然“什么都找不到” 。 特斯拉及SpaceX首席执行官马斯克对此予以证实，他感叹 具备出色网络连接的大型连贯",
    "comment": "",
-   "score": 40,
+   "score": 39,
    "cached": true
   }
  ]
