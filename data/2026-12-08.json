@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 00:17",
+ "generated_at": "2026-12-08 01:15",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -64,11 +64,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "印度加息周期未完？通胀突破容忍上限，市场预计利率明年4月升至6.25%",
-   "link": "https://wallstreetcn.com/articles/3787529",
-   "time": "2026-12-07 22:33",
-   "published_at": "2026-12-07T14:33:27+00:00",
-   "summary": "印度通胀压力再度升温，进一步加息的可能性正在上升。尽管印度央行上周已超预期加息50个基点，但通胀仍突破6%的政策容忍上限，令市场开始讨论下一轮紧缩何时到来。目前，经济学家对于2月是否再次加息存在明显分歧，但主流预期指向明年4月将利率上调至6.25%。 12月7日，据彭博在上周五政策决议后对经济学家的最新调查， 印度储备银行（RBI）预计将在明年2月维持基准利率于6%不变，4月再加息25个基点至6.",
+   "title": "欧央行管委Nagel：如果下周四加息，不应感到意外",
+   "link": "https://wallstreetcn.com/articles/3787533",
+   "time": "2026-12-08 00:42",
+   "published_at": "2026-12-07T16:42:58+00:00",
+   "summary": "欧洲央行政策委员会成员Joachim Nagel表示，下周加息不应令市场感到意外，当前通胀压力面临持续固化的风险。欧洲央行已连续两次加息，市场普遍预期本轮加息将延续。 Nagel周四在德国科堡发表讲话称，目前尚未观察到明显的二次效应，也看不到工资-价格螺旋上升的迹象，但他同时警告，能源价格高企时间越长，向其他价格分项传导的可能性就越大。 若如期加息，欧洲央行存款利率将升至2.75%，逼近足以抑制需",
    "comment": "",
    "score": 63
   },
@@ -82,6 +82,28 @@
    "summary": "arXiv:2612.07061v1 Announce Type: new Abstract: Database engines and enterprise knowledge graphs frequently evaluate decisions over dynamic candidate sets---selecting physical query plans under stale statistics, routing multi-dialect tools, or triaging subgraphs when valid options vary per request. Classical fixed-head classifiers require retraining whenever candidate options change, whereas naive multiple-choice language-model prompting suffers position bias, miscalibration, and prohibitive latency on sub-millisecond OLTP paths. We study compact open-weight dynamic decision models (Shoonya-Decision, $312.1\\mathrm{M}$ and $1,065.1\\mathrm{M}$ parameters) co-designed with samyama-graph across four pre-registered hypotheses (H1--H4) and four negative controls (NC1--NC4). On Samyama-KG-Decision-Bench-120, we falsify letter-token binding ([A]--[F]), which stalls at $40.83\\%$ accuracy with $60.00\\%$ order-flip rate due to the small-model symbol-binding bottleneck. Batched Choice-Verify Margin Scoring ($\\mathrm{logit}(\\mathrm{'Yes'})-\\mathrm{logit}(\\mathrm{'No'})$), probability-distribution distillation (AdvKD), and temperature scaling yield $0.00\\%$ flip rate, $67.50\\%$ accuracy ($3.33\\,\\mu\\mathrm{s}$ hot-swap LoRA), and $66.67\\%$ standalone accuracy ($\\mathrm{ECE}=0.0823$, $100.0\\%$ [ABSTAIN] recall), beating a $13$-class neural baseline by $+22.92$ points on unseen options ($41.67\\%$ vs. $18.75\\%$). On Samyama-DBPlan-Bench-100 live executions, ungated inference slows $0.077\\,\\mathrm{ms}$ OLTP reads by $338\\times$ (NC3), whereas cost gating ($\\tau_{\\mathrm{gate}}=5.0\\,\\mathrm{ms}$) achieves $87.0\\%$--$89.0\\%$ plan accuracy, $0$ wrong-result leaks (NC4), a $9.65\\times$ online speedup, and a $97.18\\times$ template-pinned speedup ($24.05\\,\\mathrm{s}\\to 0.25\\,\\mathrm{s}$).",
    "comment": "",
    "score": 62
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "印度加息周期未完？通胀突破容忍上限，市场预计利率明年4月升至6.25%",
+   "link": "https://wallstreetcn.com/articles/3787529",
+   "time": "2026-12-07 22:33",
+   "published_at": "2026-12-07T14:33:27+00:00",
+   "summary": "印度通胀压力再度升温，进一步加息的可能性正在上升。尽管印度央行上周已超预期加息50个基点，但通胀仍突破6%的政策容忍上限，令市场开始讨论下一轮紧缩何时到来。目前，经济学家对于2月是否再次加息存在明显分歧，但主流预期指向明年4月将利率上调至6.25%。 12月7日，据彭博在上周五政策决议后对经济学家的最新调查， 印度储备银行（RBI）预计将在明年2月维持基准利率于6%不变，4月再加息25个基点至6.",
+   "comment": "",
+   "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "瑞银交易台：沃什若比市场更鹰，美股回前低；不鹰则黄金赢",
+   "link": "https://wallstreetcn.com/articles/3787531",
+   "time": "2026-12-08 00:43",
+   "published_at": "2026-12-07T16:43:11+00:00",
+   "summary": "美联储即将释放的政策信号，正成为左右美股与黄金走势的关键变量。市场眼下最大的悬念，不只是美联储是否继续加息，而是沃什会不会比投资者预想的更加鹰派。 瑞银交易台最新报告指出，当前市场正处于一种罕见的“双峰分布”之中：企业对经济和AI需求保持乐观，投资者却普遍转向悲观。两种情绪的巨大落差，使得美联储的政策表态成为决定市场下一步方向的重要分水岭。 瑞银给出了两种截然不同的市场情景： 如果美联储的鹰派程度",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -119,13 +141,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "花旗：美国前沿模型月均发布量降至17个，开源权重新增数量下降近四成",
-   "link": "https://wallstreetcn.com/articles/3787509",
-   "time": "2026-12-07 18:46",
-   "published_at": "2026-12-07T10:46:57+00:00",
-   "summary": "AI行业的竞争正在进入一个新阶段。过去两年，模型厂商围绕参数规模、推理能力和发布速度展开激烈竞争，但随着模型能力逐渐逼近前沿，安全风险、算力供给和商业化成本开始成为新的约束。 花旗近日发布的报告指出， 美国前沿实验室10月和11月平均每月发布17个模型，低于第三季度的月均20个。与此同时，过去90天开源权重模型新增数量从五周前的58个降至36个，模型供给端出现收缩迹象。 这一变化并非需求降温的结果",
+   "title": "该跌不跌？黄金两周涨近一成，美元或已见顶",
+   "link": "https://wallstreetcn.com/articles/3787532",
+   "time": "2026-12-08 00:30",
+   "published_at": "2026-12-07T16:30:41+00:00",
+   "summary": "黄金市场正在释放一个值得关注的信号：影响金价的核心逻辑，可能正在发生变化。 尽管市场美联储本周大概率继续加息，但就业市场降温意味着后续紧缩空间可能有限，美元也可能已经接近阶段性顶部。 过去两周，黄金累计上涨近10%，从11月25日每盎司约3426美元的15个月低点反弹至约3770美元。市场正在提前交易美联储加息周期接近尾声的可能性。 美国就业数据意外疲软，成为这轮反弹的重要催化剂。11月就业岗位减",
    "comment": "",
-   "score": 44
+   "score": 52
   },
   {
    "group": "学术",
@@ -161,17 +183,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "模型重回前沿、自建八成基建、全员Founder Mode：MiniMax股价两周翻倍的背后",
-   "link": "https://wallstreetcn.com/articles/3787527",
-   "time": "2026-12-07 21:42",
-   "published_at": "2026-12-07T13:42:05+00:00",
-   "summary": "过去两周，MiniMax的股价从低点一路狂飙。 11月25日，MiniMax股价一度跌至86.8港元，创下上市以来新低。8天后，新一代旗舰模型M4发布，次日盘中大涨超40%。 从参数规模、架构创新、国产算力适配到定价策略，国内外顶尖投行从各个角度对 M4 进行了\"花式夸夸\"。 “重回国模前沿”“多模态能力突出”“国产算力适配有望减轻高端芯片约束”等评价频频出现在国内机构研报中；摩根士丹利等海外投行",
-   "comment": "",
-   "score": 41
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios",
@@ -181,17 +192,6 @@
    "summary": "arXiv:2612.06331v1 Announce Type: new Abstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average predictive loss, whereas a lender consumes probability of default (PD) estimates for decisions in which miscalibration and high-exposure missed defaults can matter more than a small change in average accuracy. We propose FedRACE-P, a risk-aligned personalized FL framework combining exposure-weighted tail learning, Brier regularization, bounded lender-risk-aware aggregation, proximal local adaptation, and local monotone calibration. We evaluate it on three public credit benchmarks plus 216,782 mature U.S. SBA 7(a) loans naturally partitioned across 20 real lending institutions. The SBA study uses a strict out-of-time protocol (2010-2016 train, 2017 validation, 2018-2019 test), while the benchmark suite adds 5-50-client scaling, three Dirichlet heterogeneity levels, ablations, and hierarchical paired inference. On SBA, FedRACE-P improves mean AUPRC from 0.4357 to 0.4557 and AUROC from 0.8330 to 0.8386 over the matched FedAvg-FT personalization baseline; hierarchical 95% intervals exclude zero for both gains. On the 150,000-borrower GMSC benchmark, it also reduces ECE from 0.119 under FedAvg to 0.017 and ES90 exposure-tail loss from 0.672 to 0.415. The results show that scalable federated credit-risk learning should be evaluated on natural institutional boundaries and temporal shift, not only synthetic non-IID partitions or pooled ranking.",
    "comment": "",
    "score": 41
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "魏建军给自己的“学费”估了个价",
-   "link": "https://wallstreetcn.com/articles/3787523",
-   "time": "2026-12-07 21:06",
-   "published_at": "2026-12-07T13:06:56+00:00",
-   "summary": "“我自己要粗略算下来，可能得200亿。”长城汽车董事长魏建军近日在一次讲演中，给自己造车36年间做错的决策估了个价。 魏建军管这200亿叫“培训费”。回想长城车卖得好、利润也厚的那些年，他说，好成绩反倒“掩盖了很多问题”。 这场谈话赶在长城利润承压的时候。今年前三季度，长城营收同比增长4.09%，归母净利润却来到38.26亿元。 魏建军也提到，长城曾是自主品牌“一哥”，如今排到了第九。台下有年轻人",
-   "comment": "",
-   "score": 38
   },
   {
    "group": "财经深度",
@@ -360,23 +360,23 @@
   },
   {
    "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "How agents are reshaping software engineering",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-   "time": "2026-12-01 01:00",
-   "published_at": "2026-11-30T17:00:00+00:00",
-   "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-   "comment": "",
-   "score": 14
-  },
-  {
-   "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Thoughts on Verification Engineering in the Agentic SDLC",
    "link": "https://www.dataengineeringweekly.com/p/thoughts-on-verification-engineering",
    "time": "2026-11-19 05:59",
    "published_at": "2026-11-18T21:59:55+00:00",
    "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
+   "comment": "",
+   "score": 5
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
+   "time": "2026-11-25 03:30",
+   "published_at": "2026-11-24T19:30:00+00:00",
+   "summary": "Google launches Humanity’s First Exam to test LLM reliability across 544 prompts.",
    "comment": "",
    "score": 5
   },
