@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 06:14",
+ "generated_at": "2026-12-08 07:14",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -81,7 +81,7 @@
    "published_at": "2026-12-07T19:00:11+00:00",
    "summary": "欧洲央行下周再次加息的预期进一步得到政策制定者支持。欧洲央行下任行长热门人选、前西班牙央行行长德科斯（Pablo Hernández de Cos）表示，支持欧洲央行采取“审慎”的货币政策收紧步伐，认为当前通胀环境与2022年俄乌冲突爆发后的情况存在明显差异。 德科斯周一在欧洲议会确认听证会上表示， 他对欧洲央行目前采取的渐进式政策路径“完全满意且充满信心”。 欧洲央行预计将在下周再次上调利率，这",
    "comment": "",
-   "score": 56
+   "score": 54
   },
   {
    "group": "快讯",
@@ -92,7 +92,7 @@
    "published_at": "2026-12-07T17:56:29+00:00",
    "summary": "美国消费者的通胀忧虑正在消退，但对个人就业的担忧却悄然升温。 纽约联储周一发布的调查显示，11月一年期通胀预期出现18个月来最大单月降幅，主因汽油价格回落——这一效果连美联储连续加息都未能实现。与此同时，受访者对自身失业风险的担忧升至2025年3月以来最高水平，折射出当前劳动力市场\"低招聘、低解雇\"格局下消费者心态的深层矛盾。 具体而言， 一年期通胀预期中位数环比下降0.42个百分点至3.49%，",
    "comment": "",
-   "score": 55
+   "score": 54
   },
   {
    "group": "快讯",
@@ -125,7 +125,7 @@
    "published_at": "2026-12-07T21:06:31+00:00",
    "summary": "美国债券市场的结构性版图正在被人工智能改写。投资级公司债在彭博美国综合指数中的存量已反超抵押贷款支持证券（MBS），这是1986年以来首次。科技巨头为建设数据中心大举发债，正在从整个经济体中虹吸资本，并可能推高美国政府与购房者的融资成本。 据彭博数据，今年以来科技企业数百亿美元的巨量发行， 推动投资级公司债在该指数中的面值规模升至约8.2万亿美元；受房贷高利率压制，MBS规模约为8.1万亿美元。 ",
    "comment": "",
-   "score": 52
+   "score": 50
   },
   {
    "group": "快讯",
@@ -224,18 +224,7 @@
    "published_at": "2026-12-04T18:24:42+00:00",
    "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
    "comment": "",
-   "score": 32
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "The Case for AI Systems Engineering",
-   "link": "https://latent.space/p/aisys/",
-   "time": "2026-12-07 05:52",
-   "published_at": "2026-12-06T21:52:58+00:00",
-   "summary": "A systems thinking approach to AI Engineering",
-   "comment": "",
-   "score": 26
+   "score": 31
   },
   {
    "group": "财经深度",
@@ -251,11 +240,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
-   "link": "https://latent.space/p/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026/",
-   "time": "2026-12-06 13:37",
-   "published_at": "2026-12-06T05:37:01+00:00",
-   "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team abou",
+   "title": "The Case for AI Systems Engineering",
+   "link": "https://latent.space/p/aisys/",
+   "time": "2026-12-07 05:52",
+   "published_at": "2026-12-06T21:52:58+00:00",
+   "summary": "A systems thinking approach to AI Engineering",
    "comment": "",
    "score": 25
   },
@@ -278,6 +267,17 @@
    "time": "2026-12-07 10:45",
    "published_at": "2026-12-07T02:45:45+00:00",
    "summary": "Some of my favorite Buffett quotes and ideas. The post What I Learned From Warren Buffett appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
+   "link": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs/",
+   "time": "2026-12-08 06:44",
+   "published_at": "2026-12-07T22:44:03+00:00",
+   "summary": "What does a factory look like when the entire production run is for one person? We went to Multiply Labs ( https://www.multiplylabs.com/ ) to see the robots with cofounder and CEO Fred Parietti ( http",
    "comment": "",
    "score": 24
   },
