@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-07 11:20",
+ "generated_at": "2026-12-07 12:19",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -31,17 +31,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒指、恒科指双双上涨，MINIMAX再涨近20%",
-   "link": "https://wallstreetcn.com/articles/3787471",
-   "time": "2026-12-07 10:52",
-   "published_at": "2026-12-07T02:52:14+00:00",
-   "summary": "12月7日，A股早盘震荡下跌，三大股指盘中集体走低，创业板一度跌超1%，脑机接口、医疗器械、黄金珠宝、服务器等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势。 港股早盘低开高走，恒指、恒科指双双上涨，权重科网股多数活跃，腾讯、百度、阿里、美团等上涨，芯片半导体等科技股亦拉升，AI大模型股MINIMAX再度暴涨超10%。债市方面，",
-   "comment": "",
-   "score": 60
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
    "link": "https://wallstreetcn.com/articles/3787443",
    "time": "2026-12-06 10:16",
@@ -49,6 +38,17 @@
    "summary": "全球金融市场的定价逻辑正发生根本性重塑，传统宏观经济指标的权重显著退居次席，AI商业化进程已成为主导全球股票、债券、汇率乃至央行政策路径的核心锚点。 高盛伦敦固定收益、外汇及大宗商品（FICC）与股票交易台策略师Cosimo Codacci-Pisanelli与Rikin Shah在最新周度宏观报告中直言， 当前整个宏观市场已演变为“一场大型AI交易”，股票市场牢牢占据主导地位。 尽管美国11月非",
    "comment": "",
    "score": 46
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒科指冲高回落涨0.5%，MINIMAX再涨近10%",
+   "link": "https://wallstreetcn.com/articles/3787471",
+   "time": "2026-12-07 12:09",
+   "published_at": "2026-12-07T04:09:32+00:00",
+   "summary": "12月7日，A股早盘震荡下跌，三大股指盘中集体走低，创业板一度跌超1%，黄金珠宝、汽车整车、航空运输等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势，光模块、电路板跌幅居前。 港股早盘冲高回落，恒指、恒科指盘初双双上涨，恒指盘中回落翻绿，恒科指盘中一度涨超1%，随后震荡收窄涨幅，权重科网股多数活跃，腾讯、百度、阿里、美团等上涨，",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "快讯",
@@ -70,7 +70,7 @@
    "published_at": "2026-12-07T02:56:22+00:00",
    "summary": "全球人工智能算力租赁市场正经历剧烈的结构性分化， 大规模、高性能GPU集群的租赁溢价持续飙升，成为当前科技巨头与AI实验室争夺的核心资产 。 Atreides Management首席投资官Gavin Baker最新透露， 许多寻求1024个以上GPU集群的公司愿意支付高于11月的价格，但依然“什么都找不到” 。 特斯拉及SpaceX首席执行官马斯克对此予以证实，他感叹 具备出色网络连接的大型连贯",
    "comment": "",
-   "score": 42
+   "score": 41
   },
   {
    "group": "快讯",
@@ -151,6 +151,17 @@
   },
   {
    "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "What I Learned From Warren Buffett",
+   "link": "https://awealthofcommonsense.com/2026/12/what-i-learned-from-warren-buffett/",
+   "time": "2026-12-07 10:45",
+   "published_at": "2026-12-07T02:45:45+00:00",
+   "summary": "Some of my favorite Buffett quotes and ideas. The post What I Learned From Warren Buffett appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
    "source": "Stratechery",
    "title": "AWS re:Invent, Structural Security, Ergo",
    "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
@@ -169,7 +180,7 @@
    "published_at": "2026-12-02T13:00:52+00:00",
    "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
    "comment": "",
-   "score": 23
+   "score": 22
   },
   {
    "group": "快讯",
@@ -190,17 +201,6 @@
    "time": "2026-12-04 21:59",
    "published_at": "2026-12-04T13:59:21+00:00",
    "summary": "CellGemma, BAJAA, Kyber Galaxy, Samsung River DC, Amazon Ergo, Euler + Strategy Case + Extra Doses",
-   "comment": "",
-   "score": 16
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Are Baby Boomers Recession-Resistant?",
-   "link": "https://awealthofcommonsense.com/2026/12/are-baby-boomers-recession-resistant/",
-   "time": "2026-12-05 05:30",
-   "published_at": "2026-12-04T21:30:01+00:00",
-   "summary": "Making the case for a K-shaped recession. The post Are Baby Boomers Recession-Resistant? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 16
   },
@@ -229,11 +229,11 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: Remembering Warren Buffett",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-remembering-warren-buffett/",
-   "time": "2026-12-04 21:00",
-   "published_at": "2026-12-04T13:00:20+00:00",
-   "summary": "On today’s show, we discuss: Berkshire Hathaway Shareholder Letters Warren Buffett, the ‘Oracle of Omaha,’ Dies at 96 Listen here: Charts: Tweets/BlueSky: In many ways, Berkshire is/was the world’s be",
+   "title": "Are Baby Boomers Recession-Resistant?",
+   "link": "https://awealthofcommonsense.com/2026/12/are-baby-boomers-recession-resistant/",
+   "time": "2026-12-05 05:30",
+   "published_at": "2026-12-04T21:30:01+00:00",
+   "summary": "Making the case for a K-shaped recession. The post Are Baby Boomers Recession-Resistant? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 15
   },
