@@ -1,9 +1,9 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-07 14:33",
- "raw_total": 215,
+ "generated_at": "2026-12-07 15:21",
+ "raw_total": 245,
  "source_status": {
-  "华尔街见闻": "cached",
+  "华尔街见闻": "ok",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
@@ -51,6 +51,17 @@
    "score": 73
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "本周重磅日程：美联储加不加？加多少？",
+   "link": "https://wallstreetcn.com/articles/3787359",
+   "time": "2026-12-07 00:38",
+   "published_at": "2026-12-06T16:38:38+00:00",
+   "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒本周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨",
+   "comment": "",
+   "score": 64
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Vector Joins in a GPU SQL Engine",
@@ -60,6 +71,17 @@
    "summary": "arXiv:2612.06699v1 Announce Type: new Abstract: Vectors are becoming a standard data type in databases. While database engines typically serve vector search as a lookup of one query vector or a small batch, a growing class of workloads require joining two columns of vectors within a query, such as semantic deduplication, entity resolution, and offline recommendation. We call this operation a vector join. It resembles a relational join but is far more compute-intensive due to performing hundreds to thousands of multiply-adds per vector pair. Therefore, this computation pattern suits a GPU better than a CPU. We present a GPU-optimized vector join operator, its exact and approximate variants, and integrate it into Sirius, a GPU-native analytics engine. Vector join can be expressed in SQL and integrated into a query plan mixed with conventional SQL operators. We build vector joins using a new abstraction, the in-GPU vector join kernel, which joins two batches of vectors that fit in GPU memory. Our kernel is implemented using NVIDIA cuVS brute-force search, with two additional optimizations: (1) a fused per-row threshold filter and (2) vector quantization without sacrificing exactness; together they speed up the join kernel by 7.2-9.7x. Built on top of the join kernel, the Sirius exact join is 10-91x and 400-7,400x faster than Faiss and DuckDB on the CPU, respectively; the Sirius partition-based approximate join is 3.0-18x faster than an index join over a GPU vector index (IVF-SQ) and 102-178x faster than DuckDB's HNSW index join on the CPU (index build time included). On complex SQL queries with integrated vector joins, Sirius is 48-2,600x faster than DuckDB and 4.2-87x faster than MaxVec.",
    "comment": "",
    "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "本周美联储决议最大焦点：2027年加息几次？",
+   "link": "https://wallstreetcn.com/articles/3787487",
+   "time": "2026-12-07 14:28",
+   "published_at": "2026-12-07T06:28:50+00:00",
+   "summary": "美联储本周料将宣布加息25个基点，但全球市场的真正焦点已越过眼前的决议，直指2027年的利率路径。 据追风交易台消息，高盛在12月6日的研报中预计， 最新公布的点阵图中位数将显示明年仅有一次加息 ，这或将标志着本轮紧缩周期正步入尾声。 高盛认为，面对连续三个月超预期的通胀数据，美联储近期的内部表态已明显趋于鹰派。尽管本周的政策声明大概率将维持现状，但 部分官员已显露更激进的倾向 ，理事沃勒甚至可能",
+   "comment": "",
+   "score": 62
   },
   {
    "group": "学术",
@@ -82,6 +104,39 @@
    "summary": "arXiv:2612.06607v1 Announce Type: new Abstract: We introduce Laal, an architecture that couples validated system dynamics (SD) models with large language model (LLM) generative agents through a bidirectional interface. Laal is the implementation of an LLM-SD hybrid architecture in which SD model state constrains what agents perceive and which actions are feasible, while aggregated agent behavior drives SD flows, with information exchanged in both directions at every simulation time step. The architecture addresses the critical 'system-blindness' gap in agent evaluation: assessing generative models on static datasets rather than in dynamic environments where decisions produce cascading downstream consequences. Laal resolves this by grounding and evaluating agents within validated system dynamics models that supply the formal temporal, structural, and causal constraints such environments require. We describe the architecture, a runtime equation engine (the SD Bridge), a five-module agent system, and condensed context summaries for long-horizon simulation. We validate the architecture on the Beer Distribution Game, the canonical structural-validation case in system dynamics. Across twenty 52-week runs Laal reproduces the bullwhip effect, in which agent behavior generates increasingly large order swings upstream. Supplying agents with an explicit statement of the game's canonical role theory amplified that behavior further while leaving almost no trace in the agents' written reasoning. The runs surface a failure mode we term coordinated rational shutdown (a sustained period in which at least three supply-chain stages simultaneously place zero orders for most of the remaining simulation horizon), and show that LLM agents that explicitly verbalize the bullwhip hazard produce it anyway. We highlight empirical evidence that domain vocabulary in traces does not entail structural awareness in behavior.",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指午后齐跌，创业板一度跌3%，地产股爆发、万科触及涨停，AI硬件大幅回落，恒科指涨近2%，MINIMAX再涨17%",
+   "link": "https://wallstreetcn.com/articles/3787471",
+   "time": "2026-12-07 14:22",
+   "published_at": "2026-12-07T06:22:37+00:00",
+   "summary": "12月7日，A股午后跌势加剧，三大股指一度扩大跌幅，创业板跌3%，随后跌幅收窄，沪指跌0.5%，此前一度跌超1%。地产股爆发，万科A触及涨停。黄金珠宝、汽车整车、航空运输等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势，光模块、电路板跌幅居前。 港股午后持续拉升，恒指、恒科指再度双双上涨，恒科指涨超2%，权重科网股多数活跃，腾讯",
+   "comment": "",
+   "score": 51
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
+   "link": "https://wallstreetcn.com/articles/3787443",
+   "time": "2026-12-06 10:16",
+   "published_at": "2026-12-06T02:16:28+00:00",
+   "summary": "全球金融市场的定价逻辑正发生根本性重塑，传统宏观经济指标的权重显著退居次席，AI商业化进程已成为主导全球股票、债券、汇率乃至央行政策路径的核心锚点。 高盛伦敦固定收益、外汇及大宗商品（FICC）与股票交易台策略师Cosimo Codacci-Pisanelli与Rikin Shah在最新周度宏观报告中直言， 当前整个宏观市场已演变为“一场大型AI交易”，股票市场牢牢占据主导地位。 尽管美国11月非",
+   "comment": "",
+   "score": 46
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
+   "link": "https://wallstreetcn.com/articles/3787451",
+   "time": "2026-12-06 15:58",
+   "published_at": "2026-12-06T07:58:08+00:00",
+   "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "学术",
@@ -126,6 +181,17 @@
    "summary": "arXiv:2612.06331v1 Announce Type: new Abstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average predictive loss, whereas a lender consumes probability of default (PD) estimates for decisions in which miscalibration and high-exposure missed defaults can matter more than a small change in average accuracy. We propose FedRACE-P, a risk-aligned personalized FL framework combining exposure-weighted tail learning, Brier regularization, bounded lender-risk-aware aggregation, proximal local adaptation, and local monotone calibration. We evaluate it on three public credit benchmarks plus 216,782 mature U.S. SBA 7(a) loans naturally partitioned across 20 real lending institutions. The SBA study uses a strict out-of-time protocol (2010-2016 train, 2017 validation, 2018-2019 test), while the benchmark suite adds 5-50-client scaling, three Dirichlet heterogeneity levels, ablations, and hierarchical paired inference. On SBA, FedRACE-P improves mean AUPRC from 0.4357 to 0.4557 and AUROC from 0.8330 to 0.8386 over the matched FedAvg-FT personalization baseline; hierarchical 95% intervals exclude zero for both gains. On the 150,000-borrower GMSC benchmark, it also reduces ECE from 0.119 under FedAvg to 0.017 and ES90 exposure-tail loss from 0.672 to 0.415. The results show that scalable federated credit-risk learning should be evaluated on natural institutional boundaries and temporal shift, not only synthetic non-IID partitions or pooled ranking.",
    "comment": "",
    "score": 41
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "MiniMax M4性能翻身，低价API却未必带来低成本！摩根大通：变现与融资仍是关键",
+   "link": "https://wallstreetcn.com/articles/3787488",
+   "time": "2026-12-07 15:14",
+   "published_at": "2026-12-07T07:14:41+00:00",
+   "summary": "摩根大通认为，M4让MiniMax重回中国开放权重模型第一梯队，但单Token低价不等于单任务低成本，收入与资本能否支撑自给自足，才是决定股价能走多远的关键变量。分析师维持MiniMax“中性”评级，目标价200港元。 M4发布后，MiniMax股价连续两日大涨。在12月3日收涨19%后，12月4日再涨18%。摩根大通在12月6日的报告中称，这一表现说明市场对“MiniMax模型能力落后”的担忧已",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "AI与数据",
@@ -401,78 +467,6 @@
    "summary": "The next test of openness: giving users the freedom to choose engines, control their catalogs, and change providers.",
    "comment": "",
    "score": -7
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "本周重磅日程：美联储加不加？加多少？",
-   "link": "https://wallstreetcn.com/articles/3787359",
-   "time": "2026-12-07 00:38",
-   "published_at": "2026-12-06T16:38:38+00:00",
-   "summary": "12月06日 - 12月14日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒本周重点关注： 宏观数据方面盯住美联储与国内重磅会议。 12月10日，美联储公布利率决议，美国11月CPI发布，同周澳洲、新西兰、加拿大、瑞士央行决议也将出炉；国内11月进出口、CPI与PPI、金融数据同周出炉。据界面新闻，按照惯例， 12月上旬中共中央政治局会议即将召开。 其次是美国政府停摆风险。 现行临时拨",
-   "comment": "",
-   "score": 74,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "“一切取决于AI交易”！高盛：股票、债券、汇率以及美联储都是“衍生品”",
-   "link": "https://wallstreetcn.com/articles/3787443",
-   "time": "2026-12-06 10:16",
-   "published_at": "2026-12-06T02:16:28+00:00",
-   "summary": "全球金融市场的定价逻辑正发生根本性重塑，传统宏观经济指标的权重显著退居次席，AI商业化进程已成为主导全球股票、债券、汇率乃至央行政策路径的核心锚点。 高盛伦敦固定收益、外汇及大宗商品（FICC）与股票交易台策略师Cosimo Codacci-Pisanelli与Rikin Shah在最新周度宏观报告中直言， 当前整个宏观市场已演变为“一场大型AI交易”，股票市场牢牢占据主导地位。 尽管美国11月非",
-   "comment": "",
-   "score": 55,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美银警告：美联储想要重新降息，市场可能得先经历一轮阵痛",
-   "link": "https://wallstreetcn.com/articles/3787451",
-   "time": "2026-12-06 15:58",
-   "published_at": "2026-12-06T07:58:08+00:00",
-   "summary": "美银警告称，美联储要重回降息轨道，市场大概率必须先经历信用利差扩大、AI资本支出削减以及股市下跌的“周期之痛”。 尽管美国银行官方基准预测仍看好2027年实现软着陆，但 美国银行首席投资策略师Michael Hartnett已连续第八周维持避险立场，并建议投资者在明年2月中旬前继续持有美元、收益率曲线趋平交易及硬着陆对冲工具。 Michael Hartnett在最新《资金流向》（Flow Show",
-   "comment": "",
-   "score": 52,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA在中国的护城河！",
-   "link": "https://wallstreetcn.com/articles/3787435",
-   "time": "2026-12-05 19:23",
-   "published_at": "2026-12-05T11:23:39+00:00",
-   "summary": "DeepSeek 12月1日宣布，其模型在华为芯片上的推理性能经过优化后大幅提升。伯恩斯坦（Bernstein）12月3日发布的中国半导体行业报告认为，DeepSeek公布的华为芯片推理性能优化方案，说明CUDA在中国推理市场的护城河已经不存在。 报告称，中国AI产业正从把模型“移植”到国产芯片，转向围绕本土芯片生态搭建独立且持续优化的软件栈。 伯恩斯坦认为，这一进展对华为AI供应链及中国半导体行",
-   "comment": "",
-   "score": 42,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指早盘齐跌，大消费走强，AI硬件集体调整，恒科指冲高回落涨0.5%，MINIMAX再涨近10%",
-   "link": "https://wallstreetcn.com/articles/3787471",
-   "time": "2026-12-07 12:09",
-   "published_at": "2026-12-07T04:09:32+00:00",
-   "summary": "12月7日，A股早盘震荡下跌，三大股指盘中集体走低，创业板一度跌超1%，黄金珠宝、汽车整车、航空运输等概念股反弹，餐饮旅游、零售等大消费板块活跃，航天军工、通信设备等陷入调整。光模块、电路板、光芯片等AI硬件股延续跌势，光模块、电路板跌幅居前。 港股早盘冲高回落，恒指、恒科指盘初双双上涨，恒指盘中回落翻绿，恒科指盘中一度涨超1%，随后震荡收窄涨幅，权重科网股多数活跃，腾讯、百度、阿里、美团等上涨，",
-   "comment": "",
-   "score": 41,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "知名科技投资者Gavin Baker称“许多公司出价高于11月还租不到”，马斯克“大集群算力价格高的令人咋舌”",
-   "link": "https://wallstreetcn.com/articles/3787469",
-   "time": "2026-12-07 10:56",
-   "published_at": "2026-12-07T02:56:22+00:00",
-   "summary": "全球人工智能算力租赁市场正经历剧烈的结构性分化， 大规模、高性能GPU集群的租赁溢价持续飙升，成为当前科技巨头与AI实验室争夺的核心资产 。 Atreides Management首席投资官Gavin Baker最新透露， 许多寻求1024个以上GPU集群的公司愿意支付高于11月的价格，但依然“什么都找不到” 。 特斯拉及SpaceX首席执行官马斯克对此予以证实，他感叹 具备出色网络连接的大型连贯",
-   "comment": "",
-   "score": 39,
-   "cached": true
   }
  ]
 }
