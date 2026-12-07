@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-07 18:16",
+ "generated_at": "2026-12-07 19:15",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -81,7 +81,7 @@
    "published_at": "2026-12-07T08:20:22+00:00",
    "summary": "美联储本周料将宣布加息25个基点，但全球市场的真正焦点已越过眼前的决议，直指2027年的利率路径。 据追风交易台消息，高盛在12月6日的研报中预计， 最新公布的点阵图中位数将显示明年仅有一次加息 ，这或将标志着本轮紧缩周期正步入尾声。 高盛认为，面对连续三个月超预期的通胀数据，美联储近期的内部表态已明显趋于鹰派。尽管本周的政策声明大概率将维持现状，但 部分官员已显露更激进的倾向 ，理事沃勒甚至可能",
    "comment": "",
-   "score": 56
+   "score": 54
   },
   {
    "group": "快讯",
@@ -104,6 +104,28 @@
    "summary": "arXiv:2612.06607v1 Announce Type: new Abstract: We introduce Laal, an architecture that couples validated system dynamics (SD) models with large language model (LLM) generative agents through a bidirectional interface. Laal is the implementation of an LLM-SD hybrid architecture in which SD model state constrains what agents perceive and which actions are feasible, while aggregated agent behavior drives SD flows, with information exchanged in both directions at every simulation time step. The architecture addresses the critical 'system-blindness' gap in agent evaluation: assessing generative models on static datasets rather than in dynamic environments where decisions produce cascading downstream consequences. Laal resolves this by grounding and evaluating agents within validated system dynamics models that supply the formal temporal, structural, and causal constraints such environments require. We describe the architecture, a runtime equation engine (the SD Bridge), a five-module agent system, and condensed context summaries for long-horizon simulation. We validate the architecture on the Beer Distribution Game, the canonical structural-validation case in system dynamics. Across twenty 52-week runs Laal reproduces the bullwhip effect, in which agent behavior generates increasingly large order swings upstream. Supplying agents with an explicit statement of the game's canonical role theory amplified that behavior further while leaving almost no trace in the agents' written reasoning. The runs surface a failure mode we term coordinated rational shutdown (a sustained period in which at least three supply-chain stages simultaneously place zero orders for most of the remaining simulation horizon), and show that LLM agents that explicitly verbalize the bullwhip hazard produce it anyway. We highlight empirical evidence that domain vocabulary in traces does not entail structural awareness in behavior.",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "花旗：美国前沿模型月均发布量降至17个，开源权重新增数量下降近四成",
+   "link": "https://wallstreetcn.com/articles/3787509",
+   "time": "2026-12-07 18:46",
+   "published_at": "2026-12-07T10:46:57+00:00",
+   "summary": "AI行业的竞争正在进入一个新阶段。过去两年，模型厂商围绕参数规模、推理能力和发布速度展开激烈竞争，但随着模型能力逐渐逼近前沿，安全风险、算力供给和商业化成本开始成为新的约束。 花旗近日发布的报告指出， 美国前沿实验室10月和11月平均每月发布17个模型，低于第三季度的月均20个。与此同时，过去90天开源权重模型新增数量从五周前的58个降至36个，模型供给端出现收缩迹象。 这一变化并非需求降温的结果",
+   "comment": "",
+   "score": 52
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "大摩Wilson：美联储一旦加息没那么鹰派，美股比4月以来任何时候都更具吸引力",
+   "link": "https://wallstreetcn.com/articles/3787513",
+   "time": "2026-12-07 18:56",
+   "published_at": "2026-12-07T10:56:05+00:00",
+   "summary": "美股近期回调，或正在为后续行情积蓄新的动能。摩根士丹利认为，随着股价下跌、估值回归合理区间，市场的风险收益比正在改善，美股吸引力已升至今年4月以来最高水平。 12月7日，据彭博报道，摩根士丹利首席股票策略师Mike Wilson表示，近期市场调整已经在一定程度上收紧了金融条件，也缓解了美联储进一步收紧政策的压力。即将召开的美联储会议，可能成为推动市场情绪反转的重要催化剂。 Wilson团队预计， ",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "学术",
@@ -158,7 +180,7 @@
    "published_at": "2026-12-07T08:23:46+00:00",
    "summary": "AI热潮的溢出效应正向通用存储零部件供应链蔓延，受供需失衡推动，韩国两大存储芯片巨头罕见地在年内第二次上调通用DRAM基板采购价格。 据业内人士透露，三星电子已与主要存储基板供应商达成协议，将用于个人电脑和服务器的DDR5封装基板价格上调约15%。这一涨幅略高于今年上半年10%至15%的上调幅度。与此同时，SK海力士也正在与基板制造商就追加涨价幅度进行协商。这一趋势标志着此前集中于高带宽存储器（H",
    "comment": "",
-   "score": 37
+   "score": 34
   },
   {
    "group": "快讯",
@@ -168,6 +190,17 @@
    "time": "2026-12-07 10:56",
    "published_at": "2026-12-07T02:56:22+00:00",
    "summary": "全球人工智能算力租赁市场正经历剧烈的结构性分化， 大规模、高性能GPU集群的租赁溢价持续飙升，成为当前科技巨头与AI实验室争夺的核心资产 。 Atreides Management首席投资官Gavin Baker最新透露， 许多寻求1024个以上GPU集群的公司愿意支付高于11月的价格，但依然“什么都找不到” 。 特斯拉及SpaceX首席执行官马斯克对此予以证实，他感叹 具备出色网络连接的大型连贯",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+   "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+   "time": "2026-12-07 19:00",
+   "published_at": "2026-12-07T11:00:00+00:00",
+   "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
    "comment": "",
    "score": 34
   },
@@ -183,17 +216,6 @@
    "score": 34
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "深度求索参股温宇瓦力 DeepSeek投资连续指向具身",
-   "link": "https://wallstreetcn.com/articles/3787502",
-   "time": "2026-12-07 16:58",
-   "published_at": "2026-12-07T08:58:38+00:00",
-   "summary": "DeepSeek正把大模型能力向具身智能延伸。 12月3日，上海温宇瓦力科技有限公司（下称“温宇瓦力”）完成工商变更，新增DeepSeek运营主体深度求索为股东。 工商信息显示，深度求索持股1.2512%。 据企查查，深度求索此前对外投资仅一家，为全资子公司北京深度求索。本次入股，是其工商登记层面首个非全资对外参股项目。 同日，公司注册资本由100万元增至110.2041万元。 同批进入的还有An",
-   "comment": "",
-   "score": 32
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
@@ -203,28 +225,6 @@
    "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
    "comment": "",
    "score": 32
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "具身智能们打算出海去“干活”",
-   "link": "https://wallstreetcn.com/articles/3787501",
-   "time": "2026-12-07 16:55",
-   "published_at": "2026-12-07T08:55:33+00:00",
-   "summary": "很长时间以来，具身智能出海的主要客户是高校和科研实验室。 日前，华尔街见闻·全天候科技调研注意到，过去主打实验场景的具身出海正在出现拐点性变化，国内具身智能企业已经开始进入制造、物流、能源巡检等生产场景。 11月24日，自变量机器人宣布与马来西亚国家邮政在物流场景合作。11月22日，智平方与韩国新明电机、仁川国立大学合作探索制造场景。 面向生产侧的机器人未必具有通用机器人等同的泛化能力，但在一些特",
-   "comment": "",
-   "score": 30
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.49: Agent Questions",
-   "link": "https://stratechery.com/2026/agent-questions/",
-   "time": "2026-12-05 02:00",
-   "published_at": "2026-12-04T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
-   "comment": "",
-   "score": 26
   },
   {
    "group": "AI与数据",
@@ -238,6 +238,17 @@
    "score": 26
   },
   {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.49: Agent Questions",
+   "link": "https://stratechery.com/2026/agent-questions/",
+   "time": "2026-12-05 02:00",
+   "published_at": "2026-12-04T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+   "comment": "",
+   "score": 25
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "NeurIPS 2026 Preview: alphaXiv’s Top 100 Papers of 2026",
@@ -247,17 +258,6 @@
    "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team abou",
    "comment": "",
    "score": 25
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
-   "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
-   "time": "2026-12-03 19:00",
-   "published_at": "2026-12-03T11:00:00+00:00",
-   "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
-   "comment": "",
-   "score": 24
   },
   {
    "group": "财经深度",
@@ -284,11 +284,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "AWS re:Invent, Structural Security, Ergo",
-   "link": "https://stratechery.com/2026/aws-reinvent-structural-security-containing-agents/",
-   "time": "2026-12-02 19:00",
-   "published_at": "2026-12-02T11:00:00+00:00",
-   "summary": "AWS' big annual announcement was strikingly coherent about how to effectively deliver agentic computing; even better, it came with a new open weights model.",
+   "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
+   "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
+   "time": "2026-12-03 19:00",
+   "published_at": "2026-12-03T11:00:00+00:00",
+   "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
    "comment": "",
    "score": 23
   },
