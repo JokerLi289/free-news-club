@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 02:18",
+ "generated_at": "2026-12-08 04:14",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -217,6 +217,17 @@
   },
   {
    "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "time": "2026-12-08 02:00",
+   "published_at": "2026-12-07T18:00:00+00:00",
+   "summary": "Abstract intersecting boxes",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
    "source": "Latent Space",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
    "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
@@ -225,17 +236,6 @@
    "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
    "comment": "",
    "score": 32
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "The latest AI news we announced in November 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "time": "2026-12-04 01:00",
-   "published_at": "2026-12-03T17:00:00+00:00",
-   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
-   "comment": "",
-   "score": 26
   },
   {
    "group": "财经深度",
@@ -256,6 +256,17 @@
    "time": "2026-12-06 13:37",
    "published_at": "2026-12-06T05:37:01+00:00",
    "summary": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team abou",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "The latest AI news we announced in November 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "time": "2026-12-04 01:00",
+   "published_at": "2026-12-03T17:00:00+00:00",
+   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
    "comment": "",
    "score": 25
   },
@@ -356,7 +367,7 @@
    "published_at": "2026-12-01T17:00:00+00:00",
    "summary": "CellGemma",
    "comment": "",
-   "score": 15
+   "score": 14
   },
   {
    "group": "AI与数据",
@@ -366,17 +377,6 @@
    "time": "2026-11-19 05:59",
    "published_at": "2026-11-18T21:59:55+00:00",
    "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
-   "comment": "",
-   "score": 5
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "We’re launching Humanity’s First Exam and a Kaggle hackathon to test LLM reliability.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/humanitys-first-exam/",
-   "time": "2026-11-25 03:30",
-   "published_at": "2026-11-24T19:30:00+00:00",
-   "summary": "Google launches Humanity’s First Exam to test LLM reliability across 544 prompts.",
    "comment": "",
    "score": 5
   },
