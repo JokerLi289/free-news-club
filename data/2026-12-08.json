@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 13:16",
+ "generated_at": "2026-12-08 14:24",
  "raw_total": 175,
  "source_status": {
   "华尔街见闻": "cached",
@@ -317,6 +317,18 @@
    "cached": true
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "欧央行下任行长德科斯支持“渐进式”加息，管委纳格尔称下周加息不应令人意外",
+   "link": "https://wallstreetcn.com/articles/3787533",
+   "time": "2026-12-08 03:00",
+   "published_at": "2026-12-07T19:00:11+00:00",
+   "summary": "欧洲央行下周再次加息的预期进一步得到政策制定者支持。欧洲央行下任行长热门人选、前西班牙央行行长德科斯（Pablo Hernández de Cos）表示，支持欧洲央行采取“审慎”的货币政策收紧步伐，认为当前通胀环境与2022年俄乌冲突爆发后的情况存在明显差异。 德科斯周一在欧洲议会确认听证会上表示， 他对欧洲央行目前采取的渐进式政策路径“完全满意且充满信心”。 欧洲央行预计将在下周再次上调利率，这",
+   "comment": "",
+   "score": 64,
+   "cached": true
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "CohesER: Cohesive Aggregation for Efficient Entity Resolution",
@@ -331,25 +343,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "欧央行下任行长德科斯支持“渐进式”加息，管委纳格尔称下周加息不应令人意外",
-   "link": "https://wallstreetcn.com/articles/3787533",
-   "time": "2026-12-08 03:00",
-   "published_at": "2026-12-07T19:00:11+00:00",
-   "summary": "欧洲央行下周再次加息的预期进一步得到政策制定者支持。欧洲央行下任行长热门人选、前西班牙央行行长德科斯（Pablo Hernández de Cos）表示，支持欧洲央行采取“审慎”的货币政策收紧步伐，认为当前通胀环境与2022年俄乌冲突爆发后的情况存在明显差异。 德科斯周一在欧洲议会确认听证会上表示， 他对欧洲央行目前采取的渐进式政策路径“完全满意且充满信心”。 欧洲央行预计将在下周再次上调利率，这",
-   "comment": "",
-   "score": 63,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "纽约联储调查：一年期通胀预期降至3.49%，创18个月最大降幅，失业担忧升至3月来最高",
    "link": "https://wallstreetcn.com/articles/3787534",
    "time": "2026-12-08 01:56",
    "published_at": "2026-12-07T17:56:29+00:00",
    "summary": "美国消费者的通胀忧虑正在消退，但对个人就业的担忧却悄然升温。 纽约联储周一发布的调查显示，11月一年期通胀预期出现18个月来最大单月降幅，主因汽油价格回落——这一效果连美联储连续加息都未能实现。与此同时，受访者对自身失业风险的担忧升至2025年3月以来最高水平，折射出当前劳动力市场\"低招聘、低解雇\"格局下消费者心态的深层矛盾。 具体而言， 一年期通胀预期中位数环比下降0.42个百分点至3.49%，",
    "comment": "",
-   "score": 62,
+   "score": 63,
    "cached": true
   },
   {
@@ -365,18 +365,6 @@
    "cached": true
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指临近午盘急拉，创业板涨2%，半导体、物理AI爆发，白酒调整，恒指、恒科指均涨超1%",
-   "link": "https://wallstreetcn.com/articles/3787558",
-   "time": "2026-12-08 12:05",
-   "published_at": "2026-12-08T04:05:13+00:00",
-   "summary": "12月8日，A股早间低开高走，三大指数集体反弹，临近午盘，三大股指急拉，创业板涨近2%，科创50、北证50涨超3%。物理AI、航天军工、贵金属、半导体、生物科技等板块大涨，白酒、银行等板块调整。半导体硅片、MCU芯片、模拟芯片等概念股活跃，光模块、电路板、光通信、光芯片等算力硬件午盘前异动拉升。 港股恒指、恒科指早盘一度纷纷回落，恒科指翻绿跌近1%，随后恒指、恒科指双双走高，权重股科网股多数走高，",
-   "comment": "",
-   "score": 54,
-   "cached": true
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Vector Joins in a GPU SQL Engine",
@@ -386,6 +374,18 @@
    "summary": "arXiv:2612.06699v1 Announce Type: new Abstract: Vectors are becoming a standard data type in databases. While database engines typically serve vector search as a lookup of one query vector or a small batch, a growing class of workloads require joining two columns of vectors within a query, such as semantic deduplication, entity resolution, and offline recommendation. We call this operation a vector join. It resembles a relational join but is far more compute-intensive due to performing hundreds to thousands of multiply-adds per vector pair. Therefore, this computation pattern suits a GPU better than a CPU. We present a GPU-optimized vector join operator, its exact and approximate variants, and integrate it into Sirius, a GPU-native analytics engine. Vector join can be expressed in SQL and integrated into a query plan mixed with conventional SQL operators. We build vector joins using a new abstraction, the in-GPU vector join kernel, which joins two batches of vectors that fit in GPU memory. Our kernel is implemented using NVIDIA cuVS brute-force search, with two additional optimizations: (1) a fused per-row threshold filter and (2) vector quantization without sacrificing exactness; together they speed up the join kernel by 7.2-9.7x. Built on top of the join kernel, the Sirius exact join is 10-91x and 400-7,400x faster than Faiss and DuckDB on the CPU, respectively; the Sirius partition-based approximate join is 3.0-18x faster than an index join over a GPU vector index (IVF-SQ) and 102-178x faster than DuckDB's HNSW index join on the CPU (index build time included). On complex SQL queries with integrated vector joins, Sirius is 48-2,600x faster than DuckDB and 4.2-87x faster than MaxVec.",
    "comment": "",
    "score": 53,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指临近午盘急拉，创业板涨2%，半导体、物理AI爆发，白酒调整，恒指、恒科指均涨超1%",
+   "link": "https://wallstreetcn.com/articles/3787558",
+   "time": "2026-12-08 12:05",
+   "published_at": "2026-12-08T04:05:13+00:00",
+   "summary": "12月8日，A股早间低开高走，三大指数集体反弹，临近午盘，三大股指急拉，创业板涨近2%，科创50、北证50涨超3%。物理AI、航天军工、贵金属、半导体、生物科技等板块大涨，白酒、银行等板块调整。半导体硅片、MCU芯片、模拟芯片等概念股活跃，光模块、电路板、光通信、光芯片等算力硬件午盘前异动拉升。 港股恒指、恒科指早盘一度纷纷回落，恒科指翻绿跌近1%，随后恒指、恒科指双双走高，权重股科网股多数走高，",
+   "comment": "",
+   "score": 52,
    "cached": true
   },
   {
@@ -445,7 +445,7 @@
    "published_at": "2026-12-07T05:00:00+00:00",
    "summary": "arXiv:2612.06446v1 Announce Type: new Abstract: Spiking neural networks (SNNs) promise sparse, event-driven computation, but training them on language has been limited by sequential backpropagation through time. StateLeaky, a reset-free leaky integrate-and-fire layer that trains as a parallel convolution, removes this bottleneck. We benchmark it on WikiText-2 against parameter-matched Transformer and GRU baselines, and we add two parallelizable extensions: ComplexStateLeaky, which uses oscillatory complex eigenvalues, and SecondOrderStateLeaky, which cascades two leaky filters and reads out both states. A grid of 109 runs covers three model sizes (1.9M to 17.5M parameters), five context lengths (128 to 2048), and two ablations under an identical 40M-token budget. At the small scale, StateLeaky trails the GRU by 49 test perplexity points and the Transformer by about 2 points at context 512, but it degrades by 7% from context 128 to 2048 while the Transformer degrades by 50%. Neither extension improved on StateLeaky. The dual-state readout was the best second-order design, and zero-frequency initialization restored StateLeaky-level quality for the complex model. Estimated energy per token is 13% to 18% below the Transformer, mostly because the sequence mixer is cheaper, not because of spike sparsity. Models were still improving when the budget ended, so all findings are fixed-budget comparisons rather than converged results.",
    "comment": "",
-   "score": 44,
+   "score": 45,
    "cached": true
   },
   {
@@ -457,7 +457,7 @@
    "published_at": "2026-12-07T05:00:00+00:00",
    "summary": "arXiv:2612.06559v1 Announce Type: new Abstract: Open-source infrastructure for model serving (vLLM, SGLang) and distributed reinforcement learning (verl, OpenRLHF, AReaL, slime) has matured rapidly, yet the layer that executes interactive agent environments at scale - scheduling trials across heterogeneous compute and sandboxes, separating infrastructure faults from model failures, versioning tasks, preventing credential leaks, and converting raw trajectories into queryable training data - remains ad hoc. We present Nacra, a lightweight, open-source (Apache 2.0) control plane that decouples large-scale agent evaluation and RL rollout generation from GPU inference and training. A single deterministic control-plane service backed by an append-only, hash-chained event log owns all run state, serving human operators (CLI/HTTP) and AI coding agents (MCP) under uniform server-enforced permissions and human-only approval gates. Nacra delegates placement, qualification, and reward-hacking audit rules to user-written CEL policies and MCP-connected LLM judges, guarantees that infrastructure faults, voided exploits, and stale runs never carry numeric rewards, tracks task edits at the subtree level to invalidate only affected evidence, and packs secret-scrubbed rollouts into seekable compressed archives with content-addressed deduplication and a rebuildable Parquet/DuckDB catalog. In sustained stress tests and security audits, Nacra sustains 344 trials/min on a single control-plane process, passes a 2,144-call authorization audit with zero mismatches, cuts rollout storage by 5.6x (and per-token logprobs by 16.4x), reaches a first passing trial in 15.4 s for new users, and ships native built-in adapters for Harbor, OpenEnv, and NeMo Gym.",
    "comment": "",
-   "score": 43,
+   "score": 44,
    "cached": true
   },
   {
@@ -469,7 +469,7 @@
    "published_at": "2026-12-07T05:00:00+00:00",
    "summary": "arXiv:2612.06328v1 Announce Type: new Abstract: Human causal knowledge offers a valuable yet underexplored source of structural information for causal discovery. However, eliciting and using such knowledge can be nontrivial, since causal beliefs are typically heterogeneous across individuals and human judgments can be noisy. Existing methods tend to treat human input as auxiliary constraints or priors, failing to capture the underlying causal structure and frequently yielding unreliable or cyclic graphs. In this paper, we propose Mixture-of-Chains (MOC), a framework for directly learning causal graphs from human causal judgments by modeling them as a mixture of latent causal chains. Each chain represents a coherent pathway within human belief structures, which allows MOC to capture variations across individuals and reasoning contexts. The framework adaptively extracts these chains from noisy inputs and integrates them into a globally consistent causal graph. Experiments on synthetic Bayesian network benchmarks and real human data show that MOC can effectively recover the ground-truth causal structures with strong robustness to input noise and inter-subject variability, supported by the theoretical analysis for recovery conditions. These results suggest that human knowledge can serve not merely as a supplement to data-driven methods, but as a primary source for causal structure learning, and highlight the promise of chain-level modeling for reliable causal discovery.",
    "comment": "",
-   "score": 35,
+   "score": 33,
    "cached": true
   },
   {
