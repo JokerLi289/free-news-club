@@ -1,9 +1,9 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 14:24",
- "raw_total": 175,
+ "generated_at": "2026-12-08 17:17",
+ "raw_total": 205,
  "source_status": {
-  "华尔街见闻": "cached",
+  "华尔街见闻": "ok",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
@@ -17,6 +17,72 @@
   "arXiv cs.DB": "cached"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指集体涨超1%，物理AI掀涨停潮，海光信息午后一度涨9%，恒科指涨超1%，算力硬件反弹",
+   "link": "https://wallstreetcn.com/articles/3787558",
+   "time": "2026-12-08 16:19",
+   "published_at": "2026-12-08T08:19:59+00:00",
+   "summary": "12月8日，A股全天低开高走，三大指数集体反弹，收盘涨幅均超过1%，科创50张金3%，盘中一度大涨4%，北证50涨超3%。物理AI、航天军工、贵金属、半导体、生物科技等板块大涨，白酒、银行等板块调整。光模块、电路板、光通信、光芯片等算力硬件盘中异动走强。海光信息午后一度急拉涨9%，消息称，海光信息本月将发布国产高端GPU深算四号。 港股全天震荡上涨，恒指、恒科指早盘一度回落，恒科指跌近1%，随后恒",
+   "comment": "",
+   "score": 63
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储决策渐近，纳指期货回升，英伟达夜盘上涨2.5%，油价下跌、美债企稳",
+   "link": "https://wallstreetcn.com/articles/3787583",
+   "time": "2026-12-08 15:20",
+   "published_at": "2026-12-08T07:20:45+00:00",
+   "summary": "纳斯达克期货周二走高，AI交易企稳迹象重燃市场信心，但英伟达公司持续面临的申报危机与美联储即将公布的利率决议，令市场前景仍笼罩不确定性。 英伟达股票在夜盘交易中反弹逾2%，提振纳斯达克100指数期货上涨0.8%，终结此前连续数日的抛压。欧洲股市期货同步上扬，MSCI亚太股票指数上涨0.3%，韩国首尔综指涨幅居亚洲前列，收盘上涨2%。 市场企稳背后，仍有两大变数主导走向：英伟达季度财务申报的最终时间",
+   "comment": "",
+   "score": 59
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达拟在周三截止日提交10-Q，同日撞上美联储议息，市场将迎多重冲击！",
+   "link": "https://wallstreetcn.com/articles/3787570",
+   "time": "2026-12-08 13:50",
+   "published_at": "2026-12-08T05:50:29+00:00",
+   "summary": "未来48小时，市场或将迎来英伟达季报提交、美联储年内最后一次利率决议以及美国11月CPI三大关键事件。 据Semafor周一晚间报道， 英伟达财务团队仍在赶工延迟的10-Q季报，目前预计在美东时间12月9日周三（北京时间或在周四）完成提交。 周三恰好是英伟达用上周五的NT 10-Q为自己争取到的五个自然日宽限期的最后一天。据彭博此前报道，周五盘后公司确认将错过10-Q的法定提交期限。 美东时间同一",
+   "comment": "",
+   "score": 45
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "新“债王”冈拉克：AI狂热已现1999年泡沫征兆，长期利率易涨难跌，继续增持黄金",
+   "link": "https://wallstreetcn.com/articles/3787572",
+   "time": "2026-12-08 13:38",
+   "published_at": "2026-12-08T05:38:44+00:00",
+   "summary": "距离美联储年内最后一次议息会议仅剩一天时间，“新债王”、双线资本（DoubleLine Capital）创始人兼CEO杰弗里·冈拉克（Jeffrey Gundlach）给市场泼下了一大盆宏观冷水。 在最新的一场深度对话中，冈拉克抛出了一个令人警醒的数据：美国联邦政府98.4%的税收收入正被利息和法定福利支出无情吞噬。他直言市场对AI的狂热已经见顶，并正在信贷市场引发危险的定价脱节。面对创纪录的政府",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI交易情绪降温，摩根大通将韩国Kospi指数目标价砍掉42%",
+   "link": "https://wallstreetcn.com/articles/3787591",
+   "time": "2026-12-08 16:46",
+   "published_at": "2026-12-08T08:46:18+00:00",
+   "summary": "华尔街对韩国股市的乐观预期正在明显降温，AI投资周期的不确定性成为机构重新评估韩国资产的重要原因。 12月8日，据彭博报道， 摩根大通大幅下调韩国股市目标位。以Mixo Das为首的策略师将2027年Kospi指数基准目标从12,500点下调至7,200点，降幅约42%；牛市目标也从6月末的15,000点降至9,000点。 这一转向与摩根大通今年早些时候的积极立场形成鲜明对比。此前，该行认为韩国是",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "逢高就卖？甲骨文债单日大扩30个基点，十年期利差已像垃圾债",
+   "link": "https://wallstreetcn.com/articles/3787551",
+   "time": "2026-12-08 11:48",
+   "published_at": "2026-12-08T03:48:32+00:00",
+   "summary": "市场对AI企业的定价，开始从行业增长预期转向对融资能力和偿债风险的审视。 周日据高盛信用交易部门的分析，甲骨文债券在上周五遭遇明显抛售， 五年期信用违约互换（CDS）利差升至年内新高，单日利差扩大30个基点， 十年期债券信用利差升至395个基点，已经接近高收益“垃圾”债券市场的水平。 与之形成对比的是，亚马逊、微软和英伟达的同期限债券利差仅分别扩大2个、4个和7个基点，甲骨文成为超大规模云服务商中",
+   "comment": "",
+   "score": 34
+  },
   {
    "group": "财经深度",
    "source": "Stratechery",
@@ -317,18 +383,6 @@
    "cached": true
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "欧央行下任行长德科斯支持“渐进式”加息，管委纳格尔称下周加息不应令人意外",
-   "link": "https://wallstreetcn.com/articles/3787533",
-   "time": "2026-12-08 03:00",
-   "published_at": "2026-12-07T19:00:11+00:00",
-   "summary": "欧洲央行下周再次加息的预期进一步得到政策制定者支持。欧洲央行下任行长热门人选、前西班牙央行行长德科斯（Pablo Hernández de Cos）表示，支持欧洲央行采取“审慎”的货币政策收紧步伐，认为当前通胀环境与2022年俄乌冲突爆发后的情况存在明显差异。 德科斯周一在欧洲议会确认听证会上表示， 他对欧洲央行目前采取的渐进式政策路径“完全满意且充满信心”。 欧洲央行预计将在下周再次上调利率，这",
-   "comment": "",
-   "score": 64,
-   "cached": true
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "CohesER: Cohesive Aggregation for Efficient Entity Resolution",
@@ -338,18 +392,6 @@
    "summary": "arXiv:2612.06806v1 Announce Type: new Abstract: Entity resolution (ER) partitions noisy records into clusters of distinct real-world objects. Standard pipelines first group candidates into blocks and then run a matcher inside each block. Because candidate pairs grow quadratically with block size, calling pretrained or large language models (PLMs or LLMs) during matching dominates runtime and API cost, while existing batching methods still pass every blocked record to the model. Vector blockers already map each record to a cached embedding whose cosine similarities build a weighted block-graph where duplicates form dense subgraphs weakly linked to other entities. CohesER adds a general Pre-Matching layer that contracts clear duplicate subgraphs into single medoid super-records of fixed token length before any model call. Because contraction is irreversible, we prove exact cohesive decomposition NP-complete and propose the $\\alpha$-Core-Clique (ACC) with a Top-Down Decomposition over an adaptive Median Absolute Deviation (MAD) floor per block. CohesER then resolves the quotient graph via a Question Selection Strategy (QSS) that greedily batches connected undecided pairs. Across nine benchmarks, Pre-Matching accelerates four PLM and LLM matchers by $4.9\\times$ to $6.6\\times$, and CohesER achieves top mean clustering accuracy at $1.6\\times$ to $16.1\\times$ lower API cost and $2.8\\times$ to $24.4\\times$ faster runtime than leading in-context clustering methods.",
    "comment": "",
    "score": 64,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "纽约联储调查：一年期通胀预期降至3.49%，创18个月最大降幅，失业担忧升至3月来最高",
-   "link": "https://wallstreetcn.com/articles/3787534",
-   "time": "2026-12-08 01:56",
-   "published_at": "2026-12-07T17:56:29+00:00",
-   "summary": "美国消费者的通胀忧虑正在消退，但对个人就业的担忧却悄然升温。 纽约联储周一发布的调查显示，11月一年期通胀预期出现18个月来最大单月降幅，主因汽油价格回落——这一效果连美联储连续加息都未能实现。与此同时，受访者对自身失业风险的担忧升至2025年3月以来最高水平，折射出当前劳动力市场\"低招聘、低解雇\"格局下消费者心态的深层矛盾。 具体而言， 一年期通胀预期中位数环比下降0.42个百分点至3.49%，",
-   "comment": "",
-   "score": 63,
    "cached": true
   },
   {
@@ -377,18 +419,6 @@
    "cached": true
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指临近午盘急拉，创业板涨2%，半导体、物理AI爆发，白酒调整，恒指、恒科指均涨超1%",
-   "link": "https://wallstreetcn.com/articles/3787558",
-   "time": "2026-12-08 12:05",
-   "published_at": "2026-12-08T04:05:13+00:00",
-   "summary": "12月8日，A股早间低开高走，三大指数集体反弹，临近午盘，三大股指急拉，创业板涨近2%，科创50、北证50涨超3%。物理AI、航天军工、贵金属、半导体、生物科技等板块大涨，白酒、银行等板块调整。半导体硅片、MCU芯片、模拟芯片等概念股活跃，光模块、电路板、光通信、光芯片等算力硬件午盘前异动拉升。 港股恒指、恒科指早盘一度纷纷回落，恒科指翻绿跌近1%，随后恒指、恒科指双双走高，权重股科网股多数走高，",
-   "comment": "",
-   "score": 52,
-   "cached": true
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Cost-Gated Semantic Query Plan Arbitration and Calibrated Dynamic Decision Models for Property-Graph Databases",
@@ -398,42 +428,6 @@
    "summary": "arXiv:2612.07061v1 Announce Type: new Abstract: Database engines and enterprise knowledge graphs frequently evaluate decisions over dynamic candidate sets---selecting physical query plans under stale statistics, routing multi-dialect tools, or triaging subgraphs when valid options vary per request. Classical fixed-head classifiers require retraining whenever candidate options change, whereas naive multiple-choice language-model prompting suffers position bias, miscalibration, and prohibitive latency on sub-millisecond OLTP paths. We study compact open-weight dynamic decision models (Shoonya-Decision, $312.1\\mathrm{M}$ and $1,065.1\\mathrm{M}$ parameters) co-designed with samyama-graph across four pre-registered hypotheses (H1--H4) and four negative controls (NC1--NC4). On Samyama-KG-Decision-Bench-120, we falsify letter-token binding ([A]--[F]), which stalls at $40.83\\%$ accuracy with $60.00\\%$ order-flip rate due to the small-model symbol-binding bottleneck. Batched Choice-Verify Margin Scoring ($\\mathrm{logit}(\\mathrm{'Yes'})-\\mathrm{logit}(\\mathrm{'No'})$), probability-distribution distillation (AdvKD), and temperature scaling yield $0.00\\%$ flip rate, $67.50\\%$ accuracy ($3.33\\,\\mu\\mathrm{s}$ hot-swap LoRA), and $66.67\\%$ standalone accuracy ($\\mathrm{ECE}=0.0823$, $100.0\\%$ [ABSTAIN] recall), beating a $13$-class neural baseline by $+22.92$ points on unseen options ($41.67\\%$ vs. $18.75\\%$). On Samyama-DBPlan-Bench-100 live executions, ungated inference slows $0.077\\,\\mathrm{ms}$ OLTP reads by $338\\times$ (NC3), whereas cost gating ($\\tau_{\\mathrm{gate}}=5.0\\,\\mathrm{ms}$) achieves $87.0\\%$--$89.0\\%$ plan accuracy, $0$ wrong-result leaks (NC4), a $9.65\\times$ online speedup, and a $97.18\\times$ template-pinned speedup ($24.05\\,\\mathrm{s}\\to 0.25\\,\\mathrm{s}$).",
    "comment": "",
    "score": 52,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI债务狂潮颠覆美国债市40年格局：投资级公司债规模超过抵押贷款支持证券",
-   "link": "https://wallstreetcn.com/articles/3787540",
-   "time": "2026-12-08 05:06",
-   "published_at": "2026-12-07T21:06:31+00:00",
-   "summary": "美国债券市场的结构性版图正在被人工智能改写。投资级公司债在彭博美国综合指数中的存量已反超抵押贷款支持证券（MBS），这是1986年以来首次。科技巨头为建设数据中心大举发债，正在从整个经济体中虹吸资本，并可能推高美国政府与购房者的融资成本。 据彭博数据，今年以来科技企业数百亿美元的巨量发行， 推动投资级公司债在该指数中的面值规模升至约8.2万亿美元；受房贷高利率压制，MBS规模约为8.1万亿美元。 ",
-   "comment": "",
-   "score": 51,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "瑞银交易台：沃什若比市场更鹰，美股回前低；不鹰则黄金赢",
-   "link": "https://wallstreetcn.com/articles/3787531",
-   "time": "2026-12-08 00:43",
-   "published_at": "2026-12-07T16:43:11+00:00",
-   "summary": "美联储即将释放的政策信号，正成为左右美股与黄金走势的关键变量。市场眼下最大的悬念，不只是美联储是否继续加息，而是沃什会不会比投资者预想的更加鹰派。 瑞银交易台最新报告指出，当前市场正处于一种罕见的“双峰分布”之中：企业对经济和AI需求保持乐观，投资者却普遍转向悲观。两种情绪的巨大落差，使得美联储的政策表态成为决定市场下一步方向的重要分水岭。 瑞银给出了两种截然不同的市场情景： 如果美联储的鹰派程度",
-   "comment": "",
-   "score": 50,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "该跌不跌？黄金两周涨近一成，美元或已见顶",
-   "link": "https://wallstreetcn.com/articles/3787532",
-   "time": "2026-12-08 00:30",
-   "published_at": "2026-12-07T16:30:41+00:00",
-   "summary": "黄金市场正在释放一个值得关注的信号：影响金价的核心逻辑，可能正在发生变化。 尽管市场美联储本周大概率继续加息，但就业市场降温意味着后续紧缩空间可能有限，美元也可能已经接近阶段性顶部。 过去两周，黄金累计上涨近10%，从11月25日每盎司约3426美元的15个月低点反弹至约3770美元。市场正在提前交易美联储加息周期接近尾声的可能性。 美国就业数据意外疲软，成为这轮反弹的重要催化剂。11月就业岗位减",
-   "comment": "",
-   "score": 49,
    "cached": true
   },
   {
