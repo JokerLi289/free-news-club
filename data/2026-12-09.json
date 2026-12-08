@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 01:15",
+ "generated_at": "2026-12-09 02:18",
  "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
@@ -217,17 +217,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "time": "2026-12-08 02:00",
-   "published_at": "2026-12-07T18:00:00+00:00",
-   "summary": "Abstract intersecting boxes",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
    "source": "Latent Space",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
    "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
@@ -245,6 +234,17 @@
    "time": "2026-12-07 19:00",
    "published_at": "2026-12-07T11:00:00+00:00",
    "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "time": "2026-12-08 02:00",
+   "published_at": "2026-12-07T18:00:00+00:00",
+   "summary": "Abstract intersecting boxes",
    "comment": "",
    "score": 25
   },
