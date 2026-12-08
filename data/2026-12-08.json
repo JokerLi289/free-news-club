@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 18:15",
+ "generated_at": "2026-12-08 19:14",
  "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
@@ -103,7 +103,7 @@
    "published_at": "2026-12-08T09:08:17+00:00",
    "summary": "纳斯达克期货周二走高，AI交易企稳迹象重燃市场信心，但英伟达公司持续面临的申报危机与美联储即将公布的利率决议，令市场前景仍笼罩不确定性。 周二，美股盘前，存储芯片股普涨，SK海力士涨约4%，闪迪涨约3%，美光科技涨约3%，希捷科技涨约3%。光通信股普涨，Coherent涨约5%，Credo涨约4%，Lumentum涨约3%，迈威尔科技涨约4%。欧洲股市期货同步上扬，MSCI亚太股票指数上涨0.3%",
    "comment": "",
-   "score": 60
+   "score": 59
   },
   {
    "group": "快讯",
@@ -114,7 +114,7 @@
    "published_at": "2026-12-08T08:19:59+00:00",
    "summary": "12月8日，A股全天低开高走，三大指数集体反弹，收盘涨幅均超过1%，科创50张金3%，盘中一度大涨4%，北证50涨超3%。物理AI、航天军工、贵金属、半导体、生物科技等板块大涨，白酒、银行等板块调整。光模块、电路板、光通信、光芯片等算力硬件盘中异动走强。海光信息午后一度急拉涨9%，消息称，海光信息本月将发布国产高端GPU深算四号。 港股全天震荡上涨，恒指、恒科指早盘一度回落，恒科指跌近1%，随后恒",
    "comment": "",
-   "score": 58
+   "score": 57
   },
   {
    "group": "学术",
@@ -174,11 +174,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "阿里HappyWan对决字节Seedance，首轮PK结果出炉！",
-   "link": "https://wallstreetcn.com/articles/3787597",
-   "time": "2026-12-08 18:06",
-   "published_at": "2026-12-08T10:06:02+00:00",
-   "summary": "AI视频生成市场的竞争格局正在悄然变化，阿里HappyWan凭借更低的生成成本，向字节跳动Seedance 2.5发起正面挑战。 12月8日，阿里巴巴Wan团队推出的新一代一体化视频模型HappyWan，已在第三方平台Segmind上线，支持最长45秒的带音频视频生成。 多组实测显示，在多数场景下，HappyWan以明显更低的成本，实现了与Seedance 2.5相当甚至更好的生成效果。 据Seg",
+   "title": "德国裁员、美国建厂！奥迪拟再削减1.25万个岗位，佐治亚工厂投资40亿美元",
+   "link": "https://wallstreetcn.com/articles/3787599",
+   "time": "2026-12-08 18:52",
+   "published_at": "2026-12-08T10:52:06+00:00",
+   "summary": "欧洲汽车业正面临新一轮产业重构，全球产能布局调整与本土制造收缩正在同步发生。 据彭博近日报道， 奥迪计划投资40亿美元，在美国佐治亚州梅肯（Macon）附近建设首座制造工厂，距亚特兰大东南约85英里，投产后将主要生产SUV车型。 在美国关税政策影响下，奥迪正将制造产能进一步向美国市场转移。 另一边，德国本土的就业岗位仍面临压力。据德新社（Deutsche Presse-Agentur）援引工会IG",
    "comment": "",
    "score": 34
   },
@@ -190,17 +190,6 @@
    "time": "2026-12-08 11:48",
    "published_at": "2026-12-08T03:48:32+00:00",
    "summary": "市场对AI企业的定价，开始从行业增长预期转向对融资能力和偿债风险的审视。 周日据高盛信用交易部门的分析，甲骨文债券在上周五遭遇明显抛售， 五年期信用违约互换（CDS）利差升至年内新高，单日利差扩大30个基点， 十年期债券信用利差升至395个基点，已经接近高收益“垃圾”债券市场的水平。 与之形成对比的是，亚马逊、微软和英伟达的同期限债券利差仅分别扩大2个、4个和7个基点，甲骨文成为超大规模云服务商中",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-   "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
-   "time": "2026-12-07 19:00",
-   "published_at": "2026-12-07T11:00:00+00:00",
-   "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
    "comment": "",
    "score": 34
   },
@@ -229,11 +218,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "2026.49: Agent Questions",
-   "link": "https://stratechery.com/2026/agent-questions/",
-   "time": "2026-12-05 02:00",
-   "published_at": "2026-12-04T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+   "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+   "time": "2026-12-07 19:00",
+   "published_at": "2026-12-07T11:00:00+00:00",
+   "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
    "comment": "",
    "score": 25
   },
@@ -247,6 +236,28 @@
    "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
    "comment": "",
    "score": 25
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
+   "link": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
+   "time": "2026-12-08 19:00",
+   "published_at": "2026-12-08T11:00:00+00:00",
+   "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.49: Agent Questions",
+   "link": "https://stratechery.com/2026/agent-questions/",
+   "time": "2026-12-05 02:00",
+   "published_at": "2026-12-04T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+   "comment": "",
+   "score": 24
   },
   {
    "group": "AI与数据",
@@ -269,17 +280,6 @@
    "summary": "A systems thinking approach to AI Engineering",
    "comment": "",
    "score": 24
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "An Interview With AWS CEO Matt Garman About AWS’s Past and Future",
-   "link": "https://stratechery.com/2026/an-interview-with-aws-ceo-matt-garman-about-awss-past-and-future/",
-   "time": "2026-12-03 19:00",
-   "published_at": "2026-12-03T11:00:00+00:00",
-   "summary": "An interview with AWS CEO Matt Garman about building AWS, and building AWS for AI.",
-   "comment": "",
-   "score": 23
   },
   {
    "group": "财经深度",
