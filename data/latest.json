@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 00:17",
+ "generated_at": "2026-12-09 01:15",
  "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
@@ -117,17 +117,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储决策渐近，美股半导体领涨，Anthropic跌超2%，油涨金跌",
-   "link": "https://wallstreetcn.com/articles/3787583",
-   "time": "2026-12-08 22:45",
-   "published_at": "2026-12-08T14:45:15+00:00",
-   "summary": "纳斯达克期货周二走高，AI交易企稳迹象重燃市场信心，但英伟达公司持续面临的申报危机与美联储即将公布的利率决议，令市场前景仍笼罩不确定性。 周二美股盘初，道指上涨0.3%，纳指上涨0.6%，标普500上涨0.4%，纳斯达克100涨0.6%。 个股方面，英伟达涨0.3%，SK海力士ADR、AMD、恩智浦、英特尔、美光等至多涨2.5%，Anthropic跌2.2%。特斯拉跌跌2.4%，延续周一跌超10%",
-   "comment": "",
-   "score": 50
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Adaptive Curriculum Learning with Difficulty-Conditioned Entropy Regularization for RL Fine-Tuning of Large Language Models",
@@ -137,6 +126,17 @@
    "summary": "arXiv:2612.08005v1 Announce Type: new Abstract: Reinforcement learning (RL) fine-tuning has been shown to significantly improve reasoning capabilities of large language models (LLMs). However, during early training stages of hard tasks, base model rarely solves a problem and reward signal becomes very sparse, making early-stage RL optimization challenging and very inefficient. In addition, using a flat entropy regularization to encourage exploration for hard tasks is suboptimal. We propose combining adaptive curriculum RL training with difficulty based entropy regularization to enhance Reinforce Leave-One-Out (RLOO) algorithm. Specifically, adaptively increasing curriculum complexity based on training accuracy allows the model to warm up fast on easier examples to reach acceptable accuracy, then gradually transition toward more difficult reasoning tasks. In addition, difficulty-conditioned entropy regularization encourages more exploration for difficult examples while avoids unnecessary exploration noise for easier ones. For the Countdown arithmetic reasoning, our proposed combined technique achieves up to 44.7\\% and 51.2\\% pass@1 on medium and hard difficulty questions respectively, outperforms best settings of flat entropy baselines, while preserving performance at pass@16 knowledge ceiling. In other words, baseline flat entropy tuning can either help with reliability or knowledge ceiling, while our proposed algorithm is shown to enhance reliability while maintaining knowledge ceiling. We also observe smoother training dynamics and better generalization with curriculum learning, especially with an extended intermediate difficulty stage. Our results highlight that complementing RL fine-tuning with adaptive curriculum and difficulty-based exploration yields more robust and efficient training.",
    "comment": "",
    "score": 49
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储决策渐近，美股半导体领涨，Anthropic跌超2%，油涨金跌",
+   "link": "https://wallstreetcn.com/articles/3787583",
+   "time": "2026-12-08 22:45",
+   "published_at": "2026-12-08T14:45:15+00:00",
+   "summary": "纳斯达克期货周二走高，AI交易企稳迹象重燃市场信心，但英伟达公司持续面临的申报危机与美联储即将公布的利率决议，令市场前景仍笼罩不确定性。 周二美股盘初，道指上涨0.3%，纳指上涨0.6%，标普500上涨0.4%，纳斯达克100涨0.6%。 个股方面，英伟达涨0.3%，SK海力士ADR、AMD、恩智浦、英特尔、美光等至多涨2.5%，Anthropic跌2.2%。特斯拉跌跌2.4%，延续周一跌超10%",
+   "comment": "",
+   "score": 48
   },
   {
    "group": "快讯",
@@ -206,23 +206,23 @@
   },
   {
    "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "time": "2026-12-08 02:00",
-   "published_at": "2026-12-07T18:00:00+00:00",
-   "summary": "Abstract intersecting boxes",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
    "link": "https://latent.space/p/time-travel/",
    "time": "2026-12-08 23:00",
    "published_at": "2026-12-08T15:00:00+00:00",
    "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+   "comment": "",
+   "score": 33
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "time": "2026-12-08 02:00",
+   "published_at": "2026-12-07T18:00:00+00:00",
+   "summary": "Abstract intersecting boxes",
    "comment": "",
    "score": 33
   },
@@ -245,17 +245,6 @@
    "time": "2026-12-07 19:00",
    "published_at": "2026-12-07T11:00:00+00:00",
    "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "The latest AI news we announced in November 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "time": "2026-12-04 01:00",
-   "published_at": "2026-12-03T17:00:00+00:00",
-   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
    "comment": "",
    "score": 25
   },
@@ -289,6 +278,28 @@
    "time": "2026-12-08 21:57",
    "published_at": "2026-12-08T13:57:07+00:00",
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
+   "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
+   "time": "2026-12-09 01:00",
+   "published_at": "2026-12-08T17:00:00+00:00",
+   "summary": "a YouTube video showing Nano Banana 3 in Gemini",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "The latest AI news we announced in November 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "time": "2026-12-04 01:00",
+   "published_at": "2026-12-03T17:00:00+00:00",
+   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
    "comment": "",
    "score": 24
   },
@@ -366,17 +377,6 @@
    "time": "2026-12-02 21:57",
    "published_at": "2026-12-02T13:57:37+00:00",
    "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
-   "comment": "",
-   "score": 14
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
-   "time": "2026-12-02 01:00",
-   "published_at": "2026-12-01T17:00:00+00:00",
-   "summary": "CellGemma",
    "comment": "",
    "score": 14
   },
