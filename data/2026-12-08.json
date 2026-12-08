@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 10:21",
+ "generated_at": "2026-12-08 11:17",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -260,17 +260,6 @@
    "score": 25
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "What I Learned From Warren Buffett",
-   "link": "https://awealthofcommonsense.com/2026/12/what-i-learned-from-warren-buffett/",
-   "time": "2026-12-07 10:45",
-   "published_at": "2026-12-07T02:45:45+00:00",
-   "summary": "Some of my favorite Buffett quotes and ideas. The post What I Learned From Warren Buffett appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
@@ -333,6 +322,17 @@
    "time": "2026-12-04 21:59",
    "published_at": "2026-12-04T13:59:21+00:00",
    "summary": "CellGemma, BAJAA, Kyber Galaxy, Samsung River DC, Amazon Ergo, Euler + Strategy Case + Extra Doses",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "What I Learned From Warren Buffett",
+   "link": "https://awealthofcommonsense.com/2026/12/what-i-learned-from-warren-buffett/",
+   "time": "2026-12-07 10:45",
+   "published_at": "2026-12-07T02:45:45+00:00",
+   "summary": "Some of my favorite Buffett quotes and ideas. The post What I Learned From Warren Buffett appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 16
   },
