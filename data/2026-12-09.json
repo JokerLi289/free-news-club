@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 06:13",
+ "generated_at": "2026-12-09 07:14",
  "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
@@ -81,17 +81,6 @@
    "published_at": "2026-12-08T18:58:07+00:00",
    "summary": "算力短缺正在重塑AI基础设施的融资逻辑。OpenAI首席财务官（CFO）Sarah Friar近日在Axios Live频道的专访中表示，GPU的使用寿命被市场重新评估，这一资产类别正获得华尔街的正式认可，围绕GPU及下一代推理芯片的融资市场正在加速成形。 Friar透露，OpenAI资产负债表上现有约1300亿美元现金，公司刚刚完成一轮小规模顺势融资，目前暂无IPO时间表。与此同时，公司广告平台",
    "comment": "",
-   "score": 66
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "韩国央行行长回应加息争议：芯片红利传导需时间，紧缩有助于弥合“K型分化”",
-   "link": "https://wallstreetcn.com/articles/3787609",
-   "time": "2026-12-08 19:46",
-   "published_at": "2026-12-08T11:46:32+00:00",
-   "summary": "AI芯片繁荣与其他经济部门的增长落差，正成为韩国央行制定货币政策时需要面对的难题。 据英国《金融时报》报道，韩国央行行长申铉松（Shin Hyun-song）近日表示， 当前存储芯片行业的高利润有望持续，并最终惠及整体经济，但这一过程需要时间。他同时为近期连续三次加息作出辩护，认为收紧货币政策有助于支撑韩元、改善家庭购买力，缓解经济内部的分化。 韩国正成为全球AI基础设施投资热潮的主要受益者。11",
-   "comment": "",
    "score": 64
   },
   {
@@ -125,17 +114,6 @@
    "published_at": "2026-12-08T18:58:35+00:00",
    "summary": "市场正在将当下与2018年12月的美股暴跌相提并论，但多家大型银行认为，这一类比忽略了最关键的一点： AI热潮支撑下的经济基本面远比当年强韧。巴克莱、汇丰与瑞银均建议在回调中增持风险资产，押注市场能够承受美联储的进一步收紧。 美联储预计将于本周三再度加息，交易员预计到明年6月前还将有两次各25个基点的上调。这一路径令投资者联想到2018年——当时新任美联储主席持续紧缩、中期选举削弱总统权力、贸易战",
    "comment": "",
-   "score": 57
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Token用量暴涨，收入却停滞！美银警告AI投资或更早见顶",
-   "link": "https://wallstreetcn.com/articles/3787607",
-   "time": "2026-12-08 19:41",
-   "published_at": "2026-12-08T11:41:58+00:00",
-   "summary": "美银证券欧洲股票策略主管Sebastian Raedler警告，AI资本支出周期的顶部或比市场此前预期更早到来，并建议投资者向防御性股票轮动。 Raedler指出， AI token价格自今年夏季以来下跌约50%，而token用量同期大幅攀升，导致AI整体营收自6月底以来实际陷入停滞。他将这一现象描述为\"市场正在嗅到资本支出周期顶部临近的气息\"。 这一判断对科技股投资者具有直接影响。AI芯片制造商",
-   "comment": "",
    "score": 54
   },
   {
@@ -152,22 +130,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美联储决策渐近，美股半导体领涨，Anthropic跌超2%，油涨金跌",
-   "link": "https://wallstreetcn.com/articles/3787583",
-   "time": "2026-12-08 22:45",
-   "published_at": "2026-12-08T14:45:15+00:00",
-   "summary": "纳斯达克期货周二走高，AI交易企稳迹象重燃市场信心，但英伟达公司持续面临的申报危机与美联储即将公布的利率决议，令市场前景仍笼罩不确定性。 周二美股盘初，道指上涨0.3%，纳指上涨0.6%，标普500上涨0.4%，纳斯达克100涨0.6%。 个股方面，英伟达涨0.3%，SK海力士ADR、AMD、恩智浦、英特尔、美光等至多涨2.5%，Anthropic跌2.2%。特斯拉跌跌2.4%，延续周一跌超10%",
+   "title": "新“美联储通讯社”：周四加息“板上钉钉”，问题是明年还加几次？",
+   "link": "https://wallstreetcn.com/articles/3787615",
+   "time": "2026-12-08 20:53",
+   "published_at": "2026-12-08T12:53:09+00:00",
+   "summary": "美联储预计将于周四宣布加息25个基点，这将是三个月内的第二次加息。越来越多的官员认为明年还需要进一步加息。通胀持续朝错误方向运行，即便薪资增速已降至数年来最弱水平。 据新“美联储通讯社”、《华尔街日报》记者Nick Timiraos报道， 市场更关心的是加息幅度之外的问题：美联储还将加息多少次。期货市场认为明年1月加息的可能性超过五成，并预计4月前还会有一次加息。 Timiraos认为， 美联储主",
    "comment": "",
    "score": 44
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "新“美联储通讯社”：周四加息“板上钉钉”，问题是明年还加几次？",
-   "link": "https://wallstreetcn.com/articles/3787615",
-   "time": "2026-12-08 20:53",
-   "published_at": "2026-12-08T12:53:09+00:00",
-   "summary": "美联储预计将于周四宣布加息25个基点，这将是三个月内的第二次加息。越来越多的官员认为明年还需要进一步加息。通胀持续朝错误方向运行，即便薪资增速已降至数年来最弱水平。 据新“美联储通讯社”、《华尔街日报》记者Nick Timiraos报道， 市场更关心的是加息幅度之外的问题：美联储还将加息多少次。期货市场认为明年1月加息的可能性超过五成，并预计4月前还会有一次加息。 Timiraos认为， 美联储主",
+   "title": "营收下滑14.2%，斗鱼将考核重点转向赚钱能力",
+   "link": "https://wallstreetcn.com/articles/3787612",
+   "time": "2026-12-08 19:52",
+   "published_at": "2026-12-08T11:52:28+00:00",
+   "summary": "斗鱼开始改变向市场展示经营表现的方式。 12月8日，斗鱼公布2026年第三季度未经审计财报，营收7.714亿元，同比下降14.2%；净亏损7410万元，上年同期净利润1130万元；调整后净亏损同为7410万元，上年同期调整后净利润为2310万元。 伴随财报发布，斗鱼宣布自本季度起不再披露月活跃用户数（MAU）。 公司解释，近年来业务模式、增长动力和竞争环境发生变化，产品与服务已拓展至传统直播之外，",
    "comment": "",
    "score": 44
   },
@@ -192,6 +170,28 @@
    "summary": "arXiv:2612.08211v1 Announce Type: new Abstract: Self-speculative decoding offers a plug-and-play route to accelerating autoregressive large language model (LLM) inference, but its practical success hinges on identifying effective layer-skipping configurations online without retraining or offline profiling. Existing methods mainly optimize agreement-based proxies that capture draft--target consistency, yet overlook intrinsic runtime differences across draft configurations. Consequently, configurations with similar acceptance can still yield substantially different realized decode throughput. We present SPIRIT, a speed-driven online adaptation framework for self-speculative decoding that directly optimizes realized decode throughput---measured as generated tokens per second---using window-level runtime feedback. Our key insight is that speed is not determined by agreement alone: it is jointly shaped by draft--target consistency and the intrinsic speed advantage of the draft configuration. Empirically, the skip ratio serves as a first-order control variable, capturing the dominant consistency--speed trade-off while sharply shrinking the search space over layer-skipping patterns. SPIRIT therefore first identifies an effective skip ratio and then refines the layer-skipping pattern within it. Combined with length-aware normalization and shift-aware profile-based adaptation, this design enables rapid adaptation to task shifts in non-stationary request streams. Across diverse tasks, model scales, and serving regimes, SPIRIT consistently outperforms strong training-free baselines and achieves up to $1.74\\times$ speedup with FP16 self-drafts and $2.48\\times$ with NF4 self-drafts while preserving the target model's output distribution, establishing a practical foundation for plug-and-play, high-throughput LLM inference.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "政府与AI企业竞逐资本，全球债务总存量攀升至372万亿美元历史新高",
+   "link": "https://wallstreetcn.com/articles/3787640",
+   "time": "2026-12-09 05:05",
+   "published_at": "2026-12-08T21:05:24+00:00",
+   "summary": "在利率维持结构性高位的背景下，各国政府与AI企业正竞相争夺全球资金， 推动截至今年第三季度末的全球债务总存量攀升至372万亿美元的历史新高。 12月8日据路透报道，国际金融协会（IIF）数据显示， 今年第三季度全球债务增加逾6万亿美元 。 今年前三个季度，累计新增规模则超过16万亿美元，其中美国的借贷增幅居前。 随着AI融资需求激增与政府赤字高企并行，全球资本市场的资金争夺正趋于白热化。 IIF指",
+   "comment": "",
+   "score": 39
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月9日",
+   "link": "https://wallstreetcn.com/articles/3787643",
+   "time": "2026-12-09 07:09",
+   "published_at": "2026-12-08T23:09:05+00:00",
+   "summary": "华见早安之声 要闻精选 中国 中国 11月出口同比增30.2% ， 进口 创逾五年新高、同比 增41.8% ，原油进口突破5000万吨，铜进口创近两年新高， 前11个月集成电路出口倍增 。 阿里巴巴 发布视频生成大模型HappyWan ，支持单次直出45秒视频，标准版API最低0.3元/秒。 海外 特朗普 警告若政府停摆将从全球撤军 ； 美防长 据称起草备忘录，准备暂停对乌援助并从欧洲撤出数千名美",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "AI与数据",
@@ -282,6 +282,17 @@
    "score": 24
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Markets Are Having a Pop Culture Moment",
+   "link": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment/",
+   "time": "2026-12-09 05:00",
+   "published_at": "2026-12-08T21:00:47+00:00",
+   "summary": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 24
+  },
+  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
@@ -312,7 +323,7 @@
    "published_at": "2026-12-02T13:00:52+00:00",
    "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
    "comment": "",
-   "score": 22
+   "score": 21
   },
   {
    "group": "快讯",
@@ -322,17 +333,6 @@
    "time": "2026-12-04 09:30",
    "published_at": "2026-12-04T09:30:00+08:00",
    "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。 2026年11月下旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
-   "comment": "",
-   "score": 16
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "What I Learned From Warren Buffett",
-   "link": "https://awealthofcommonsense.com/2026/12/what-i-learned-from-warren-buffett/",
-   "time": "2026-12-07 10:45",
-   "published_at": "2026-12-07T02:45:45+00:00",
-   "summary": "Some of my favorite Buffett quotes and ideas. The post What I Learned From Warren Buffett appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 16
   },
@@ -361,11 +361,11 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Are Baby Boomers Recession-Resistant?",
-   "link": "https://awealthofcommonsense.com/2026/12/are-baby-boomers-recession-resistant/",
-   "time": "2026-12-05 05:30",
-   "published_at": "2026-12-04T21:30:01+00:00",
-   "summary": "Making the case for a K-shaped recession. The post Are Baby Boomers Recession-Resistant? appeared first on A Wealth of Common Sense. ...",
+   "title": "What I Learned From Warren Buffett",
+   "link": "https://awealthofcommonsense.com/2026/12/what-i-learned-from-warren-buffett/",
+   "time": "2026-12-07 10:45",
+   "published_at": "2026-12-07T02:45:45+00:00",
+   "summary": "Some of my favorite Buffett quotes and ideas. The post What I Learned From Warren Buffett appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 15
   },
