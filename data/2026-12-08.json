@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 07:14",
+ "generated_at": "2026-12-08 08:34",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -125,7 +125,7 @@
    "published_at": "2026-12-07T21:06:31+00:00",
    "summary": "美国债券市场的结构性版图正在被人工智能改写。投资级公司债在彭博美国综合指数中的存量已反超抵押贷款支持证券（MBS），这是1986年以来首次。科技巨头为建设数据中心大举发债，正在从整个经济体中虹吸资本，并可能推高美国政府与购房者的融资成本。 据彭博数据，今年以来科技企业数百亿美元的巨量发行， 推动投资级公司债在该指数中的面值规模升至约8.2万亿美元；受房贷高利率压制，MBS规模约为8.1万亿美元。 ",
    "comment": "",
-   "score": 50
+   "score": 48
   },
   {
    "group": "快讯",
@@ -222,7 +222,7 @@
    "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
    "time": "2026-12-05 02:24",
    "published_at": "2026-12-04T18:24:42+00:00",
-   "summary": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model d",
+   "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders",
    "comment": "",
    "score": 31
   },
@@ -273,11 +273,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "🔬 How to Build a Factory for One Patient — Fred Parietti, Multiply Labs",
-   "link": "https://latent.space/p/how_to_build_a_factory_for_one_patient_fred_parietti_multiply_labs/",
+   "title": "🔬 Robotics for Personal Cell Therapy with batch size = 1 — Fred Parietti, Multiply Labs",
+   "link": "https://latent.space/p/multiply/",
    "time": "2026-12-08 06:44",
    "published_at": "2026-12-07T22:44:03+00:00",
-   "summary": "What does a factory look like when the entire production run is for one person? We went to Multiply Labs ( https://www.multiplylabs.com/ ) to see the robots with cofounder and CEO Fred Parietti ( http",
+   "summary": "“Ferraris should be rare. Cell therapy should not be rare.” — Fred Parietti One batch can yield five million identical tablets. With a personalized cell therapy, the whole batch is for one patient. Ho",
    "comment": "",
    "score": 24
   },
