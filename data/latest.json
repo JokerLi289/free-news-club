@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 23:15",
+ "generated_at": "2026-12-09 00:17",
  "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
@@ -119,24 +119,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股三大股指集体涨超1%，物理AI掀涨停潮，海光信息午后一度涨9%，恒科指涨超1%，算力硬件反弹",
-   "link": "https://wallstreetcn.com/articles/3787558",
-   "time": "2026-12-08 16:19",
-   "published_at": "2026-12-08T08:19:59+00:00",
-   "summary": "12月8日，A股全天低开高走，三大指数集体反弹，收盘涨幅均超过1%，科创50张金3%，盘中一度大涨4%，北证50涨超3%。物理AI、航天军工、贵金属、半导体、生物科技等板块大涨，白酒、银行等板块调整。光模块、电路板、光通信、光芯片等算力硬件盘中异动走强。海光信息午后一度急拉涨9%，消息称，海光信息本月将发布国产高端GPU深算四号。 港股全天震荡上涨，恒指、恒科指早盘一度回落，恒科指跌近1%，随后恒",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "美联储决策渐近，美股半导体领涨，Anthropic跌超2%，油涨金跌",
    "link": "https://wallstreetcn.com/articles/3787583",
    "time": "2026-12-08 22:45",
    "published_at": "2026-12-08T14:45:15+00:00",
    "summary": "纳斯达克期货周二走高，AI交易企稳迹象重燃市场信心，但英伟达公司持续面临的申报危机与美联储即将公布的利率决议，令市场前景仍笼罩不确定性。 周二美股盘初，道指上涨0.3%，纳指上涨0.6%，标普500上涨0.4%，纳斯达克100涨0.6%。 个股方面，英伟达涨0.3%，SK海力士ADR、AMD、恩智浦、英特尔、美光等至多涨2.5%，Anthropic跌2.2%。特斯拉跌跌2.4%，延续周一跌超10%",
    "comment": "",
-   "score": 53
+   "score": 50
   },
   {
    "group": "学术",
@@ -172,6 +161,17 @@
    "score": 44
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "11月CPI或降温？高盛：二手车降价，油价回落是主因",
+   "link": "https://wallstreetcn.com/articles/3787606",
+   "time": "2026-12-08 19:41",
+   "published_at": "2026-12-08T11:41:54+00:00",
+   "summary": "高盛预计11月核心CPI环比上涨0.16%，低于市场预期的0.2%；整体CPI环比下降0.18%，能源价格大幅回落是主要拖累。二手车价格下跌1.5%、健康保险分项继续大幅下行，共同压制通胀读数。 据追风交易台，高盛在12月7日发布的美国经济日报中给出上述预测。按高盛的测算，11月核心CPI同比涨幅为2.84%，低于市场共识的2.9%；整体CPI同比上涨3.64%，同样略低于共识的3.7%。 这一读",
+   "comment": "",
+   "score": 44
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting",
@@ -196,11 +196,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-   "link": "https://latent.space/p/time-travel/",
-   "time": "2026-12-08 23:00",
-   "published_at": "2026-12-08T15:00:00+00:00",
-   "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "link": "https://latent.space/p/apify/",
+   "time": "2026-12-09 00:00",
+   "published_at": "2026-12-08T16:00:00+00:00",
+   "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole p",
    "comment": "",
    "score": 34
   },
@@ -218,13 +218,24 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
+   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+   "link": "https://latent.space/p/time-travel/",
+   "time": "2026-12-08 23:00",
+   "published_at": "2026-12-08T15:00:00+00:00",
+   "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+   "comment": "",
+   "score": 33
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
    "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
    "time": "2026-12-05 02:24",
    "published_at": "2026-12-04T18:24:42+00:00",
    "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders",
    "comment": "",
-   "score": 29
+   "score": 28
   },
   {
    "group": "财经深度",
@@ -280,17 +291,6 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": 24
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
-   "link": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
-   "time": "2026-12-08 12:26",
-   "published_at": "2026-12-08T04:26:52+00:00",
-   "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
-   "comment": "",
-   "score": 23
   },
   {
    "group": "财经深度",
