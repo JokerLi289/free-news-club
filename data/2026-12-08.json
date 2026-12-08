@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-08 22:15",
+ "generated_at": "2026-12-08 23:15",
  "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
@@ -119,17 +119,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美联储决策渐近，美股盘前英伟达涨2%，存储芯片、光通信股普涨，油涨金跌",
-   "link": "https://wallstreetcn.com/articles/3787583",
-   "time": "2026-12-08 17:08",
-   "published_at": "2026-12-08T09:08:17+00:00",
-   "summary": "纳斯达克期货周二走高，AI交易企稳迹象重燃市场信心，但英伟达公司持续面临的申报危机与美联储即将公布的利率决议，令市场前景仍笼罩不确定性。 周二，美股盘前，存储芯片股普涨，SK海力士涨约4%，闪迪涨约3%，美光科技涨约3%，希捷科技涨约3%。光通信股普涨，Coherent涨约5%，Credo涨约4%，Lumentum涨约3%，迈威尔科技涨约4%。欧洲股市期货同步上扬，MSCI亚太股票指数上涨0.3%",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "A股三大股指集体涨超1%，物理AI掀涨停潮，海光信息午后一度涨9%，恒科指涨超1%，算力硬件反弹",
    "link": "https://wallstreetcn.com/articles/3787558",
    "time": "2026-12-08 16:19",
@@ -137,6 +126,17 @@
    "summary": "12月8日，A股全天低开高走，三大指数集体反弹，收盘涨幅均超过1%，科创50张金3%，盘中一度大涨4%，北证50涨超3%。物理AI、航天军工、贵金属、半导体、生物科技等板块大涨，白酒、银行等板块调整。光模块、电路板、光通信、光芯片等算力硬件盘中异动走强。海光信息午后一度急拉涨9%，消息称，海光信息本月将发布国产高端GPU深算四号。 港股全天震荡上涨，恒指、恒科指早盘一度回落，恒科指跌近1%，随后恒",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储决策渐近，美股半导体领涨，Anthropic跌超2%，油涨金跌",
+   "link": "https://wallstreetcn.com/articles/3787583",
+   "time": "2026-12-08 22:45",
+   "published_at": "2026-12-08T14:45:15+00:00",
+   "summary": "纳斯达克期货周二走高，AI交易企稳迹象重燃市场信心，但英伟达公司持续面临的申报危机与美联储即将公布的利率决议，令市场前景仍笼罩不确定性。 周二美股盘初，道指上涨0.3%，纳指上涨0.6%，标普500上涨0.4%，纳斯达克100涨0.6%。 个股方面，英伟达涨0.3%，SK海力士ADR、AMD、恩智浦、英特尔、美光等至多涨2.5%，Anthropic跌2.2%。特斯拉跌跌2.4%，延续周一跌超10%",
+   "comment": "",
+   "score": 53
   },
   {
    "group": "学术",
@@ -158,7 +158,7 @@
    "published_at": "2026-12-08T12:53:09+00:00",
    "summary": "美联储预计将于周四宣布加息25个基点，这将是三个月内的第二次加息。越来越多的官员认为明年还需要进一步加息。通胀持续朝错误方向运行，即便薪资增速已降至数年来最弱水平。 据新“美联储通讯社”、《华尔街日报》记者Nick Timiraos报道， 市场更关心的是加息幅度之外的问题：美联储还将加息多少次。期货市场认为明年1月加息的可能性超过五成，并预计4月前还会有一次加息。 Timiraos认为， 美联储主",
    "comment": "",
-   "score": 47
+   "score": 44
   },
   {
    "group": "快讯",
@@ -195,6 +195,17 @@
   },
   {
    "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
+   "link": "https://latent.space/p/time-travel/",
+   "time": "2026-12-08 23:00",
+   "published_at": "2026-12-08T15:00:00+00:00",
+   "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
@@ -213,7 +224,7 @@
    "published_at": "2026-12-04T18:24:42+00:00",
    "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders",
    "comment": "",
-   "score": 30
+   "score": 29
   },
   {
    "group": "财经深度",
@@ -279,18 +290,7 @@
    "published_at": "2026-12-08T04:26:52+00:00",
    "summary": "December 7, 2026 — Sydney field notes and four papers worth reading from our NeurIPS episode with alphaXiv.",
    "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "The Case for AI Systems Engineering",
-   "link": "https://latent.space/p/aisys/",
-   "time": "2026-12-07 05:52",
-   "published_at": "2026-12-06T21:52:58+00:00",
-   "summary": "A systems thinking approach to AI Engineering",
-   "comment": "",
-   "score": 24
+   "score": 23
   },
   {
    "group": "财经深度",
