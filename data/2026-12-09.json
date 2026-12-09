@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 14:29",
+ "generated_at": "2026-12-09 15:21",
  "raw_total": 252,
  "source_status": {
   "华尔街见闻": "ok",
@@ -17,6 +17,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "今夜美联储加息已成定局，1月加息“五五开”：周四的CPI将无比关键！",
+   "link": "https://wallstreetcn.com/articles/3787677",
+   "time": "2026-12-09 14:35",
+   "published_at": "2026-12-09T06:35:19+00:00",
+   "summary": "美联储将于北京时间周四凌晨2点公布利率决议，加息25个基点至4.00%-4.25%几乎没有悬念。路透调查的93位经济学家全部预期加息25个基点，货币市场对加息50个基点的定价仅约5%。 真正的不确定性在于2027年的点阵图、投票分歧，以及1月27日会议是否再度加息——目前市场定价约17个基点，接近“五五开”。 相比决议本身，华尔街更关注18.5小时后公布的11月CPI。 多数策略师认为，这份通胀数",
+   "comment": "",
+   "score": 72
+  },
   {
    "group": "学术",
    "source": "arXiv cs.LG",
@@ -37,7 +48,7 @@
    "published_at": "2026-12-09T03:54:35+00:00",
    "summary": "美国总统特朗普在美联储议息会议前夕再度施压货币政策。 周三，据CNBC援引两名知情人士报道，特朗普的助手Natalie Harp上周末直接向美联储理事会成员发送电子邮件，转达特朗普要求降息的信息。 这一非常规举动发生在美联储周三公布利率决议前数日，被视为特朗普对央行施压的进一步升级。 市场预期，美联储主席沃什将于周三下午宣布加息25个基点，将联邦基金利率目标区间上调至4%-4.25%，以遏制高于目",
    "comment": "",
-   "score": 71
+   "score": 66
   },
   {
    "group": "快讯",
@@ -62,17 +73,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指集体走低，创业板跌1.8%，算力芯片、光刻机活跃，恒指、恒科指齐跌超1%，科网股普跌",
-   "link": "https://wallstreetcn.com/articles/3787665",
-   "time": "2026-12-09 12:03",
-   "published_at": "2026-12-09T04:03:18+00:00",
-   "summary": "12月9日，A股三大指数早盘低开后弱势震荡，创业板指盘初一度翻红，随后持续回落，三大股指再度下跌，创业板跌1.8%。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。生物科技、零售、房地产等板块陷入调整。 港股低开低走，恒指、恒科指双双下跌超1%，权重科网股多数下跌，芯片、光纤、电路板、光模块等科技股普遍下跌，剑桥科技、中际旭创等跌幅居前。债市方面，国债期货",
-   "comment": "",
-   "score": 62
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
@@ -82,6 +82,17 @@
    "summary": "arXiv:2612.11756v1 Announce Type: new Abstract: Coding agents can now build database-backed applications from written specifications. Existing benchmarks, however, grade either user-visible workflows or schema resemblance to a reference, leaving business logic and data integrity untested. We present NL2FullStack, a benchmark for data modeling and full-stack application generation from natural language. Given a business brief and an engineering contract, an agent must build a bootable Node/Express application on PostgreSQL whose backend implements the required workflows and whose database enforces the stated rules. Grading is deterministic, uses no LLM judge, and runs in three tiers covering database integrity, backend business logic, and interface wiring. Across 89 tasks with five attempts each, pass rates range from 33.5% (DeepSeek V4 Pro) to 67.6% (Claude Opus 4.8). Every model passes the database tier on 87-96% of attempts and the top three pass the interface tier on 89-93%. The separation of model performance comes from the backend tier, where pass rates range from 51% to 74%. The dominant backend failure is over-strictness. Every model rejects valid writes more often than it accepts invalid ones (2-9% against 1-3% of write probes), most often by enforcing a constraint the contract does not state. We release nine tasks with the grader, agent harness, and every graded attempt publicly, and hold out eighty as a private evaluation set.",
    "comment": "",
    "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，科网股普跌",
+   "link": "https://wallstreetcn.com/articles/3787665",
+   "time": "2026-12-09 13:57",
+   "published_at": "2026-12-09T05:57:36+00:00",
+   "summary": "12月9日，A股三大指数午后延续跌势，不过三大股指跌幅有所收窄，网络安全午后爆发，量子技术持续拉升。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。生物科技、零售、房地产等板块陷入调整。 港股低开低走，恒指、恒科指双双下跌超1%，权重科网股多数下跌，芯片、光纤、电路板、光模块等科技股普遍下跌，剑桥科技、中际旭创等跌幅居前。债市方面，国债期货多数下跌，商品方",
+   "comment": "",
+   "score": 59
   },
   {
    "group": "学术",
@@ -163,33 +174,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "中国变压器全球爆单！伯恩斯坦坚定看好电网设备需求",
+   "link": "https://wallstreetcn.com/articles/3787683",
+   "time": "2026-12-09 15:02",
+   "published_at": "2026-12-09T07:02:26+00:00",
+   "summary": "12月9日，A股电网设备板块震荡反弹，积成电子垂直涨停，报6.46元，封单量13万手。 积成电子涨停带动板块情绪回暖，新能泰山、森源电气涨停后开板，新亚电缆、安靠智电、金盘科技、新特电气等跟涨。市场情绪的直接催化来自央视财经的报道： 全球AI算力需求爆发、数据中心建设提速，变压器这一传统电力设备重新成为紧缺品。 据央视财经报道，今年前十个月我国变压器出口总值642亿元，同比增长23%。中国电力企业",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "中国11月CPI同比增长0.6%，数据存储设备同比上涨40.3%，PPI同比增长5.3%",
    "link": "https://wallstreetcn.com/articles/3787661",
    "time": "2026-12-09 09:30",
    "published_at": "2026-12-09T01:30:54+00:00",
    "summary": "国家统计局周一（12月9日）公布数据显示，11月全国居民消费价格指数（CPI）同比上涨0.6%，涨幅较上月收窄0.1个百分点，环比下降0.2%。扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。 同比来看，数据存储设备、平板电脑、计算机和移动电话机价格本月分别上涨40.3%、27.6%、22.9%和18.3%，四项合计影响CPI同比上涨约0.28个百分点；黄金饰品价格由上月上涨4.5",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "公众不点头，AI就过不去？Citadel Securities称选民比芯片、电力和资本“更紧缺”",
-   "link": "https://wallstreetcn.com/articles/3787655",
-   "time": "2026-12-09 08:40",
-   "published_at": "2026-12-09T00:40:11+00:00",
-   "summary": "人工智能行业的最大瓶颈正在发生转移。据Citadel Securities警告， AI最紧的约束可能是公众是否愿意接受其部署后果，选民已经排在芯片、电力和资本之前，成为该行业最核心的硬壁垒。 这一判断紧随全球市值最高芯片制造商CEO黄仁勋在美国参议院银行委员会遭遇的激烈交锋。 在听证会上，黄仁勋面对了来自两党议员的轮番质询，立法者围绕国家安全、公司治理以及大型科技公司与华盛顿的关系展开了严厉盘问，",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "新CEO首份财报即下调全年预期，Lululemon三季度可比销售降13%",
-   "link": "https://wallstreetcn.com/articles/3787649",
-   "time": "2026-12-09 08:06",
-   "published_at": "2026-12-09T00:06:14+00:00",
-   "summary": "Lululemon的复苏之路正面临严峻挑战，新任首席执行官交出的首份季度财报揭示了全面下调的全年业绩指引与创纪录的销售下滑，促使该公司决定彻底退出鞋履市场。 在新任CEO Heidi O’Neill执掌的首个季度，Lululemon将本财年净营收预期下调至102.6亿至103.6亿美元， 同比下降7%至8% ，低于分析师一致预期的104.6亿美元。同时， 第三季度可比销售额大幅下降13% ，创下自",
    "comment": "",
    "score": 34
   },
