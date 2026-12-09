@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 09:16",
+ "generated_at": "2026-12-09 10:20",
  "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
@@ -62,17 +62,6 @@
    "score": 73
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "沃什与“救市”",
-   "link": "https://wallstreetcn.com/articles/3787651",
-   "time": "2026-12-09 08:28",
-   "published_at": "2026-12-09T00:28:24+00:00",
-   "summary": "市场正在期待，曾经批评美联储“托市”的现任美联储主席沃什，会不会亲自为美股兜底？ 华尔街日报知名央行记者Greg Ip在12月8日的文章中判断，市场不应假设存在一个字面意义上的“沃什看跌期权”。然而，科技公司靠市场为AI融资、家庭靠资产升值消费，股市走弱本身就压低增长与通胀，加上沃什重市场、轻数据的框架， 市场有理由相信他在紧盯股市，只是不应假定他会明确托底。 美联储明天几乎肯定要加息25个基点。",
-   "comment": "",
-   "score": 70
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "A Temporal Concept Bottleneck Model for Interpretable Early Warning of Sepsis",
@@ -82,6 +71,17 @@
    "summary": "arXiv:2612.08008v1 Announce Type: new Abstract: Most sepsis early-warning models on the PhysioNet/CinC 2019 benchmark are black boxes, and the ones that carry an explanation use post-hoc methods (SHAP, attention) on an already-trained model, which cannot be audited or corrected at the level of clinical concepts. We propose a temporal concept bottleneck model: a causal GRU concept encoder updates an estimate of each clinical concept hour-by-hour, and a task head predicts sepsis from the concept vector alone, so every prediction is a function of named concepts and supports concept-level intervention. The concepts are the standard SIRS/qSOFA/SOFA sub-scores and shock index, computed from closed-form clinical formulas, so the encoder is trained by self-supervision with no manual labels and no LLM. On the full dataset (40,336 ICU stays, 1.55M patient-hours), scored with the official utility metric over 10 seeds with paired significance testing, the model reaches a mean utility of 0.292, against 0.201 for a static concept-only baseline and 0.399 for a black-box XGBoost model. The improvement over the static baseline is +0.091 (95% bootstrap CI [+0.078, +0.105], Wilcoxon p=0.002) and survives a full 2x2 ablation; the model stays significantly behind the black box on every metric, the expected cost of an interpretable-by-design architecture. A systematic concept-intervention test on 150 septic patients (4,500 interventions, binomial-tested against chance) finds that 10 of the 15 concepts move the prediction in the clinically correct direction significantly more often than chance, 2 are indistinguishable from chance, and 3 are significantly backwards, which we report as an open limitation. A temporal, self-supervised concept bottleneck recovers a real, statistically significant part of the accuracy gap between a naive concept-only model and a black box while keeping the reasoning inspectable and editable concept-by-concept.",
    "comment": "",
    "score": 68
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "沃什与“救市”",
+   "link": "https://wallstreetcn.com/articles/3787651",
+   "time": "2026-12-09 08:28",
+   "published_at": "2026-12-09T00:28:24+00:00",
+   "summary": "市场正在期待，曾经批评美联储“托市”的现任美联储主席沃什，会不会亲自为美股兜底？ 华尔街日报知名央行记者Greg Ip在12月8日的文章中判断，市场不应假设存在一个字面意义上的“沃什看跌期权”。然而，科技公司靠市场为AI融资、家庭靠资产升值消费，股市走弱本身就压低增长与通胀，加上沃什重市场、轻数据的框架， 市场有理由相信他在紧盯股市，只是不应假定他会明确托底。 美联储明天几乎肯定要加息25个基点。",
+   "comment": "",
+   "score": 66
   },
   {
    "group": "快讯",
@@ -163,13 +163,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "中国11月CPI同比增长0.6%，数据存储设备同比上涨40.3%，PPI同比增长5.3%",
+   "link": "https://wallstreetcn.com/articles/3787661",
+   "time": "2026-12-09 09:30",
+   "published_at": "2026-12-09T01:30:54+00:00",
+   "summary": "国家统计局周一（12月9日）公布数据显示，11月全国居民消费价格指数（CPI）同比上涨0.6%，涨幅较上月收窄0.1个百分点，环比下降0.2%。扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。 同比来看，数据存储设备、平板电脑、计算机和移动电话机价格本月分别上涨40.3%、27.6%、22.9%和18.3%，四项合计影响CPI同比上涨约0.28个百分点；黄金饰品价格由上月上涨4.5",
+   "comment": "",
+   "score": 42
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "公众不点头，AI就过不去？Citadel Securities称选民比芯片、电力和资本“更紧缺”",
    "link": "https://wallstreetcn.com/articles/3787655",
    "time": "2026-12-09 08:40",
    "published_at": "2026-12-09T00:40:11+00:00",
    "summary": "人工智能行业的最大瓶颈正在发生转移。据Citadel Securities警告， AI最紧的约束可能是公众是否愿意接受其部署后果，选民已经排在芯片、电力和资本之前，成为该行业最核心的硬壁垒。 这一判断紧随全球市值最高芯片制造商CEO黄仁勋在美国参议院银行委员会遭遇的激烈交锋。 在听证会上，黄仁勋面对了来自两党议员的轮番质询，立法者围绕国家安全、公司治理以及大型科技公司与华盛顿的关系展开了严厉盘问，",
    "comment": "",
-   "score": 43
+   "score": 39
   },
   {
    "group": "快讯",
@@ -180,18 +191,7 @@
    "published_at": "2026-12-09T00:06:14+00:00",
    "summary": "Lululemon的复苏之路正面临严峻挑战，新任首席执行官交出的首份季度财报揭示了全面下调的全年业绩指引与创纪录的销售下滑，促使该公司决定彻底退出鞋履市场。 在新任CEO Heidi O’Neill执掌的首个季度，Lululemon将本财年净营收预期下调至102.6亿至103.6亿美元， 同比下降7%至8% ，低于分析师一致预期的104.6亿美元。同时， 第三季度可比销售额大幅下降13% ，创下自",
    "comment": "",
-   "score": 38
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望",
-   "link": "https://wallstreetcn.com/articles/3787583",
-   "time": "2026-12-09 06:51",
-   "published_at": "2026-12-08T22:51:54+00:00",
-   "summary": "美国股市主要股指全线收高，在经历近期下跌后，资金重新流向科技板块，但市场整体交投保持谨慎，静待美联储即将公布的货币政策决议。 美股三大指数周二反弹，标普500报7,257.08点，涨0.48%；纳斯达克综合指数报24,026.10点，涨0.84%；道琼斯工业平均指数报50,738.80点，涨0.63%。网络安全与软件板块领涨，半导体和小盘股走弱，罗素2000跌0.32%，是主要指数中唯一下跌的。 ",
-   "comment": "",
-   "score": 35
+   "score": 34
   },
   {
    "group": "AI与数据",
