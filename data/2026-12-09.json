@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 21:19",
+ "generated_at": "2026-12-09 22:19",
  "raw_total": 252,
  "source_status": {
   "华尔街见闻": "ok",
@@ -17,6 +17,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI资本开支若退潮，哪些美股反而可能上涨？",
+   "link": "https://wallstreetcn.com/articles/3787714",
+   "time": "2026-12-09 21:31",
+   "published_at": "2026-12-09T13:31:06+00:00",
+   "summary": "AI资本开支增速若放缓，美股的下一轮上涨机会可能不在科技硬件，而在长期受到高利率压制的传统行业。 高盛分析师Privorotsky认为， 如果AI投资降温缓解通胀压力，为美联储降息创造空间，房屋建筑、建筑材料、运输、耐用消费品和房地产等利率敏感型行业可能受益；实际利率下行、美元走弱，也可能为黄金和矿业股提供支撑。 这一判断背后，是AI交易正在发生的变化。半导体板块反弹受阻，软件股自4月1日以来已明",
+   "comment": "",
+   "score": 74
+  },
   {
    "group": "学术",
    "source": "arXiv cs.LG",
@@ -169,7 +180,7 @@
    "published_at": "2026-12-09T10:01:59+00:00",
    "summary": "亚马逊正试图将自研AI芯片从云业务的成本替代方案，推向能够与英伟达高端产品竞争的算力平台。随着新一代Trainium芯片亮相，其在内存配置、推理速度和集群扩展能力上的进展，开始引发市场关注。 据SemiAnalysis近日播客节目， 亚马逊Trainium3被形容为“Amazon Basics GB300”。其中，Trainium3SR单封装集成4GB SRAM，约为英伟达Groq LP30的八倍",
    "comment": "",
-   "score": 45
+   "score": 44
   },
   {
    "group": "快讯",
@@ -183,13 +194,13 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，华润置地跌近9%",
-   "link": "https://wallstreetcn.com/articles/3787665",
-   "time": "2026-12-09 16:14",
-   "published_at": "2026-12-09T08:14:19+00:00",
-   "summary": "12月9日，A股三大指数午后延续跌势，不过三大股指跌幅有所收窄，网络安全午后爆发，量子技术持续拉升。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。零售、房地产等板块陷入调整。 今日，多只宽基ETF成交额环比显著放大。中证500ETF嘉实成交52.1亿元，环比增近20倍，创历史天量；创业板ETF广发成交37.7亿元，环比增超1.6倍；科创50ETF易方达成",
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
+   "time": "2026-12-09 21:00",
+   "published_at": "2026-12-09T13:00:53+00:00",
+   "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
    "comment": "",
    "score": 44
   },
@@ -271,28 +282,6 @@
    "score": 24
   },
   {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "The Shape of Cars to Come",
-   "link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
-   "time": "2026-12-08 21:57",
-   "published_at": "2026-12-08T13:57:07+00:00",
-   "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Markets Are Having a Pop Culture Moment",
-   "link": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment/",
-   "time": "2026-12-09 05:00",
-   "published_at": "2026-12-08T21:00:47+00:00",
-   "summary": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
@@ -337,6 +326,28 @@
    "score": 23
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Markets Are Having a Pop Culture Moment",
+   "link": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment/",
+   "time": "2026-12-09 05:00",
+   "published_at": "2026-12-08T21:00:47+00:00",
+   "summary": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "The Shape of Cars to Come",
+   "link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+   "time": "2026-12-08 21:57",
+   "published_at": "2026-12-08T13:57:07+00:00",
+   "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
+   "comment": "",
+   "score": 16
+  },
+  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Data Engineering Weekly #299",
@@ -359,17 +370,6 @@
    "score": 15
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "What I Learned From Warren Buffett",
-   "link": "https://awealthofcommonsense.com/2026/12/what-i-learned-from-warren-buffett/",
-   "time": "2026-12-07 10:45",
-   "published_at": "2026-12-07T02:45:45+00:00",
-   "summary": "Some of my favorite Buffett quotes and ideas. The post What I Learned From Warren Buffett appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 15
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
@@ -382,23 +382,12 @@
   },
   {
    "group": "财经深度",
-   "source": "Not Boring",
-   "title": "My Essay on Michael Levin in LIFE",
-   "link": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
-   "time": "2026-12-02 21:57",
-   "published_at": "2026-12-02T13:57:37+00:00",
-   "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
-   "comment": "",
-   "score": 14
-  },
-  {
-   "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Are Baby Boomers Recession-Resistant?",
-   "link": "https://awealthofcommonsense.com/2026/12/are-baby-boomers-recession-resistant/",
-   "time": "2026-12-05 05:30",
-   "published_at": "2026-12-04T21:30:01+00:00",
-   "summary": "Making the case for a K-shaped recession. The post Are Baby Boomers Recession-Resistant? appeared first on A Wealth of Common Sense. ...",
+   "title": "What I Learned From Warren Buffett",
+   "link": "https://awealthofcommonsense.com/2026/12/what-i-learned-from-warren-buffett/",
+   "time": "2026-12-07 10:45",
+   "published_at": "2026-12-07T02:45:45+00:00",
+   "summary": "Some of my favorite Buffett quotes and ideas. The post What I Learned From Warren Buffett appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 14
   },
@@ -456,6 +445,17 @@
    "summary": "Minutes of the Federal Open Market Committee, October 27-28, 2026",
    "comment": "",
    "score": -3
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "My Essay on Michael Levin in LIFE",
+   "link": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
+   "time": "2026-12-02 21:57",
+   "published_at": "2026-12-02T13:57:37+00:00",
+   "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
+   "comment": "",
+   "score": -4
   },
   {
    "group": "AI与数据",
