@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 07:14",
+ "generated_at": "2026-12-09 08:34",
  "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
@@ -60,6 +60,17 @@
    "summary": "arXiv:2612.08964v1 Announce Type: new Abstract: Graph-based approximate nearest-neighbor search (ANNS) suffers substantial performance degradation when query vectors are out-of-distribution (OOD) - from a distribution different from that of the base vectors - as commonly occurs in cross-modal retrieval. Existing methods use historical queries to enhance graph indexes but rely primarily on structural criteria, overlooking actual graph traversal behavior and opportunities to optimize online search. We propose TIGER, a traversal-informed approach that exploits historical queries for both graph indexing and online search. We observe that, even for OOD queries, some nearest neighbors are readily reachable, while finding others accounts for much of the search cost. Thus, we develop a traversal-guided connectivity enhancement technique that identifies and bridges easily reachable and difficult-to-reach nearest neighbors by replaying the search processes. We further develop a utility-based edge selection technique that retains high-utility edges based on their observed contribution to search. For online search, we introduce query-adaptive search-state initialization using the nearest neighbors of similar historical queries, together with a distance cutoff and a progress-based stopping rule to reduce unnecessary graph exploration. Extensive experiments on large-scale real-world datasets demonstrate that TIGER significantly improves the efficiency and accuracy. At Recall@100 of 0.95, TIGER achieves up to 2.3$\\times$ the query throughput of state-of-the-art OOD methods and 5.7$\\times$ that of HNSW, while maintaining comparable index size and comparable or lower indexing time.",
    "comment": "",
    "score": 73
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "沃什与“救市”",
+   "link": "https://wallstreetcn.com/articles/3787651",
+   "time": "2026-12-09 08:28",
+   "published_at": "2026-12-09T00:28:24+00:00",
+   "summary": "市场正在期待，曾经批评美联储“托市”的现任美联储主席沃什，会不会亲自为美股兜底？ 华尔街日报知名央行记者Greg Ip在12月8日的文章中判断，市场不应假设存在一个字面意义上的“沃什看跌期权”。然而，科技公司靠市场为AI融资、家庭靠资产升值消费，股市走弱本身就压低增长与通胀，加上沃什重市场、轻数据的框架， 市场有理由相信他在紧盯股市，只是不应假定他会明确托底。 美联储明天几乎肯定要加息25个基点。",
+   "comment": "",
+   "score": 72
   },
   {
    "group": "学术",
@@ -128,28 +139,6 @@
    "score": 49
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "新“美联储通讯社”：周四加息“板上钉钉”，问题是明年还加几次？",
-   "link": "https://wallstreetcn.com/articles/3787615",
-   "time": "2026-12-08 20:53",
-   "published_at": "2026-12-08T12:53:09+00:00",
-   "summary": "美联储预计将于周四宣布加息25个基点，这将是三个月内的第二次加息。越来越多的官员认为明年还需要进一步加息。通胀持续朝错误方向运行，即便薪资增速已降至数年来最弱水平。 据新“美联储通讯社”、《华尔街日报》记者Nick Timiraos报道， 市场更关心的是加息幅度之外的问题：美联储还将加息多少次。期货市场认为明年1月加息的可能性超过五成，并预计4月前还会有一次加息。 Timiraos认为， 美联储主",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "营收下滑14.2%，斗鱼将考核重点转向赚钱能力",
-   "link": "https://wallstreetcn.com/articles/3787612",
-   "time": "2026-12-08 19:52",
-   "published_at": "2026-12-08T11:52:28+00:00",
-   "summary": "斗鱼开始改变向市场展示经营表现的方式。 12月8日，斗鱼公布2026年第三季度未经审计财报，营收7.714亿元，同比下降14.2%；净亏损7410万元，上年同期净利润1130万元；调整后净亏损同为7410万元，上年同期调整后净利润为2310万元。 伴随财报发布，斗鱼宣布自本季度起不再披露月活跃用户数（MAU）。 公司解释，近年来业务模式、增长动力和竞争环境发生变化，产品与服务已拓展至传统直播之外，",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Context-Enriched Graph Neural Networks for EV Charging Station Energy Demand Forecasting",
@@ -174,22 +163,33 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "新CEO首份财报即下调全年预期，Lululemon三季度可比销售降13%",
+   "link": "https://wallstreetcn.com/articles/3787649",
+   "time": "2026-12-09 08:06",
+   "published_at": "2026-12-09T00:06:14+00:00",
+   "summary": "Lululemon的复苏之路正面临严峻挑战，新任首席执行官交出的首份季度财报揭示了全面下调的全年业绩指引与创纪录的销售下滑，促使该公司决定彻底退出鞋履市场。 在新任CEO Heidi O’Neill执掌的首个季度，Lululemon将本财年净营收预期下调至102.6亿至103.6亿美元， 同比下降7%至8% ，低于分析师一致预期的104.6亿美元。同时， 第三季度可比销售额大幅下降13% ，创下自",
+   "comment": "",
+   "score": 40
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储决策前夕，美股缩量反弹，网安及软件股大涨，英伟达五连跌，美债汇与金属集体观望",
+   "link": "https://wallstreetcn.com/articles/3787583",
+   "time": "2026-12-09 06:51",
+   "published_at": "2026-12-08T22:51:54+00:00",
+   "summary": "美国股市主要股指全线收高，在经历近期下跌后，资金重新流向科技板块，但市场整体交投保持谨慎，静待美联储即将公布的货币政策决议。 美股三大指数周二反弹，标普500报7,257.08点，涨0.48%；纳斯达克综合指数报24,026.10点，涨0.84%；道琼斯工业平均指数报50,738.80点，涨0.63%。网络安全与软件板块领涨，半导体和小盘股走弱，罗素2000跌0.32%，是主要指数中唯一下跌的。 ",
+   "comment": "",
+   "score": 37
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "政府与AI企业竞逐资本，全球债务总存量攀升至372万亿美元历史新高",
    "link": "https://wallstreetcn.com/articles/3787640",
    "time": "2026-12-09 05:05",
    "published_at": "2026-12-08T21:05:24+00:00",
    "summary": "在利率维持结构性高位的背景下，各国政府与AI企业正竞相争夺全球资金， 推动截至今年第三季度末的全球债务总存量攀升至372万亿美元的历史新高。 12月8日据路透报道，国际金融协会（IIF）数据显示， 今年第三季度全球债务增加逾6万亿美元 。 今年前三个季度，累计新增规模则超过16万亿美元，其中美国的借贷增幅居前。 随着AI融资需求激增与政府赤字高企并行，全球资本市场的资金争夺正趋于白热化。 IIF指",
-   "comment": "",
-   "score": 39
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月9日",
-   "link": "https://wallstreetcn.com/articles/3787643",
-   "time": "2026-12-09 07:09",
-   "published_at": "2026-12-08T23:09:05+00:00",
-   "summary": "华见早安之声 要闻精选 中国 中国 11月出口同比增30.2% ， 进口 创逾五年新高、同比 增41.8% ，原油进口突破5000万吨，铜进口创近两年新高， 前11个月集成电路出口倍增 。 阿里巴巴 发布视频生成大模型HappyWan ，支持单次直出45秒视频，标准版API最低0.3元/秒。 海外 特朗普 警告若政府停摆将从全球撤军 ； 美防长 据称起草备忘录，准备暂停对乌援助并从欧洲撤出数千名美",
    "comment": "",
    "score": 34
   },
