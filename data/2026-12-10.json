@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 05:16",
+ "generated_at": "2026-12-10 06:16",
  "raw_total": 252,
  "source_status": {
   "华尔街见闻": "ok",
@@ -17,6 +17,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "“新美联储通讯社”：点阵图比市场预期鹰派，联储官员准备打更持久的抗通胀战",
+   "link": "https://wallstreetcn.com/articles/3787731",
+   "time": "2026-12-10 03:11",
+   "published_at": "2026-12-09T19:11:07+00:00",
+   "summary": "美联储本周会议如期加息25个基点，真正值得关注的是未来利率路径。有“新美联储通讯社”之称的记者Nick Timiraos指出，最新点阵图比市场预期更加鹰派，面对迟迟不退的通胀、人工智能（AI）投资热潮带来的需求支撑，以及企业可能进一步转嫁成本的风险，联储官员准备打一场更持久的抗通胀之战。 美东时间12月9日周三，美联储会后宣布三个月内第二次加息25个基点，获得联邦公开市场委员会（FOMC）12名委",
+   "comment": "",
+   "score": 72
+  },
   {
    "group": "学术",
    "source": "arXiv cs.LG",
@@ -161,17 +172,6 @@
    "score": 50
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "加拿大央行连续第二次加息至2.75%，行长称利率已至中性水平",
-   "link": "https://wallstreetcn.com/articles/3787722",
-   "time": "2026-12-09 23:13",
-   "published_at": "2026-12-09T15:13:03+00:00",
-   "summary": "加拿大央行周三将基准隔夜利率上调至2.75%，为连续第二次加息， 市场与经济学家普遍预期此次行动。 行长Tiff Macklem表示，将货币政策带回更中性的水平，有助于官员更好地管理未来风险。 Macklem称， 此次加息使利率处于“中性区间”的中部，短期借贷成本既不被视为对增长的限制性因素，也不构成刺激性因素。 “政策利率位于中性区间中部，使货币政策处于有利位置来管理未来风险，”他在面向记者的开",
-   "comment": "",
-   "score": 48
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Introducing Branched-Database TDD: Copy-on-Write Branching as the Missing Economics of Test-Driven Development on Real Data",
@@ -185,13 +185,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "亚马逊Trainium3是英伟达GB300“平替”？",
-   "link": "https://wallstreetcn.com/articles/3787699",
-   "time": "2026-12-09 18:01",
-   "published_at": "2026-12-09T10:01:59+00:00",
-   "summary": "亚马逊正试图将自研AI芯片从云业务的成本替代方案，推向能够与英伟达高端产品竞争的算力平台。随着新一代Trainium芯片亮相，其在内存配置、推理速度和集群扩展能力上的进展，开始引发市场关注。 据SemiAnalysis近日播客节目， 亚马逊Trainium3被形容为“Amazon Basics GB300”。其中，Trainium3SR单封装集成4GB SRAM，约为英伟达Groq LP30的八倍",
+   "title": "加拿大央行连续第二次加息至2.75%，行长称利率已至中性水平",
+   "link": "https://wallstreetcn.com/articles/3787722",
+   "time": "2026-12-09 23:13",
+   "published_at": "2026-12-09T15:13:03+00:00",
+   "summary": "加拿大央行周三将基准隔夜利率上调至2.75%，为连续第二次加息， 市场与经济学家普遍预期此次行动。 行长Tiff Macklem表示，将货币政策带回更中性的水平，有助于官员更好地管理未来风险。 Macklem称， 此次加息使利率处于“中性区间”的中部，短期借贷成本既不被视为对增长的限制性因素，也不构成刺激性因素。 “政策利率位于中性区间中部，使货币政策处于有利位置来管理未来风险，”他在面向记者的开",
    "comment": "",
-   "score": 44
+   "score": 47
   },
   {
    "group": "财经深度",
