@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 22:19",
+ "generated_at": "2026-12-09 23:18",
  "raw_total": 252,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,17 +18,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI资本开支若退潮，哪些美股反而可能上涨？",
-   "link": "https://wallstreetcn.com/articles/3787714",
-   "time": "2026-12-09 21:31",
-   "published_at": "2026-12-09T13:31:06+00:00",
-   "summary": "AI资本开支增速若放缓，美股的下一轮上涨机会可能不在科技硬件，而在长期受到高利率压制的传统行业。 高盛分析师Privorotsky认为， 如果AI投资降温缓解通胀压力，为美联储降息创造空间，房屋建筑、建筑材料、运输、耐用消费品和房地产等利率敏感型行业可能受益；实际利率下行、美元走弱，也可能为黄金和矿业股提供支撑。 这一判断背后，是AI交易正在发生的变化。半导体板块反弹受阻，软件股自4月1日以来已明",
-   "comment": "",
-   "score": 74
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment",
@@ -42,24 +31,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "今夜美联储加息已成定局，1月加息“五五开”：周四的CPI将无比关键！",
-   "link": "https://wallstreetcn.com/articles/3787677",
-   "time": "2026-12-09 14:35",
-   "published_at": "2026-12-09T06:35:19+00:00",
-   "summary": "美联储将于北京时间周四凌晨2点公布利率决议，加息25个基点至4.00%-4.25%几乎没有悬念。路透调查的93位经济学家全部预期加息25个基点，货币市场对加息50个基点的定价仅约5%。 真正的不确定性在于2027年的点阵图、投票分歧，以及1月27日会议是否再度加息——目前市场定价约17个基点，接近“五五开”。 相比决议本身，华尔街更关注18.5小时后公布的11月CPI。 多数策略师认为，这份通胀数",
+   "title": "AI资本开支若退潮，哪些美股反而可能上涨？",
+   "link": "https://wallstreetcn.com/articles/3787714",
+   "time": "2026-12-09 21:31",
+   "published_at": "2026-12-09T13:31:06+00:00",
+   "summary": "AI资本开支增速若放缓，美股的下一轮上涨机会可能不在科技硬件，而在长期受到高利率压制的传统行业。 高盛分析师Privorotsky认为， 如果AI投资降温缓解通胀压力，为美联储降息创造空间，房屋建筑、建筑材料、运输、耐用消费品和房地产等利率敏感型行业可能受益；实际利率下行、美元走弱，也可能为黄金和矿业股提供支撑。 这一判断背后，是AI交易正在发生的变化。半导体板块反弹受阻，软件股自4月1日以来已明",
    "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储决议前夕，特朗普“急了”！助手直接发邮件给理事要求降息",
-   "link": "https://wallstreetcn.com/articles/3787669",
-   "time": "2026-12-09 11:54",
-   "published_at": "2026-12-09T03:54:35+00:00",
-   "summary": "美国总统特朗普在美联储议息会议前夕再度施压货币政策。 周三，据CNBC援引两名知情人士报道，特朗普的助手Natalie Harp上周末直接向美联储理事会成员发送电子邮件，转达特朗普要求降息的信息。 这一非常规举动发生在美联储周三公布利率决议前数日，被视为特朗普对央行施压的进一步升级。 市场预期，美联储主席沃什将于周三下午宣布加息25个基点，将联邦基金利率目标区间上调至4%-4.25%，以遏制高于目",
-   "comment": "",
-   "score": 64
+   "score": 65
   },
   {
    "group": "学术",
@@ -84,6 +62,17 @@
    "score": 60
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美股今夜过两关：美联储会有多鹰？英伟达季报能否交卷？",
+   "link": "https://wallstreetcn.com/articles/3787717",
+   "time": "2026-12-09 22:31",
+   "published_at": "2026-12-09T14:31:46+00:00",
+   "summary": "美股市场今夜迎来年末两场关键考验： 一边是美联储公布年内最后一次利率决议及最新点阵图，另一边是AI芯片巨头英伟达面临提交季度报告的最后期限。 两件事看似毫无关联，却分别指向支撑过去几年美股牛市的两大核心逻辑： 廉价资金与AI增长。 前者决定市场未来的资金成本，后者关系到AI投资热潮能否继续获得基本面和市场信心的支撑。对于投资者而言，今夜的答案可能影响的不只是两家机构或公司的股价，更是整个美股市场的",
+   "comment": "",
+   "score": 57
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
@@ -93,6 +82,17 @@
    "summary": "arXiv:2612.12994v1 Announce Type: new Abstract: Reverse $k$-nearest neighbor (R$k$NN) search retrieves all database objects for which a query $q$ lies among their $k$ nearest neighbors. Existing high-dimensional hybrid indexes rely on indirect original-space navigation and materialized reverse-neighbor lists, incurring substantial persistent memory and maintenance costs. In this paper, we investigate metric-topology decoupling for varying-$k$ R$k$NN search. We establish a shared order-statistic structure of power-distance fields induced by exact $k$-NN radii and derive a conditional $k$-invariant navigation residual bound, motivating the reuse of a single original-space proximity graph across different neighborhood sizes. Guided by this analysis, we present PDG, a compact single-graph index that combines direct full-dimensional L2 power-distance traversal with zero-fallback Bounded Monotonic Radius Compression (BMRC). PDG further supports sequential approximate interleaved insertions and logical deletions without maintaining reverse-neighbor lists. Experiments on million-scale benchmarks show that default PDG (BMRC-8bit) requires 4.2-5.2x less persistent auxiliary index space than tuned HRNN, achieves up to 2.09x its throughput on SIFT1M across varying-$k$ workloads (1.93x at $k=10$), and offers competitive space-throughput trade-offs across the remaining evaluated datasets. After 20,000 sequential interleaved updates, sampled affected-set audits yield over 99.6% mean recall, while Macro Recall remains within 0.03 percentage points of a fresh rebuild on the same post-update active set.",
    "comment": "",
    "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "加拿大央行连续第二次加息至2.75%，行长称利率已至中性水平",
+   "link": "https://wallstreetcn.com/articles/3787722",
+   "time": "2026-12-09 23:13",
+   "published_at": "2026-12-09T15:13:03+00:00",
+   "summary": "加拿大央行周三将基准隔夜利率上调至2.75%，为连续第二次加息， 市场与经济学家普遍预期此次行动。 行长Tiff Macklem表示，将货币政策带回更中性的水平，有助于官员更好地管理未来风险。 Macklem称， 此次加息使利率处于“中性区间”的中部，短期借贷成本既不被视为对增长的限制性因素，也不构成刺激性因素。 “政策利率位于中性区间中部，使货币政策处于有利位置来管理未来风险，”他在面向记者的开",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -185,11 +185,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "市场聚焦美联储决议，美股盘前，存储芯片、光通信股普跌，美债走强，金油齐涨",
-   "link": "https://wallstreetcn.com/articles/3787694",
-   "time": "2026-12-09 17:04",
-   "published_at": "2026-12-09T09:04:36+00:00",
-   "summary": "纳斯达克期货走低，科技股承压，围绕人工智能板块的担忧情绪持续蔓延。英伟达连续第五个交易日下跌，成为市场聚焦的核心。与此同时，美联储利率决议在即，市场寻求避险。 周三，美股盘前，存储芯片股普跌，SK海力士跌约1%，闪迪跌约3%，美光科技跌约1%，希捷科技跌约3%。 光通信股普跌，Coherent跌约3%，Credo跌约3%，Lumentum跌约3%，迈威尔科技跌约2%，康宁跌约2%。英伟达股价盘后一",
+   "title": "创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，华润置地跌近9%",
+   "link": "https://wallstreetcn.com/articles/3787665",
+   "time": "2026-12-09 16:14",
+   "published_at": "2026-12-09T08:14:19+00:00",
+   "summary": "12月9日，A股三大指数午后延续跌势，不过三大股指跌幅有所收窄，网络安全午后爆发，量子技术持续拉升。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。零售、房地产等板块陷入调整。 今日，多只宽基ETF成交额环比显著放大。中证500ETF嘉实成交52.1亿元，环比增近20倍，创历史天量；创业板ETF广发成交37.7亿元，环比增超1.6倍；科创50ETF易方达成",
    "comment": "",
    "score": 44
   },
@@ -240,13 +240,13 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "How Web Time Travel Helps Post-Train Models in Forecasting",
-   "link": "https://latent.space/p/time-travel/",
-   "time": "2026-12-08 23:00",
-   "published_at": "2026-12-08T15:00:00+00:00",
-   "summary": "A new wave of AI search tools enables labs to go back in internet time and train agents to forecast.",
+   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
+   "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
+   "time": "2026-12-05 02:24",
+   "published_at": "2026-12-04T18:24:42+00:00",
+   "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders",
    "comment": "",
-   "score": 32
+   "score": 27
   },
   {
    "group": "AI与数据",
