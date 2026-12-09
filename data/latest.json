@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 18:18",
+ "generated_at": "2026-12-09 19:17",
  "raw_total": 252,
  "source_status": {
   "华尔街见闻": "ok",
@@ -73,17 +73,6 @@
    "score": 60
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "阿里、腾讯、字节集体重组AI To B业务，办公入口争夺战白热化！",
-   "link": "https://wallstreetcn.com/articles/3787691",
-   "time": "2026-12-09 16:18",
-   "published_at": "2026-12-09T08:18:54+00:00",
-   "summary": "阿里巴巴12月9日宣布在ATH事业群下成立企业AI事业部，将千问办公、钉钉、Qoder、瓴羊四支团队及其企业级软件产品整合为一体。 至此，国内AI办公赛道的三家主要玩家——阿里、腾讯、字节——在过去半年内全部完成集团级To B业务收口。 新部门由钉钉CEO陈宇森整体统筹，丁宇、朋新宇向其汇报。阿里方面表示，大模型在Coding和Agent能力上的突破正使软件边界加速消融，企业级工作流被多智能体协同",
-   "comment": "",
-   "score": 57
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
@@ -97,13 +86,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "亚马逊Trainium3是英伟达GB300“平替”？",
-   "link": "https://wallstreetcn.com/articles/3787699",
-   "time": "2026-12-09 18:01",
-   "published_at": "2026-12-09T10:01:59+00:00",
-   "summary": "亚马逊正试图将自研AI芯片从云业务的成本替代方案，推向能够与英伟达高端产品竞争的算力平台。随着新一代Trainium芯片亮相，其在内存配置、推理速度和集群扩展能力上的进展，开始引发市场关注。 据SemiAnalysis近日播客节目， 亚马逊Trainium3被形容为“Amazon Basics GB300”。其中，Trainium3SR单封装集成4GB SRAM，约为英伟达Groq LP30的八倍",
+   "title": "阿里、腾讯、字节集体重组AI To B业务，办公入口争夺战白热化！",
+   "link": "https://wallstreetcn.com/articles/3787691",
+   "time": "2026-12-09 16:18",
+   "published_at": "2026-12-09T08:18:54+00:00",
+   "summary": "阿里巴巴12月9日宣布在ATH事业群下成立企业AI事业部，将千问办公、钉钉、Qoder、瓴羊四支团队及其企业级软件产品整合为一体。 至此，国内AI办公赛道的三家主要玩家——阿里、腾讯、字节——在过去半年内全部完成集团级To B业务收口。 新部门由钉钉CEO陈宇森整体统筹，丁宇、朋新宇向其汇报。阿里方面表示，大模型在Coding和Agent能力上的突破正使软件边界加速消融，企业级工作流被多智能体协同",
    "comment": "",
-   "score": 54
+   "score": 55
   },
   {
    "group": "学术",
@@ -152,13 +141,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "市场聚焦美联储决议，美股盘前，存储芯片、光通信股普跌，美债走强，金油齐涨",
-   "link": "https://wallstreetcn.com/articles/3787694",
-   "time": "2026-12-09 17:04",
-   "published_at": "2026-12-09T09:04:36+00:00",
-   "summary": "纳斯达克期货走低，科技股承压，围绕人工智能板块的担忧情绪持续蔓延。英伟达连续第五个交易日下跌，成为市场聚焦的核心。与此同时，美联储利率决议在即，市场寻求避险。 周三，美股盘前，存储芯片股普跌，SK海力士跌约1%，闪迪跌约3%，美光科技跌约1%，希捷科技跌约3%。 光通信股普跌，Coherent跌约3%，Credo跌约3%，Lumentum跌约3%，迈威尔科技跌约2%，康宁跌约2%。英伟达股价盘后一",
+   "title": "亚马逊Trainium3是英伟达GB300“平替”？",
+   "link": "https://wallstreetcn.com/articles/3787699",
+   "time": "2026-12-09 18:01",
+   "published_at": "2026-12-09T10:01:59+00:00",
+   "summary": "亚马逊正试图将自研AI芯片从云业务的成本替代方案，推向能够与英伟达高端产品竞争的算力平台。随着新一代Trainium芯片亮相，其在内存配置、推理速度和集群扩展能力上的进展，开始引发市场关注。 据SemiAnalysis近日播客节目， 亚马逊Trainium3被形容为“Amazon Basics GB300”。其中，Trainium3SR单封装集成4GB SRAM，约为英伟达Groq LP30的八倍",
    "comment": "",
-   "score": 51
+   "score": 53
   },
   {
    "group": "学术",
@@ -170,6 +159,17 @@
    "summary": "arXiv:2612.11732v1 Announce Type: new Abstract: Emerging 4-bit GEMM formats such as NVFP4 and MXFP4 provide markedly higher throughput with native hardware support, spurring efforts to close the gap between FP4 and BF16 training using methods like random Hadamard transforms and stochastic rounding. However, current approaches still show an accuracy deficit relative to BF16 when trained with the same token budget. In this paper, through controlled operand-level ablations, we analyze the source of this deficit and identify forward activation and weight quantization as key conditional contributors. In response, we introduce ResRound, which reduces quantization error to obtain better convergence than NVFP4 while maintaining NVFP4-level throughput via three new techniques. First, we leverage sparse activation residuals (SAR) by selecting large mean-centered activation outliers using a two-sided threshold and restoring them as a sparse BF16 residual, thereby reducing forward-pass computation error. Second, we propose activation-aware weight rounding (AWR), which uses sampled quantized activations to adjust specific E2M1 up/down rounding choices while keeping the native NVFP4 scaling factors unchanged. Third, we design a fused kernel that integrates residual selection, activation quantization, sparse BF16 correction, and NVFP4 GEMM into a single operation, minimizing the extra compute cost of SAR and AWR without altering the backward pass graph. On eight NVIDIA Blackwell GPUs, ResRound achieves $1.33\\times$/$1.30\\times$ the BF16 training throughput on Llama 2 7B/Llama 3.1 8B, while preserving 96.6%/96.3% of the throughput of the state-of-the-art NVFP4 implementation in Transformer Engine (TE-NVFP4). For GPT-2 345M and Llama 1.24B, ResRound recovers 30.7% and 40.0% of the final-5% mean validation-loss gap between TE-NVFP4 and BF16, respectively.",
    "comment": "",
    "score": 50
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "市场聚焦美联储决议，美股盘前，存储芯片、光通信股普跌，美债走强，金油齐涨",
+   "link": "https://wallstreetcn.com/articles/3787694",
+   "time": "2026-12-09 17:04",
+   "published_at": "2026-12-09T09:04:36+00:00",
+   "summary": "纳斯达克期货走低，科技股承压，围绕人工智能板块的担忧情绪持续蔓延。英伟达连续第五个交易日下跌，成为市场聚焦的核心。与此同时，美联储利率决议在即，市场寻求避险。 周三，美股盘前，存储芯片股普跌，SK海力士跌约1%，闪迪跌约3%，美光科技跌约1%，希捷科技跌约3%。 光通信股普跌，Coherent跌约3%，Credo跌约3%，Lumentum跌约3%，迈威尔科技跌约2%，康宁跌约2%。英伟达股价盘后一",
+   "comment": "",
+   "score": 49
   },
   {
    "group": "学术",
@@ -191,7 +191,18 @@
    "published_at": "2026-12-09T08:14:19+00:00",
    "summary": "12月9日，A股三大指数午后延续跌势，不过三大股指跌幅有所收窄，网络安全午后爆发，量子技术持续拉升。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。零售、房地产等板块陷入调整。 今日，多只宽基ETF成交额环比显著放大。中证500ETF嘉实成交52.1亿元，环比增近20倍，创历史天量；创业板ETF广发成交37.7亿元，环比增超1.6倍；科创50ETF易方达成",
    "comment": "",
-   "score": 46
+   "score": 44
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "iOS and AI, The App Inversion, AI Abstraction",
+   "link": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+   "time": "2026-12-09 19:00",
+   "published_at": "2026-12-09T11:00:00+00:00",
+   "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "AI与数据",
@@ -227,17 +238,6 @@
    "score": 28
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-   "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
-   "time": "2026-12-07 19:00",
-   "published_at": "2026-12-07T11:00:00+00:00",
-   "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
-   "comment": "",
-   "score": 25
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
@@ -262,22 +262,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Nvidia and the Mellanox Saga, The Reality of Trade-offs, New York Times Acquires Letterboxd",
-   "link": "https://stratechery.com/2026/nvidia-and-the-mellanox-saga-the-reality-of-trade-offs-new-york-times-acquires-letterboxd/",
-   "time": "2026-12-08 19:00",
-   "published_at": "2026-12-08T11:00:00+00:00",
-   "summary": "The Nvidia-Mellanox story is about trade-offs, the reality of which Nvidia critics deny. Then, the New York Times makes a smart purchase.",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.49: Agent Questions",
-   "link": "https://stratechery.com/2026/agent-questions/",
-   "time": "2026-12-05 02:00",
-   "published_at": "2026-12-04T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+   "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+   "time": "2026-12-07 19:00",
+   "published_at": "2026-12-07T11:00:00+00:00",
+   "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
    "comment": "",
    "score": 24
   },
@@ -333,6 +322,17 @@
    "time": "2026-12-09 09:30",
    "published_at": "2026-12-09T09:30:01+08:00",
    "summary": "2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产者购进价格上涨4.4%。 一、工业生产者价格同比变动情况 11月份，工业生产者出厂价格中，生产资料价格同比上涨6.8%，影...",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.49: Agent Questions",
+   "link": "https://stratechery.com/2026/agent-questions/",
+   "time": "2026-12-05 02:00",
+   "published_at": "2026-12-04T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
    "comment": "",
    "score": 23
   },
