@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 16:23",
+ "generated_at": "2026-12-09 17:20",
  "raw_total": 252,
  "source_status": {
   "华尔街见闻": "ok",
@@ -37,7 +37,7 @@
    "published_at": "2026-12-09T06:35:19+00:00",
    "summary": "美联储将于北京时间周四凌晨2点公布利率决议，加息25个基点至4.00%-4.25%几乎没有悬念。路透调查的93位经济学家全部预期加息25个基点，货币市场对加息50个基点的定价仅约5%。 真正的不确定性在于2027年的点阵图、投票分歧，以及1月27日会议是否再度加息——目前市场定价约17个基点，接近“五五开”。 相比决议本身，华尔街更关注18.5小时后公布的11月CPI。 多数策略师认为，这份通胀数",
    "comment": "",
-   "score": 71
+   "score": 64
   },
   {
    "group": "快讯",
@@ -48,7 +48,7 @@
    "published_at": "2026-12-09T03:54:35+00:00",
    "summary": "美国总统特朗普在美联储议息会议前夕再度施压货币政策。 周三，据CNBC援引两名知情人士报道，特朗普的助手Natalie Harp上周末直接向美联储理事会成员发送电子邮件，转达特朗普要求降息的信息。 这一非常规举动发生在美联储周三公布利率决议前数日，被视为特朗普对央行施压的进一步升级。 市场预期，美联储主席沃什将于周三下午宣布加息25个基点，将联邦基金利率目标区间上调至4%-4.25%，以遏制高于目",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "快讯",
@@ -73,6 +73,17 @@
    "score": 64
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "阿里、腾讯、字节集体重组AI To B业务，办公入口争夺战白热化！",
+   "link": "https://wallstreetcn.com/articles/3787691",
+   "time": "2026-12-09 16:18",
+   "published_at": "2026-12-09T08:18:54+00:00",
+   "summary": "阿里巴巴12月9日宣布在ATH事业群下成立企业AI事业部，将千问办公、钉钉、Qoder、瓴羊四支团队及其企业级软件产品整合为一体。 至此，国内AI办公赛道的三家主要玩家——阿里、腾讯、字节——在过去半年内全部完成集团级To B业务收口。 新部门由钉钉CEO陈宇森整体统筹，丁宇、朋新宇向其汇报。阿里方面表示，大模型在Coding和Agent能力上的突破正使软件边界加速消融，企业级工作流被多智能体协同",
+   "comment": "",
+   "score": 60
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
@@ -84,17 +95,6 @@
    "score": 60
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，科网股普跌",
-   "link": "https://wallstreetcn.com/articles/3787665",
-   "time": "2026-12-09 13:57",
-   "published_at": "2026-12-09T05:57:36+00:00",
-   "summary": "12月9日，A股三大指数午后延续跌势，不过三大股指跌幅有所收窄，网络安全午后爆发，量子技术持续拉升。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。生物科技、零售、房地产等板块陷入调整。 港股低开低走，恒指、恒科指双双下跌超1%，权重科网股多数下跌，芯片、光纤、电路板、光模块等科技股普遍下跌，剑桥科技、中际旭创等跌幅居前。债市方面，国债期货多数下跌，商品方",
-   "comment": "",
-   "score": 58
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
@@ -104,6 +104,17 @@
    "summary": "arXiv:2612.12994v1 Announce Type: new Abstract: Reverse $k$-nearest neighbor (R$k$NN) search retrieves all database objects for which a query $q$ lies among their $k$ nearest neighbors. Existing high-dimensional hybrid indexes rely on indirect original-space navigation and materialized reverse-neighbor lists, incurring substantial persistent memory and maintenance costs. In this paper, we investigate metric-topology decoupling for varying-$k$ R$k$NN search. We establish a shared order-statistic structure of power-distance fields induced by exact $k$-NN radii and derive a conditional $k$-invariant navigation residual bound, motivating the reuse of a single original-space proximity graph across different neighborhood sizes. Guided by this analysis, we present PDG, a compact single-graph index that combines direct full-dimensional L2 power-distance traversal with zero-fallback Bounded Monotonic Radius Compression (BMRC). PDG further supports sequential approximate interleaved insertions and logical deletions without maintaining reverse-neighbor lists. Experiments on million-scale benchmarks show that default PDG (BMRC-8bit) requires 4.2-5.2x less persistent auxiliary index space than tuned HRNN, achieves up to 2.09x its throughput on SIFT1M across varying-$k$ workloads (1.93x at $k=10$), and offers competitive space-throughput trade-offs across the remaining evaluated datasets. After 20,000 sequential interleaved updates, sampled affected-set audits yield over 99.6% mean recall, while Macro Recall remains within 0.03 percentage points of a fresh rebuild on the same post-update active set.",
    "comment": "",
    "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "市场聚焦美联储决议，美股盘前，存储芯片、光通信股普跌，美债走强，金油齐涨",
+   "link": "https://wallstreetcn.com/articles/3787694",
+   "time": "2026-12-09 17:04",
+   "published_at": "2026-12-09T09:04:36+00:00",
+   "summary": "纳斯达克期货走低，科技股承压，围绕人工智能板块的担忧情绪持续蔓延。英伟达连续第五个交易日下跌，成为市场聚焦的核心。与此同时，美联储利率决议在即，市场寻求避险。 周三，美股盘前，存储芯片股普跌，SK海力士跌约1%，闪迪跌约3%，美光科技跌约1%，希捷科技跌约3%。 光通信股普跌，Coherent跌约3%，Credo跌约3%，Lumentum跌约3%，迈威尔科技跌约2%，康宁跌约2%。英伟达股价盘后一",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "学术",
@@ -161,6 +172,17 @@
    "score": 50
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "创业板跌超1%，量子技术午后持续拉升，算力芯片、光刻机活跃，恒指、恒科指齐跌，华润置地跌近9%",
+   "link": "https://wallstreetcn.com/articles/3787665",
+   "time": "2026-12-09 16:14",
+   "published_at": "2026-12-09T08:14:19+00:00",
+   "summary": "12月9日，A股三大指数午后延续跌势，不过三大股指跌幅有所收窄，网络安全午后爆发，量子技术持续拉升。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。零售、房地产等板块陷入调整。 今日，多只宽基ETF成交额环比显著放大。中证500ETF嘉实成交52.1亿元，环比增近20倍，创历史天量；创业板ETF广发成交37.7亿元，环比增超1.6倍；科创50ETF易方达成",
+   "comment": "",
+   "score": 49
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Introducing Branched-Database TDD: Copy-on-Write Branching as the Missing Economics of Test-Driven Development on Real Data",
@@ -170,28 +192,6 @@
    "summary": "arXiv:2612.12223v1 Announce Type: new Abstract: For more than two decades, test-driven development has kept the real database out of its fast feedback loop: the red/green/refactor cycle runs against mocks, in-memory fakes, or synthetic seed data, trading data fidelity for speed and treating that tradeoff as unavoidable. Copy-on-write (CoW) database branching removes the constraint, making an isolated, disposable branch of a real, production-shaped database available for every cycle at near-zero cost, independent of data size. We introduce Branched-Database TDD (BDTDD): running the entire cycle against such a branch, shifting data-dependent testing left into the fast inner loop. We characterize it by four defining elements, distinguish it from two decades of prior art (none of which unifies all four), and support the claim of improvement with two lines of evidence: a benchmark of per-cycle setup cost, and a taxonomy of data-dependent defects that mocks and synthetic seeds cannot catch. Developer productivity we leave to a pre-registered experiment. The scope is the operational (online transaction processing, OLTP) database of a transactional application.",
    "comment": "",
    "score": 48
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "SemiAnalysis大幅下调2028年AI算力需求预测：OpenAI独占近半降幅，Meta资本开支或削减四成",
-   "link": "https://wallstreetcn.com/articles/3787681",
-   "time": "2026-12-09 16:01",
-   "published_at": "2026-12-09T08:01:59+00:00",
-   "summary": "知名研究机构SemiAnalysis日前大幅下调2028年全球（除中国外）AI算力需求预测，预计新增部署量将锐减12.5GW，加速器相关的资本支出较2027年将下降19%。 此次需求下修的核心冲击来自OpenAI和Meta。据SemiAnalysis报告，由于财务状况迅速恶化，OpenAI面临的算力需求削减量高达6GW，占据总下调规模的近一半；同时，业内传言显示，Meta正计划将其2028年资本开",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "中国11月CPI同比增长0.6%，数据存储设备同比上涨40.3%，PPI同比增长5.3%",
-   "link": "https://wallstreetcn.com/articles/3787661",
-   "time": "2026-12-09 09:30",
-   "published_at": "2026-12-09T01:30:54+00:00",
-   "summary": "国家统计局周一（12月9日）公布数据显示，11月全国居民消费价格指数（CPI）同比上涨0.6%，涨幅较上月收窄0.1个百分点，环比下降0.2%。扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。 同比来看，数据存储设备、平板电脑、计算机和移动电话机价格本月分别上涨40.3%、27.6%、22.9%和18.3%，四项合计影响CPI同比上涨约0.28个百分点；黄金饰品价格由上月上涨4.5",
-   "comment": "",
-   "score": 34
   },
   {
    "group": "AI与数据",
