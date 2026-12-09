@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 11:22",
+ "generated_at": "2026-12-09 12:21",
  "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
@@ -51,6 +51,17 @@
    "score": 74
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储决议前夕，特朗普“急了”！助手直接发邮件给理事要求降息",
+   "link": "https://wallstreetcn.com/articles/3787669",
+   "time": "2026-12-09 11:54",
+   "published_at": "2026-12-09T03:54:35+00:00",
+   "summary": "美国总统特朗普在美联储议息会议前夕再度施压货币政策。 周三，据CNBC援引两名知情人士报道，特朗普的助手Natalie Harp上周末直接向美联储理事会成员发送电子邮件，转达特朗普要求降息的信息。 这一非常规举动发生在美联储周三公布利率决议前数日，被视为特朗普对央行施压的进一步升级。 市场预期，美联储主席沃什将于周三下午宣布加息25个基点，将联邦基金利率目标区间上调至4%-4.25%，以遏制高于目",
+   "comment": "",
+   "score": 73
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "TIGER: Traversal-Informed Graph Enhancement with Query-Adaptive Search for OOD Vector Queries",
@@ -71,6 +82,17 @@
    "summary": "arXiv:2612.08008v1 Announce Type: new Abstract: Most sepsis early-warning models on the PhysioNet/CinC 2019 benchmark are black boxes, and the ones that carry an explanation use post-hoc methods (SHAP, attention) on an already-trained model, which cannot be audited or corrected at the level of clinical concepts. We propose a temporal concept bottleneck model: a causal GRU concept encoder updates an estimate of each clinical concept hour-by-hour, and a task head predicts sepsis from the concept vector alone, so every prediction is a function of named concepts and supports concept-level intervention. The concepts are the standard SIRS/qSOFA/SOFA sub-scores and shock index, computed from closed-form clinical formulas, so the encoder is trained by self-supervision with no manual labels and no LLM. On the full dataset (40,336 ICU stays, 1.55M patient-hours), scored with the official utility metric over 10 seeds with paired significance testing, the model reaches a mean utility of 0.292, against 0.201 for a static concept-only baseline and 0.399 for a black-box XGBoost model. The improvement over the static baseline is +0.091 (95% bootstrap CI [+0.078, +0.105], Wilcoxon p=0.002) and survives a full 2x2 ablation; the model stays significantly behind the black box on every metric, the expected cost of an interpretable-by-design architecture. A systematic concept-intervention test on 150 septic patients (4,500 interventions, binomial-tested against chance) finds that 10 of the 15 concepts move the prediction in the clinically correct direction significantly more often than chance, 2 are indistinguishable from chance, and 3 are significantly backwards, which we report as an open limitation. A temporal, self-supervised concept bottleneck recovers a real, statistically significant part of the accuracy gap between a naive concept-only model and a black box while keeping the reasoning inspectable and editable concept-by-concept.",
    "comment": "",
    "score": 68
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指集体走低，创业板跌1.8%，算力芯片、光刻机活跃，恒指、恒科指齐跌超1%，科网股普跌",
+   "link": "https://wallstreetcn.com/articles/3787665",
+   "time": "2026-12-09 12:03",
+   "published_at": "2026-12-09T04:03:18+00:00",
+   "summary": "12月9日，A股三大指数早盘低开后弱势震荡，创业板指盘初一度翻红，随后持续回落，三大股指再度下跌，创业板跌1.8%。光刻机、GPU、服务器、人形机器人等概念股活跃，电路板、覆铜板、光模块等算力硬件再度承压。生物科技、零售、房地产等板块陷入调整。 港股低开低走，恒指、恒科指双双下跌超1%，权重科网股多数下跌，芯片、光纤、电路板、光模块等科技股普遍下跌，剑桥科技、中际旭创等跌幅居前。债市方面，国债期货",
+   "comment": "",
+   "score": 64
   },
   {
    "group": "快讯",
@@ -115,17 +137,6 @@
    "summary": "arXiv:2612.11688v1 Announce Type: cross Abstract: Retrievers, table budgets and generators for text-to-SQL are compared on public benchmarks by execution match (EX): does the query return the reference rows? We show that public-benchmark EX can overestimate performance when the model cannot rely on familiar table names and key values, mainly when retrieval is incomplete. On a copy of BIRD with opaque database and table names and remapped identifier keys, the model writes new queries from the same retrieved tables. Public EX overstates the copy's execution match by 10.0 points for Claude Sonnet 5.5 and 2.9 for GPT-5.4 (all conditions), and by 40.0 and 14.0 points on incomplete top-5 retrievals. Much of the excess comes from queries that read unshown tables or use original identifier values. We propose GEX (grounded execution match), computed from saved SQL, which keeps a match if the query reads only shown or evidence-named tables, still matches when identifier keys are scrambled, and passes a literal check on natural keys. For both models, GEX on BIRD is within about 1 point of the copy and agrees with it case by case at kappa 0.90 and 0.85 (EX 0.71 and 0.78), partly by construction. Across three retrieval changes per model, GEX estimates effects on the copy with a mean absolute error of 1.2 points versus 4.9 for EX; it is closer in five of six, and overstates the reranker's cost for Sonnet (7.9 points; 4.7 on the copy). On an audit sample drawn before GEX was refined, a three-family LLM-judge panel finds initial GEX credit deserved 92.3% of the time, versus 82.2% for EX (+10.1, question bootstrap [5.8, 16.1]), partly by construction. For teams' own systems, we propose GDM (grounded data match): GEX's grounding gate over a lenient data match, reporting the ungrounded share as a deployment risk. Later metric versions and their pass criteria were fixed before scoring; GDM failed its first test and passed a second, declared afterwards.",
    "comment": "",
    "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指低开高走，创业板早盘一度翻红，算力芯片、光刻机拉升，恒指、恒科指齐跌，半导体股活跃",
-   "link": "https://wallstreetcn.com/articles/3787665",
-   "time": "2026-12-09 10:16",
-   "published_at": "2026-12-09T02:16:23+00:00",
-   "summary": "12月9日，A股早盘集体低开，三大股指盘初震荡回升，跌幅持续收窄，科创综指、科创50转涨。光刻机、GPU、服务器、人形机器人等概念股集体反弹，生物科技、零售、地产、贵金属等板块陷入调整。 港股低开低走，恒指、恒科指双双下跌，恒指一度跌超1%，权重科网股多数下跌，半导体股活跃，中芯国际、华虹宏力等回升，光纤、电路板、光模块等科技股下跌。债市方面，国债期货多数下跌，商品方面，国内商品期货多数走低。核心",
-   "comment": "",
-   "score": 63
   },
   {
    "group": "快讯",
@@ -179,17 +190,6 @@
    "time": "2026-12-09 09:30",
    "published_at": "2026-12-09T01:30:54+00:00",
    "summary": "国家统计局周一（12月9日）公布数据显示，11月全国居民消费价格指数（CPI）同比上涨0.6%，涨幅较上月收窄0.1个百分点，环比下降0.2%。扣除食品和能源价格的核心CPI同比上涨0.8%，涨幅与上月相同。 同比来看，数据存储设备、平板电脑、计算机和移动电话机价格本月分别上涨40.3%、27.6%、22.9%和18.3%，四项合计影响CPI同比上涨约0.28个百分点；黄金饰品价格由上月上涨4.5",
-   "comment": "",
-   "score": 39
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "公众不点头，AI就过不去？Citadel Securities称选民比芯片、电力和资本“更紧缺”",
-   "link": "https://wallstreetcn.com/articles/3787655",
-   "time": "2026-12-09 08:40",
-   "published_at": "2026-12-09T00:40:11+00:00",
-   "summary": "人工智能行业的最大瓶颈正在发生转移。据Citadel Securities警告， AI最紧的约束可能是公众是否愿意接受其部署后果，选民已经排在芯片、电力和资本之前，成为该行业最核心的硬壁垒。 这一判断紧随全球市值最高芯片制造商CEO黄仁勋在美国参议院银行委员会遭遇的激烈交锋。 在听证会上，黄仁勋面对了来自两党议员的轮番质询，立法者围绕国家安全、公司治理以及大型科技公司与华盛顿的关系展开了严厉盘问，",
    "comment": "",
    "score": 36
   },
@@ -247,6 +247,17 @@
    "summary": "Abstract intersecting boxes",
    "comment": "",
    "score": 25
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年11月份居民消费价格同比上涨0.6%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+   "time": "2026-12-09 09:30",
+   "published_at": "2026-12-09T09:30:02+08:00",
+   "summary": "2026年11月份，全国居民消费价格同比上涨0.6%。其中，城市上涨0.7%，农村上涨0.6%；食品价格下降3.7%，非食品价格上涨1.6%；消费品价格上涨0.4%，服务价格上涨1.0%。1—11月平均，全国居民消费价格比上年同期上涨0.9%。 11月份，全国居民消费价格环比下降0.2%。其中，城市下降0.2%，农村下降0.1%；食品价格下降...",
+   "comment": "",
+   "score": 24
   },
   {
    "group": "财经深度",
@@ -315,6 +326,17 @@
    "score": 24
   },
   {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+   "time": "2026-12-09 09:30",
+   "published_at": "2026-12-09T09:30:01+08:00",
+   "summary": "2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产者购进价格上涨4.4%。 一、工业生产者价格同比变动情况 11月份，工业生产者出厂价格中，生产资料价格同比上涨6.8%，影...",
+   "comment": "",
+   "score": 23
+  },
+  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Economy is Booming",
@@ -324,17 +346,6 @@
    "summary": "On today’s show we discuss the new normal of faster stock market volatility, 23/5 trading, why it’s harder than ever to be a long-term investor, Leopold’s latest Situational Awareness letter, all AI p",
    "comment": "",
    "score": 21
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
-   "time": "2026-12-04 09:30",
-   "published_at": "2026-12-04T09:30:00+08:00",
-   "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。 2026年11月下旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
-   "comment": "",
-   "score": 16
   },
   {
    "group": "AI与数据",
@@ -370,6 +381,17 @@
    "score": 15
   },
   {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
+   "time": "2026-12-04 09:30",
+   "published_at": "2026-12-04T09:30:00+08:00",
+   "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。 2026年11月下旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
+   "comment": "",
+   "score": 14
+  },
+  {
    "group": "财经深度",
    "source": "Not Boring",
    "title": "My Essay on Michael Levin in LIFE",
@@ -390,17 +412,6 @@
    "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
    "comment": "",
    "score": 5
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
-   "time": "2026-11-27 09:30",
-   "published_at": "2026-11-27T09:30:01+08:00",
-   "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。 1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
-   "comment": "",
-   "score": 4
   },
   {
    "group": "AI与数据",
@@ -434,17 +445,6 @@
    "summary": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
    "comment": "",
    "score": -2
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "《中国妇女发展纲要（2021—2030年）》中期统计监测报告",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261130_1965972.html",
-   "time": "2026-11-30 03:00",
-   "published_at": "2026-11-30T03:00:01+08:00",
-   "summary": "国家统计局 2026年11月 为保障妇女合法权益、促进男女平等和妇女全面发展，我国于2021年颁布实施《中国妇女发展纲要（2021—2030年）》（以下简称《纲要》）。在《纲要》实施中期节点，国家统计局根据《纲要》规定，汇总相关部门数据资料，从妇女健康、教育、经济、决策和管理、社会保障、家庭建设、环境、法律等...",
-   "comment": "",
-   "score": -3
   },
   {
    "group": "快讯",
