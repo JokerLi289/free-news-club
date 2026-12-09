@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 06:16",
+ "generated_at": "2026-12-10 07:15",
  "raw_total": 252,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,17 +18,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "“新美联储通讯社”：点阵图比市场预期鹰派，联储官员准备打更持久的抗通胀战",
-   "link": "https://wallstreetcn.com/articles/3787731",
-   "time": "2026-12-10 03:11",
-   "published_at": "2026-12-09T19:11:07+00:00",
-   "summary": "美联储本周会议如期加息25个基点，真正值得关注的是未来利率路径。有“新美联储通讯社”之称的记者Nick Timiraos指出，最新点阵图比市场预期更加鹰派，面对迟迟不退的通胀、人工智能（AI）投资热潮带来的需求支撑，以及企业可能进一步转嫁成本的风险，联储官员准备打一场更持久的抗通胀之战。 美东时间12月9日周三，美联储会后宣布三个月内第二次加息25个基点，获得联邦公开市场委员会（FOMC）12名委",
-   "comment": "",
-   "score": 72
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment",
@@ -38,6 +27,17 @@
    "summary": "arXiv:2612.11730v1 Announce Type: new Abstract: Current geographic information systems rely on rigid, categorical metadata, failing to capture the atmospheric nuances that drive urban exploration. People navigate cities not by administrative labels, but by the alignment between ephemeral intent, a specific vibe or mood, and the experiential quality of a place. To bridge this semantic gap, we present VibeMap, an urban mapping system that centers retrieval on human intent. VibeMap fuses user-generated reviews, place photographs, and geographic context into a unified vector framework. It constructs atmosphere-oriented place representations via two-level Leiden community detection, enriches these with visual attributes from a vision-language model, and optimizes neighbourhood-level coherence through contrastive spatial learning. Users explore high-dimensional embeddings via an interactive Discovery Plane with automatically derived semantic axes. Evaluated on a 320-case adversarial benchmark over a 1,333-POI London corpus, VibeMap improves neighbourhood coherence from 0.621 to 0.758 and outperforms all baselines, including BM25 with hit rate at 10 of 10.6 percent versus 8.8 percent, and state-of-the-art dense retrievers, multilingual-e5-large and BGE-M3. Visual enrichment yields selective gains for visually distinctive categories, with Forest improving by 21 percentage points in hit rate at 10, while text-assigned vibe labels remain more robust for text-rich categories, including Historical, Active, and Relax.",
    "comment": "",
    "score": 72
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "“新美联储通讯社”：点阵图比市场预期鹰派，联储官员准备打更持久的抗通胀战",
+   "link": "https://wallstreetcn.com/articles/3787731",
+   "time": "2026-12-10 03:11",
+   "published_at": "2026-12-09T19:11:07+00:00",
+   "summary": "美联储本周会议如期加息25个基点，真正值得关注的是未来利率路径。有“新美联储通讯社”之称的记者Nick Timiraos指出，最新点阵图比市场预期更加鹰派，面对迟迟不退的通胀、人工智能（AI）投资热潮带来的需求支撑，以及企业可能进一步转嫁成本的风险，联储官员准备打一场更持久的抗通胀之战。 美东时间12月9日周三，美联储会后宣布三个月内第二次加息25个基点，获得联邦公开市场委员会（FOMC）12名委",
+   "comment": "",
+   "score": 68
   },
   {
    "group": "快讯",
@@ -64,13 +64,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美联储12月声明全文对比：删除“等待更多信息”表述，12名委员全票支持加息25基点",
-   "link": "https://wallstreetcn.com/articles/3787732",
-   "time": "2026-12-10 03:45",
-   "published_at": "2026-12-09T19:45:24+00:00",
-   "summary": "美联储延续官方式、极简化的沟通风格。本次12月利率决议声明正文依然精炼，与10月声明相比，主要变化集中在利率决定、通胀政策表述以及委员会投票结果三个方面，经济活动和就业市场的评估保持不变。 当地时间12月9日周三，美联储宣布将联邦基金利率目标区间上调25个基点至4.00%—4.25%。本次加息决议获得12名拥有FOMC投票权委员的一致赞成（12–0），与10月会议10比2的投票结果形成对比。 本次",
+   "title": "沃什：通胀过高但并未恶化，美联储未落后于曲线，金融条件难言紧缩（附全文）",
+   "link": "https://wallstreetcn.com/articles/3787734",
+   "time": "2026-12-10 06:21",
+   "published_at": "2026-12-09T22:21:17+00:00",
+   "summary": "美联储12月利率决议全票通过加息25个基点至4.25%，美联储主席沃什重申抗击通胀的底线，并强硬捍卫货币政策独立性，明确表示当前美国经济依然强劲且整体金融条件难言紧缩。 此次加息是沃什接任主席以来的第二次收紧动作，此前市场已对此充分定价。最新发布的点阵图中位数显示，明年底联邦基金利率预期达到4.6%，外界据此解读2027年美联储可能还有两次加息空间。 12月9日，美联储主席沃什在随后新闻发布会上表",
    "comment": "",
-   "score": 63
+   "score": 62
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储如期年内第二次加息25基点，暗示明年再加两三次，点阵图急剧转鹰",
+   "link": "https://wallstreetcn.com/articles/3787728",
+   "time": "2026-12-10 05:00",
+   "published_at": "2026-12-09T21:00:07+00:00",
+   "summary": "美联储再次无视美国总统特朗普的降息呼声，如华尔街所料进一步收紧货币，并且暗示利率政策相比此前急剧转向鹰派。 美东时间12月9日周三，美联储公布，货币政策委员会FOMC会议决定，将联邦基金利率的目标区间从3.75%至4.00%提高到4.00%至4.25%，加息25个基点。这意味着美联储在10月货币政策会议暂停行动后重启利率调整，是联储三个月内第二次、也是今年内第二次加息。 本次利率决策完全在投资者意",
+   "comment": "",
+   "score": 61
   },
   {
    "group": "学术",
@@ -84,6 +95,17 @@
    "score": 60
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储12月声明全文对比：删除“等待更多信息”表述，12名委员全票支持加息25基点",
+   "link": "https://wallstreetcn.com/articles/3787732",
+   "time": "2026-12-10 03:45",
+   "published_at": "2026-12-09T19:45:24+00:00",
+   "summary": "美联储延续官方式、极简化的沟通风格。本次12月利率决议声明正文依然精炼，与10月声明相比，主要变化集中在利率决定、通胀政策表述以及委员会投票结果三个方面，经济活动和就业市场的评估保持不变。 当地时间12月9日周三，美联储宣布将联邦基金利率目标区间上调25个基点至4.00%—4.25%。本次加息决议获得12名拥有FOMC投票权委员的一致赞成（12–0），与10月会议10比2的投票结果形成对比。 本次",
+   "comment": "",
+   "score": 59
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
@@ -93,17 +115,6 @@
    "summary": "arXiv:2612.12994v1 Announce Type: new Abstract: Reverse $k$-nearest neighbor (R$k$NN) search retrieves all database objects for which a query $q$ lies among their $k$ nearest neighbors. Existing high-dimensional hybrid indexes rely on indirect original-space navigation and materialized reverse-neighbor lists, incurring substantial persistent memory and maintenance costs. In this paper, we investigate metric-topology decoupling for varying-$k$ R$k$NN search. We establish a shared order-statistic structure of power-distance fields induced by exact $k$-NN radii and derive a conditional $k$-invariant navigation residual bound, motivating the reuse of a single original-space proximity graph across different neighborhood sizes. Guided by this analysis, we present PDG, a compact single-graph index that combines direct full-dimensional L2 power-distance traversal with zero-fallback Bounded Monotonic Radius Compression (BMRC). PDG further supports sequential approximate interleaved insertions and logical deletions without maintaining reverse-neighbor lists. Experiments on million-scale benchmarks show that default PDG (BMRC-8bit) requires 4.2-5.2x less persistent auxiliary index space than tuned HRNN, achieves up to 2.09x its throughput on SIFT1M across varying-$k$ workloads (1.93x at $k=10$), and offers competitive space-throughput trade-offs across the remaining evaluated datasets. After 20,000 sequential interleaved updates, sampled affected-set audits yield over 99.6% mean recall, while Macro Recall remains within 0.03 percentage points of a fresh rebuild on the same post-update active set.",
    "comment": "",
    "score": 57
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储如期加息，美债收益率与美股双双下跌，美元指数走弱，黄金走强",
-   "link": "https://wallstreetcn.com/articles/3787729",
-   "time": "2026-12-10 04:54",
-   "published_at": "2026-12-09T20:54:16+00:00",
-   "summary": "华尔街见闻提及 ，美东时间12月9日周三，美联储公布加息25个基点，将联邦基金利率的目标区间从3.75%至4.00%提高到4.00%至4.25%。这意味着美联储在10月货币政策会议暂停行动后重启利率调整，是联储三个月内第二次、也是今年内第二次加息。 本次加息完全符合市场预期。到本周二收盘，芝商所（CME）工具显示，联邦基金利率期货市场预计，本周有95%的概率加息25个基点，另有5%的概率加息50个",
-   "comment": "",
-   "score": 54
   },
   {
    "group": "快讯",
@@ -183,17 +194,6 @@
    "score": 48
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "加拿大央行连续第二次加息至2.75%，行长称利率已至中性水平",
-   "link": "https://wallstreetcn.com/articles/3787722",
-   "time": "2026-12-09 23:13",
-   "published_at": "2026-12-09T15:13:03+00:00",
-   "summary": "加拿大央行周三将基准隔夜利率上调至2.75%，为连续第二次加息， 市场与经济学家普遍预期此次行动。 行长Tiff Macklem表示，将货币政策带回更中性的水平，有助于官员更好地管理未来风险。 Macklem称， 此次加息使利率处于“中性区间”的中部，短期借贷成本既不被视为对增长的限制性因素，也不构成刺激性因素。 “政策利率位于中性区间中部，使货币政策处于有利位置来管理未来风险，”他在面向记者的开",
-   "comment": "",
-   "score": 47
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
@@ -201,6 +201,17 @@
    "time": "2026-12-09 21:00",
    "published_at": "2026-12-09T13:00:53+00:00",
    "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "time": "2026-12-10 06:30",
+   "published_at": "2026-12-09T22:30:00+00:00",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
    "comment": "",
    "score": 44
   },
@@ -235,7 +246,7 @@
    "published_at": "2026-12-09T17:00:00+00:00",
    "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
    "comment": "",
-   "score": 34
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -293,17 +304,6 @@
    "score": 24
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "time": "2026-12-08 02:00",
-   "published_at": "2026-12-07T18:00:00+00:00",
-   "summary": "Abstract intersecting boxes",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
@@ -339,11 +339,11 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "The latest AI news we announced in November 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "time": "2026-12-04 01:00",
-   "published_at": "2026-12-03T17:00:00+00:00",
-   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "time": "2026-12-08 02:00",
+   "published_at": "2026-12-07T18:00:00+00:00",
+   "summary": "Abstract intersecting boxes",
    "comment": "",
    "score": 23
   },
