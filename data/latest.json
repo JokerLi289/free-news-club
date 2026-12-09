@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-09 23:18",
+ "generated_at": "2026-12-10 00:20",
  "raw_total": 252,
  "source_status": {
   "华尔街见闻": "ok",
@@ -37,7 +37,7 @@
    "published_at": "2026-12-09T13:31:06+00:00",
    "summary": "AI资本开支增速若放缓，美股的下一轮上涨机会可能不在科技硬件，而在长期受到高利率压制的传统行业。 高盛分析师Privorotsky认为， 如果AI投资降温缓解通胀压力，为美联储降息创造空间，房屋建筑、建筑材料、运输、耐用消费品和房地产等利率敏感型行业可能受益；实际利率下行、美元走弱，也可能为黄金和矿业股提供支撑。 这一判断背后，是AI交易正在发生的变化。半导体板块反弹受阻，软件股自4月1日以来已明",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "学术",
@@ -62,17 +62,6 @@
    "score": 60
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美股今夜过两关：美联储会有多鹰？英伟达季报能否交卷？",
-   "link": "https://wallstreetcn.com/articles/3787717",
-   "time": "2026-12-09 22:31",
-   "published_at": "2026-12-09T14:31:46+00:00",
-   "summary": "美股市场今夜迎来年末两场关键考验： 一边是美联储公布年内最后一次利率决议及最新点阵图，另一边是AI芯片巨头英伟达面临提交季度报告的最后期限。 两件事看似毫无关联，却分别指向支撑过去几年美股牛市的两大核心逻辑： 廉价资金与AI增长。 前者决定市场未来的资金成本，后者关系到AI投资热潮能否继续获得基本面和市场信心的支撑。对于投资者而言，今夜的答案可能影响的不只是两家机构或公司的股价，更是整个美股市场的",
-   "comment": "",
-   "score": 57
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
@@ -86,13 +75,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "加拿大央行连续第二次加息至2.75%，行长称利率已至中性水平",
-   "link": "https://wallstreetcn.com/articles/3787722",
-   "time": "2026-12-09 23:13",
-   "published_at": "2026-12-09T15:13:03+00:00",
-   "summary": "加拿大央行周三将基准隔夜利率上调至2.75%，为连续第二次加息， 市场与经济学家普遍预期此次行动。 行长Tiff Macklem表示，将货币政策带回更中性的水平，有助于官员更好地管理未来风险。 Macklem称， 此次加息使利率处于“中性区间”的中部，短期借贷成本既不被视为对增长的限制性因素，也不构成刺激性因素。 “政策利率位于中性区间中部，使货币政策处于有利位置来管理未来风险，”他在面向记者的开",
+   "title": "美股今夜过两关：美联储会有多鹰？英伟达季报能否交卷？",
+   "link": "https://wallstreetcn.com/articles/3787717",
+   "time": "2026-12-09 22:31",
+   "published_at": "2026-12-09T14:31:46+00:00",
+   "summary": "美股市场今夜迎来年末两场关键考验： 一边是美联储公布年内最后一次利率决议及最新点阵图，另一边是AI芯片巨头英伟达面临提交季度报告的最后期限。 两件事看似毫无关联，却分别指向支撑过去几年美股牛市的两大核心逻辑： 廉价资金与AI增长。 前者决定市场未来的资金成本，后者关系到AI投资热潮能否继续获得基本面和市场信心的支撑。对于投资者而言，今夜的答案可能影响的不只是两家机构或公司的股价，更是整个美股市场的",
    "comment": "",
-   "score": 54
+   "score": 55
   },
   {
    "group": "快讯",
@@ -148,6 +137,17 @@
    "summary": "arXiv:2603.14754v2 Announce Type: replace Abstract: We investigate the fine-grained complexity of dynamically maintaining the result of fixed self-join free conjunctive queries under single-tuple updates. Prior work shows that free-connex queries can be maintained in update time $O(|D|^{\\delta})$ for some $\\delta \\in [0.5, 1]$, where $|D|$ is the size of the current database. However, a gap remains between the best known upper bound of $O(|D|)$ and lower bounds of $\\Omega(|D|^{0.5-\\epsilon})$ for any $\\epsilon \\ge 0$. We narrow this gap by introducing two structural parameters to quantify the dynamic complexity of a conjunctive query: the height $k$ and the dimension $d$. We establish new fine-grained lower bounds showing that any algorithm maintaining a query with these parameters must incur update time $\\Omega(|D|^{1-1/\\max(k,d)-\\epsilon})$, unless widely believed conjectures fail. These yield the first super-$\\sqrt{|D|}$ lower bounds for maintaining free-connex queries, and suggest the tightness of current algorithms when considering arbitrarily large $k$ and~$d$. Complementing our lower bounds, we identify a data-dependent parameter, the generalized $H$-index $h(D)$, which is upper bounded by $|D|^{1/d}$, and design an efficient algorithm for maintaining star queries, a common class of height 2 free-connex queries. The algorithm achieves an instance-specific update time $O(h(D)^{d-1})$ with linear space $O(|D|)$. This matches our parameterized lower bound and provides instance-specific performance in favorable cases.",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "加拿大央行连续第二次加息至2.75%，行长称利率已至中性水平",
+   "link": "https://wallstreetcn.com/articles/3787722",
+   "time": "2026-12-09 23:13",
+   "published_at": "2026-12-09T15:13:03+00:00",
+   "summary": "加拿大央行周三将基准隔夜利率上调至2.75%，为连续第二次加息， 市场与经济学家普遍预期此次行动。 行长Tiff Macklem表示，将货币政策带回更中性的水平，有助于官员更好地管理未来风险。 Macklem称， 此次加息使利率处于“中性区间”的中部，短期借贷成本既不被视为对增长的限制性因素，也不构成刺激性因素。 “政策利率位于中性区间中部，使货币政策处于有利位置来管理未来风险，”他在面向记者的开",
+   "comment": "",
+   "score": 52
   },
   {
    "group": "学术",
@@ -229,17 +229,6 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-   "link": "https://latent.space/p/apify/",
-   "time": "2026-12-09 00:00",
-   "published_at": "2026-12-08T16:00:00+00:00",
-   "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole p",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
    "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
    "time": "2026-12-05 02:24",
@@ -247,6 +236,17 @@
    "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders",
    "comment": "",
    "score": 27
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
+   "link": "https://latent.space/p/apify/",
+   "time": "2026-12-09 00:00",
+   "published_at": "2026-12-08T16:00:00+00:00",
+   "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole p",
+   "comment": "",
+   "score": 25
   },
   {
    "group": "AI与数据",
