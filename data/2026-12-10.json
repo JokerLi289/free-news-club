@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 00:20",
+ "generated_at": "2026-12-10 01:15",
  "raw_total": 252,
  "source_status": {
   "华尔街见闻": "ok",
@@ -228,6 +228,17 @@
   },
   {
    "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+   "time": "2026-12-10 01:00",
+   "published_at": "2026-12-09T17:00:00+00:00",
+   "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
    "source": "Latent Space",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
    "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
@@ -245,17 +256,6 @@
    "time": "2026-12-09 00:00",
    "published_at": "2026-12-08T16:00:00+00:00",
    "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole p",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "time": "2026-12-08 02:00",
-   "published_at": "2026-12-07T18:00:00+00:00",
-   "summary": "Abstract intersecting boxes",
    "comment": "",
    "score": 25
   },
@@ -284,22 +284,11 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-   "link": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-   "time": "2026-12-09 01:00",
-   "published_at": "2026-12-08T17:00:00+00:00",
-   "summary": "a YouTube video showing Nano Banana 3 in Gemini",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "The latest AI news we announced in November 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-   "time": "2026-12-04 01:00",
-   "published_at": "2026-12-03T17:00:00+00:00",
-   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
+   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "time": "2026-12-08 02:00",
+   "published_at": "2026-12-07T18:00:00+00:00",
+   "summary": "Abstract intersecting boxes",
    "comment": "",
    "score": 24
   },
@@ -333,6 +322,17 @@
    "time": "2026-12-09 05:00",
    "published_at": "2026-12-08T21:00:47+00:00",
    "summary": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "The latest AI news we announced in November 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+   "time": "2026-12-04 01:00",
+   "published_at": "2026-12-03T17:00:00+00:00",
+   "summary": "iframe showing a hero asset moving through image cards depicting different AI news updates",
    "comment": "",
    "score": 23
   },
