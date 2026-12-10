@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 01:18",
+ "generated_at": "2026-12-11 03:16",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -260,17 +260,6 @@
    "score": 25
   },
   {
-   "group": "快讯",
-   "source": "美联储货币政策",
-   "title": "Federal Reserve issues FOMC statement",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "time": "2026-12-10 03:00",
-   "published_at": "2026-12-09T19:00:00+00:00",
-   "summary": "Federal Reserve issues FOMC statement",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
@@ -315,17 +304,6 @@
    "score": 24
   },
   {
-   "group": "快讯",
-   "source": "美联储货币政策",
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "time": "2026-12-10 03:00",
-   "published_at": "2026-12-09T19:00:00+00:00",
-   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "comment": "",
-   "score": 23
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
@@ -348,6 +326,17 @@
    "score": 16
   },
   {
+   "group": "快讯",
+   "source": "美联储货币政策",
+   "title": "Federal Reserve issues FOMC statement",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "time": "2026-12-10 03:00",
+   "published_at": "2026-12-09T19:00:00+00:00",
+   "summary": "Federal Reserve issues FOMC statement",
+   "comment": "",
+   "score": 16
+  },
+  {
    "group": "财经深度",
    "source": "Not Boring",
    "title": "The Shape of Cars to Come",
@@ -366,6 +355,17 @@
    "time": "2026-12-09 09:30",
    "published_at": "2026-12-09T09:30:01+08:00",
    "summary": "2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产者购进价格上涨4.4%。 一、工业生产者价格同比变动情况 11月份，工业生产者出厂价格中，生产资料价格同比上涨6.8%，影...",
+   "comment": "",
+   "score": 15
+  },
+  {
+   "group": "快讯",
+   "source": "美联储货币政策",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "time": "2026-12-10 03:00",
+   "published_at": "2026-12-09T19:00:00+00:00",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "comment": "",
    "score": 15
   },
