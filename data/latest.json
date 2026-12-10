@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 12:21",
- "raw_total": 252,
+ "generated_at": "2026-12-10 13:20",
+ "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -13,8 +13,8 @@
   "Latent Space": "ok",
   "Data Engineering Weekly": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "ok",
-  "arXiv cs.DB": "ok"
+  "arXiv cs.LG": "cached",
+  "arXiv cs.DB": "cached"
  },
  "items": [
   {
@@ -38,17 +38,6 @@
    "summary": "在美联储宣布上调基准利率并释放2027年进一步收紧货币政策的信号后，美国总统特朗普公开抨击该央行决策，并再次施压要求降息。 华尔街见闻提及 ，12月9日，美联储如期年内第二次加息25基点，暗示明年再加两三次，点阵图急剧转鹰。 美国总统特朗普随后迅速在社交媒体上做出回应， 指责美联储的紧缩举措正在阻碍美国经济增长。 特朗普明确表示， 美联储非但不应加息，反而应当下调利率，以降低美国的债务利息支出。 ",
    "comment": "",
    "score": 74
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment",
-   "link": "https://arxiv.org/abs/2612.11730",
-   "time": "2026-12-09 13:00",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "summary": "arXiv:2612.11730v1 Announce Type: new Abstract: Current geographic information systems rely on rigid, categorical metadata, failing to capture the atmospheric nuances that drive urban exploration. People navigate cities not by administrative labels, but by the alignment between ephemeral intent, a specific vibe or mood, and the experiential quality of a place. To bridge this semantic gap, we present VibeMap, an urban mapping system that centers retrieval on human intent. VibeMap fuses user-generated reviews, place photographs, and geographic context into a unified vector framework. It constructs atmosphere-oriented place representations via two-level Leiden community detection, enriches these with visual attributes from a vision-language model, and optimizes neighbourhood-level coherence through contrastive spatial learning. Users explore high-dimensional embeddings via an interactive Discovery Plane with automatically derived semantic axes. Evaluated on a 320-case adversarial benchmark over a 1,333-POI London corpus, VibeMap improves neighbourhood coherence from 0.621 to 0.758 and outperforms all baselines, including BM25 with hit rate at 10 of 10.6 percent versus 8.8 percent, and state-of-the-art dense retrievers, multilingual-e5-large and BGE-M3. Visual enrichment yields selective gains for visually distinctive categories, with Forest improving by 21 percentage points in hit rate at 10, while text-assigned vibe labels remain more robust for text-rich categories, including Historical, Active, and Relax.",
-   "comment": "",
-   "score": 72
   },
   {
    "group": "快讯",
@@ -84,28 +73,6 @@
    "score": 64
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks",
-   "link": "https://arxiv.org/abs/2612.11878",
-   "time": "2026-12-09 13:00",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "summary": "arXiv:2612.11878v1 Announce Type: new Abstract: Large language models are often bottlenecked by memory bandwidth and storage, motivating ultra-low-bit parameter compression. Existing vector quantization (VQ) methods rely on explicit codebooks or complex structured decoding, making high-dimensional VQ costly. We show that increasing vector dimension consistently improves reconstruction quality and prove that random codebooks in $2d$ dimensions outperform any structured codebook in $d$ dimensions at the same bitrate. We introduce PRQ, which represents vectors as compact pseudo-random seeds and decodes them directly into FP4 values through lightweight deterministic generation. PRQ enables large, implicit high-dimensional codebooks without codebook storage, with efficient on-the-fly decoding for FP4 tensor-core inference. Across the Qwen3.8, Gemma-4, DeepSeek-V4, and Nemotron-3.5 families, PRQ achieves competitive accuracy with prior VQ methods on reasoning and agentic benchmarks. With finetuning, 16-dimensional PRQ achieves Pareto-optimal accuracy-compression trade-offs at 1 bit per parameter, extending beyond the commonly assumed 2-bit limit. On DGX Spark, PRQ achieves up to 3.7x GEMM speedup and up to 38% higher end-to-end generation throughput over NVFP4.",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
-   "link": "https://arxiv.org/abs/2612.11756",
-   "time": "2026-12-09 13:00",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "summary": "arXiv:2612.11756v1 Announce Type: new Abstract: Coding agents can now build database-backed applications from written specifications. Existing benchmarks, however, grade either user-visible workflows or schema resemblance to a reference, leaving business logic and data integrity untested. We present NL2FullStack, a benchmark for data modeling and full-stack application generation from natural language. Given a business brief and an engineering contract, an agent must build a bootable Node/Express application on PostgreSQL whose backend implements the required workflows and whose database enforces the stated rules. Grading is deterministic, uses no LLM judge, and runs in three tiers covering database integrity, backend business logic, and interface wiring. Across 89 tasks with five attempts each, pass rates range from 33.5% (DeepSeek V4 Pro) to 67.6% (Claude Opus 4.8). Every model passes the database tier on 87-96% of attempts and the top three pass the interface tier on 89-93%. The separation of model performance comes from the backend tier, where pass rates range from 51% to 74%. The dominant backend failure is over-strictness. Every model rejects valid writes more often than it accepts invalid ones (2-9% against 1-3% of write probes), most often by enforcing a constraint the contract does not state. We release nine tasks with the grader, agent harness, and every graded attempt publicly, and hold out eighty as a private evaluation set.",
-   "comment": "",
-   "score": 60
-  },
-  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "美联储预测明年加息2次？花旗：不，降息3次！",
@@ -114,84 +81,7 @@
    "published_at": "2026-12-10T03:17:11+00:00",
    "summary": "美联储用一份鹰派点阵图，对市场与卖方机构的利率路径预期做出了回应。而花旗在前一天发布的2027年展望给出了几乎相反的判断：一月份最后一次加息，随后6月、9月、11月连续三次降息。两者对核心PCE的预测只差0.1个百分点，对利率路径的判断却相差整整100个基点。 在12月9日的议息会议上，美联储一致投票决定加息25个基点，将联邦基金利率目标区间上调至4.00%–4.25%。点阵图中位数显示，2027",
    "comment": "",
-   "score": 59
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
-   "link": "https://arxiv.org/abs/2612.12994",
-   "time": "2026-12-09 13:00",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "summary": "arXiv:2612.12994v1 Announce Type: new Abstract: Reverse $k$-nearest neighbor (R$k$NN) search retrieves all database objects for which a query $q$ lies among their $k$ nearest neighbors. Existing high-dimensional hybrid indexes rely on indirect original-space navigation and materialized reverse-neighbor lists, incurring substantial persistent memory and maintenance costs. In this paper, we investigate metric-topology decoupling for varying-$k$ R$k$NN search. We establish a shared order-statistic structure of power-distance fields induced by exact $k$-NN radii and derive a conditional $k$-invariant navigation residual bound, motivating the reuse of a single original-space proximity graph across different neighborhood sizes. Guided by this analysis, we present PDG, a compact single-graph index that combines direct full-dimensional L2 power-distance traversal with zero-fallback Bounded Monotonic Radius Compression (BMRC). PDG further supports sequential approximate interleaved insertions and logical deletions without maintaining reverse-neighbor lists. Experiments on million-scale benchmarks show that default PDG (BMRC-8bit) requires 4.2-5.2x less persistent auxiliary index space than tuned HRNN, achieves up to 2.09x its throughput on SIFT1M across varying-$k$ workloads (1.93x at $k=10$), and offers competitive space-throughput trade-offs across the remaining evaluated datasets. After 20,000 sequential interleaved updates, sampled affected-set audits yield over 99.6% mean recall, while Macro Recall remains within 0.03 percentage points of a fresh rebuild on the same post-update active set.",
-   "comment": "",
-   "score": 57
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "MLP-Bench: Towards End-to-End Formal Research Assistance in Machine Learning Theory",
-   "link": "https://arxiv.org/abs/2612.11740",
-   "time": "2026-12-09 13:00",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "summary": "arXiv:2612.11740v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong mathematical reasoning and autonomous research abilities, yet whether they can assist the rigorous construction and verification of machine learning (ML) theory remains underexplored. Since ML theory rests on precise assumptions and derivations, we ground our study in Lean, which mechanically checks every derivation against its stated assumptions. Mirroring how theory is actually developed and refereed, we frame formal ML theory research as two complementary capabilities: forward construction, which assists theory derivation, and backward verification, which assists reviewing. We instantiate this framework in the Machine Learning Lean Proof Benchmark (MLP-Bench), a 360-problem benchmark spanning 16 topics. Forward construction is realized by two tasks, formalizing natural-language (NL) theorems into Lean statements and proving given Lean statements. Backward verification is realized by a third task, judging whether a proof is correct and, if not, localizing the first erroneous step with Lean-checked evidence. Evaluating 11 models, forward construction remains challenging. Auto-formalization reaches at most a 27.5% bidirectional equivalence (BEq) pass rate against gold Lean statements, with omitted implicit assumptions a major failure mode, and specialized provers solve 0.0% of theorem-proving problems. In backward verification, models localize errors more reliably by constructing Lean-checked refutation than by attempting to prove each step. To our knowledge, MLP-Bench is the first Lean benchmark for end-to-end LLM assistance in ML theory research.",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval",
-   "link": "https://arxiv.org/abs/2612.11751",
-   "time": "2026-12-09 13:00",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "summary": "arXiv:2612.11751v1 Announce Type: new Abstract: Legal retrieval systems rerank the candidates of a dense retriever with a cross-encoder, but they usually show the reranker only the opening of each document or a single matching passage. Legal documents are long, and the text that decides relevance, such as the court's reasoning on the point at issue or a clause deep inside a licence, often lies far from the opening. Current rerankers read up to 32K tokens per query-document pair, so the evidence they see can be selected instead of truncated. We propose long query-focused evidence: for every candidate, an excerpt of up to 16,000 characters that keeps the document's opening, the passages most similar to the query in their original order, and the operative part of judgments. With an off-the-shelf reranker and no training, it raises macro nDCG@10 on 21 legal retrieval datasets in four languages from 79.40 to 81.30 and on judgments of the European Court of Human Rights from 55.8 to 70.9. The gain carries over to a second reranker, and of the three parts of the excerpt the query-matched passages matter most. A query-adaptive fuser, a two-expert mixture of experts gated by query-performance signals and trained across datasets, raises the 21-dataset average to 81.60. Evaluated leave-one-dataset-out, the system scores 89.26 nDCG@10 on the ten original datasets of the Massive Legal Embedding Benchmark (MLEB) and 87.18 on all twelve, against 86.38 and 81.86 for the best published single embedding models. Frozen and run once on three new datasets, its linear and mixture-of-experts variants improve over reranking with short evidence (the opening and the best passage) by 2.42 and 2.57 points (Holm-corrected p=0.0002). The median query takes 0.30-0.49 s.",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Gen-DBA: Generative Database Agents",
-   "link": "https://arxiv.org/abs/2601.16409",
-   "time": "2026-12-09 13:00",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "summary": "arXiv:2601.16409v3 Announce Type: replace Abstract: Leveraging Machine Learning to optimize database systems (ML4DB) dates back to the early 1990s, spanning indexing techniques, selectivity estimation, and query optimization. However, the idea has gained mainstream traction following the introduction of learned indexes in 2018, triggering a surge of research. Today, the ML4DB optimization landscape is dominated by dedicated specialist models targeting a single learning task on a small set of database engines, hardware platforms, query workloads, and optimization objectives. This specialist paradigm can fall short in real-world deployments, where these factors vary significantly and can evolve over time. As a result, existing approaches scale combinatorially, requiring an ever-growing number of specialist models with limited portability, knowledge transfer, and generalization capabilities. We address this limitation with Gen-DBA, a single general-purpose database agent for optimizing DBMSs. This paper presents Gen-DBA and highlights the key challenges that must be addressed to fully realize Gen-DBA. We present experimental evidence on three learning tasks, i.e., query optimization, storage layout optimization, and cardinality estimation, and quantify the deployment cost of Gen-DBA to demonstrate its feasibility.",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Towards Parameterized Hardness on Maintaining Conjunctive Queries",
-   "link": "https://arxiv.org/abs/2603.14754",
-   "time": "2026-12-09 13:00",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "summary": "arXiv:2603.14754v2 Announce Type: replace Abstract: We investigate the fine-grained complexity of dynamically maintaining the result of fixed self-join free conjunctive queries under single-tuple updates. Prior work shows that free-connex queries can be maintained in update time $O(|D|^{\\delta})$ for some $\\delta \\in [0.5, 1]$, where $|D|$ is the size of the current database. However, a gap remains between the best known upper bound of $O(|D|)$ and lower bounds of $\\Omega(|D|^{0.5-\\epsilon})$ for any $\\epsilon \\ge 0$. We narrow this gap by introducing two structural parameters to quantify the dynamic complexity of a conjunctive query: the height $k$ and the dimension $d$. We establish new fine-grained lower bounds showing that any algorithm maintaining a query with these parameters must incur update time $\\Omega(|D|^{1-1/\\max(k,d)-\\epsilon})$, unless widely believed conjectures fail. These yield the first super-$\\sqrt{|D|}$ lower bounds for maintaining free-connex queries, and suggest the tightness of current algorithms when considering arbitrarily large $k$ and~$d$. Complementing our lower bounds, we identify a data-dependent parameter, the generalized $H$-index $h(D)$, which is upper bounded by $|D|^{1/d}$, and design an efficient algorithm for maintaining star queries, a common class of height 2 free-connex queries. The algorithm achieves an instance-specific update time $O(h(D)^{d-1})$ with linear space $O(|D|)$. This matches our parameterized lower bound and provides instance-specific performance in favorable cases.",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding",
-   "link": "https://arxiv.org/abs/2612.11732",
-   "time": "2026-12-09 13:00",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "summary": "arXiv:2612.11732v1 Announce Type: new Abstract: Emerging 4-bit GEMM formats such as NVFP4 and MXFP4 provide markedly higher throughput with native hardware support, spurring efforts to close the gap between FP4 and BF16 training using methods like random Hadamard transforms and stochastic rounding. However, current approaches still show an accuracy deficit relative to BF16 when trained with the same token budget. In this paper, through controlled operand-level ablations, we analyze the source of this deficit and identify forward activation and weight quantization as key conditional contributors. In response, we introduce ResRound, which reduces quantization error to obtain better convergence than NVFP4 while maintaining NVFP4-level throughput via three new techniques. First, we leverage sparse activation residuals (SAR) by selecting large mean-centered activation outliers using a two-sided threshold and restoring them as a sparse BF16 residual, thereby reducing forward-pass computation error. Second, we propose activation-aware weight rounding (AWR), which uses sampled quantized activations to adjust specific E2M1 up/down rounding choices while keeping the native NVFP4 scaling factors unchanged. Third, we design a fused kernel that integrates residual selection, activation quantization, sparse BF16 correction, and NVFP4 GEMM into a single operation, minimizing the extra compute cost of SAR and AWR without altering the backward pass graph. On eight NVIDIA Blackwell GPUs, ResRound achieves $1.33\\times$/$1.30\\times$ the BF16 training throughput on Llama 2 7B/Llama 3.1 8B, while preserving 96.6%/96.3% of the throughput of the state-of-the-art NVFP4 implementation in Transformer Engine (TE-NVFP4). For GPT-2 345M and Llama 1.24B, ResRound recovers 30.7% and 40.0% of the final-5% mean validation-loss gap between TE-NVFP4 and BF16, respectively.",
-   "comment": "",
-   "score": 50
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Introducing Branched-Database TDD: Copy-on-Write Branching as the Missing Economics of Test-Driven Development on Real Data",
-   "link": "https://arxiv.org/abs/2612.12223",
-   "time": "2026-12-09 13:00",
-   "published_at": "2026-12-09T05:00:00+00:00",
-   "summary": "arXiv:2612.12223v1 Announce Type: new Abstract: For more than two decades, test-driven development has kept the real database out of its fast feedback loop: the red/green/refactor cycle runs against mocks, in-memory fakes, or synthetic seed data, trading data fidelity for speed and treating that tradeoff as unavoidable. Copy-on-write (CoW) database branching removes the constraint, making an isolated, disposable branch of a real, production-shaped database available for every cycle at near-zero cost, independent of data size. We introduce Branched-Database TDD (BDTDD): running the entire cycle against such a branch, shifting data-dependent testing left into the fast inner loop. We characterize it by four defining elements, distinguish it from two decades of prior art (none of which unifies all four), and support the claim of improvement with two lines of evidence: a benchmark of per-cycle setup cost, and a taxonomy of data-dependent defects that mocks and synthetic seeds cannot catch. Developer productivity we leave to a pre-registered experiment. The scope is the operational (online transaction processing, OLTP) database of a transactional application.",
-   "comment": "",
-   "score": 48
+   "score": 58
   },
   {
    "group": "财经深度",
@@ -228,17 +118,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Nano Banana 3: Editability is All You Need",
-   "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-   "time": "2026-12-09 20:07",
-   "published_at": "2026-12-09T12:07:44+00:00",
-   "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "These organizations are applying AI to climate and nature solutions",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
@@ -247,6 +126,17 @@
    "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
    "comment": "",
    "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Nano Banana 3: Editability is All You Need",
+   "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+   "time": "2026-12-09 20:07",
+   "published_at": "2026-12-09T12:07:44+00:00",
+   "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+   "comment": "",
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -268,18 +158,7 @@
    "published_at": "2026-12-04T18:24:42+00:00",
    "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders",
    "comment": "",
-   "score": 27
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "⚡️ The State of Agentic Commerce — Jan Čurn, CEO of Apify",
-   "link": "https://latent.space/p/apify/",
-   "time": "2026-12-09 00:00",
-   "published_at": "2026-12-08T16:00:00+00:00",
-   "summary": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole p",
-   "comment": "",
-   "score": 25
+   "score": 26
   },
   {
    "group": "快讯",
@@ -300,6 +179,17 @@
    "time": "2026-12-07 19:00",
    "published_at": "2026-12-07T11:00:00+00:00",
    "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] The Race for the Personal Superintelligence: Muse ~30M MAU, 32% D14 Retention, beating ChatGPT, Muse Charm positive reviews",
+   "link": "https://latent.space/p/ainews-the-race-for-the-personal-superintelligence-muse-30m-mau-32-d14-retention-beating-chatgpt-mus/",
+   "time": "2026-12-10 12:44",
+   "published_at": "2026-12-10T04:44:23+00:00",
+   "summary": "December 9, 2026 — Muse leads on retention? The investor who shared the numbers had Instinct call the tow truck.",
    "comment": "",
    "score": 24
   },
@@ -467,6 +357,126 @@
    "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
    "comment": "",
    "score": -4
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment",
+   "link": "https://arxiv.org/abs/2612.11730",
+   "time": "2026-12-09 13:00",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "arXiv:2612.11730v1 Announce Type: new Abstract: Current geographic information systems rely on rigid, categorical metadata, failing to capture the atmospheric nuances that drive urban exploration. People navigate cities not by administrative labels, but by the alignment between ephemeral intent, a specific vibe or mood, and the experiential quality of a place. To bridge this semantic gap, we present VibeMap, an urban mapping system that centers retrieval on human intent. VibeMap fuses user-generated reviews, place photographs, and geographic context into a unified vector framework. It constructs atmosphere-oriented place representations via two-level Leiden community detection, enriches these with visual attributes from a vision-language model, and optimizes neighbourhood-level coherence through contrastive spatial learning. Users explore high-dimensional embeddings via an interactive Discovery Plane with automatically derived semantic axes. Evaluated on a 320-case adversarial benchmark over a 1,333-POI London corpus, VibeMap improves neighbourhood coherence from 0.621 to 0.758 and outperforms all baselines, including BM25 with hit rate at 10 of 10.6 percent versus 8.8 percent, and state-of-the-art dense retrievers, multilingual-e5-large and BGE-M3. Visual enrichment yields selective gains for visually distinctive categories, with Forest improving by 21 percentage points in hit rate at 10, while text-assigned vibe labels remain more robust for text-rich categories, including Historical, Active, and Relax.",
+   "comment": "",
+   "score": 66,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "PRQ: Vector Quantization with Pseudo-Random Implicit Codebooks",
+   "link": "https://arxiv.org/abs/2612.11878",
+   "time": "2026-12-09 13:00",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "arXiv:2612.11878v1 Announce Type: new Abstract: Large language models are often bottlenecked by memory bandwidth and storage, motivating ultra-low-bit parameter compression. Existing vector quantization (VQ) methods rely on explicit codebooks or complex structured decoding, making high-dimensional VQ costly. We show that increasing vector dimension consistently improves reconstruction quality and prove that random codebooks in $2d$ dimensions outperform any structured codebook in $d$ dimensions at the same bitrate. We introduce PRQ, which represents vectors as compact pseudo-random seeds and decodes them directly into FP4 values through lightweight deterministic generation. PRQ enables large, implicit high-dimensional codebooks without codebook storage, with efficient on-the-fly decoding for FP4 tensor-core inference. Across the Qwen3.8, Gemma-4, DeepSeek-V4, and Nemotron-3.5 families, PRQ achieves competitive accuracy with prior VQ methods on reasoning and agentic benchmarks. With finetuning, 16-dimensional PRQ achieves Pareto-optimal accuracy-compression trade-offs at 1 bit per parameter, extending beyond the commonly assumed 2-bit limit. On DGX Spark, PRQ achieves up to 3.7x GEMM speedup and up to 38% higher end-to-end generation throughput over NVFP4.",
+   "comment": "",
+   "score": 65,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "NL2FullStack: Evaluating Data Modeling and Full-Stack Application Generation from Natural Language",
+   "link": "https://arxiv.org/abs/2612.11756",
+   "time": "2026-12-09 13:00",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "arXiv:2612.11756v1 Announce Type: new Abstract: Coding agents can now build database-backed applications from written specifications. Existing benchmarks, however, grade either user-visible workflows or schema resemblance to a reference, leaving business logic and data integrity untested. We present NL2FullStack, a benchmark for data modeling and full-stack application generation from natural language. Given a business brief and an engineering contract, an agent must build a bootable Node/Express application on PostgreSQL whose backend implements the required workflows and whose database enforces the stated rules. Grading is deterministic, uses no LLM judge, and runs in three tiers covering database integrity, backend business logic, and interface wiring. Across 89 tasks with five attempts each, pass rates range from 33.5% (DeepSeek V4 Pro) to 67.6% (Claude Opus 4.8). Every model passes the database tier on 87-96% of attempts and the top three pass the interface tier on 89-93%. The separation of model performance comes from the backend tier, where pass rates range from 51% to 74%. The dominant backend failure is over-strictness. Every model rejects valid writes more often than it accepts invalid ones (2-9% against 1-3% of write probes), most often by enforcing a constraint the contract does not state. We release nine tasks with the grader, agent harness, and every graded attempt publicly, and hold out eighty as a private evaluation set.",
+   "comment": "",
+   "score": 56,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
+   "link": "https://arxiv.org/abs/2612.12994",
+   "time": "2026-12-09 13:00",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "arXiv:2612.12994v1 Announce Type: new Abstract: Reverse $k$-nearest neighbor (R$k$NN) search retrieves all database objects for which a query $q$ lies among their $k$ nearest neighbors. Existing high-dimensional hybrid indexes rely on indirect original-space navigation and materialized reverse-neighbor lists, incurring substantial persistent memory and maintenance costs. In this paper, we investigate metric-topology decoupling for varying-$k$ R$k$NN search. We establish a shared order-statistic structure of power-distance fields induced by exact $k$-NN radii and derive a conditional $k$-invariant navigation residual bound, motivating the reuse of a single original-space proximity graph across different neighborhood sizes. Guided by this analysis, we present PDG, a compact single-graph index that combines direct full-dimensional L2 power-distance traversal with zero-fallback Bounded Monotonic Radius Compression (BMRC). PDG further supports sequential approximate interleaved insertions and logical deletions without maintaining reverse-neighbor lists. Experiments on million-scale benchmarks show that default PDG (BMRC-8bit) requires 4.2-5.2x less persistent auxiliary index space than tuned HRNN, achieves up to 2.09x its throughput on SIFT1M across varying-$k$ workloads (1.93x at $k=10$), and offers competitive space-throughput trade-offs across the remaining evaluated datasets. After 20,000 sequential interleaved updates, sampled affected-set audits yield over 99.6% mean recall, while Macro Recall remains within 0.03 percentage points of a fresh rebuild on the same post-update active set.",
+   "comment": "",
+   "score": 55,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "MLP-Bench: Towards End-to-End Formal Research Assistance in Machine Learning Theory",
+   "link": "https://arxiv.org/abs/2612.11740",
+   "time": "2026-12-09 13:00",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "arXiv:2612.11740v1 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong mathematical reasoning and autonomous research abilities, yet whether they can assist the rigorous construction and verification of machine learning (ML) theory remains underexplored. Since ML theory rests on precise assumptions and derivations, we ground our study in Lean, which mechanically checks every derivation against its stated assumptions. Mirroring how theory is actually developed and refereed, we frame formal ML theory research as two complementary capabilities: forward construction, which assists theory derivation, and backward verification, which assists reviewing. We instantiate this framework in the Machine Learning Lean Proof Benchmark (MLP-Bench), a 360-problem benchmark spanning 16 topics. Forward construction is realized by two tasks, formalizing natural-language (NL) theorems into Lean statements and proving given Lean statements. Backward verification is realized by a third task, judging whether a proof is correct and, if not, localizing the first erroneous step with Lean-checked evidence. Evaluating 11 models, forward construction remains challenging. Auto-formalization reaches at most a 27.5% bidirectional equivalence (BEq) pass rate against gold Lean statements, with omitted implicit assumptions a major failure mode, and specialized provers solve 0.0% of theorem-proving problems. In backward verification, models localize errors more reliably by constructing Lean-checked refutation than by attempting to prove each step. To our knowledge, MLP-Bench is the first Lean benchmark for end-to-end LLM assistance in ML theory research.",
+   "comment": "",
+   "score": 54,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Gen-DBA: Generative Database Agents",
+   "link": "https://arxiv.org/abs/2601.16409",
+   "time": "2026-12-09 13:00",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "arXiv:2601.16409v3 Announce Type: replace Abstract: Leveraging Machine Learning to optimize database systems (ML4DB) dates back to the early 1990s, spanning indexing techniques, selectivity estimation, and query optimization. However, the idea has gained mainstream traction following the introduction of learned indexes in 2018, triggering a surge of research. Today, the ML4DB optimization landscape is dominated by dedicated specialist models targeting a single learning task on a small set of database engines, hardware platforms, query workloads, and optimization objectives. This specialist paradigm can fall short in real-world deployments, where these factors vary significantly and can evolve over time. As a result, existing approaches scale combinatorially, requiring an ever-growing number of specialist models with limited portability, knowledge transfer, and generalization capabilities. We address this limitation with Gen-DBA, a single general-purpose database agent for optimizing DBMSs. This paper presents Gen-DBA and highlights the key challenges that must be addressed to fully realize Gen-DBA. We present experimental evidence on three learning tasks, i.e., query optimization, storage layout optimization, and cardinality estimation, and quantify the deployment cost of Gen-DBA to demonstrate its feasibility.",
+   "comment": "",
+   "score": 54,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Let the Reranker Read the Judgment: Long Query-Focused Evidence and a Query-Adaptive Mixture of Experts for Legal Retrieval",
+   "link": "https://arxiv.org/abs/2612.11751",
+   "time": "2026-12-09 13:00",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "arXiv:2612.11751v1 Announce Type: new Abstract: Legal retrieval systems rerank the candidates of a dense retriever with a cross-encoder, but they usually show the reranker only the opening of each document or a single matching passage. Legal documents are long, and the text that decides relevance, such as the court's reasoning on the point at issue or a clause deep inside a licence, often lies far from the opening. Current rerankers read up to 32K tokens per query-document pair, so the evidence they see can be selected instead of truncated. We propose long query-focused evidence: for every candidate, an excerpt of up to 16,000 characters that keeps the document's opening, the passages most similar to the query in their original order, and the operative part of judgments. With an off-the-shelf reranker and no training, it raises macro nDCG@10 on 21 legal retrieval datasets in four languages from 79.40 to 81.30 and on judgments of the European Court of Human Rights from 55.8 to 70.9. The gain carries over to a second reranker, and of the three parts of the excerpt the query-matched passages matter most. A query-adaptive fuser, a two-expert mixture of experts gated by query-performance signals and trained across datasets, raises the 21-dataset average to 81.60. Evaluated leave-one-dataset-out, the system scores 89.26 nDCG@10 on the ten original datasets of the Massive Legal Embedding Benchmark (MLEB) and 87.18 on all twelve, against 86.38 and 81.86 for the best published single embedding models. Frozen and run once on three new datasets, its linear and mixture-of-experts variants improve over reranking with short evidence (the opening and the best passage) by 2.42 and 2.57 points (Holm-corrected p=0.0002). The median query takes 0.30-0.49 s.",
+   "comment": "",
+   "score": 53,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Towards Parameterized Hardness on Maintaining Conjunctive Queries",
+   "link": "https://arxiv.org/abs/2603.14754",
+   "time": "2026-12-09 13:00",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "arXiv:2603.14754v2 Announce Type: replace Abstract: We investigate the fine-grained complexity of dynamically maintaining the result of fixed self-join free conjunctive queries under single-tuple updates. Prior work shows that free-connex queries can be maintained in update time $O(|D|^{\\delta})$ for some $\\delta \\in [0.5, 1]$, where $|D|$ is the size of the current database. However, a gap remains between the best known upper bound of $O(|D|)$ and lower bounds of $\\Omega(|D|^{0.5-\\epsilon})$ for any $\\epsilon \\ge 0$. We narrow this gap by introducing two structural parameters to quantify the dynamic complexity of a conjunctive query: the height $k$ and the dimension $d$. We establish new fine-grained lower bounds showing that any algorithm maintaining a query with these parameters must incur update time $\\Omega(|D|^{1-1/\\max(k,d)-\\epsilon})$, unless widely believed conjectures fail. These yield the first super-$\\sqrt{|D|}$ lower bounds for maintaining free-connex queries, and suggest the tightness of current algorithms when considering arbitrarily large $k$ and~$d$. Complementing our lower bounds, we identify a data-dependent parameter, the generalized $H$-index $h(D)$, which is upper bounded by $|D|^{1/d}$, and design an efficient algorithm for maintaining star queries, a common class of height 2 free-connex queries. The algorithm achieves an instance-specific update time $O(h(D)^{d-1})$ with linear space $O(|D|)$. This matches our parameterized lower bound and provides instance-specific performance in favorable cases.",
+   "comment": "",
+   "score": 53,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "ResRound: Improving Native NVFP4 Training via Sparse Activation Residuals and Activation-Aware Weight Rounding",
+   "link": "https://arxiv.org/abs/2612.11732",
+   "time": "2026-12-09 13:00",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "arXiv:2612.11732v1 Announce Type: new Abstract: Emerging 4-bit GEMM formats such as NVFP4 and MXFP4 provide markedly higher throughput with native hardware support, spurring efforts to close the gap between FP4 and BF16 training using methods like random Hadamard transforms and stochastic rounding. However, current approaches still show an accuracy deficit relative to BF16 when trained with the same token budget. In this paper, through controlled operand-level ablations, we analyze the source of this deficit and identify forward activation and weight quantization as key conditional contributors. In response, we introduce ResRound, which reduces quantization error to obtain better convergence than NVFP4 while maintaining NVFP4-level throughput via three new techniques. First, we leverage sparse activation residuals (SAR) by selecting large mean-centered activation outliers using a two-sided threshold and restoring them as a sparse BF16 residual, thereby reducing forward-pass computation error. Second, we propose activation-aware weight rounding (AWR), which uses sampled quantized activations to adjust specific E2M1 up/down rounding choices while keeping the native NVFP4 scaling factors unchanged. Third, we design a fused kernel that integrates residual selection, activation quantization, sparse BF16 correction, and NVFP4 GEMM into a single operation, minimizing the extra compute cost of SAR and AWR without altering the backward pass graph. On eight NVIDIA Blackwell GPUs, ResRound achieves $1.33\\times$/$1.30\\times$ the BF16 training throughput on Llama 2 7B/Llama 3.1 8B, while preserving 96.6%/96.3% of the throughput of the state-of-the-art NVFP4 implementation in Transformer Engine (TE-NVFP4). For GPT-2 345M and Llama 1.24B, ResRound recovers 30.7% and 40.0% of the final-5% mean validation-loss gap between TE-NVFP4 and BF16, respectively.",
+   "comment": "",
+   "score": 42,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Introducing Branched-Database TDD: Copy-on-Write Branching as the Missing Economics of Test-Driven Development on Real Data",
+   "link": "https://arxiv.org/abs/2612.12223",
+   "time": "2026-12-09 13:00",
+   "published_at": "2026-12-09T05:00:00+00:00",
+   "summary": "arXiv:2612.12223v1 Announce Type: new Abstract: For more than two decades, test-driven development has kept the real database out of its fast feedback loop: the red/green/refactor cycle runs against mocks, in-memory fakes, or synthetic seed data, trading data fidelity for speed and treating that tradeoff as unavoidable. Copy-on-write (CoW) database branching removes the constraint, making an isolated, disposable branch of a real, production-shaped database available for every cycle at near-zero cost, independent of data size. We introduce Branched-Database TDD (BDTDD): running the entire cycle against such a branch, shifting data-dependent testing left into the fast inner loop. We characterize it by four defining elements, distinguish it from two decades of prior art (none of which unifies all four), and support the claim of improvement with two lines of evidence: a benchmark of per-cycle setup cost, and a taxonomy of data-dependent defects that mocks and synthetic seeds cannot catch. Developer productivity we leave to a pre-registered experiment. The scope is the operational (online transaction processing, OLTP) database of a transactional application.",
+   "comment": "",
+   "score": 42,
+   "cached": true
   }
  ]
 }
