@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 22:19",
+ "generated_at": "2026-12-10 23:17",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -17,17 +17,6 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "CPI全线符合预期，美股期指齐跌，纳指期货跌1%，博通涨2%，美债上涨",
-   "link": "https://wallstreetcn.com/articles/3787760",
-   "time": "2026-12-10 21:34",
-   "published_at": "2026-12-10T13:34:20+00:00",
-   "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。 周四，美股盘前，道指期货跌0.7%；标普500指数期货跌0.7%；纳斯达克100指数期货跌超1%。博通涨约2%，公司上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期。英伟达跌0.1%，此前英伟达压线补交第三季度10-Q季报。 美国国债延续涨势，10年期美债收益率下行1个基点至4.9",
-   "comment": "",
-   "score": 93
-  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -60,6 +49,17 @@
    "summary": "arXiv:2612.13771v1 Announce Type: new Abstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cache / vector database, hiding its latency while keeping GPU memory usage constant. Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens. Average accuracy drops by 0.3 percentage points. In exchange, across context lengths of 128k-10M, async attention reduces the attention decode latency by 1.9-4.9x (dense on GPU), 3.3-7.5x (sparse on GPU), and at least 52-124x (sparse on CPU).",
    "comment": "",
    "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "CPI全线符合预期，美元指数创1年半新高，美债上涨，标普跌0.7%，英伟达跌1.4%",
+   "link": "https://wallstreetcn.com/articles/3787760",
+   "time": "2026-12-10 22:46",
+   "published_at": "2026-12-10T14:46:25+00:00",
+   "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。 美股盘初，标普500指数跌0.72%，道琼斯工业指数跌0.84%，纳斯达克综合指数涨0.3%，纳斯达克100指数涨0.3%，半导体指数跌0.9%。 个股方面，英伟达跌1.4%。算力云概念股中，CoreWeave跌4%，Nebius集团跌5.6%。特斯拉、Meta、Anthropic至多涨2.2%。",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -152,11 +152,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "AI热潮撞上融资墙：英伟达造得出芯片，造不出钱",
-   "link": "https://wallstreetcn.com/articles/3787820",
-   "time": "2026-12-10 22:07",
-   "published_at": "2026-12-10T14:07:02+00:00",
-   "summary": "英伟达能造出支撑AI革命的芯片，却未必能为这场投资狂潮持续提供资金。当AI基础设施建设越来越依赖供应商担保和循环融资，融资链条的松动，可能比芯片短缺更早成为行业扩张的瓶颈。 据高盛分析， 英伟达参投的Nscale缩减数据中心建设，并据报在获取英伟达信用兜底方面出现延迟，这可能是供应商背书的AI融资模式开始失速的首个可见信号。 与此同时，英伟达披露的担保潜在敞口已升至1180亿美元，凸显其与下游AI",
+   "title": "12月加息已完全定价，摩根大通：日本央行下一次加息或在明年3月",
+   "link": "https://wallstreetcn.com/articles/3787797",
+   "time": "2026-12-10 18:55",
+   "published_at": "2026-12-10T10:55:19+00:00",
+   "summary": "日本央行新一轮加息周期远未结束，市场可能低估了日本利率的最终上行空间。 据摩根大通12月10日发布的报告，日本央行下周大概率加息25个基点，将政策利率上调至1.5%，但本轮加息的终点可能在2%以上。该行认为，日本央行的中性利率高于2%，而市场目前仍按照终端利率低于2%的水平定价。 这意味着，下周会议的关键已不是加不加息，而是日本央行如何引导市场理解后续政策路径。 目前市场对明年3月或4月再次加息已",
    "comment": "",
    "score": 44
   },
