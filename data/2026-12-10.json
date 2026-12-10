@@ -1,9 +1,9 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 09:23",
- "raw_total": 252,
+ "generated_at": "2026-12-10 10:26",
+ "raw_total": 222,
  "source_status": {
-  "华尔街见闻": "ok",
+  "华尔街见闻": "cached",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
@@ -18,39 +18,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储鹰派加息，美债全线走高但曲线趋平，有交易员称“这是历史性政策错误”",
-   "link": "https://wallstreetcn.com/articles/3787746",
-   "time": "2026-12-10 08:35",
-   "published_at": "2026-12-10T00:35:58+00:00",
-   "summary": "美联储宣布加息并释放强烈的鹰派信号，引发美国国债市场全线走高及收益率曲线显著趋平， 交易员押注美国央行正以牺牲经济增长为代价来遏制通胀 。 在最新公布的经济预期摘要中，美联储官员上调了未来的利率路径预期。 这导致各期限美债收益率集体下挫，基准十年期美债收益率跌破5%关口，下行近10个基点至4.95% 。市场动荡随之加剧，股票、外汇及大宗商品盘中均出现剧烈波动。 伴随长端美债领涨，两年期与五年期美债",
-   "comment": "",
-   "score": 79
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普抨击加息决定：美联储陷入“通胀焦虑症”",
-   "link": "https://wallstreetcn.com/articles/3787738",
-   "time": "2026-12-10 07:11",
-   "published_at": "2026-12-09T23:11:00+00:00",
-   "summary": "在美联储宣布上调基准利率并释放2027年进一步收紧货币政策的信号后，美国总统特朗普公开抨击该央行决策，并再次施压要求降息。 华尔街见闻提及 ，12月9日，美联储如期年内第二次加息25基点，暗示明年再加两三次，点阵图急剧转鹰。 美国总统特朗普随后迅速在社交媒体上做出回应， 指责美联储的紧缩举措正在阻碍美国经济增长。 特朗普明确表示， 美联储非但不应加息，反而应当下调利率，以降低美国的债务利息支出。 ",
-   "comment": "",
-   "score": 76
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "从英伟达手中快速抢占份额！博通上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期 | 财报见闻",
-   "link": "https://wallstreetcn.com/articles/3787735",
-   "time": "2026-12-10 09:12",
-   "published_at": "2026-12-10T01:12:32+00:00",
-   "summary": "博通第四财季将AI数据中心的巨额资本开支转化为实打实的收入，并在与英伟达的芯片主导权争夺中取得进展。除了定制芯片继续蚕食英伟达GPU的地盘，基础设施软件业务也在成为新的增量来源。 美东时间12月9日周三美股盘后，英伟达劲敌博通公布，截至2026年11月1日的公司2026财年第四财季，营收同比增长97%至354.4亿美元，不仅连续刷新单季营收纪录，也创将近十年最高单季增速，和每股收益（EPS）、AI",
-   "comment": "",
-   "score": 74
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment",
@@ -60,17 +27,6 @@
    "summary": "arXiv:2612.11730v1 Announce Type: new Abstract: Current geographic information systems rely on rigid, categorical metadata, failing to capture the atmospheric nuances that drive urban exploration. People navigate cities not by administrative labels, but by the alignment between ephemeral intent, a specific vibe or mood, and the experiential quality of a place. To bridge this semantic gap, we present VibeMap, an urban mapping system that centers retrieval on human intent. VibeMap fuses user-generated reviews, place photographs, and geographic context into a unified vector framework. It constructs atmosphere-oriented place representations via two-level Leiden community detection, enriches these with visual attributes from a vision-language model, and optimizes neighbourhood-level coherence through contrastive spatial learning. Users explore high-dimensional embeddings via an interactive Discovery Plane with automatically derived semantic axes. Evaluated on a 320-case adversarial benchmark over a 1,333-POI London corpus, VibeMap improves neighbourhood coherence from 0.621 to 0.758 and outperforms all baselines, including BM25 with hit rate at 10 of 10.6 percent versus 8.8 percent, and state-of-the-art dense retrievers, multilingual-e5-large and BGE-M3. Visual enrichment yields selective gains for visually distinctive categories, with Forest improving by 21 percentage points in hit rate at 10, while text-assigned vibe labels remain more robust for text-rich categories, including Historical, Active, and Relax.",
    "comment": "",
    "score": 72
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "“新美联储通讯社”：点阵图比市场预期鹰派，联储官员准备打更持久的抗通胀战",
-   "link": "https://wallstreetcn.com/articles/3787731",
-   "time": "2026-12-10 03:11",
-   "published_at": "2026-12-09T19:11:07+00:00",
-   "summary": "美联储本周会议如期加息25个基点，真正值得关注的是未来利率路径。有“新美联储通讯社”之称的记者Nick Timiraos指出，最新点阵图比市场预期更加鹰派，面对迟迟不退的通胀、人工智能（AI）投资热潮带来的需求支撑，以及企业可能进一步转嫁成本的风险，联储官员准备打一场更持久的抗通胀之战。 美东时间12月9日周三，美联储会后宣布三个月内第二次加息25个基点，获得联邦公开市场委员会（FOMC）12名委",
-   "comment": "",
-   "score": 64
   },
   {
    "group": "学术",
@@ -104,28 +60,6 @@
    "summary": "arXiv:2612.12994v1 Announce Type: new Abstract: Reverse $k$-nearest neighbor (R$k$NN) search retrieves all database objects for which a query $q$ lies among their $k$ nearest neighbors. Existing high-dimensional hybrid indexes rely on indirect original-space navigation and materialized reverse-neighbor lists, incurring substantial persistent memory and maintenance costs. In this paper, we investigate metric-topology decoupling for varying-$k$ R$k$NN search. We establish a shared order-statistic structure of power-distance fields induced by exact $k$-NN radii and derive a conditional $k$-invariant navigation residual bound, motivating the reuse of a single original-space proximity graph across different neighborhood sizes. Guided by this analysis, we present PDG, a compact single-graph index that combines direct full-dimensional L2 power-distance traversal with zero-fallback Bounded Monotonic Radius Compression (BMRC). PDG further supports sequential approximate interleaved insertions and logical deletions without maintaining reverse-neighbor lists. Experiments on million-scale benchmarks show that default PDG (BMRC-8bit) requires 4.2-5.2x less persistent auxiliary index space than tuned HRNN, achieves up to 2.09x its throughput on SIFT1M across varying-$k$ workloads (1.93x at $k=10$), and offers competitive space-throughput trade-offs across the remaining evaluated datasets. After 20,000 sequential interleaved updates, sampled affected-set audits yield over 99.6% mean recall, while Macro Recall remains within 0.03 percentage points of a fresh rebuild on the same post-update active set.",
    "comment": "",
    "score": 57
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Adobe大跌！Q4营收增超预期，全年AI收入翻逾三倍，但2027年指引逊于预期｜财报见闻",
-   "link": "https://wallstreetcn.com/articles/3787736",
-   "time": "2026-12-10 06:38",
-   "published_at": "2026-12-09T22:38:35+00:00",
-   "summary": "Adobe第四季度营收和调整后每股收益双双超过市场预期，全年营收创下纪录，AI原生产品收入更是同比增长逾三倍。然而，公司对2027财年的营收增长预期偏谨慎，尤其是核心创意订阅业务预计基本持平，加剧了市场对AI冲击传统软件商业模式的担忧。 美东时间周三，Adobe公布2026财年第四季度及全年业绩。财报显示， 公司当季营收达到68.66亿美元，同比增长11%，高于分析师预期的68.3亿美元；非GAA",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "沃什：通胀过高但并未恶化，美联储未落后于曲线，金融条件难言紧缩（附全文）",
-   "link": "https://wallstreetcn.com/articles/3787734",
-   "time": "2026-12-10 06:21",
-   "published_at": "2026-12-09T22:21:17+00:00",
-   "summary": "美联储12月利率决议全票通过加息25个基点至4.25%，美联储主席沃什重申抗击通胀的底线，并强硬捍卫货币政策独立性，明确表示当前美国经济依然强劲且整体金融条件难言紧缩。 此次加息是沃什接任主席以来的第二次收紧动作，此前市场已对此充分定价。最新发布的点阵图中位数显示，明年底联邦基金利率预期达到4.6%，外界据此解读2027年美联储可能还有两次加息空间。 12月9日，美联储主席沃什在随后新闻发布会上表",
-   "comment": "",
-   "score": 54
   },
   {
    "group": "学术",
@@ -213,7 +147,7 @@
    "published_at": "2026-12-09T22:30:00+00:00",
    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
    "comment": "",
-   "score": 44
+   "score": 43
   },
   {
    "group": "财经深度",
@@ -240,13 +174,24 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
+   "title": "These organizations are applying AI to climate and nature solutions",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+   "time": "2026-12-10 10:00",
+   "published_at": "2026-12-10T02:00:00+00:00",
+   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
    "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
    "time": "2026-12-10 01:00",
    "published_at": "2026-12-09T17:00:00+00:00",
    "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
    "comment": "",
-   "score": 33
+   "score": 32
   },
   {
    "group": "AI与数据",
@@ -272,17 +217,6 @@
   },
   {
    "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年11月份居民消费价格同比上涨0.6%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
-   "time": "2026-12-09 09:30",
-   "published_at": "2026-12-09T09:30:02+08:00",
-   "summary": "2026年11月份，全国居民消费价格同比上涨0.6%。其中，城市上涨0.7%，农村上涨0.6%；食品价格下降3.7%，非食品价格上涨1.6%；消费品价格上涨0.4%，服务价格上涨1.0%。1—11月平均，全国居民消费价格比上年同期上涨0.9%。 11月份，全国居民消费价格环比下降0.2%。其中，城市下降0.2%，农村下降0.1%；食品价格下降...",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "快讯",
    "source": "美联储货币政策",
    "title": "Federal Reserve issues FOMC statement",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -304,15 +238,15 @@
    "score": 24
   },
   {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
-   "time": "2026-12-09 09:30",
-   "published_at": "2026-12-09T09:30:01+08:00",
-   "summary": "2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产者购进价格上涨4.4%。 一、工业生产者价格同比变动情况 11月份，工业生产者出厂价格中，生产资料价格同比上涨6.8%，影...",
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
+   "link": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
+   "time": "2026-12-10 10:03",
+   "published_at": "2026-12-10T02:03:46+00:00",
+   "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
    "comment": "",
-   "score": 23
+   "score": 24
   },
   {
    "group": "快讯",
@@ -337,15 +271,15 @@
    "score": 23
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-   "time": "2026-12-08 02:00",
-   "published_at": "2026-12-07T18:00:00+00:00",
-   "summary": "Abstract intersecting boxes",
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年11月份居民消费价格同比上涨0.6%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
+   "time": "2026-12-09 09:30",
+   "published_at": "2026-12-09T09:30:02+08:00",
+   "summary": "2026年11月份，全国居民消费价格同比上涨0.6%。其中，城市上涨0.7%，农村上涨0.6%；食品价格下降3.7%，非食品价格上涨1.6%；消费品价格上涨0.4%，服务价格上涨1.0%。1—11月平均，全国居民消费价格比上年同期上涨0.9%。 11月份，全国居民消费价格环比下降0.2%。其中，城市下降0.2%，农村下降0.1%；食品价格下降...",
    "comment": "",
-   "score": 23
+   "score": 16
   },
   {
    "group": "财经深度",
@@ -359,15 +293,15 @@
    "score": 16
   },
   {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "Data Engineering Weekly #299",
-   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
-   "time": "2026-12-07 12:31",
-   "published_at": "2026-12-07T04:31:01+00:00",
-   "summary": "The Weekly Data Engineering Newsletter",
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+   "time": "2026-12-09 09:30",
+   "published_at": "2026-12-09T09:30:01+08:00",
+   "summary": "2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产者购进价格上涨4.4%。 一、工业生产者价格同比变动情况 11月份，工业生产者出厂价格中，生产资料价格同比上涨6.8%，影...",
    "comment": "",
-   "score": 16
+   "score": 15
   },
   {
    "group": "财经深度",
@@ -388,6 +322,17 @@
    "time": "2026-12-09 05:00",
    "published_at": "2026-12-08T21:00:47+00:00",
    "summary": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 15
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "Data Engineering Weekly #299",
+   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
+   "time": "2026-12-07 12:31",
+   "published_at": "2026-12-07T04:31:01+00:00",
+   "summary": "The Weekly Data Engineering Newsletter",
    "comment": "",
    "score": 15
   },
@@ -422,7 +367,7 @@
    "published_at": "2026-11-18T21:59:55+00:00",
    "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
    "comment": "",
-   "score": 5
+   "score": 4
   },
   {
    "group": "AI与数据",
@@ -458,15 +403,76 @@
    "score": -4
   },
   {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "How Open Is Open? Iceberg, Catalogs, and User Choice",
-   "link": "https://www.dataengineeringweekly.com/p/how-open-is-open-iceberg-catalogs",
-   "time": "2026-11-12 04:50",
-   "published_at": "2026-11-11T20:50:33+00:00",
-   "summary": "The next test of openness: giving users the freedom to choose engines, control their catalogs, and change providers.",
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储鹰派加息，美债全线走高但曲线趋平，有交易员称“这是历史性政策错误”",
+   "link": "https://wallstreetcn.com/articles/3787746",
+   "time": "2026-12-10 08:35",
+   "published_at": "2026-12-10T00:35:58+00:00",
+   "summary": "美联储宣布加息并释放强烈的鹰派信号，引发美国国债市场全线走高及收益率曲线显著趋平， 交易员押注美国央行正以牺牲经济增长为代价来遏制通胀 。 在最新公布的经济预期摘要中，美联储官员上调了未来的利率路径预期。 这导致各期限美债收益率集体下挫，基准十年期美债收益率跌破5%关口，下行近10个基点至4.95% 。市场动荡随之加剧，股票、外汇及大宗商品盘中均出现剧烈波动。 伴随长端美债领涨，两年期与五年期美债",
    "comment": "",
-   "score": -7
+   "score": 84,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "特朗普抨击加息决定：美联储陷入“通胀焦虑症”",
+   "link": "https://wallstreetcn.com/articles/3787738",
+   "time": "2026-12-10 07:11",
+   "published_at": "2026-12-09T23:11:00+00:00",
+   "summary": "在美联储宣布上调基准利率并释放2027年进一步收紧货币政策的信号后，美国总统特朗普公开抨击该央行决策，并再次施压要求降息。 华尔街见闻提及 ，12月9日，美联储如期年内第二次加息25基点，暗示明年再加两三次，点阵图急剧转鹰。 美国总统特朗普随后迅速在社交媒体上做出回应， 指责美联储的紧缩举措正在阻碍美国经济增长。 特朗普明确表示， 美联储非但不应加息，反而应当下调利率，以降低美国的债务利息支出。 ",
+   "comment": "",
+   "score": 83,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "从英伟达手中快速抢占份额！博通上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期 | 财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787735",
+   "time": "2026-12-10 09:12",
+   "published_at": "2026-12-10T01:12:32+00:00",
+   "summary": "博通第四财季将AI数据中心的巨额资本开支转化为实打实的收入，并在与英伟达的芯片主导权争夺中取得进展。除了定制芯片继续蚕食英伟达GPU的地盘，基础设施软件业务也在成为新的增量来源。 美东时间12月9日周三美股盘后，英伟达劲敌博通公布，截至2026年11月1日的公司2026财年第四财季，营收同比增长97%至354.4亿美元，不仅连续刷新单季营收纪录，也创将近十年最高单季增速，和每股收益（EPS）、AI",
+   "comment": "",
+   "score": 72,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "“新美联储通讯社”：点阵图比市场预期鹰派，联储官员准备打更持久的抗通胀战",
+   "link": "https://wallstreetcn.com/articles/3787731",
+   "time": "2026-12-10 03:11",
+   "published_at": "2026-12-09T19:11:07+00:00",
+   "summary": "美联储本周会议如期加息25个基点，真正值得关注的是未来利率路径。有“新美联储通讯社”之称的记者Nick Timiraos指出，最新点阵图比市场预期更加鹰派，面对迟迟不退的通胀、人工智能（AI）投资热潮带来的需求支撑，以及企业可能进一步转嫁成本的风险，联储官员准备打一场更持久的抗通胀之战。 美东时间12月9日周三，美联储会后宣布三个月内第二次加息25个基点，获得联邦公开市场委员会（FOMC）12名委",
+   "comment": "",
+   "score": 71,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Adobe大跌！Q4营收增超预期，全年AI收入翻逾三倍，但2027年指引逊于预期｜财报见闻",
+   "link": "https://wallstreetcn.com/articles/3787736",
+   "time": "2026-12-10 06:38",
+   "published_at": "2026-12-09T22:38:35+00:00",
+   "summary": "Adobe第四季度营收和调整后每股收益双双超过市场预期，全年营收创下纪录，AI原生产品收入更是同比增长逾三倍。然而，公司对2027财年的营收增长预期偏谨慎，尤其是核心创意订阅业务预计基本持平，加剧了市场对AI冲击传统软件商业模式的担忧。 美东时间周三，Adobe公布2026财年第四季度及全年业绩。财报显示， 公司当季营收达到68.66亿美元，同比增长11%，高于分析师预期的68.3亿美元；非GAA",
+   "comment": "",
+   "score": 60,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "沃什：通胀过高但并未恶化，美联储未落后于曲线，金融条件难言紧缩（附全文）",
+   "link": "https://wallstreetcn.com/articles/3787734",
+   "time": "2026-12-10 06:21",
+   "published_at": "2026-12-09T22:21:17+00:00",
+   "summary": "美联储12月利率决议全票通过加息25个基点至4.25%，美联储主席沃什重申抗击通胀的底线，并强硬捍卫货币政策独立性，明确表示当前美国经济依然强劲且整体金融条件难言紧缩。 此次加息是沃什接任主席以来的第二次收紧动作，此前市场已对此充分定价。最新发布的点阵图中位数显示，明年底联邦基金利率预期达到4.6%，外界据此解读2027年美联储可能还有两次加息空间。 12月9日，美联储主席沃什在随后新闻发布会上表",
+   "comment": "",
+   "score": 59,
+   "cached": true
   }
  ]
 }
