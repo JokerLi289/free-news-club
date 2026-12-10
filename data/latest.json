@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 11:22",
+ "generated_at": "2026-12-10 12:21",
  "raw_total": 252,
  "source_status": {
   "华尔街见闻": "ok",
@@ -40,17 +40,6 @@
    "score": 74
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股双创指数大涨，创业板涨4%，科创50飙涨6%，算力硬件爆发，恒科指涨2%，AI大模型股股反弹",
-   "link": "https://wallstreetcn.com/articles/3787757",
-   "time": "2026-12-10 10:57",
-   "published_at": "2026-12-10T02:57:47+00:00",
-   "summary": "12月10日，A股早盘集体高开，三大股指盘初齐涨，深成指涨近1%，创业板大涨超3%，半导体产业链、存储芯片、光模块、电路板等算力硬件爆发，科创50狂飙超6%。白酒、饮料、餐饮旅游等大消费股拉升，银行、海运、油气、煤炭等陷入调整。 港股早盘走高，恒指、恒科指盘初双双上涨，恒科指涨近2%，权重科网股多数反弹，芯片、光模块、光芯片等科技股上涨，AI大模型股集体反弹，MINIMAX涨近5%。债市方面，国债",
-   "comment": "",
-   "score": 72
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Atmosphere-Aware Place Discovery: Semantic Urban Mapping with Multimodal Vibe Enrichment",
@@ -70,7 +59,7 @@
    "published_at": "2026-12-10T01:25:40+00:00",
    "summary": "博通管理层在会上不仅大幅上调了2027年的AI业务营收指引，并强调定制芯片XPU正加速夺取商用GPU市场。 华尔街见闻提及 ，美东时间12月9日周三美股盘后，博通公布，截至2026年11月1日的公司2026财年第四财季，营收同比增长97%至354.4亿美元，AI半导体收入同比大增245%，继续成为公司增长的核心引擎。 随后电话会上，博通总裁兼CEO Hock Tan表示， AI芯片需求持续超过公司",
    "comment": "",
-   "score": 68
+   "score": 64
   },
   {
    "group": "快讯",
@@ -81,7 +70,7 @@
    "published_at": "2026-12-10T01:12:32+00:00",
    "summary": "博通第四财季将AI数据中心的巨额资本开支转化为实打实的收入，并在与英伟达的芯片主导权争夺中取得进展。除了定制芯片继续蚕食英伟达GPU的地盘，基础设施软件业务也在成为新的增量来源。 美东时间12月9日周三美股盘后，英伟达劲敌博通公布，截至2026年11月1日的公司2026财年第四财季，营收同比增长97%至354.4亿美元，不仅连续刷新单季营收纪录，也创将近十年最高单季增速，和每股收益（EPS）、AI",
    "comment": "",
-   "score": 67
+   "score": 64
   },
   {
    "group": "快讯",
@@ -115,6 +104,17 @@
    "summary": "arXiv:2612.11756v1 Announce Type: new Abstract: Coding agents can now build database-backed applications from written specifications. Existing benchmarks, however, grade either user-visible workflows or schema resemblance to a reference, leaving business logic and data integrity untested. We present NL2FullStack, a benchmark for data modeling and full-stack application generation from natural language. Given a business brief and an engineering contract, an agent must build a bootable Node/Express application on PostgreSQL whose backend implements the required workflows and whose database enforces the stated rules. Grading is deterministic, uses no LLM judge, and runs in three tiers covering database integrity, backend business logic, and interface wiring. Across 89 tasks with five attempts each, pass rates range from 33.5% (DeepSeek V4 Pro) to 67.6% (Claude Opus 4.8). Every model passes the database tier on 87-96% of attempts and the top three pass the interface tier on 89-93%. The separation of model performance comes from the backend tier, where pass rates range from 51% to 74%. The dominant backend failure is over-strictness. Every model rejects valid writes more often than it accepts invalid ones (2-9% against 1-3% of write probes), most often by enforcing a constraint the contract does not state. We release nine tasks with the grader, agent harness, and every graded attempt publicly, and hold out eighty as a private evaluation set.",
    "comment": "",
    "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储预测明年加息2次？花旗：不，降息3次！",
+   "link": "https://wallstreetcn.com/articles/3787761",
+   "time": "2026-12-10 11:17",
+   "published_at": "2026-12-10T03:17:11+00:00",
+   "summary": "美联储用一份鹰派点阵图，对市场与卖方机构的利率路径预期做出了回应。而花旗在前一天发布的2027年展望给出了几乎相反的判断：一月份最后一次加息，随后6月、9月、11月连续三次降息。两者对核心PCE的预测只差0.1个百分点，对利率路径的判断却相差整整100个基点。 在12月9日的议息会议上，美联储一致投票决定加息25个基点，将联邦基金利率目标区间上调至4.00%–4.25%。点阵图中位数显示，2027",
+   "comment": "",
+   "score": 59
   },
   {
    "group": "学术",
