@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 23:17",
+ "generated_at": "2026-12-11 00:18",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -40,6 +40,17 @@
    "score": 62
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "CPI全线符合预期，美元指数创1年半新高，金银下跌，美债上涨，美股下跌",
+   "link": "https://wallstreetcn.com/articles/3787760",
+   "time": "2026-12-10 22:46",
+   "published_at": "2026-12-10T14:46:25+00:00",
+   "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，美国CPI数据符合预期，服务价格仍具粘性，显示核心通胀压力尚未明显缓解。全球风险资产在短暂的乐观情绪后迅速转向谨慎。 美股盘中，标普500指数跌超1%，刷新日低。道指跌877点，跌幅超过1.7%，纳指跌0.6%，纳斯达克100指数跌0.7%，半导体指数跌1.3%，银行指数跌0.7%，生物科技指数跌1.7%，小盘股指跌1%。 个股方面，英伟达跌",
+   "comment": "",
+   "score": 58
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Async Attention",
@@ -49,17 +60,6 @@
    "summary": "arXiv:2612.13771v1 Announce Type: new Abstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cache / vector database, hiding its latency while keeping GPU memory usage constant. Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens. Average accuracy drops by 0.3 percentage points. In exchange, across context lengths of 128k-10M, async attention reduces the attention decode latency by 1.9-4.9x (dense on GPU), 3.3-7.5x (sparse on GPU), and at least 52-124x (sparse on CPU).",
    "comment": "",
    "score": 57
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "CPI全线符合预期，美元指数创1年半新高，美债上涨，标普跌0.7%，英伟达跌1.4%",
-   "link": "https://wallstreetcn.com/articles/3787760",
-   "time": "2026-12-10 22:46",
-   "published_at": "2026-12-10T14:46:25+00:00",
-   "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。 美股盘初，标普500指数跌0.72%，道琼斯工业指数跌0.84%，纳斯达克综合指数涨0.3%，纳斯达克100指数涨0.3%，半导体指数跌0.9%。 个股方面，英伟达跌1.4%。算力云概念股中，CoreWeave跌4%，Nebius集团跌5.6%。特斯拉、Meta、Anthropic至多涨2.2%。",
-   "comment": "",
-   "score": 54
   },
   {
    "group": "快讯",
@@ -91,17 +91,6 @@
    "time": "2026-12-10 18:26",
    "published_at": "2026-12-10T10:26:33+00:00",
    "summary": "美联储正在为一场更持久的抗通胀之战做准备，但继续加息可能让美国经济付出更大代价。人工智能投资热潮支撑着强劲需求，通胀迟迟未能回到目标水平，迫使美联储重新考虑收紧政策的力度，而如何避免加息冲击股市、信贷和就业，将成为沃什明年面临的最大考验。 据《华尔街日报》记者、有“新美联储通讯社”之称的Nick Timiraos分析，美联储周三全票通过加息25个基点，9月也曾全票通过加息。更值得关注的是，最新利率",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储“超预期鹰派”，下一步是“1月和3月连续加息”？野村：不可能",
-   "link": "https://wallstreetcn.com/articles/3787774",
-   "time": "2026-12-10 14:57",
-   "published_at": "2026-12-10T06:57:17+00:00",
-   "summary": "野村认为，尽管最新的联邦公开市场委员会（FOMC）会议展现出鹰派基调，但这并未超出市场此前的充分定价，美联储在1月和3月连续加息的概率微乎其微。 据追风交易台最新消息，野村分析师Naka Matsuzawa表示， FOMC会议结束后，美国国债收益率与美元双双下跌，表明利率市场在会前对美联储的鹰派程度定价过高。目前，市场定价显示1月和3月加息的概率高达70%至80%，但会议结果并未提供支持连续加息的",
    "comment": "",
    "score": 54
   },
@@ -203,6 +192,17 @@
    "summary": "arXiv:2612.13758v1 Announce Type: new Abstract: Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise. Yet multi-year glacier mass-balance forecasting remains difficult because in situ observations are sparse and geographically biased. We present PIKA, a compact Physics-Informed Koopman Autoencoder that predicts five years of annual glacier mass balance from historical observations, climate variables, and glacier attributes, without satellite imagery. Across a global benchmark of 121 glaciers, PIKA achieves performance comparable to a standard LSTM while using roughly one-ninth as many parameters. It also provides conformally calibrated prediction intervals and exposes a bounded latent memory with an interpretable timescale of about 3.5 years. Seed-paired ablations do not resolve an IID accuracy advantage for any individual component. Instead, we suggest that the model's compact, structured design provides stability and interpretability without requiring a large recurrent network, while sparse in situ observations remain the main limitation on multi-year forecasting. These findings show that lightweight models trained on standard observational and climate data can provide transparent forecasts with calibrated uncertainty, offering a practical foundation for long-term water and energy planning as observational records expand.",
    "comment": "",
    "score": 43
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI热潮撞上融资墙：英伟达造得出芯片，造不出钱",
+   "link": "https://wallstreetcn.com/articles/3787820",
+   "time": "2026-12-10 22:07",
+   "published_at": "2026-12-10T14:07:02+00:00",
+   "summary": "英伟达能造出支撑AI革命的芯片，却未必能为这场投资狂潮持续提供资金。当AI基础设施建设越来越依赖供应商担保和循环融资，融资链条的松动，可能比芯片短缺更早成为行业扩张的瓶颈。 据高盛分析， 英伟达参投的Nscale缩减数据中心建设，并据报在获取英伟达信用兜底方面出现延迟，这可能是供应商背书的AI融资模式开始失速的首个可见信号。 与此同时，英伟达披露的担保潜在敞口已升至1180亿美元，凸显其与下游AI",
+   "comment": "",
+   "score": 37
   },
   {
    "group": "财经深度",
