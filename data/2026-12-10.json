@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 17:20",
+ "generated_at": "2026-12-10 18:18",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -26,7 +26,7 @@
    "published_at": "2026-12-10T09:09:16+00:00",
    "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。 周四，美股盘前，道指期货跌0.7%；标普500指数期货跌0.7%；纳斯达克100指数期货跌超1%。博通涨约2%，公司上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期。英伟达跌0.1%，此前英伟达压线补交第三季度10-Q季报。 美国国债延续涨势，10年期美债收益率下行1个基点至4.9",
    "comment": "",
-   "score": 93
+   "score": 91
   },
   {
    "group": "快讯",
@@ -36,17 +36,6 @@
    "time": "2026-12-10 08:35",
    "published_at": "2026-12-10T00:35:58+00:00",
    "summary": "美联储宣布加息并释放强烈的鹰派信号，引发美国国债市场全线走高及收益率曲线显著趋平， 交易员押注美国央行正以牺牲经济增长为代价来遏制通胀 。 在最新公布的经济预期摘要中，美联储官员上调了未来的利率路径预期。 这导致各期限美债收益率集体下挫，基准十年期美债收益率跌破5%关口，下行近10个基点至4.95% 。市场动荡随之加剧，股票、外汇及大宗商品盘中均出现剧烈波动。 伴随长端美债领涨，两年期与五年期美债",
-   "comment": "",
-   "score": 74
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普抨击加息决定：美联储陷入“通胀焦虑症”",
-   "link": "https://wallstreetcn.com/articles/3787738",
-   "time": "2026-12-10 07:11",
-   "published_at": "2026-12-09T23:11:00+00:00",
-   "summary": "在美联储宣布上调基准利率并释放2027年进一步收紧货币政策的信号后，美国总统特朗普公开抨击该央行决策，并再次施压要求降息。 华尔街见闻提及 ，12月9日，美联储如期年内第二次加息25基点，暗示明年再加两三次，点阵图急剧转鹰。 美国总统特朗普随后迅速在社交媒体上做出回应， 指责美联储的紧缩举措正在阻碍美国经济增长。 特朗普明确表示， 美联储非但不应加息，反而应当下调利率，以降低美国的债务利息支出。 ",
    "comment": "",
    "score": 74
   },
@@ -70,7 +59,7 @@
    "published_at": "2026-12-10T06:53:30+00:00",
    "summary": "美国11月CPI数据将于北京时间周四晚上21:30公布。在美联储刚刚完成一次鹰派加息之后，这份通胀报告被华尔街普遍视为本周真正的“决定性事件”，其重要性甚至超过议息会议本身。 据彭博调查， 市场共识预期11月整体CPI环比下降0.1%，低于10月的+0.35%，主要受汽油价格大幅回落拖累。 若兑现，这将是6月（-0.42%）以来最弱的月度读数。核心CPI预期环比上涨0.2%（分项调查隐含0.22%",
    "comment": "",
-   "score": 67
+   "score": 65
   },
   {
    "group": "快讯",
@@ -104,6 +93,17 @@
    "summary": "arXiv:2612.13739v1 Announce Type: new Abstract: Database kernels continuously incorporate new built-in functions to support diverse applications. Synthesizing these native functions is highly complex, as it requires identifying multiple internal units, placing them in the correct source files, and reusing specific internal references. Although recent advancement in LLM-based coding agent frameworks (harnesses) exhibit superior capability, they are typically general-purpose and struggle with the massive and highly coupled database kernel repositories. To address this, we demonstrate DBCooker, a database kernel-specialized coding agent harness. DBCooker offers three core functionalities: (1) Kernel Dependency Inspector, which enables users to inspect internal units and cross-file references via hybrid declaration collection, distinctive unit identification, and cross-unit reference analysis; (2) Interactive Synthesis Planner, which constructs high-level implementation plans through progressive code synthesis and three-stage code validation, allowing developers to verify and refine plans before execution; and (3) Progressive Debugging Workspace, which integrates with database-specific pipelines to provide efficient feedback and adaptive repair, powered by techniques such as operation-as-tool abstraction and memory-augmented orchestration. Conference attendees will experience how DBCooker seamlessly transforms high-level SQL function requests into validated, kernel-ready code for mainstream databases (e.g., SQLite, PostgreSQL, DuckDB). Please refer to source code available at: https://github.com/OpenDataBox/OpenCook",
    "comment": "",
    "score": 62
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储“超预期鹰派”，下一步是“1月和3月连续加息”？野村：不可能",
+   "link": "https://wallstreetcn.com/articles/3787774",
+   "time": "2026-12-10 14:57",
+   "published_at": "2026-12-10T06:57:17+00:00",
+   "summary": "野村认为，尽管最新的联邦公开市场委员会（FOMC）会议展现出鹰派基调，但这并未超出市场此前的充分定价，美联储在1月和3月连续加息的概率微乎其微。 据追风交易台最新消息，野村分析师Naka Matsuzawa表示， FOMC会议结束后，美国国债收益率与美元双双下跌，表明利率市场在会前对美联储的鹰派程度定价过高。目前，市场定价显示1月和3月加息的概率高达70%至80%，但会议结果并未提供支持连续加息的",
+   "comment": "",
+   "score": 57
   },
   {
    "group": "学术",
