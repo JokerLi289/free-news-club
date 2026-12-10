@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 05:17",
+ "generated_at": "2026-12-11 06:17",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -26,7 +26,7 @@
    "published_at": "2026-12-10T21:11:21+00:00",
    "summary": "美国11月CPI报告公布后，有“新美联储通讯社”之称的记者Nick Timiraos给出了一个明确判断：这份报告不会改变美联储对明年1月再次加息的判断。 Timiraos在美东时间10日周四发表的评论文章中指出，整体CPI回落主要由汽油价格下跌推动，剔除食品和能源后的通胀改善幅度有限；更重要的是，单月数据不足以扭转通胀走势，更难以动摇美联储前一天刚刚释放出的鹰派政策信号。 Timiraos认为，市",
    "comment": "",
-   "score": 72
+   "score": 70
   },
   {
    "group": "学术",
@@ -42,13 +42,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "特朗普直呼“离谱”！将美股下跌归咎于美联储，批评沃什不愿与理事会交锋以降低利率",
+   "title": "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储",
    "link": "https://wallstreetcn.com/articles/3787832",
    "time": "2026-12-11 05:22",
    "published_at": "2026-12-10T21:22:08+00:00",
    "summary": "美联储本周顶住白宫施压，12比0全票通过今年第二次加息。 特朗普随即将矛头转向其亲自提名的主席沃什，指责他不敢对抗其他政策委员以争取降息。这是特朗普对沃什最直接、最具体的一次公开批评。特朗普还将股市的下跌归咎于美联储。 特朗普周四对记者表示，沃什\"不愿意挑战委员会\"，尽管他补充称沃什是\"好人\"，\"我大概也料到他会这样做，但他不应该这样\"。 同日晚些时候，特朗普还在社交平台发文称： 美联储理事会刚刚",
    "comment": "",
-   "score": 64
+   "score": 62
   },
   {
    "group": "学术",
@@ -70,7 +70,7 @@
    "published_at": "2026-12-10T21:11:08+00:00",
    "summary": "美国11月CPI通胀数据整体降温，但华尔街并未放松警惕。市场人士认为，单月数据不足以证明潜在通胀压力已经消退，美联储仍有必要保持抗通胀的警觉。 美国劳工统计局（BLS）于9日周四公布，11月整体CPI由10月的环比涨0.4%转为环比负增长、环比降0.1%，为6月以来首次环比下降，同比则涨3.7%；剔除食品和能源价格的核心CPI环比上涨0.2%、较10月涨幅0.3%放缓，为四个月来最小环比涨幅，同比",
    "comment": "",
-   "score": 61
+   "score": 59
   },
   {
    "group": "学术",
@@ -218,11 +218,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-   "link": "https://latent.space/p/decision-models-security/",
-   "time": "2026-12-10 22:00",
-   "published_at": "2026-12-10T14:00:00+00:00",
-   "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "link": "https://latent.space/p/lovable/",
+   "time": "2026-12-11 05:51",
+   "published_at": "2026-12-10T21:51:50+00:00",
+   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable c",
    "comment": "",
    "score": 34
   },
@@ -236,6 +236,17 @@
    "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
    "comment": "",
    "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+   "link": "https://latent.space/p/decision-models-security/",
+   "time": "2026-12-10 22:00",
+   "published_at": "2026-12-10T14:00:00+00:00",
+   "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+   "comment": "",
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -278,17 +289,6 @@
    "time": "2026-12-11 04:38",
    "published_at": "2026-12-10T20:38:19+00:00",
    "summary": "At what point in time does it make more sense to contribute to your 401(k) pretax versus Roth? Is there a certain tax bracket that the break even just doesn't make sense anymore to do Roth? The post P",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Nano Banana 3: Editability is All You Need",
-   "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-   "time": "2026-12-09 20:07",
-   "published_at": "2026-12-09T12:07:44+00:00",
-   "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
    "comment": "",
    "score": 24
   },
