@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 00:18",
+ "generated_at": "2026-12-11 01:18",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -239,17 +239,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
-   "time": "2026-12-10 01:00",
-   "published_at": "2026-12-09T17:00:00+00:00",
-   "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
-   "comment": "",
-   "score": 32
-  },
-  {
-   "group": "AI与数据",
    "source": "Latent Space",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
    "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
@@ -311,6 +300,17 @@
    "time": "2026-12-10 10:03",
    "published_at": "2026-12-10T02:03:46+00:00",
    "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+   "time": "2026-12-10 01:00",
+   "published_at": "2026-12-09T17:00:00+00:00",
+   "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
    "comment": "",
    "score": 24
   },
