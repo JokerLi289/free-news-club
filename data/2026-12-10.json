@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 18:18",
+ "generated_at": "2026-12-10 19:17",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -26,18 +26,7 @@
    "published_at": "2026-12-10T09:09:16+00:00",
    "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。 周四，美股盘前，道指期货跌0.7%；标普500指数期货跌0.7%；纳斯达克100指数期货跌超1%。博通涨约2%，公司上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期。英伟达跌0.1%，此前英伟达压线补交第三季度10-Q季报。 美国国债延续涨势，10年期美债收益率下行1个基点至4.9",
    "comment": "",
-   "score": 91
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储鹰派加息，美债全线走高但曲线趋平，有交易员称“这是历史性政策错误”",
-   "link": "https://wallstreetcn.com/articles/3787746",
-   "time": "2026-12-10 08:35",
-   "published_at": "2026-12-10T00:35:58+00:00",
-   "summary": "美联储宣布加息并释放强烈的鹰派信号，引发美国国债市场全线走高及收益率曲线显著趋平， 交易员押注美国央行正以牺牲经济增长为代价来遏制通胀 。 在最新公布的经济预期摘要中，美联储官员上调了未来的利率路径预期。 这导致各期限美债收益率集体下挫，基准十年期美债收益率跌破5%关口，下行近10个基点至4.95% 。市场动荡随之加剧，股票、外汇及大宗商品盘中均出现剧烈波动。 伴随长端美债领涨，两年期与五年期美债",
-   "comment": "",
-   "score": 74
+   "score": 85
   },
   {
    "group": "学术",
@@ -59,7 +48,7 @@
    "published_at": "2026-12-10T06:53:30+00:00",
    "summary": "美国11月CPI数据将于北京时间周四晚上21:30公布。在美联储刚刚完成一次鹰派加息之后，这份通胀报告被华尔街普遍视为本周真正的“决定性事件”，其重要性甚至超过议息会议本身。 据彭博调查， 市场共识预期11月整体CPI环比下降0.1%，低于10月的+0.35%，主要受汽油价格大幅回落拖累。 若兑现，这将是6月（-0.42%）以来最弱的月度读数。核心CPI预期环比上涨0.2%（分项调查隐含0.22%",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "快讯",
@@ -97,13 +86,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美联储“超预期鹰派”，下一步是“1月和3月连续加息”？野村：不可能",
-   "link": "https://wallstreetcn.com/articles/3787774",
-   "time": "2026-12-10 14:57",
-   "published_at": "2026-12-10T06:57:17+00:00",
-   "summary": "野村认为，尽管最新的联邦公开市场委员会（FOMC）会议展现出鹰派基调，但这并未超出市场此前的充分定价，美联储在1月和3月连续加息的概率微乎其微。 据追风交易台最新消息，野村分析师Naka Matsuzawa表示， FOMC会议结束后，美国国债收益率与美元双双下跌，表明利率市场在会前对美联储的鹰派程度定价过高。目前，市场定价显示1月和3月加息的概率高达70%至80%，但会议结果并未提供支持连续加息的",
+   "title": "“新美联储通讯社”：沃什明年将面临艰难抉择，继续加息可能引爆股市与信贷风险",
+   "link": "https://wallstreetcn.com/articles/3787793",
+   "time": "2026-12-10 18:26",
+   "published_at": "2026-12-10T10:26:33+00:00",
+   "summary": "美联储正在为一场更持久的抗通胀之战做准备，但继续加息可能让美国经济付出更大代价。人工智能投资热潮支撑着强劲需求，通胀迟迟未能回到目标水平，迫使美联储重新考虑收紧政策的力度，而如何避免加息冲击股市、信贷和就业，将成为沃什明年面临的最大考验。 据《华尔街日报》记者、有“新美联储通讯社”之称的Nick Timiraos分析，美联储周三全票通过加息25个基点，9月也曾全票通过加息。更值得关注的是，最新利率",
    "comment": "",
-   "score": 57
+   "score": 59
   },
   {
    "group": "学术",
@@ -115,6 +104,17 @@
    "summary": "arXiv:2612.13771v1 Announce Type: new Abstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cache / vector database, hiding its latency while keeping GPU memory usage constant. Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens. Average accuracy drops by 0.3 percentage points. In exchange, across context lengths of 128k-10M, async attention reduces the attention decode latency by 1.9-4.9x (dense on GPU), 3.3-7.5x (sparse on GPU), and at least 52-124x (sparse on CPU).",
    "comment": "",
    "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储“超预期鹰派”，下一步是“1月和3月连续加息”？野村：不可能",
+   "link": "https://wallstreetcn.com/articles/3787774",
+   "time": "2026-12-10 14:57",
+   "published_at": "2026-12-10T06:57:17+00:00",
+   "summary": "野村认为，尽管最新的联邦公开市场委员会（FOMC）会议展现出鹰派基调，但这并未超出市场此前的充分定价，美联储在1月和3月连续加息的概率微乎其微。 据追风交易台最新消息，野村分析师Naka Matsuzawa表示， FOMC会议结束后，美国国债收益率与美元双双下跌，表明利率市场在会前对美联储的鹰派程度定价过高。目前，市场定价显示1月和3月加息的概率高达70%至80%，但会议结果并未提供支持连续加息的",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "学术",
@@ -216,17 +216,6 @@
    "score": 43
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "iOS and AI, The App Inversion, AI Abstraction",
-   "link": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
-   "time": "2026-12-09 19:00",
-   "published_at": "2026-12-09T11:00:00+00:00",
-   "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "These organizations are applying AI to climate and nature solutions",
@@ -271,6 +260,17 @@
    "score": 26
   },
   {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "iOS and AI, The App Inversion, AI Abstraction",
+   "link": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+   "time": "2026-12-09 19:00",
+   "published_at": "2026-12-09T11:00:00+00:00",
+   "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+   "comment": "",
+   "score": 25
+  },
+  {
    "group": "快讯",
    "source": "美联储货币政策",
    "title": "Federal Reserve issues FOMC statement",
@@ -284,11 +284,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-   "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
-   "time": "2026-12-07 19:00",
-   "published_at": "2026-12-07T11:00:00+00:00",
-   "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
+   "title": "An Interview With Mark Gurman About Covering Apple’s Past and Future",
+   "link": "https://stratechery.com/2026/an-interview-with-mark-gurman-about-covering-apples-past-and-future/",
+   "time": "2026-12-10 19:00",
+   "published_at": "2026-12-10T11:00:00+00:00",
+   "summary": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him",
    "comment": "",
    "score": 24
   },
@@ -328,11 +328,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "2026.49: Agent Questions",
-   "link": "https://stratechery.com/2026/agent-questions/",
-   "time": "2026-12-05 02:00",
-   "published_at": "2026-12-04T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of November 30, 2026, including commerce and definitions, Amazon's full stack approach, and purges and politics.",
+   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
+   "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
+   "time": "2026-12-07 19:00",
+   "published_at": "2026-12-07T11:00:00+00:00",
+   "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
    "comment": "",
    "score": 23
   },
