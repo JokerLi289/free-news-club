@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 16:23",
+ "generated_at": "2026-12-10 17:20",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -20,13 +20,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "今晚CPI考验市场，美股期货走弱，纳指期货跌1.1%，美债上涨，黄金跌超1%",
+   "title": "今晚CPI考验市场，美股期指齐跌，纳指期货跌1%，博通涨2%，美债上涨",
    "link": "https://wallstreetcn.com/articles/3787760",
-   "time": "2026-12-10 16:14",
-   "published_at": "2026-12-10T08:14:58+00:00",
-   "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。 周四，美股期货走弱，纳斯达克100指数期货转跌1.1%；MSCI亚太股指早盘涨幅收窄至0.5%。美国国债延续涨势，10年期美债收益率下行1个基点至4.94%。沃什的言论令投资者相信，通胀有望在无需大幅进一步紧缩的情况下得到控制。 日经225指数收盘上涨0.8%，报59814.04点。日本东证指数收",
+   "time": "2026-12-10 17:09",
+   "published_at": "2026-12-10T09:09:16+00:00",
+   "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。 周四，美股盘前，道指期货跌0.7%；标普500指数期货跌0.7%；纳斯达克100指数期货跌超1%。博通涨约2%，公司上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期。英伟达跌0.1%，此前英伟达压线补交第三季度10-Q季报。 美国国债延续涨势，10年期美债收益率下行1个基点至4.9",
    "comment": "",
-   "score": 74
+   "score": 93
   },
   {
    "group": "快讯",
@@ -51,17 +51,6 @@
    "score": 74
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "今晚，美国CPI有望降温，但难扭转1月加息预期？",
-   "link": "https://wallstreetcn.com/articles/3787773",
-   "time": "2026-12-10 14:53",
-   "published_at": "2026-12-10T06:53:30+00:00",
-   "summary": "美国11月CPI数据将于北京时间周四晚上21:30公布。在美联储刚刚完成一次鹰派加息之后，这份通胀报告被华尔街普遍视为本周真正的“决定性事件”，其重要性甚至超过议息会议本身。 据彭博调查， 市场共识预期11月整体CPI环比下降0.1%，低于10月的+0.35%，主要受汽油价格大幅回落拖累。 若兑现，这将是6月（-0.42%）以来最弱的月度读数。核心CPI预期环比上涨0.2%（分项调查隐含0.22%",
-   "comment": "",
-   "score": 70
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries",
@@ -71,6 +60,17 @@
    "summary": "arXiv:2612.14076v1 Announce Type: cross Abstract: Approximate nearest-neighbour indexes are usually compared at a recall target, although applications see the retrieval quality of the final ranking; on code search, recall misjudged that quality in both directions (exploratory). We therefore hold each system to its fastest configuration that keeps 99% of exact-search MRR@10 or nDCG@10 on development queries by a bootstrap lower bound, frozen before any held-out query runs; this selects configurations and guarantees nothing for new queries. Our system, sweet-ANN from the open-source sweet-search engine, finds candidates with binary codes (an exact scan up to 150k vectors, an HNSW walk above) and rescores them. It is compared with six libraries (FAISS, USearch, hnswlib, ScaNN, DiskANN and Intel SVS) on five x86 and ARM CPUs, one query at a time on one core. In a pre-registered replication on two fresh sets of 0.5M and 1M vectors, with one embedding model and three cloud CPUs, it was faster than the dev-fastest library in all six latency tests under the declared page-fault rule (1.45-2.83x), also with the index preloaded (post hoc). Faster and non-inferior together held in three of six tests, all on MS MARCO; on CQADupStack neither our system nor the selected libraries kept 99% by the held-out bound. The harness, frozen configurations and records are released.",
    "comment": "",
    "score": 68
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "今晚，美国CPI有望降温，但难扭转1月加息预期？",
+   "link": "https://wallstreetcn.com/articles/3787773",
+   "time": "2026-12-10 14:53",
+   "published_at": "2026-12-10T06:53:30+00:00",
+   "summary": "美国11月CPI数据将于北京时间周四晚上21:30公布。在美联储刚刚完成一次鹰派加息之后，这份通胀报告被华尔街普遍视为本周真正的“决定性事件”，其重要性甚至超过议息会议本身。 据彭博调查， 市场共识预期11月整体CPI环比下降0.1%，低于10月的+0.35%，主要受汽油价格大幅回落拖累。 若兑现，这将是6月（-0.42%）以来最弱的月度读数。核心CPI预期环比上涨0.2%（分项调查隐含0.22%",
+   "comment": "",
+   "score": 67
   },
   {
    "group": "快讯",
