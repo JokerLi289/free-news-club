@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 06:17",
+ "generated_at": "2026-12-11 07:17",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,17 +18,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "1月加息预期无碍！“新美联储通讯社”：11月CPI不会改变美联储转鹰共识",
-   "link": "https://wallstreetcn.com/articles/3787834",
-   "time": "2026-12-11 05:11",
-   "published_at": "2026-12-10T21:11:21+00:00",
-   "summary": "美国11月CPI报告公布后，有“新美联储通讯社”之称的记者Nick Timiraos给出了一个明确判断：这份报告不会改变美联储对明年1月再次加息的判断。 Timiraos在美东时间10日周四发表的评论文章中指出，整体CPI回落主要由汽油价格下跌推动，剔除食品和能源后的通胀改善幅度有限；更重要的是，单月数据不足以扭转通胀走势，更难以动摇美联储前一天刚刚释放出的鹰派政策信号。 Timiraos认为，市",
-   "comment": "",
-   "score": 70
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries",
@@ -42,11 +31,33 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储",
-   "link": "https://wallstreetcn.com/articles/3787832",
-   "time": "2026-12-11 05:22",
-   "published_at": "2026-12-10T21:22:08+00:00",
-   "summary": "美联储本周顶住白宫施压，12比0全票通过今年第二次加息。 特朗普随即将矛头转向其亲自提名的主席沃什，指责他不敢对抗其他政策委员以争取降息。这是特朗普对沃什最直接、最具体的一次公开批评。特朗普还将股市的下跌归咎于美联储。 特朗普周四对记者表示，沃什\"不愿意挑战委员会\"，尽管他补充称沃什是\"好人\"，\"我大概也料到他会这样做，但他不应该这样\"。 同日晚些时候，特朗普还在社交平台发文称： 美联储理事会刚刚",
+   "title": "美国大型银行股跌入熊市：美联储加息预期升温，金融板块全线承压",
+   "link": "https://wallstreetcn.com/articles/3787849",
+   "time": "2026-12-11 07:04",
+   "published_at": "2026-12-10T23:04:49+00:00",
+   "summary": "美国银行股遭遇新一轮抛售。通胀数据强化了市场对美联储进一步加息的预期，货币政策收紧与经济增长放缓的双重担忧持续压制金融板块，KBW银行指数正式跌入熊市。 美东时间周四， 追踪24家大型银行股的KBW银行指数下跌3%，收盘较8月中旬高点回落超过21%，为去年“对等关税”市场动荡以来首次进入熊市。指数成分股无一上涨，KBW地区银行指数也下跌超过2%。 抛售潮蔓延至整个金融板块。摩根大通、高盛、花旗、摩",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "1月加息预期无碍！“新美联储通讯社”：11月CPI不会改变美联储转鹰共识",
+   "link": "https://wallstreetcn.com/articles/3787834",
+   "time": "2026-12-11 05:11",
+   "published_at": "2026-12-10T21:11:21+00:00",
+   "summary": "美国11月CPI报告公布后，有“新美联储通讯社”之称的记者Nick Timiraos给出了一个明确判断：这份报告不会改变美联储对明年1月再次加息的判断。 Timiraos在美东时间10日周四发表的评论文章中指出，整体CPI回落主要由汽油价格下跌推动，剔除食品和能源后的通胀改善幅度有限；更重要的是，单月数据不足以扭转通胀走势，更难以动摇美联储前一天刚刚释放出的鹰派政策信号。 Timiraos认为，市",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI担忧叠加美联储加息前景，美股指重挫3%，英伟达跌超5%，美元创21个月新高，金银大跌",
+   "link": "https://wallstreetcn.com/articles/3787760",
+   "time": "2026-12-11 07:00",
+   "published_at": "2026-12-10T23:00:22+00:00",
+   "summary": "受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 英伟达支持的AI云计算公司Nscale暂停了西弗吉尼亚州一座数据中心的建设，当天晚些时候报道称，Nscale董事会正在考虑出售这处站点。融资迟迟不到位，让市场对AI循环融资的担忧重新浮出水面。 美股三大指数在尾盘集体跳水。标普500报7,046.54点，跌2.91%",
    "comment": "",
    "score": 62
   },
@@ -64,11 +75,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美11月CPI降温主要靠能源跌价，华尔街仍警惕通胀顽固，1月加息概率升至八成",
-   "link": "https://wallstreetcn.com/articles/3787831",
-   "time": "2026-12-11 05:11",
-   "published_at": "2026-12-10T21:11:08+00:00",
-   "summary": "美国11月CPI通胀数据整体降温，但华尔街并未放松警惕。市场人士认为，单月数据不足以证明潜在通胀压力已经消退，美联储仍有必要保持抗通胀的警觉。 美国劳工统计局（BLS）于9日周四公布，11月整体CPI由10月的环比涨0.4%转为环比负增长、环比降0.1%，为6月以来首次环比下降，同比则涨3.7%；剔除食品和能源价格的核心CPI环比上涨0.2%、较10月涨幅0.3%放缓，为四个月来最小环比涨幅，同比",
+   "title": "CPI降温无碍加息押注、避险风潮加把火，美元大涨1%创一年多最佳表现",
+   "link": "https://wallstreetcn.com/articles/3787844",
+   "time": "2026-12-11 06:50",
+   "published_at": "2026-12-10T22:50:52+00:00",
+   "summary": "美国11月CPI报告未能动摇市场对美联储继续加息的押注，美元在CPI公布当天强势上行。 美东时间12月10日周四汇市尾盘，ICE美元指数（DXY）报105.71，日内涨约1%，创2025年5月以来最大单日涨幅，并且在周三美联储宣布加息后，连续第二日刷新2025年3月以来盘中高位。 美元周四的走势颇为曲折：美国CPI公布时，美元指数一度快速跳水，刷新日内低点104.444，随后迅速反弹至105上方，",
    "comment": "",
    "score": 59
   },
@@ -86,33 +97,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "CPI全线符合预期，美元指数创1年半新高，金银下跌，美债上涨，美股下跌",
-   "link": "https://wallstreetcn.com/articles/3787760",
-   "time": "2026-12-10 22:46",
-   "published_at": "2026-12-10T14:46:25+00:00",
-   "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，美国CPI数据符合预期，服务价格仍具粘性，显示核心通胀压力尚未明显缓解。全球风险资产在短暂的乐观情绪后迅速转向谨慎。 美股盘中，标普500指数跌超1%，刷新日低。道指跌877点，跌幅超过1.7%，纳指跌0.6%，纳斯达克100指数跌0.7%，半导体指数跌1.3%，银行指数跌0.7%，生物科技指数跌1.7%，小盘股指跌1%。 个股方面，英伟达跌",
+   "title": "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储",
+   "link": "https://wallstreetcn.com/articles/3787832",
+   "time": "2026-12-11 05:22",
+   "published_at": "2026-12-10T21:22:08+00:00",
+   "summary": "美联储本周顶住白宫施压，12比0全票通过今年第二次加息。 特朗普随即将矛头转向其亲自提名的主席沃什，指责他不敢对抗其他政策委员以争取降息。这是特朗普对沃什最直接、最具体的一次公开批评。特朗普还将股市的下跌归咎于美联储。 特朗普周四对记者表示，沃什\"不愿意挑战委员会\"，尽管他补充称沃什是\"好人\"，\"我大概也料到他会这样做，但他不应该这样\"。 同日晚些时候，特朗普还在社交平台发文称： 美联储理事会刚刚",
    "comment": "",
    "score": 54
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "市场押注1月再加息，沃什却给暂停留了余地？",
-   "link": "https://wallstreetcn.com/articles/3787808",
-   "time": "2026-12-10 19:33",
-   "published_at": "2026-12-10T11:33:44+00:00",
-   "summary": "美联储隔夜刚刚加息25个基点，市场却已把目光投向1月。 利率期货显示，交易员认为美联储在1月再次收紧政策的概率约为75%。但据彭博专栏作者Jonathan Levin分析，真正值得关注的信号来自美联储主席凯文·沃什本人： 他在会后表态中并未确认通胀正在恶化，反而强调当前利率正在发挥作用，并重申希望让经济增长保持在轨道上。 这一表态与联邦公开市场委员会多数成员的鹰派倾向形成明显反差。在美联储的一项调",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "加息预期与CPI博弈，美债市场陷入观望",
-   "link": "https://wallstreetcn.com/articles/3787803",
-   "time": "2026-12-10 19:29",
-   "published_at": "2026-12-10T11:29:50+00:00",
-   "summary": "美债市场正处于政策预期与通胀数据的拉锯之中。美联储加息后释放的鹰派信号未能持续提振债市，投资者一方面重新评估未来加息路径，另一方面等待最新通胀数据验证政策方向，市场观望情绪升温。 美联储周三决定加息后，美债收益率一度下行，短端跌幅大于长端，但反弹很快消退。基准10年期美债收益率基本持平于4.95%。 目前，交易员预计到2027年底前至少还将加息两次，与美联储官员给出的预测一致，表明市场已将更长时间",
+   "title": "美11月CPI降温主要靠能源跌价，华尔街仍警惕通胀顽固，1月加息概率升至八成",
+   "link": "https://wallstreetcn.com/articles/3787831",
+   "time": "2026-12-11 05:11",
+   "published_at": "2026-12-10T21:11:08+00:00",
+   "summary": "美国11月CPI通胀数据整体降温，但华尔街并未放松警惕。市场人士认为，单月数据不足以证明潜在通胀压力已经消退，美联储仍有必要保持抗通胀的警觉。 美国劳工统计局（BLS）于10日周四公布，11月整体CPI由10月的环比涨0.4%转为环比负增长、环比降0.1%，为6月以来首次环比下降，同比则涨3.7%；剔除食品和能源价格的核心CPI环比上涨0.2%、较10月涨幅0.3%放缓，为四个月来最小环比涨幅，同",
    "comment": "",
    "score": 54
   },
@@ -183,17 +183,6 @@
    "score": 44
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "time": "2026-12-10 06:30",
-   "published_at": "2026-12-09T22:30:00+00:00",
-   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
-   "comment": "",
-   "score": 43
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
@@ -212,6 +201,17 @@
    "time": "2026-12-09 21:00",
    "published_at": "2026-12-09T13:00:53+00:00",
    "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
+   "comment": "",
+   "score": 35
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "time": "2026-12-10 06:30",
+   "published_at": "2026-12-09T22:30:00+00:00",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
    "comment": "",
    "score": 35
   },
