@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-10 19:17",
+ "generated_at": "2026-12-10 20:26",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -26,7 +26,7 @@
    "published_at": "2026-12-10T09:09:16+00:00",
    "summary": "美联储加息25个基点，同时释放明年可能再加息两次的信号，全球风险资产在短暂的乐观情绪后迅速转向谨慎。 周四，美股盘前，道指期货跌0.7%；标普500指数期货跌0.7%；纳斯达克100指数期货跌超1%。博通涨约2%，公司上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期。英伟达跌0.1%，此前英伟达压线补交第三季度10-Q季报。 美国国债延续涨势，10年期美债收益率下行1个基点至4.9",
    "comment": "",
-   "score": 85
+   "score": 84
   },
   {
    "group": "学术",
@@ -51,28 +51,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "博通电话会：XPU正夺取GPU市场份额，四大AI客户明年大规模部署，有信心维持经营利润率",
-   "link": "https://wallstreetcn.com/articles/3787742",
-   "time": "2026-12-10 09:25",
-   "published_at": "2026-12-10T01:25:40+00:00",
-   "summary": "博通管理层在会上不仅大幅上调了2027年的AI业务营收指引，并强调定制芯片XPU正加速夺取商用GPU市场。 华尔街见闻提及 ，美东时间12月9日周三美股盘后，博通公布，截至2026年11月1日的公司2026财年第四财季，营收同比增长97%至354.4亿美元，AI半导体收入同比大增245%，继续成为公司增长的核心引擎。 随后电话会上，博通总裁兼CEO Hock Tan表示， AI芯片需求持续超过公司",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "从英伟达手中快速抢占份额！博通上季营收接近翻倍再创新高、AI芯片收入增超两倍，本季指引又超预期 | 财报见闻",
-   "link": "https://wallstreetcn.com/articles/3787735",
-   "time": "2026-12-10 09:12",
-   "published_at": "2026-12-10T01:12:32+00:00",
-   "summary": "博通第四财季将AI数据中心的巨额资本开支转化为实打实的收入，并在与英伟达的芯片主导权争夺中取得进展。除了定制芯片继续蚕食英伟达GPU的地盘，基础设施软件业务也在成为新的增量来源。 美东时间12月9日周三美股盘后，英伟达劲敌博通公布，截至2026年11月1日的公司2026财年第四财季，营收同比增长97%至354.4亿美元，不仅连续刷新单季营收纪录，也创将近十年最高单季增速，和每股收益（EPS）、AI",
-   "comment": "",
-   "score": 64
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "DBCooker: A Database Kernel-Specialized Coding Agent Harness",
@@ -86,13 +64,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "“新美联储通讯社”：沃什明年将面临艰难抉择，继续加息可能引爆股市与信贷风险",
-   "link": "https://wallstreetcn.com/articles/3787793",
-   "time": "2026-12-10 18:26",
-   "published_at": "2026-12-10T10:26:33+00:00",
-   "summary": "美联储正在为一场更持久的抗通胀之战做准备，但继续加息可能让美国经济付出更大代价。人工智能投资热潮支撑着强劲需求，通胀迟迟未能回到目标水平，迫使美联储重新考虑收紧政策的力度，而如何避免加息冲击股市、信贷和就业，将成为沃什明年面临的最大考验。 据《华尔街日报》记者、有“新美联储通讯社”之称的Nick Timiraos分析，美联储周三全票通过加息25个基点，9月也曾全票通过加息。更值得关注的是，最新利率",
+   "title": "市场押注1月再加息，沃什却给暂停留了余地？",
+   "link": "https://wallstreetcn.com/articles/3787808",
+   "time": "2026-12-10 19:33",
+   "published_at": "2026-12-10T11:33:44+00:00",
+   "summary": "美联储隔夜刚刚加息25个基点，市场却已把目光投向1月。 利率期货显示，交易员认为美联储在1月再次收紧政策的概率约为75%。但据彭博专栏作者Jonathan Levin分析，真正值得关注的信号来自美联储主席凯文·沃什本人： 他在会后表态中并未确认通胀正在恶化，反而强调当前利率正在发挥作用，并重申希望让经济增长保持在轨道上。 这一表态与联邦公开市场委员会多数成员的鹰派倾向形成明显反差。在美联储的一项调",
    "comment": "",
-   "score": 59
+   "score": 61
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "加息预期与CPI博弈，美债市场陷入观望",
+   "link": "https://wallstreetcn.com/articles/3787803",
+   "time": "2026-12-10 19:29",
+   "published_at": "2026-12-10T11:29:50+00:00",
+   "summary": "美债市场正处于政策预期与通胀数据的拉锯之中。美联储加息后释放的鹰派信号未能持续提振债市，投资者一方面重新评估未来加息路径，另一方面等待最新通胀数据验证政策方向，市场观望情绪升温。 美联储周三决定加息后，美债收益率一度下行，短端跌幅大于长端，但反弹很快消退。基准10年期美债收益率基本持平于4.95%。 目前，交易员预计到2027年底前至少还将加息两次，与美联储官员给出的预测一致，表明市场已将更长时间",
+   "comment": "",
+   "score": 57
   },
   {
    "group": "学术",
@@ -104,6 +93,17 @@
    "summary": "arXiv:2612.13771v1 Announce Type: new Abstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cache / vector database, hiding its latency while keeping GPU memory usage constant. Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens. Average accuracy drops by 0.3 percentage points. In exchange, across context lengths of 128k-10M, async attention reduces the attention decode latency by 1.9-4.9x (dense on GPU), 3.3-7.5x (sparse on GPU), and at least 52-124x (sparse on CPU).",
    "comment": "",
    "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "“新美联储通讯社”：沃什明年将面临艰难抉择，继续加息可能引爆股市与信贷风险",
+   "link": "https://wallstreetcn.com/articles/3787793",
+   "time": "2026-12-10 18:26",
+   "published_at": "2026-12-10T10:26:33+00:00",
+   "summary": "美联储正在为一场更持久的抗通胀之战做准备，但继续加息可能让美国经济付出更大代价。人工智能投资热潮支撑着强劲需求，通胀迟迟未能回到目标水平，迫使美联储重新考虑收紧政策的力度，而如何避免加息冲击股市、信贷和就业，将成为沃什明年面临的最大考验。 据《华尔街日报》记者、有“新美联储通讯社”之称的Nick Timiraos分析，美联储周三全票通过加息25个基点，9月也曾全票通过加息。更值得关注的是，最新利率",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -228,17 +228,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Nano Banana 3: Editability is All You Need",
-   "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-   "time": "2026-12-09 20:07",
-   "published_at": "2026-12-09T12:07:44+00:00",
-   "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
@@ -267,6 +256,17 @@
    "time": "2026-12-09 19:00",
    "published_at": "2026-12-09T11:00:00+00:00",
    "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Nano Banana 3: Editability is All You Need",
+   "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+   "time": "2026-12-09 20:07",
+   "published_at": "2026-12-09T12:07:44+00:00",
+   "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
    "comment": "",
    "score": 25
   },
