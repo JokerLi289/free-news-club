@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-12 05:16",
+ "generated_at": "2026-12-12 06:17",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -26,7 +26,7 @@
    "published_at": "2026-12-11T21:07:57+00:00",
    "summary": "美元正迎来特朗普2024年赢得总统大选以来最长的一轮周线连涨行情。美国通胀数据强化了市场对美联储明年进一步加息的预期，美联储近期鹰派加息决定、AI投资热潮带来的经济增长优势，以及市场避险需求，共同推动美元走强。 彭博美元现货指数本周有望上涨约0.5%，实现连续第七周上涨。尽管周五美元有所回落，部分交易员开始平仓了结获利，但此前的连续上涨势头已接近2024年11月22日结束的八周连涨纪录。 本轮美元",
    "comment": "",
-   "score": 63
+   "score": 60
   },
   {
    "group": "学术",
@@ -38,6 +38,17 @@
    "summary": "arXiv:2612.16627v1 Announce Type: cross Abstract: Homomorphic encryption (HE) enables relational queries to run directly on an encrypted database without decryption, providing strong privacy for analytics over sensitive data. However, query processing on HE databases suffers from two key limitations. First, prior encrypted database systems fix the operand width of every column at encryption time, which forces a tradeoff between equality and range comparisons: 16-bit operands keep equality cheap but make range comparisons deep and slow, whereas small sliced digits do the opposite. Second, HE increases the database size by 100-1000x, so storage I/O dominates execution time for large encrypted scans. Processing inside a solid-state drive (SSD) avoids this transfer, but existing in-storage HE designs either cannot evaluate relational predicates or leave much of their logic idle. We propose HESTIA, a storage-centric algorithm-hardware co-designed system for high-performance and energy-efficient relational analytics on encrypted databases. First, HESTIA lays out each wide column as small fixed-width digits before encryption, replacing one deep homomorphic comparison with several shallow ones, and merges multiple equality tests at runtime into a single test whenever its cost model predicts a gain. Second, because shallow predicates keep ciphertexts and evaluation keys small, HESTIA fits its accelerator inside the power and thermal budget of a NAND-flash-based SSD, streaming ciphertexts directly from flash and holding the active evaluation keys in on-chip SRAM. On nine TPC-H and TPC-DS filter-aggregate queries, our software-only implementation outperforms state-of-the-art exact software by 5.9x on a CPU and 5.8x on a GPU (up to 28.7x and 57.5x). Our modeled in-SSD accelerator further outperforms the GPU by 152x and the best-performing prior ASIC with a 15.6 GB/s storage link by 1.5x on average, and reduces energy consumption by 23.6x.",
    "comment": "",
    "score": 58
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
+   "link": "https://wallstreetcn.com/articles/3787929",
+   "time": "2026-12-12 06:05",
+   "published_at": "2026-12-11T22:05:35+00:00",
+   "summary": "美联储内部鹰派声音持续升温。在本周再度加息后，两位官员周五发出信号，认为价格压力持续，但对后续加息节奏的表态存在分歧。 周五，芝加哥联储主席Austan Goolsbee表示， 服务价格涨势令人\"不安\"，通胀不仅未能持续降温，甚至可能正在重新升温。他警告，若当前局面未能改善，美联储\"前进的路径将更加陡峭\"。 同日，里士满联储主席Tom Barkin指出， 企业正面临广泛的成本上涨压力，且有意将其转",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "学术",
@@ -84,17 +95,6 @@
    "score": 51
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
-   "link": "https://wallstreetcn.com/articles/3787929",
-   "time": "2026-12-12 05:07",
-   "published_at": "2026-12-11T21:07:28+00:00",
-   "summary": "美联储内部鹰派声音持续升温。在本周再度加息后，两位官员周五发出信号，认为价格压力持续，但对后续加息节奏的表态存在分歧。 周五，芝加哥联储主席Austan Goolsbee表示， 服务价格涨势令人\"不安\"，通胀不仅未能持续降温，甚至可能正在重新升温。他警告，若当前局面未能改善，美联储\"前进的路径将更加陡峭\"。 同日，里士满联储主席Tom Barkin指出， 企业正面临广泛的成本上涨压力，且有意将其转",
-   "comment": "",
-   "score": 50
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
@@ -114,7 +114,7 @@
    "published_at": "2026-12-11T17:10:28+00:00",
    "summary": "美元的支撑逻辑正在发生变化，半导体产业链与AI投资热潮带来的资本流动，正成为支撑美元需求的重要力量。 德意志银行在近日发布的报告中提出“芯片美元”概念，指出传统石油美元正在部分让位于由半导体产业链驱动的资本循环。 外国投资者购买美国股票的规模已超过购买美国国债的两倍，亚洲投资者是新增资金的主要来源。这一趋势既为美元提供了支撑，也为美国AI投资热潮带来了资金。 但与主要流向固定收益资产的石油美元不同",
    "comment": "",
-   "score": 47
+   "score": 45
   },
   {
    "group": "快讯",
@@ -194,17 +194,6 @@
    "score": 43
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
-   "time": "2026-12-09 21:00",
-   "published_at": "2026-12-09T13:00:53+00:00",
-   "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
-   "comment": "",
-   "score": 35
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -227,13 +216,24 @@
    "score": 35
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-   "link": "https://latent.space/p/lovable/",
-   "time": "2026-12-11 05:51",
-   "published_at": "2026-12-10T21:51:50+00:00",
-   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable c",
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "5 Questions About The Economy & The Fed",
+   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
+   "time": "2026-12-12 05:30",
+   "published_at": "2026-12-11T21:30:14+00:00",
+   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
+   "time": "2026-12-09 21:00",
+   "published_at": "2026-12-09T13:00:53+00:00",
+   "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
    "comment": "",
    "score": 34
   },
@@ -247,6 +247,17 @@
    "summary": "arXiv:2612.15804v1 Announce Type: new Abstract: Graph neural network-based pipelines have emerged as a prominent approach for particle tracking at the High-Luminosity Large Hadron Collider. They typically consist of three stages: graph construction, edge classification, and graph segmentation. Two complementary approaches are used for graph construction. The Module Map approach constructs candidate edges using a lookup table of allowed module-to-module connections, followed by geometric cuts derived from simulation. It is computationally efficient because it relies on fast lookup operations and simple geometric cuts, but its edge selection can be limited by hand-crafted geometric features and criteria. In contrast, the Double Metric Learning (DML) approach uses a neural network trained on simulated data to embed detector hits into a learned latent space in which hits associated with the same particle trajectory are brought closer together. Candidate edges are constructed through nearest-neighbor search in this latent space. This trainable approach can capture the geometry of particle trajectories through learned latent representations of hits, but nearest-neighbor search is computationally expensive. We introduce a new edge-filtering method, the Latent Cut, which exploits the latent geometry learned by the DML model, and develop a Module Map-assisted Double Metric Learning approach that leverages the efficient candidate edge generation of the Module Map and filters these edges with the Latent Cut. Evaluation on $t\\bar{t}$ events from the ColliderML dataset shows that this approach achieves a graph construction efficiency comparable to that of the DML approach, while producing a much smaller graph and running substantially faster.",
    "comment": "",
    "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "link": "https://latent.space/p/lovable/",
+   "time": "2026-12-11 05:51",
+   "published_at": "2026-12-10T21:51:50+00:00",
+   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable c",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "AI与数据",
@@ -337,17 +348,6 @@
    "score": 16
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Pretax or Roth 401k?",
-   "link": "https://awealthofcommonsense.com/2026/12/pretax-or-roth-401k/",
-   "time": "2026-12-11 04:38",
-   "published_at": "2026-12-10T20:38:19+00:00",
-   "summary": "At what point in time does it make more sense to contribute to your 401(k) pretax versus Roth? Is there a certain tax bracket that the break even just doesn't make sense anymore to do Roth? The post P",
-   "comment": "",
-   "score": 16
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
@@ -392,6 +392,17 @@
    "score": 15
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Pretax or Roth 401k?",
+   "link": "https://awealthofcommonsense.com/2026/12/pretax-or-roth-401k/",
+   "time": "2026-12-11 04:38",
+   "published_at": "2026-12-10T20:38:19+00:00",
+   "summary": "At what point in time does it make more sense to contribute to your 401(k) pretax versus Roth? Is there a certain tax bracket that the break even just doesn't make sense anymore to do Roth? The post P",
+   "comment": "",
+   "score": 15
+  },
+  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Data Engineering Weekly #299",
@@ -410,17 +421,6 @@
    "time": "2026-12-09 09:30",
    "published_at": "2026-12-09T09:30:01+08:00",
    "summary": "2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产者购进价格上涨4.4%。 一、工业生产者价格同比变动情况 11月份，工业生产者出厂价格中，生产资料价格同比上涨6.8%，影...",
-   "comment": "",
-   "score": 14
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Markets Are Having a Pop Culture Moment",
-   "link": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment/",
-   "time": "2026-12-09 05:00",
-   "published_at": "2026-12-08T21:00:47+00:00",
-   "summary": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 14
   },
