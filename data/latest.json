@@ -1,14 +1,14 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 11:22",
- "raw_total": 235,
+ "generated_at": "2026-12-11 12:21",
+ "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
   "Not Boring": "ok",
-  "A Wealth of Common Sense": "cached",
+  "A Wealth of Common Sense": "ok",
   "Lil'Log": "ok",
   "Latent Space": "ok",
   "Data Engineering Weekly": "ok",
@@ -17,6 +17,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "创业板早盘跌超2%，Deepseek概念股逆势拉升，算力硬件下挫，恒科指跌幅大幅收窄至0.2%，MINIMAX暴涨16%",
+   "link": "https://wallstreetcn.com/articles/3787864",
+   "time": "2026-12-11 12:03",
+   "published_at": "2026-12-11T04:03:47+00:00",
+   "summary": "A股、港股早盘集体下跌，AI硬件、芯片半导体等科技股调整，此前亚太股市亦大跌，日经225指数跌超3%，韩国KOSPI指数跌近4%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 12月11日，A股早盘大幅低开，三大股指集体下跌，盘中延续跌势，沪指跌1%，创业板一度跌超3%，光模块、光通信、存储芯片、电路板等算力硬",
+   "comment": "",
+   "score": 74
+  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -27,17 +38,6 @@
    "summary": "arXiv:2612.14076v1 Announce Type: cross Abstract: Approximate nearest-neighbour indexes are usually compared at a recall target, although applications see the retrieval quality of the final ranking; on code search, recall misjudged that quality in both directions (exploratory). We therefore hold each system to its fastest configuration that keeps 99% of exact-search MRR@10 or nDCG@10 on development queries by a bootstrap lower bound, frozen before any held-out query runs; this selects configurations and guarantees nothing for new queries. Our system, sweet-ANN from the open-source sweet-search engine, finds candidates with binary codes (an exact scan up to 150k vectors, an HNSW walk above) and rescores them. It is compared with six libraries (FAISS, USearch, hnswlib, ScaNN, DiskANN and Intel SVS) on five x86 and ARM CPUs, one query at a time on one core. In a pre-registered replication on two fresh sets of 0.5M and 1M vectors, with one embedding model and three cloud CPUs, it was faster than the dev-fastest library in all six latency tests under the declared page-fault rule (1.45-2.83x), also with the index preloaded (post hoc). Faster and non-inferior together held in three of six tests, all on MS MARCO; on CQADupStack neither our system nor the selected libraries kept 99% by the held-out bound. The harness, frozen configurations and records are released.",
    "comment": "",
    "score": 68
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板早盘跌超3%，Deepseek概念股逆势拉升，算力硬件下挫、“易中天”大跌，恒指、恒科指均跌超1%，科网股普跌",
-   "link": "https://wallstreetcn.com/articles/3787864",
-   "time": "2026-12-11 10:51",
-   "published_at": "2026-12-11T02:51:04+00:00",
-   "summary": "A股、港股早盘集体下跌，AI硬件、芯片半导体等科技股调整，此前亚太股市亦大跌，日经225指数跌超3%，韩国KOSPI指数跌近4%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 12月11日，A股早盘大幅低开，三大股指集体下跌，创业板跌超3%，光模块、光通信、存储芯片、电路板等算力硬件股集体调整，“易中天”大跌超",
-   "comment": "",
-   "score": 64
   },
   {
    "group": "快讯",
@@ -62,6 +62,17 @@
    "score": 62
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "算力融资担忧蔓延，亚太股市全线下挫，韩股指跌超4%，债市走强，金银铜续跌",
+   "link": "https://wallstreetcn.com/articles/3787870",
+   "time": "2026-12-11 11:23",
+   "published_at": "2026-12-11T03:23:50+00:00",
+   "summary": "由于市场对AI基建的可持续性产生严重担忧，同时美国顽固的通胀数据强化了美联储进一步加息的预期，周五亚太股市全线下挫，避险买盘推动主权债券价格走高。 周五MSCI亚太指数下跌3.1%，韩国、日本及中国台湾地区股市领跌，其中作为AI交易风向标的 韩国综合指数跌幅4% 。盘中韩国交易所一度启动“SIDECAR”机制，暂停KOSPI程序化卖盘， 日经225指数早盘收盘下跌3.2%。 市场情绪恶化源于多重利",
+   "comment": "",
+   "score": 61
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Async Attention",
@@ -81,7 +92,7 @@
    "published_at": "2026-12-10T23:04:49+00:00",
    "summary": "美国银行股遭遇新一轮抛售。通胀数据强化了市场对美联储进一步加息的预期，货币政策收紧与经济增长放缓的双重担忧持续压制金融板块，KBW银行指数正式跌入熊市。 美东时间周四， 追踪24家大型银行股的KBW银行指数下跌3%，收盘较8月中旬高点回落超过21%，为去年“对等关税”市场动荡以来首次进入熊市。指数成分股无一上涨，KBW地区银行指数也下跌超过2%。 抛售潮蔓延至整个金融板块。摩根大通、高盛、花旗、摩",
    "comment": "",
-   "score": 55
+   "score": 54
   },
   {
    "group": "快讯",
@@ -102,17 +113,6 @@
    "time": "2026-12-11 05:22",
    "published_at": "2026-12-10T21:22:08+00:00",
    "summary": "美联储本周顶住白宫施压，12比0全票通过今年第二次加息。 特朗普随即将矛头转向其亲自提名的主席沃什，指责他不敢对抗其他政策委员以争取降息。这是特朗普对沃什最直接、最具体的一次公开批评。特朗普还将股市的下跌归咎于美联储。 特朗普周四对记者表示，沃什\"不愿意挑战委员会\"，尽管他补充称沃什是\"好人\"，\"我大概也料到他会这样做，但他不应该这样\"。 同日晚些时候，特朗普还在社交平台发文称： 美联储理事会刚刚",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美11月CPI降温主要靠能源跌价，华尔街仍警惕通胀顽固，1月加息概率升至八成",
-   "link": "https://wallstreetcn.com/articles/3787831",
-   "time": "2026-12-11 05:11",
-   "published_at": "2026-12-10T21:11:08+00:00",
-   "summary": "美国11月CPI通胀数据整体降温，但华尔街并未放松警惕。市场人士认为，单月数据不足以证明潜在通胀压力已经消退，美联储仍有必要保持抗通胀的警觉。 美国劳工统计局（BLS）于10日周四公布，11月整体CPI由10月的环比涨0.4%转为环比负增长、环比降0.1%，为6月以来首次环比下降，同比则涨3.7%；剔除食品和能源价格的核心CPI环比上涨0.2%、较10月涨幅0.3%放缓，为四个月来最小环比涨幅，同",
    "comment": "",
    "score": 54
   },
@@ -192,6 +192,17 @@
    "summary": "arXiv:2612.13758v1 Announce Type: new Abstract: Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise. Yet multi-year glacier mass-balance forecasting remains difficult because in situ observations are sparse and geographically biased. We present PIKA, a compact Physics-Informed Koopman Autoencoder that predicts five years of annual glacier mass balance from historical observations, climate variables, and glacier attributes, without satellite imagery. Across a global benchmark of 121 glaciers, PIKA achieves performance comparable to a standard LSTM while using roughly one-ninth as many parameters. It also provides conformally calibrated prediction intervals and exposes a bounded latent memory with an interpretable timescale of about 3.5 years. Seed-paired ablations do not resolve an IID accuracy advantage for any individual component. Instead, we suggest that the model's compact, structured design provides stability and interpretability without requiring a large recurrent network, while sparse in situ observations remain the main limitation on multi-year forecasting. These findings show that lightweight models trained on standard observational and climate data can provide transparent forecasts with calibrated uncertainty, offering a practical foundation for long-term water and energy planning as observational records expand.",
    "comment": "",
    "score": 43
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
+   "time": "2026-12-09 21:00",
+   "published_at": "2026-12-09T13:00:53+00:00",
+   "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
+   "comment": "",
+   "score": 35
   },
   {
    "group": "AI与数据",
@@ -278,6 +289,17 @@
    "time": "2026-12-10 19:00",
    "published_at": "2026-12-10T11:00:00+00:00",
    "summary": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Pretax or Roth 401k?",
+   "link": "https://awealthofcommonsense.com/2026/12/pretax-or-roth-401k/",
+   "time": "2026-12-11 04:38",
+   "published_at": "2026-12-10T20:38:19+00:00",
+   "summary": "At what point in time does it make more sense to contribute to your 401(k) pretax versus Roth? Is there a certain tax bracket that the break even just doesn't make sense anymore to do Roth? The post P",
    "comment": "",
    "score": 24
   },
@@ -392,6 +414,17 @@
    "score": 14
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Markets Are Having a Pop Culture Moment",
+   "link": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment/",
+   "time": "2026-12-09 05:00",
+   "published_at": "2026-12-08T21:00:47+00:00",
+   "summary": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 14
+  },
+  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Thoughts on Verification Engineering in the Agentic SDLC",
@@ -434,42 +467,6 @@
    "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
    "comment": "",
    "score": -4
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
-   "time": "2026-12-09 21:00",
-   "published_at": "2026-12-09T13:00:53+00:00",
-   "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
-   "comment": "",
-   "score": 36,
-   "cached": true
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Pretax or Roth 401k?",
-   "link": "https://awealthofcommonsense.com/2026/12/pretax-or-roth-401k/",
-   "time": "2026-12-11 04:38",
-   "published_at": "2026-12-10T20:38:19+00:00",
-   "summary": "At what point in time does it make more sense to contribute to your 401(k) pretax versus Roth? Is there a certain tax bracket that the break even just doesn't make sense anymore to do Roth? The post P",
-   "comment": "",
-   "score": 23,
-   "cached": true
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Markets Are Having a Pop Culture Moment",
-   "link": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment/",
-   "time": "2026-12-09 05:00",
-   "published_at": "2026-12-08T21:00:47+00:00",
-   "summary": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 14,
-   "cached": true
   }
  ]
 }
