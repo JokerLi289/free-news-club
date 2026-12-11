@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 08:40",
+ "generated_at": "2026-12-11 09:22",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -40,17 +40,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国大型银行股跌入熊市：美联储加息预期升温，金融板块全线承压",
-   "link": "https://wallstreetcn.com/articles/3787849",
-   "time": "2026-12-11 07:04",
-   "published_at": "2026-12-10T23:04:49+00:00",
-   "summary": "美国银行股遭遇新一轮抛售。通胀数据强化了市场对美联储进一步加息的预期，货币政策收紧与经济增长放缓的双重担忧持续压制金融板块，KBW银行指数正式跌入熊市。 美东时间周四， 追踪24家大型银行股的KBW银行指数下跌3%，收盘较8月中旬高点回落超过21%，为去年“对等关税”市场动荡以来首次进入熊市。指数成分股无一上涨，KBW地区银行指数也下跌超过2%。 抛售潮蔓延至整个金融板块。摩根大通、高盛、花旗、摩",
-   "comment": "",
-   "score": 62
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "DBCooker: A Database Kernel-Specialized Coding Agent Harness",
@@ -64,13 +53,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "CPI降温无碍加息押注、避险风潮加把火，美元大涨1%创一年多最佳表现",
-   "link": "https://wallstreetcn.com/articles/3787844",
-   "time": "2026-12-11 06:50",
-   "published_at": "2026-12-10T22:50:52+00:00",
-   "summary": "美国11月CPI报告未能动摇市场对美联储继续加息的押注，美元在CPI公布当天强势上行。 美东时间12月10日周四汇市尾盘，ICE美元指数（DXY）报105.71，日内涨约1%，创2025年5月以来最大单日涨幅，并且在周三美联储宣布加息后，连续第二日刷新2025年3月以来盘中高位。 美元周四的走势颇为曲折：美国CPI公布时，美元指数一度快速跳水，刷新日内低点104.444，随后迅速反弹至105上方，",
+   "title": "美国大型银行股跌入熊市：美联储加息预期升温，金融板块全线承压",
+   "link": "https://wallstreetcn.com/articles/3787849",
+   "time": "2026-12-11 07:04",
+   "published_at": "2026-12-10T23:04:49+00:00",
+   "summary": "美国银行股遭遇新一轮抛售。通胀数据强化了市场对美联储进一步加息的预期，货币政策收紧与经济增长放缓的双重担忧持续压制金融板块，KBW银行指数正式跌入熊市。 美东时间周四， 追踪24家大型银行股的KBW银行指数下跌3%，收盘较8月中旬高点回落超过21%，为去年“对等关税”市场动荡以来首次进入熊市。指数成分股无一上涨，KBW地区银行指数也下跌超过2%。 抛售潮蔓延至整个金融板块。摩根大通、高盛、花旗、摩",
    "comment": "",
-   "score": 57
+   "score": 59
   },
   {
    "group": "学术",
@@ -82,6 +71,17 @@
    "summary": "arXiv:2612.13771v1 Announce Type: new Abstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cache / vector database, hiding its latency while keeping GPU memory usage constant. Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens. Average accuracy drops by 0.3 percentage points. In exchange, across context lengths of 128k-10M, async attention reduces the attention decode latency by 1.9-4.9x (dense on GPU), 3.3-7.5x (sparse on GPU), and at least 52-124x (sparse on CPU).",
    "comment": "",
    "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "CPI降温无碍加息押注、避险风潮加把火，美元大涨1%创一年多最佳表现",
+   "link": "https://wallstreetcn.com/articles/3787844",
+   "time": "2026-12-11 06:50",
+   "published_at": "2026-12-10T22:50:52+00:00",
+   "summary": "美国11月CPI报告未能动摇市场对美联储继续加息的押注，美元在CPI公布当天强势上行。 美东时间12月10日周四汇市尾盘，ICE美元指数（DXY）报105.71，日内涨约1%，创2025年5月以来最大单日涨幅，并且在周三美联储宣布加息后，连续第二日刷新2025年3月以来盘中高位。 美元周四的走势颇为曲折：美国CPI公布时，美元指数一度快速跳水，刷新日内低点104.444，随后迅速反弹至105上方，",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -139,17 +139,6 @@
    "score": 51
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
-   "link": "https://wallstreetcn.com/articles/3787760",
-   "time": "2026-12-11 07:00",
-   "published_at": "2026-12-10T23:00:22+00:00",
-   "summary": "受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 英伟达支持的AI云计算公司Nscale暂停了西弗吉尼亚州一座数据中心的建设，当天晚些时候报道称，Nscale董事会正在考虑出售这处站点。融资迟迟不到位，让市场对AI循环融资的担忧重新浮出水面。 美股三大指数在尾盘集体跳水。标普500报7,046.54点，跌2.91%",
-   "comment": "",
-   "score": 50
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "GEM: Revisiting GPU-Accelerated Edge-Centric Subgraph Matching on Large Graphs",
@@ -159,6 +148,17 @@
    "summary": "arXiv:2612.14916v1 Announce Type: new Abstract: Subgraph matching is a fundamental graph analytic operation with numerous applications. GPUs offer massive parallelism to accelerate this NP-hard problem. Recent efforts adopt DFS-based implementations to mitigate memory bottlenecks, but at the cost of underutilizing GPU resources. Our investigation reveals that real-world query graphs typically contain only a few vertices and edges, mbaking memory constraints less critical. This observation motivates a revisit of BFS-based matching, which naturally fits GPU hardware features yet still suffers from redundant memory accesses. Following the BFS paradigm, this paper proposes GEM, an efficient GPU-based edge-centric subgraph matching framework. GEM introduces a mask-based output materialization policy that uses bitmaps to record probing results in a single pass and leverages prefix scans instead of atomic operations for position computation. It further employs label-aware injectivity check, allowing partial candidates to skip explicit checks and enabling batched mapping writes. To improve scalability on large data graphs, GEM derives a pruning-prioritized matching order to reduce peak memory consumption and replaces the original data graph with compact edge indices for additional memory reduction. Experiments in both in-memory and out-of-core settings show that GEM outperforms state-of-the-art GPU baselines, achieving speedups up to 16.9x and 29.11x, respectively.",
    "comment": "",
    "score": 50
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
+   "link": "https://wallstreetcn.com/articles/3787760",
+   "time": "2026-12-11 07:00",
+   "published_at": "2026-12-10T23:00:22+00:00",
+   "summary": "受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 英伟达支持的AI云计算公司Nscale暂停了西弗吉尼亚州一座数据中心的建设，当天晚些时候报道称，Nscale董事会正在考虑出售这处站点。融资迟迟不到位，让市场对AI循环融资的担忧重新浮出水面。 美股三大指数在尾盘集体跳水。标普500报7,046.54点，跌2.91%",
+   "comment": "",
+   "score": 47
   },
   {
    "group": "学术",
