@@ -1,14 +1,14 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 10:25",
- "raw_total": 245,
+ "generated_at": "2026-12-11 11:22",
+ "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
   "Not Boring": "ok",
-  "A Wealth of Common Sense": "ok",
+  "A Wealth of Common Sense": "cached",
   "Lil'Log": "ok",
   "Latent Space": "ok",
   "Data Engineering Weekly": "ok",
@@ -31,10 +31,10 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股三大指数集体低开，创业板早盘跌超3%，算力硬件下挫、“易中天”大跌，恒指、恒科指均跌超2%，科网股普跌",
+   "title": "创业板早盘跌超3%，Deepseek概念股逆势拉升，算力硬件下挫、“易中天”大跌，恒指、恒科指均跌超1%，科网股普跌",
    "link": "https://wallstreetcn.com/articles/3787864",
-   "time": "2026-12-11 09:45",
-   "published_at": "2026-12-11T01:45:48+00:00",
+   "time": "2026-12-11 10:51",
+   "published_at": "2026-12-11T02:51:04+00:00",
    "summary": "A股、港股早盘集体下跌，AI硬件、芯片半导体等科技股调整，此前亚太股市亦大跌，日经225指数跌超3%，韩国KOSPI指数跌近4%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 12月11日，A股早盘大幅低开，三大股指集体下跌，创业板跌超3%，光模块、光通信、存储芯片、电路板等算力硬件股集体调整，“易中天”大跌超",
    "comment": "",
    "score": 64
@@ -62,17 +62,6 @@
    "score": 62
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国大型银行股跌入熊市：美联储加息预期升温，金融板块全线承压",
-   "link": "https://wallstreetcn.com/articles/3787849",
-   "time": "2026-12-11 07:04",
-   "published_at": "2026-12-10T23:04:49+00:00",
-   "summary": "美国银行股遭遇新一轮抛售。通胀数据强化了市场对美联储进一步加息的预期，货币政策收紧与经济增长放缓的双重担忧持续压制金融板块，KBW银行指数正式跌入熊市。 美东时间周四， 追踪24家大型银行股的KBW银行指数下跌3%，收盘较8月中旬高点回落超过21%，为去年“对等关税”市场动荡以来首次进入熊市。指数成分股无一上涨，KBW地区银行指数也下跌超过2%。 抛售潮蔓延至整个金融板块。摩根大通、高盛、花旗、摩",
-   "comment": "",
-   "score": 58
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Async Attention",
@@ -82,6 +71,17 @@
    "summary": "arXiv:2612.13771v1 Announce Type: new Abstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We introduce asynchronous attention (async attention), which delays the use of attention outputs to later steps, taking attention off the critical path. During decode, async attention can run in parallel with subsequent layers, be batched across adjacent tokens to share KV-cache reads, or run as sparse attention/retrieval on CPU over an offloaded KV cache / vector database, hiding its latency while keeping GPU memory usage constant. Prefill and sequence-parallel training are not sped up. We run controlled ablations at a scale of ~12B-parameter MoEs and ~3.5T training tokens. Average accuracy drops by 0.3 percentage points. In exchange, across context lengths of 128k-10M, async attention reduces the attention decode latency by 1.9-4.9x (dense on GPU), 3.3-7.5x (sparse on GPU), and at least 52-124x (sparse on CPU).",
    "comment": "",
    "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国大型银行股跌入熊市：美联储加息预期升温，金融板块全线承压",
+   "link": "https://wallstreetcn.com/articles/3787849",
+   "time": "2026-12-11 07:04",
+   "published_at": "2026-12-10T23:04:49+00:00",
+   "summary": "美国银行股遭遇新一轮抛售。通胀数据强化了市场对美联储进一步加息的预期，货币政策收紧与经济增长放缓的双重担忧持续压制金融板块，KBW银行指数正式跌入熊市。 美东时间周四， 追踪24家大型银行股的KBW银行指数下跌3%，收盘较8月中旬高点回落超过21%，为去年“对等关税”市场动荡以来首次进入熊市。指数成分股无一上涨，KBW地区银行指数也下跌超过2%。 抛售潮蔓延至整个金融板块。摩根大通、高盛、花旗、摩",
+   "comment": "",
+   "score": 55
   },
   {
    "group": "快讯",
@@ -194,17 +194,6 @@
    "score": 43
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
-   "time": "2026-12-09 21:00",
-   "published_at": "2026-12-09T13:00:53+00:00",
-   "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
-   "comment": "",
-   "score": 35
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -289,17 +278,6 @@
    "time": "2026-12-10 19:00",
    "published_at": "2026-12-10T11:00:00+00:00",
    "summary": "An interview with Mark Gurman about covering Apple, the company's risk aversion, and why its focus on apps may make it miss the agentic future. Plus, why John Ternus has such a big job in front of him",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Pretax or Roth 401k?",
-   "link": "https://awealthofcommonsense.com/2026/12/pretax-or-roth-401k/",
-   "time": "2026-12-11 04:38",
-   "published_at": "2026-12-10T20:38:19+00:00",
-   "summary": "At what point in time does it make more sense to contribute to your 401(k) pretax versus Roth? Is there a certain tax bracket that the break even just doesn't make sense anymore to do Roth? The post P",
    "comment": "",
    "score": 24
   },
@@ -414,17 +392,6 @@
    "score": 14
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Markets Are Having a Pop Culture Moment",
-   "link": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment/",
-   "time": "2026-12-09 05:00",
-   "published_at": "2026-12-08T21:00:47+00:00",
-   "summary": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 14
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Thoughts on Verification Engineering in the Agentic SDLC",
@@ -467,6 +434,42 @@
    "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
    "comment": "",
    "score": -4
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
+   "time": "2026-12-09 21:00",
+   "published_at": "2026-12-09T13:00:53+00:00",
+   "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
+   "comment": "",
+   "score": 36,
+   "cached": true
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Pretax or Roth 401k?",
+   "link": "https://awealthofcommonsense.com/2026/12/pretax-or-roth-401k/",
+   "time": "2026-12-11 04:38",
+   "published_at": "2026-12-10T20:38:19+00:00",
+   "summary": "At what point in time does it make more sense to contribute to your 401(k) pretax versus Roth? Is there a certain tax bracket that the break even just doesn't make sense anymore to do Roth? The post P",
+   "comment": "",
+   "score": 23,
+   "cached": true
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Markets Are Having a Pop Culture Moment",
+   "link": "https://awealthofcommonsense.com/2026/12/markets-are-having-a-pop-culture-moment/",
+   "time": "2026-12-09 05:00",
+   "published_at": "2026-12-08T21:00:47+00:00",
+   "summary": "Markets in everything, everywhere. The post Markets Are Having a Pop Culture Moment appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 14,
+   "cached": true
   }
  ]
 }
