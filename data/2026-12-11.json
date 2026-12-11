@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 21:18",
+ "generated_at": "2026-12-11 22:19",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -73,6 +73,17 @@
    "score": 54
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "大幅砍仓英伟达、逢低加码Anthropic！175亿美元科技基金看好模型公司接棒AI行情",
+   "link": "https://wallstreetcn.com/articles/3787918",
+   "time": "2026-12-11 21:29",
+   "published_at": "2026-12-11T13:29:06+00:00",
+   "summary": "人工智能交易的下一段行情将由芯片股切换到前沿模型公司， 这是管理着175亿美元科技基金的Polar Capital基金经理Nick Evans的最新判断。 据彭博周五报道，他在Anthropic PBC与SpaceX的首次公开募股（IPO）中买入股票，并在股价回落时继续加仓，理由是企业级AI应用仍处于起步阶段。 Evans管理Polar Capital全球科技基金，该基金五年业绩跑赢97%的同业，",
+   "comment": "",
+   "score": 53
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "LLM Aggregators Count Copies Where They Should Count Sources",
@@ -106,17 +117,6 @@
    "score": 51
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "日本央行释放持续加息信号：下周料升息至1.5%，最终利率或达2%",
-   "link": "https://wallstreetcn.com/articles/3787905",
-   "time": "2026-12-11 19:30",
-   "published_at": "2026-12-11T11:30:35+00:00",
-   "summary": "日本央行正为进一步收紧货币政策铺路。尽管日本经济近期出现收缩迹象，但央行认为金融环境仍然宽松，后续仍有加息空间，部分官员甚至认为政策利率最终可能升至2%。 12月11日，据彭博援引多名知情人士， 日本央行对金融条件的评估与10月会议时基本一致，仍将其定性为宽松。由行长植田和男（Kazuo Ueda）领导的政策委员会预计将在下周会议上把政策利率从1.25%上调至1.5%，并为后续加息保留空间。 不过",
-   "comment": "",
-   "score": 49
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
@@ -130,22 +130,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "高盛谈“算力债务危机”：Nscale若只是“英伟达AI央行”关闭的第一个牺牲品，AI产业链将“再跌8-10%”",
-   "link": "https://wallstreetcn.com/articles/3787860",
-   "time": "2026-12-11 16:38",
-   "published_at": "2026-12-11T08:38:34+00:00",
-   "summary": "高盛最新警告， 英伟达主导的AI基础设施融资模式正出现结构性裂缝。 Nscale暂停在西弗吉尼亚州为Anthropic建设的数据中心，并放弃16.5亿美元的Anyscale收购案，表面上是一起孤立的资金事件，但在高盛看来，这可能是整个“英伟达AI央行”开始失速的第一个可观测信号。若这一判断成立，AI板块估值倍数还将面临 8%至10%的进一步压缩 。 据追风交易台，高盛新加坡FICC及股票部门分析师",
+   "title": "Anthropic下周迎华尔街“大考”：承销行开评，解禁潮随后来袭",
+   "link": "https://wallstreetcn.com/articles/3787920",
+   "time": "2026-12-11 21:52",
+   "published_at": "2026-12-11T13:52:48+00:00",
+   "summary": "Anthropic上市后的首场华尔街“大考”即将到来。随着IPO承销银行的静默期结束，分析师将于下周集中发布评级与目标价，检验这家AI明星公司的市场热度能否延续。 高盛和摩根士丹利等领衔承销Anthropic 1195亿美元IPO的银行，预计将于下周一启动研究覆盖。 此前，未参与IPO的投行已经陆续发布看多报告，承销商加入后，华尔街对这家Claude Code开发商的估值判断将进一步明朗。 不过，",
    "comment": "",
    "score": 44
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美股的理想剧本？美银：AI资本开支温和放缓，或推动美国经济走向“金发姑娘”！",
-   "link": "https://wallstreetcn.com/articles/3787877",
-   "time": "2026-12-11 14:16",
-   "published_at": "2026-12-11T06:16:57+00:00",
-   "summary": "美国经济目前正处于停滞状态，但距离增长与通胀完美平衡的“金发姑娘”情景，仅仅相差20个基点的国内生产总值（GDP）增速。美银量化团队指出， 人工智能（AI）资本开支的放缓而非崩盘，将拉长整个投资周期，这恰恰是通往“金发姑娘”经济的现实路径 。 根据美银最新发布的基金经理调查， 市场共识目前呈现出极度的分歧与悲观。 调查显示， 高达47%的投资者预计未来12个月将出现滞胀 （低增长伴随高通胀）， 4",
+   "title": "日本央行释放持续加息信号：下周料升息至1.5%，最终利率或达2%",
+   "link": "https://wallstreetcn.com/articles/3787905",
+   "time": "2026-12-11 19:30",
+   "published_at": "2026-12-11T11:30:35+00:00",
+   "summary": "日本央行正为进一步收紧货币政策铺路。尽管日本经济近期出现收缩迹象，但央行认为金融环境仍然宽松，后续仍有加息空间，部分官员甚至认为政策利率最终可能升至2%。 12月11日，据彭博援引多名知情人士， 日本央行对金融条件的评估与10月会议时基本一致，仍将其定性为宽松。由行长植田和男（Kazuo Ueda）领导的政策委员会预计将在下周会议上把政策利率从1.25%上调至1.5%，并为后续加息保留空间。 不过",
    "comment": "",
    "score": 44
   },
@@ -240,17 +240,6 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-   "link": "https://latent.space/p/decision-models-security/",
-   "time": "2026-12-10 22:00",
-   "published_at": "2026-12-10T14:00:00+00:00",
-   "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
    "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
    "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
    "time": "2026-12-05 02:24",
@@ -271,6 +260,17 @@
    "score": 26
   },
   {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+   "link": "https://latent.space/p/decision-models-security/",
+   "time": "2026-12-10 22:00",
+   "published_at": "2026-12-10T14:00:00+00:00",
+   "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+   "comment": "",
+   "score": 25
+  },
+  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "国家统计局关于2026年粮食产量数据的公告",
@@ -289,6 +289,17 @@
    "time": "2026-12-09 19:00",
    "published_at": "2026-12-09T11:00:00+00:00",
    "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Weekly Dose of Optimism #223",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
+   "time": "2026-12-11 21:21",
+   "published_at": "2026-12-11T13:21:41+00:00",
+   "summary": "The Merge Doc, NASA Images, Reta Phase III, Amca, absolute shtuki + Extra Doses",
    "comment": "",
    "score": 24
   },
@@ -337,17 +348,6 @@
    "score": 16
   },
   {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "The Shape of Cars to Come",
-   "link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
-   "time": "2026-12-08 21:57",
-   "published_at": "2026-12-08T13:57:07+00:00",
-   "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
-   "comment": "",
-   "score": 16
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
@@ -383,11 +383,11 @@
   {
    "group": "财经深度",
    "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #222",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-222",
-   "time": "2026-12-04 21:59",
-   "published_at": "2026-12-04T13:59:21+00:00",
-   "summary": "CellGemma, BAJAA, Kyber Galaxy, Samsung River DC, Amazon Ergo, Euler + Strategy Case + Extra Doses",
+   "title": "The Shape of Cars to Come",
+   "link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+   "time": "2026-12-08 21:57",
+   "published_at": "2026-12-08T13:57:07+00:00",
+   "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": 15
   },
@@ -466,7 +466,7 @@
    "published_at": "2026-12-02T13:57:37+00:00",
    "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
    "comment": "",
-   "score": -4
+   "score": -5
   }
  ]
 }
