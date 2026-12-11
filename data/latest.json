@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 09:22",
+ "generated_at": "2026-12-11 10:25",
  "raw_total": 245,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,6 +27,17 @@
    "summary": "arXiv:2612.14076v1 Announce Type: cross Abstract: Approximate nearest-neighbour indexes are usually compared at a recall target, although applications see the retrieval quality of the final ranking; on code search, recall misjudged that quality in both directions (exploratory). We therefore hold each system to its fastest configuration that keeps 99% of exact-search MRR@10 or nDCG@10 on development queries by a bootstrap lower bound, frozen before any held-out query runs; this selects configurations and guarantees nothing for new queries. Our system, sweet-ANN from the open-source sweet-search engine, finds candidates with binary codes (an exact scan up to 150k vectors, an HNSW walk above) and rescores them. It is compared with six libraries (FAISS, USearch, hnswlib, ScaNN, DiskANN and Intel SVS) on five x86 and ARM CPUs, one query at a time on one core. In a pre-registered replication on two fresh sets of 0.5M and 1M vectors, with one embedding model and three cloud CPUs, it was faster than the dev-fastest library in all six latency tests under the declared page-fault rule (1.45-2.83x), also with the index preloaded (post hoc). Faster and non-inferior together held in three of six tests, all on MS MARCO; on CQADupStack neither our system nor the selected libraries kept 99% by the held-out bound. The harness, frozen configurations and records are released.",
    "comment": "",
    "score": 68
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大指数集体低开，创业板早盘跌超3%，算力硬件下挫、“易中天”大跌，恒指、恒科指均跌超2%，科网股普跌",
+   "link": "https://wallstreetcn.com/articles/3787864",
+   "time": "2026-12-11 09:45",
+   "published_at": "2026-12-11T01:45:48+00:00",
+   "summary": "A股、港股早盘集体下跌，AI硬件、芯片半导体等科技股调整，此前亚太股市亦大跌，日经225指数跌超3%，韩国KOSPI指数跌近4%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 12月11日，A股早盘大幅低开，三大股指集体下跌，创业板跌超3%，光模块、光通信、存储芯片、电路板等算力硬件股集体调整，“易中天”大跌超",
+   "comment": "",
+   "score": 64
   },
   {
    "group": "快讯",
@@ -59,7 +70,7 @@
    "published_at": "2026-12-10T23:04:49+00:00",
    "summary": "美国银行股遭遇新一轮抛售。通胀数据强化了市场对美联储进一步加息的预期，货币政策收紧与经济增长放缓的双重担忧持续压制金融板块，KBW银行指数正式跌入熊市。 美东时间周四， 追踪24家大型银行股的KBW银行指数下跌3%，收盘较8月中旬高点回落超过21%，为去年“对等关税”市场动荡以来首次进入熊市。指数成分股无一上涨，KBW地区银行指数也下跌超过2%。 抛售潮蔓延至整个金融板块。摩根大通、高盛、花旗、摩",
    "comment": "",
-   "score": 59
+   "score": 58
   },
   {
    "group": "学术",
@@ -150,17 +161,6 @@
    "score": 50
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "鹰派美联储叠加算力债务危机！美股指重挫3%，英伟达跌超5%，AI云崩跌，美元创21个月新高，金银大跌",
-   "link": "https://wallstreetcn.com/articles/3787760",
-   "time": "2026-12-11 07:00",
-   "published_at": "2026-12-10T23:00:22+00:00",
-   "summary": "受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 英伟达支持的AI云计算公司Nscale暂停了西弗吉尼亚州一座数据中心的建设，当天晚些时候报道称，Nscale董事会正在考虑出售这处站点。融资迟迟不到位，让市场对AI循环融资的担忧重新浮出水面。 美股三大指数在尾盘集体跳水。标普500报7,046.54点，跌2.91%",
-   "comment": "",
-   "score": 47
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement",
@@ -228,17 +228,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "These organizations are applying AI to climate and nature solutions",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-   "time": "2026-12-10 10:00",
-   "published_at": "2026-12-10T02:00:00+00:00",
-   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
    "source": "Latent Space",
    "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
    "link": "https://latent.space/p/decision-models-security/",
@@ -260,6 +249,17 @@
    "score": 26
   },
   {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "These organizations are applying AI to climate and nature solutions",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+   "time": "2026-12-10 10:00",
+   "published_at": "2026-12-10T02:00:00+00:00",
+   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
+   "comment": "",
+   "score": 26
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "iOS and AI, The App Inversion, AI Abstraction",
@@ -269,6 +269,17 @@
    "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
    "comment": "",
    "score": 25
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "国家统计局关于2026年粮食产量数据的公告",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
+   "time": "2026-12-11 09:30",
+   "published_at": "2026-12-11T09:30:01+08:00",
+   "summary": "根据对全国31个省（区、市）的调查，2026年全国粮食播种面积、单位面积产量和总产量分别如下： 一、全国粮食播种面积119592千公顷（179388万亩），比2025年增加183千公顷（275万亩），增长0.2%。其中谷物[1]播种面积101401千公顷（152102万亩），比2025年增加782千公顷（1174万亩），增长0.8%。 二、全国...",
+   "comment": "",
+   "score": 24
   },
   {
    "group": "财经深度",
@@ -289,17 +300,6 @@
    "time": "2026-12-11 04:38",
    "published_at": "2026-12-10T20:38:19+00:00",
    "summary": "At what point in time does it make more sense to contribute to your 401(k) pretax versus Roth? Is there a certain tax bracket that the break even just doesn't make sense anymore to do Roth? The post P",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
-   "link": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
-   "time": "2026-12-10 10:03",
-   "published_at": "2026-12-10T02:03:46+00:00",
-   "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
    "comment": "",
    "score": 24
   },
@@ -327,17 +327,6 @@
   },
   {
    "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年11月份居民消费价格同比上涨0.6%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
-   "time": "2026-12-09 09:30",
-   "published_at": "2026-12-09T09:30:02+08:00",
-   "summary": "2026年11月份，全国居民消费价格同比上涨0.6%。其中，城市上涨0.7%，农村上涨0.6%；食品价格下降3.7%，非食品价格上涨1.6%；消费品价格上涨0.4%，服务价格上涨1.0%。1—11月平均，全国居民消费价格比上年同期上涨0.9%。 11月份，全国居民消费价格环比下降0.2%。其中，城市下降0.2%，农村下降0.1%；食品价格下降...",
-   "comment": "",
-   "score": 16
-  },
-  {
-   "group": "快讯",
    "source": "美联储货币政策",
    "title": "Federal Reserve issues FOMC statement",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -359,13 +348,24 @@
    "score": 16
   },
   {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
+   "link": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
+   "time": "2026-12-10 10:03",
+   "published_at": "2026-12-10T02:03:46+00:00",
+   "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
+   "comment": "",
+   "score": 16
+  },
+  {
    "group": "快讯",
    "source": "国家统计局",
-   "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+   "title": "2026年11月份居民消费价格同比上涨0.6%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966050.html",
    "time": "2026-12-09 09:30",
-   "published_at": "2026-12-09T09:30:01+08:00",
-   "summary": "2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产者购进价格上涨4.4%。 一、工业生产者价格同比变动情况 11月份，工业生产者出厂价格中，生产资料价格同比上涨6.8%，影...",
+   "published_at": "2026-12-09T09:30:02+08:00",
+   "summary": "2026年11月份，全国居民消费价格同比上涨0.6%。其中，城市上涨0.7%，农村上涨0.6%；食品价格下降3.7%，非食品价格上涨1.6%；消费品价格上涨0.4%，服务价格上涨1.0%。1—11月平均，全国居民消费价格比上年同期上涨0.9%。 11月份，全国居民消费价格环比下降0.2%。其中，城市下降0.2%，农村下降0.1%；食品价格下降...",
    "comment": "",
    "score": 15
   },
@@ -405,11 +405,11 @@
   {
    "group": "快讯",
    "source": "国家统计局",
-   "title": "2026年11月下旬流通领域重要生产资料市场价格变动情况",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261203_1966001.html",
-   "time": "2026-12-04 09:30",
-   "published_at": "2026-12-04T09:30:00+08:00",
-   "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。 2026年11月下旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
+   "title": "2026年11月份工业生产者出厂价格同比上涨5.3% 环比下降0.3%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261209_1966049.html",
+   "time": "2026-12-09 09:30",
+   "published_at": "2026-12-09T09:30:01+08:00",
+   "summary": "2026年11月份，全国工业生产者出厂价格同比上涨5.3%，环比下降0.3%。工业生产者购进价格同比上涨8.4%，环比上涨0.4%。1—11月平均，工业生产者出厂价格比上年同期上涨2.9%，工业生产者购进价格上涨4.4%。 一、工业生产者价格同比变动情况 11月份，工业生产者出厂价格中，生产资料价格同比上涨6.8%，影...",
    "comment": "",
    "score": 14
   },
