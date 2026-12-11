@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-12 01:16",
+ "generated_at": "2026-12-12 02:21",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -152,11 +152,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-   "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
-   "time": "2026-12-11 19:00",
-   "published_at": "2026-12-11T11:00:00+00:00",
-   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "title": "2026.50: Apple, Apps, and AI",
+   "link": "https://stratechery.com/2026/apple-apps-and-ai/",
+   "time": "2026-12-12 02:00",
+   "published_at": "2026-12-11T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
    "comment": "",
    "score": 44
   },
@@ -181,6 +181,17 @@
    "summary": "arXiv:2612.15941v1 Announce Type: new Abstract: Explainability matters most when a decision is about to be acted on. We posit that algorithms that produce a quantity should explain it themselves. In many legacy ML applications, however, third-party explainers fill the gap, often with assumptions and methods that may not fit the context. TreeSHAP gives a concrete case. Its fast implementations integrate over exponentially many subsets with powerful but context-limited numerical methods: fixed quadrature rules, roots of unity, and long products of small probabilities. Each is exact only under conditions, a bounded degree or infinite precision, that are checked on finite benchmarks before use. Fixing parameters on benchmarks leaves correctness a derived, unchecked quantity. Where the computation succeeds, checking it is cheap; the failures likely need different, correct algorithms. Explanations are sought precisely when simple downstream rules have failed and imminent action is considered; benchmark averages do not represent how these algorithms behave in actual use. This issue will be increasingly germane in decentralized, agentic ML. One-pass streaming algorithms meet the same issue by certifying their own work and replaying under a revised guess. We apply this to tree explanations: each answer carries a bound, a decision is released only when the bound certifies it, and otherwise the query moves to a costlier rung or is returned undecided. Formats, quadrature orders and schedules become rungs, so correctness stays fixed while time and memory vary. We provide space-efficient midpoint recovery for low-resource settings, a subset table for squared loss on forests, and certification on a GPU (Apple Metal). Designed in, certification is not only inexpensive, but also allows for optimization and some of our certified kernels improve the state of the art in several cases.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+   "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+   "time": "2026-12-11 19:00",
+   "published_at": "2026-12-11T11:00:00+00:00",
+   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "comment": "",
+   "score": 43
   },
   {
    "group": "财经深度",
@@ -283,17 +294,6 @@
   },
   {
    "group": "财经深度",
-   "source": "Stratechery",
-   "title": "iOS and AI, The App Inversion, AI Abstraction",
-   "link": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
-   "time": "2026-12-09 19:00",
-   "published_at": "2026-12-09T11:00:00+00:00",
-   "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "财经深度",
    "source": "Not Boring",
    "title": "Weekly Dose of Optimism #223",
    "link": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
@@ -328,13 +328,13 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Encryption and AI, Elliptic-Curve Cryptography, NSA Nationalization",
-   "link": "https://stratechery.com/2026/encryption-and-ai-elliptic-curve-cryptography-nsa-nationalization/",
-   "time": "2026-12-07 19:00",
-   "published_at": "2026-12-07T11:00:00+00:00",
-   "summary": "A cryptography primer, including what we do and do not know about recent breakthroughs, and how the NSA's privileged position is fundamentally changing.",
+   "title": "iOS and AI, The App Inversion, AI Abstraction",
+   "link": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
+   "time": "2026-12-09 19:00",
+   "published_at": "2026-12-09T11:00:00+00:00",
+   "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
    "comment": "",
-   "score": 22
+   "score": 23
   },
   {
    "group": "快讯",
