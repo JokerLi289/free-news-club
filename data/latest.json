@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 19:17",
+ "generated_at": "2026-12-11 20:24",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -40,17 +40,6 @@
    "score": 74
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "算力融资担忧暂缓，纳指100期货转涨，油价重挫5%，金银走高",
-   "link": "https://wallstreetcn.com/articles/3787870",
-   "time": "2026-12-11 18:26",
-   "published_at": "2026-12-11T10:26:20+00:00",
-   "summary": "AI基建可持续性担忧与美国顽固通胀共同施压，周五全球股市一度下挫，避险买盘推动主权债券价格走高。 周五，美股期货走高，纳斯达克100指数期货转涨，此前一度跌超1%。欧洲股市低开，韩国综合股价指数收盘大跌5.4%。贵金属价格走高，WTI原油日内跌幅达到5.0%。 市场抛售主要受到两方面因素冲击。一方面，AI基础设施投资的融资风险持续发酵。Nscale暂停与Anthropic相关的西弗吉尼亚州数据中心",
-   "comment": "",
-   "score": 60
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "HESTIA: Storage-Centric Algorithm-Hardware Co-Design for Efficient Query Processing on Homomorphically Encrypted Databases",
@@ -60,6 +49,17 @@
    "summary": "arXiv:2612.16627v1 Announce Type: cross Abstract: Homomorphic encryption (HE) enables relational queries to run directly on an encrypted database without decryption, providing strong privacy for analytics over sensitive data. However, query processing on HE databases suffers from two key limitations. First, prior encrypted database systems fix the operand width of every column at encryption time, which forces a tradeoff between equality and range comparisons: 16-bit operands keep equality cheap but make range comparisons deep and slow, whereas small sliced digits do the opposite. Second, HE increases the database size by 100-1000x, so storage I/O dominates execution time for large encrypted scans. Processing inside a solid-state drive (SSD) avoids this transfer, but existing in-storage HE designs either cannot evaluate relational predicates or leave much of their logic idle. We propose HESTIA, a storage-centric algorithm-hardware co-designed system for high-performance and energy-efficient relational analytics on encrypted databases. First, HESTIA lays out each wide column as small fixed-width digits before encryption, replacing one deep homomorphic comparison with several shallow ones, and merges multiple equality tests at runtime into a single test whenever its cost model predicts a gain. Second, because shallow predicates keep ciphertexts and evaluation keys small, HESTIA fits its accelerator inside the power and thermal budget of a NAND-flash-based SSD, streaming ciphertexts directly from flash and holding the active evaluation keys in on-chip SRAM. On nine TPC-H and TPC-DS filter-aggregate queries, our software-only implementation outperforms state-of-the-art exact software by 5.9x on a CPU and 5.8x on a GPU (up to 28.7x and 57.5x). Our modeled in-SSD accelerator further outperforms the GPU by 152x and the best-performing prior ASIC with a 15.6 GB/s storage link by 1.5x on average, and reduces energy consumption by 23.6x.",
    "comment": "",
    "score": 58
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "算力融资担忧暂缓，纳指100期货转涨，油价重挫5%，金银走高",
+   "link": "https://wallstreetcn.com/articles/3787870",
+   "time": "2026-12-11 18:26",
+   "published_at": "2026-12-11T10:26:20+00:00",
+   "summary": "AI基建可持续性担忧与美国顽固通胀共同施压，周五全球股市一度下挫，避险买盘推动主权债券价格走高。 周五，美股期货走高，纳斯达克100指数期货转涨，此前一度跌超1%。欧洲股市低开，韩国综合股价指数收盘大跌5.4%。贵金属价格走高，WTI原油日内跌幅达到5.0%。 市场抛售主要受到两方面因素冲击。一方面，AI基础设施投资的融资风险持续发酵。Nscale暂停与Anthropic相关的西弗吉尼亚州数据中心",
+   "comment": "",
+   "score": 57
   },
   {
    "group": "学术",
@@ -82,6 +82,17 @@
    "summary": "arXiv:2612.15557v1 Announce Type: new Abstract: Four agents report the same sensor reading. Is that four measurements, or one measurement copied four times? The transcript rarely distinguishes them, and agent protocols manufacture the ambiguity: relays, shared memory, retrieval and debate all write a single reading into many messages. We audit three model families on a sensing task whose generative process is fully specified, so an exact Bayesian solution fixes both the belief an aggregator should hold and whether it should commit now or pay for one more measurement. On $1{,}000$ matched items per condition, replacing one shared sensor with several independent ones should move belief by $1.55$ in log odds; two of the models move by less than $0.30$, even though every record names its source. Merely restating that reading, by contrast, pushes the stated probability past the decision boundary on most items where another measurement is worth its cost, and more restatements push it further. Length, serialisation format and references that carry no value leave every item on the correct side of that boundary. One sentence declaring that a relay adds no evidence repairs the failure on all three models; a sentence of the same length describing the record format instead makes it worse than saying nothing. The fix that holds on all three models is structural: state each reading once, and point at it afterwards.",
    "comment": "",
    "score": 53
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "日本央行释放持续加息信号：下周料升息至1.5%，最终利率或达2%",
+   "link": "https://wallstreetcn.com/articles/3787905",
+   "time": "2026-12-11 19:30",
+   "published_at": "2026-12-11T11:30:35+00:00",
+   "summary": "日本央行正为进一步收紧货币政策铺路。尽管日本经济近期出现收缩迹象，但央行认为金融环境仍然宽松，后续仍有加息空间，部分官员甚至认为政策利率最终可能升至2%。 12月11日，据彭博援引多名知情人士， 日本央行对金融条件的评估与10月会议时基本一致，仍将其定性为宽松。由行长植田和男（Kazuo Ueda）领导的政策委员会预计将在下周会议上把政策利率从1.25%上调至1.5%，并为后续加息保留空间。 不过",
+   "comment": "",
+   "score": 52
   },
   {
    "group": "学术",
@@ -135,17 +146,6 @@
    "time": "2026-12-11 14:16",
    "published_at": "2026-12-11T06:16:57+00:00",
    "summary": "美国经济目前正处于停滞状态，但距离增长与通胀完美平衡的“金发姑娘”情景，仅仅相差20个基点的国内生产总值（GDP）增速。美银量化团队指出， 人工智能（AI）资本开支的放缓而非崩盘，将拉长整个投资周期，这恰恰是通往“金发姑娘”经济的现实路径 。 根据美银最新发布的基金经理调查， 市场共识目前呈现出极度的分歧与悲观。 调查显示， 高达47%的投资者预计未来12个月将出现滞胀 （低增长伴随高通胀）， 4",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "加息已被定价！日本央行下周的议息会议该看什么?",
-   "link": "https://wallstreetcn.com/articles/3787867",
-   "time": "2026-12-11 11:59",
-   "published_at": "2026-12-11T03:59:42+00:00",
-   "summary": "日本央行下周将政策利率上调25个基点至1.5%，几乎已成定局。 追风交易台消息，12月10日，摩根大通日本经济研究Ayako Fujita团队报告指出，日本行长植田和男自10月会议以来反复使用\"在每次会议上做出适当决定，包括下一次会议\"这一表述，这应被视为刻意的沟通策略。 市场已完全消化本次12月加息，焦点转向之后的路径。 报告预计， 日本央行将维持季度加息节奏，继12月加息后，下一次加息将在明年",
    "comment": "",
    "score": 44
   },
