@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-12 02:21",
+ "generated_at": "2026-12-12 03:15",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -250,17 +250,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Inside Artificial Analysis v5: How the AI Leaderboard Got Rebuilt",
-   "link": "https://latent.space/p/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt/",
-   "time": "2026-12-05 02:24",
-   "published_at": "2026-12-04T18:24:42+00:00",
-   "summary": "When we first had Artificial Analysis on, we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders",
-   "comment": "",
-   "score": 26
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "These organizations are applying AI to climate and nature solutions",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
@@ -333,6 +322,17 @@
    "time": "2026-12-09 19:00",
    "published_at": "2026-12-09T11:00:00+00:00",
    "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Nano Banana 3: Editability is All You Need",
+   "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
+   "time": "2026-12-09 20:07",
+   "published_at": "2026-12-09T12:07:44+00:00",
+   "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
    "comment": "",
    "score": 23
   },
