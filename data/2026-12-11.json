@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 17:19",
+ "generated_at": "2026-12-11 18:18",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -26,7 +26,18 @@
    "published_at": "2026-12-11T08:56:30+00:00",
    "summary": "六年来，新冠疫情、两场战争与大规模关税浪潮接连冲击全球物价。面对这一局面，各大央行正在放弃沿用数十年的\"静待供应冲击自然消退\"的惯常做法，转而主动加息应对。 美联储与加拿大央行本周相继上调基准利率，均将通胀压力高于舒适区间列为直接动因。欧洲央行、英格兰银行与日本银行预计将于下周跟进。 美联储主席沃什在新闻发布会上表示： \"我们并非孤立行动。其他主要央行似乎正在作出与我们相似的判断。通胀并非仅限于美",
    "comment": "",
-   "score": 84
+   "score": 83
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "算力融资担忧蔓延，全球股市下跌，纳指100期货跌1%，油价重挫5%，金银走高",
+   "link": "https://wallstreetcn.com/articles/3787870",
+   "time": "2026-12-11 16:54",
+   "published_at": "2026-12-11T08:54:38+00:00",
+   "summary": "由于市场对AI基建的可持续性产生严重担忧，同时美国顽固的通胀数据强化了美联储进一步加息的预期，周五全球股市下挫，避险买盘推动主权债券价格走高。 周五，美股期货下跌，标普500指数期货跌0.7%，纳斯达克100指数期货跌1.1%；欧洲股市低开，韩国综合股价指数收盘大跌5.4%。贵金属价格走高，WTI原油日内跌幅达到5.0%。 市场抛售主要受到两方面因素冲击。一方面，AI基础设施投资的融资风险持续发酵",
+   "comment": "",
+   "score": 82
   },
   {
    "group": "快讯",
@@ -37,18 +48,7 @@
    "published_at": "2026-12-11T08:17:33+00:00",
    "summary": "今天，A股和H股的AI硬件、芯片半导体等科技股调整，午后跌幅有所收窄，此前亚太股市大跌，日经225指数跌超3%，韩国KOSPI指数跌5%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 12月11日，A股全天低开回升，三大指数集体收跌，早盘跌幅较深，午后震荡回升，创业板指尾盘一度翻红，万得微盘股指数涨超1%。光模",
    "comment": "",
-   "score": 81
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "算力融资担忧蔓延，亚太股市全线下挫，韩股指跌超5%，债市走强，金银铜续跌",
-   "link": "https://wallstreetcn.com/articles/3787870",
-   "time": "2026-12-11 13:59",
-   "published_at": "2026-12-11T05:59:15+00:00",
-   "summary": "由于市场对AI基建的可持续性产生严重担忧，同时美国顽固的通胀数据强化了美联储进一步加息的预期，周五亚太股市全线下挫，避险买盘推动主权债券价格走高。 韩国KOSPI指数跌幅扩大至5%，SK海力士跌近8%，三星电子跌超5%。台交所加权股价指数收跌5.31%报36814.39点。日本10年期国债收益率下跌10.5个基点，至2.530%。 市场情绪恶化源于多重利空交织。 一方面 ，Nscale暂停了与An",
-   "comment": "",
-   "score": 64
+   "score": 79
   },
   {
    "group": "学术",
@@ -106,17 +106,6 @@
    "score": 53
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "高盛谈“算力债务危机”：Nscale若只是“英伟达AI央行”关闭的第一个牺牲品，AI产业链将“再跌8-10%”",
-   "link": "https://wallstreetcn.com/articles/3787860",
-   "time": "2026-12-11 16:38",
-   "published_at": "2026-12-11T08:38:34+00:00",
-   "summary": "高盛最新警告， 英伟达主导的AI基础设施融资模式正出现结构性裂缝。 Nscale暂停在西弗吉尼亚州为Anthropic建设的数据中心，并放弃16.5亿美元的Anyscale收购案，表面上是一起孤立的资金事件，但在高盛看来，这可能是整个“英伟达AI央行”开始失速的第一个可观测信号。若这一判断成立，AI板块估值倍数还将面临 8%至10%的进一步压缩 。 据追风交易台，高盛新加坡FICC及股票部门分析师",
-   "comment": "",
-   "score": 52
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
@@ -137,6 +126,17 @@
    "summary": "arXiv:2612.17238v1 Announce Type: new Abstract: Accurate query execution time prediction is important for effective database management. However, we identify three limitations in existing methods: insufficient operator dependency modeling, overlooked configuration effects, and limited adaptability to changing database environments. To overcome these limitations, we propose TFA, which adapts a pretrained tabular foundation model (PTFM) for query execution time prediction by incorporating query-specific execution modeling. It employs lightweight tree-based models to predict operator execution behaviors and explicitly captures their dependencies through top-down propagation rules. It also encodes database configurations and their interactions with query plans to capture configuration-dependent costs. TFA integrates these database-specific features with a frozen PTFM, leveraging in-context learning (ICL) and residual correction for execution time prediction. To adapt to new environments, TFA incorporates labeled target queries into the PTFM's context without updating any model parameters. Extensive experiments show that TFA achieves the best prediction accuracy among representative baselines while maintaining competitive inference latency. Cross-environment evaluations further demonstrate its effective adaptation across data scales, hardware instances and database schemas without model fine-tuning.",
    "comment": "",
    "score": 51
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "高盛谈“算力债务危机”：Nscale若只是“英伟达AI央行”关闭的第一个牺牲品，AI产业链将“再跌8-10%”",
+   "link": "https://wallstreetcn.com/articles/3787860",
+   "time": "2026-12-11 16:38",
+   "published_at": "2026-12-11T08:38:34+00:00",
+   "summary": "高盛最新警告， 英伟达主导的AI基础设施融资模式正出现结构性裂缝。 Nscale暂停在西弗吉尼亚州为Anthropic建设的数据中心，并放弃16.5亿美元的Anyscale收购案，表面上是一起孤立的资金事件，但在高盛看来，这可能是整个“英伟达AI央行”开始失速的第一个可观测信号。若这一判断成立，AI板块估值倍数还将面临 8%至10%的进一步压缩 。 据追风交易台，高盛新加坡FICC及股票部门分析师",
+   "comment": "",
+   "score": 50
   },
   {
    "group": "学术",
