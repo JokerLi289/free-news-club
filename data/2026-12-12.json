@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-12 06:17",
+ "generated_at": "2026-12-12 07:17",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -20,13 +20,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "芯片股力撑纳指反弹1%，中概指数涨3%，油价大跌提振美航空股，金银走高",
+   "link": "https://wallstreetcn.com/articles/3787870",
+   "time": "2026-12-12 06:56",
+   "published_at": "2026-12-11T22:56:42+00:00",
+   "summary": "受国际油价大幅回落及科技股逢低买盘推动，美股周五在经历前一交易日全线重挫后小幅收涨，但三大股指全周仍录得显著跌幅。 周五标普500涨0.28%报7066.17点，纳斯达克综合指数涨1.09%报23587.96点，道琼斯工业指数跌0.31%报48993.88点。费城半导体指数大涨4.24%，博通涨8.72%、美光涨6.62%领衔科技股收复失地；油价崩跌拖累能源板块，雪佛龙跌5.53%。 中东地缘政治",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "美元或迎七周连涨，创特朗普胜选以来最长周线连涨记录",
    "link": "https://wallstreetcn.com/articles/3787931",
    "time": "2026-12-12 05:07",
    "published_at": "2026-12-11T21:07:57+00:00",
    "summary": "美元正迎来特朗普2024年赢得总统大选以来最长的一轮周线连涨行情。美国通胀数据强化了市场对美联储明年进一步加息的预期，美联储近期鹰派加息决定、AI投资热潮带来的经济增长优势，以及市场避险需求，共同推动美元走强。 彭博美元现货指数本周有望上涨约0.5%，实现连续第七周上涨。尽管周五美元有所回落，部分交易员开始平仓了结获利，但此前的连续上涨势头已接近2024年11月22日结束的八周连涨纪录。 本轮美元",
    "comment": "",
-   "score": 60
+   "score": 59
   },
   {
    "group": "学术",
@@ -40,17 +51,6 @@
    "score": 58
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
-   "link": "https://wallstreetcn.com/articles/3787929",
-   "time": "2026-12-12 06:05",
-   "published_at": "2026-12-11T22:05:35+00:00",
-   "summary": "美联储内部鹰派声音持续升温。在本周再度加息后，两位官员周五发出信号，认为价格压力持续，但对后续加息节奏的表态存在分歧。 周五，芝加哥联储主席Austan Goolsbee表示， 服务价格涨势令人\"不安\"，通胀不仅未能持续降温，甚至可能正在重新升温。他警告，若当前局面未能改善，美联储\"前进的路径将更加陡峭\"。 同日，里士满联储主席Tom Barkin指出， 企业正面临广泛的成本上涨压力，且有意将其转",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems",
@@ -60,6 +60,17 @@
    "summary": "arXiv:2612.15556v1 Announce Type: new Abstract: Six shipping agent-memory systems face the write-time identity decision that record linkage has studied since 1946; their mechanisms range from a rebuilt MinHash/LSH auto-merge pipeline to no conflict decision at all. This paper is a dated source review of the six at pinned versions, read from code, documentation, and maintainer threads. Every threshold examined is a hardcoded constant, not a value answerable to a stipulated false-link or false-non-link rate, a discipline in place since Fellegi and Sunter (1969). The systems that decide by LLM instead of threshold publish no error rate either. We introduce the Merge Accountability Criteria (MAC): does the system state an error rate for its identity decision, is a merge reversible from the system's own store, and is the threshold derived from a stated error budget. One mechanical predicate puts all six in scope. Of the sixteen applicable criterion-cells, fifteen are negative and one is partial: letta-code keeps every prior state in git but records no merge decision, a history with nothing to point at. We also examine LongMemEval's knowledge-update subset: its grading prompt accepts the superseded value alongside the new by design, and its 78 questions mix current-value with lookback questions. In a paired run of its own grader, \"store both and rank the newer first\" ties invalidation-as-deletion in aggregate (78.2% vs. 80.8%, p=0.83), and the tie is a cancellation: deletion wins the current-value stratum 11:0 and loses the lookback stratum 1:10, both significant. The challenge is falsifiable: name one agent-memory system at a pinnable version that publishes a false-merge rate at its threshold, or one that can reconstruct and undo a merge from its own store, or one hosted platform whose public documentation states such a rate. No memory system was run; every negative claim is scoped to the named systems, sources, and retrieval dates.",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
+   "link": "https://wallstreetcn.com/articles/3787929",
+   "time": "2026-12-12 06:05",
+   "published_at": "2026-12-11T22:05:35+00:00",
+   "summary": "美联储内部鹰派声音持续升温。在本周再度加息后，两位官员周五发出信号，认为价格压力持续，但对后续加息节奏的表态存在分歧。 周五，芝加哥联储主席Austan Goolsbee表示， 服务价格涨势令人\"不安\"，通胀不仅未能持续降温，甚至可能正在重新升温。他警告，若当前局面未能改善，美联储\"前进的路径将更加陡峭\"。 同日，里士满联储主席Tom Barkin指出， 企业正面临广泛的成本上涨压力，且有意将其转",
+   "comment": "",
+   "score": 53
   },
   {
    "group": "学术",
@@ -113,17 +124,6 @@
    "time": "2026-12-12 01:10",
    "published_at": "2026-12-11T17:10:28+00:00",
    "summary": "美元的支撑逻辑正在发生变化，半导体产业链与AI投资热潮带来的资本流动，正成为支撑美元需求的重要力量。 德意志银行在近日发布的报告中提出“芯片美元”概念，指出传统石油美元正在部分让位于由半导体产业链驱动的资本循环。 外国投资者购买美国股票的规模已超过购买美国国债的两倍，亚洲投资者是新增资金的主要来源。这一趋势既为美元提供了支撑，也为美国AI投资热潮带来了资金。 但与主要流向固定收益资产的石油美元不同",
-   "comment": "",
-   "score": 45
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高",
-   "link": "https://wallstreetcn.com/articles/3787870",
-   "time": "2026-12-11 22:43",
-   "published_at": "2026-12-11T14:43:47+00:00",
-   "summary": "AI基建可持续性担忧与美国顽固通胀共同施压，周五全球股市一度下挫，避险买盘推动主权债券价格走高。 周五美股盘初，标普500指数跌0.15%，道琼斯工业平均指数跌0.37%，纳斯达克综合指数涨0.10%，纳斯达克100指数涨0.1%，中概指数涨2.3%。 个股方面，英伟达跌0.1%，戴尔跌8.7%，谷歌A、Palantir、特斯拉至多跌2%，Anthropic、Cerebras系统、Meta、博通、",
    "comment": "",
    "score": 44
   },
