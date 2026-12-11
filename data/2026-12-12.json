@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-12 00:20",
+ "generated_at": "2026-12-12 01:16",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -29,17 +29,6 @@
    "score": 74
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板V型反弹跌幅收窄至不足1%，Deepseek概念逆势大涨，算力硬件下跌，恒科指午后转涨，MINIMAX暴涨22%",
-   "link": "https://wallstreetcn.com/articles/3787864",
-   "time": "2026-12-11 16:17",
-   "published_at": "2026-12-11T08:17:33+00:00",
-   "summary": "今天，A股和H股的AI硬件、芯片半导体等科技股调整，午后跌幅有所收窄，此前亚太股市大跌，日经225指数跌超3%，韩国KOSPI指数跌5%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 12月11日，A股全天低开回升，三大指数集体收跌，早盘跌幅较深，午后震荡回升，创业板指尾盘一度翻红，万得微盘股指数涨超1%。光模",
-   "comment": "",
-   "score": 74
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "HESTIA: Storage-Centric Algorithm-Hardware Co-Design for Efficient Query Processing on Homomorphically Encrypted Databases",
@@ -49,6 +38,17 @@
    "summary": "arXiv:2612.16627v1 Announce Type: cross Abstract: Homomorphic encryption (HE) enables relational queries to run directly on an encrypted database without decryption, providing strong privacy for analytics over sensitive data. However, query processing on HE databases suffers from two key limitations. First, prior encrypted database systems fix the operand width of every column at encryption time, which forces a tradeoff between equality and range comparisons: 16-bit operands keep equality cheap but make range comparisons deep and slow, whereas small sliced digits do the opposite. Second, HE increases the database size by 100-1000x, so storage I/O dominates execution time for large encrypted scans. Processing inside a solid-state drive (SSD) avoids this transfer, but existing in-storage HE designs either cannot evaluate relational predicates or leave much of their logic idle. We propose HESTIA, a storage-centric algorithm-hardware co-designed system for high-performance and energy-efficient relational analytics on encrypted databases. First, HESTIA lays out each wide column as small fixed-width digits before encryption, replacing one deep homomorphic comparison with several shallow ones, and merges multiple equality tests at runtime into a single test whenever its cost model predicts a gain. Second, because shallow predicates keep ciphertexts and evaluation keys small, HESTIA fits its accelerator inside the power and thermal budget of a NAND-flash-based SSD, streaming ciphertexts directly from flash and holding the active evaluation keys in on-chip SRAM. On nine TPC-H and TPC-DS filter-aggregate queries, our software-only implementation outperforms state-of-the-art exact software by 5.9x on a CPU and 5.8x on a GPU (up to 28.7x and 57.5x). Our modeled in-SSD accelerator further outperforms the GPU by 152x and the best-performing prior ASIC with a 15.6 GB/s storage link by 1.5x on average, and reduces energy consumption by 23.6x.",
    "comment": "",
    "score": 58
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "“芯片美元”撑起强势美元，也埋下新软肋：一旦AI股票回调，资金流向或逆转",
+   "link": "https://wallstreetcn.com/articles/3787926",
+   "time": "2026-12-12 01:10",
+   "published_at": "2026-12-11T17:10:28+00:00",
+   "summary": "美元的支撑逻辑正在发生变化，半导体产业链与AI投资热潮带来的资本流动，正成为支撑美元需求的重要力量。 德意志银行在近日发布的报告中提出“芯片美元”概念，指出传统石油美元正在部分让位于由半导体产业链驱动的资本循环。 外国投资者购买美国股票的规模已超过购买美国国债的两倍，亚洲投资者是新增资金的主要来源。这一趋势既为美元提供了支撑，也为美国AI投资热潮带来了资金。 但与主要流向固定收益资产的石油美元不同",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "学术",
@@ -73,17 +73,6 @@
    "score": 53
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高",
-   "link": "https://wallstreetcn.com/articles/3787870",
-   "time": "2026-12-11 22:43",
-   "published_at": "2026-12-11T14:43:47+00:00",
-   "summary": "AI基建可持续性担忧与美国顽固通胀共同施压，周五全球股市一度下挫，避险买盘推动主权债券价格走高。 周五美股盘初，标普500指数跌0.15%，道琼斯工业平均指数跌0.37%，纳斯达克综合指数涨0.10%，纳斯达克100指数涨0.1%，中概指数涨2.3%。 个股方面，英伟达跌0.1%，戴尔跌8.7%，谷歌A、Palantir、特斯拉至多跌2%，Anthropic、Cerebras系统、Meta、博通、",
-   "comment": "",
-   "score": 51
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
@@ -106,6 +95,17 @@
    "score": 51
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高",
+   "link": "https://wallstreetcn.com/articles/3787870",
+   "time": "2026-12-11 22:43",
+   "published_at": "2026-12-11T14:43:47+00:00",
+   "summary": "AI基建可持续性担忧与美国顽固通胀共同施压，周五全球股市一度下挫，避险买盘推动主权债券价格走高。 周五美股盘初，标普500指数跌0.15%，道琼斯工业平均指数跌0.37%，纳斯达克综合指数涨0.10%，纳斯达克100指数涨0.1%，中概指数涨2.3%。 个股方面，英伟达跌0.1%，戴尔跌8.7%，谷歌A、Palantir、特斯拉至多跌2%，Anthropic、Cerebras系统、Meta、博通、",
+   "comment": "",
+   "score": 49
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
@@ -125,18 +125,7 @@
    "published_at": "2026-12-11T13:29:06+00:00",
    "summary": "人工智能交易的下一段行情将由芯片股切换到前沿模型公司， 这是管理着175亿美元科技基金的Polar Capital基金经理Nick Evans的最新判断。 据彭博周五报道，他在Anthropic PBC与SpaceX的首次公开募股（IPO）中买入股票，并在股价回落时继续加仓，理由是企业级AI应用仍处于起步阶段。 Evans管理Polar Capital全球科技基金，该基金五年业绩跑赢97%的同业，",
    "comment": "",
-   "score": 47
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "晶华微涉嫌欺诈发行，国泰海通拟联合两家中介机构先行赔付",
-   "link": "https://wallstreetcn.com/articles/3787927",
-   "time": "2026-12-11 22:58",
-   "published_at": "2026-12-11T14:58:16+00:00",
-   "summary": "12月11日，晶华微（688130.SH）收到浙江证监局下发的《行政处罚事先告知书》，因涉嫌欺诈发行及信息披露违法违规，面临重大违法强制退市风险。 成立于2005年的晶华微主要从事高性能模拟及数模混合集成电路的研发与销售，于2022年7月29日登陆科创板，IPO募集资金总额达10.48亿元。 监管调查发现，早在上市之前，晶华微便已涉嫌通过虚构业务虚增营业收入及利润。 2022年一季度，晶华微通过与",
-   "comment": "",
-   "score": 44
+   "score": 45
   },
   {
    "group": "快讯",
@@ -146,6 +135,17 @@
    "time": "2026-12-11 19:30",
    "published_at": "2026-12-11T11:30:35+00:00",
    "summary": "日本央行正为进一步收紧货币政策铺路。尽管日本经济近期出现收缩迹象，但央行认为金融环境仍然宽松，后续仍有加息空间，部分官员甚至认为政策利率最终可能升至2%。 12月11日，据彭博援引多名知情人士， 日本央行对金融条件的评估与10月会议时基本一致，仍将其定性为宽松。由行长植田和男（Kazuo Ueda）领导的政策委员会预计将在下周会议上把政策利率从1.25%上调至1.5%，并为后续加息保留空间。 不过",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "高盛谈“算力债务危机”：Nscale若只是“英伟达AI央行”关闭的第一个牺牲品，AI产业链将“再跌8-10%”",
+   "link": "https://wallstreetcn.com/articles/3787860",
+   "time": "2026-12-11 16:38",
+   "published_at": "2026-12-11T08:38:34+00:00",
+   "summary": "高盛最新警告， 英伟达主导的AI基础设施融资模式正出现结构性裂缝。 Nscale暂停在西弗吉尼亚州为Anthropic建设的数据中心，并放弃16.5亿美元的Anyscale收购案，表面上是一起孤立的资金事件，但在高盛看来，这可能是整个“英伟达AI央行”开始失速的第一个可观测信号。若这一判断成立，AI板块估值倍数还将面临 8%至10%的进一步压缩 。 据追风交易台，高盛新加坡FICC及股票部门分析师",
    "comment": "",
    "score": 44
   },
