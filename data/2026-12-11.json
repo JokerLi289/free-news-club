@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 15:20",
+ "generated_at": "2026-12-11 16:22",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -26,7 +26,7 @@
    "published_at": "2026-12-11T05:59:15+00:00",
    "summary": "由于市场对AI基建的可持续性产生严重担忧，同时美国顽固的通胀数据强化了美联储进一步加息的预期，周五亚太股市全线下挫，避险买盘推动主权债券价格走高。 韩国KOSPI指数跌幅扩大至5%，SK海力士跌近8%，三星电子跌超5%。台交所加权股价指数收跌5.31%报36814.39点。日本10年期国债收益率下跌10.5个基点，至2.530%。 市场情绪恶化源于多重利空交织。 一方面 ，Nscale暂停了与An",
    "comment": "",
-   "score": 71
+   "score": 67
   },
   {
    "group": "快讯",
@@ -37,7 +37,7 @@
    "published_at": "2026-12-11T05:58:44+00:00",
    "summary": "A股、港股早盘集体下跌，AI硬件、芯片半导体等科技股调整，不过午后跌幅收窄，此前亚太股市亦大跌，日经225指数跌超3%，韩国KOSPI指数跌近4%。受人工智能基础设施融资前景恶化以及美联储继续收紧货币政策的预期打压，周四美国股市遭遇全面抛售，三大股指均下跌约3%，科技股领跌大盘。 12月11日，A股午后扳回部分跌幅，三大股指跌幅收窄至1%以内，光模块、光通信、存储芯片、电路板等算力硬件股局部回暖。",
    "comment": "",
-   "score": 70
+   "score": 66
   },
   {
    "group": "学术",
@@ -73,17 +73,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普对沃什不满升级！批评其不愿与理事会交锋以降低利率，将美股下跌归咎于美联储",
-   "link": "https://wallstreetcn.com/articles/3787832",
-   "time": "2026-12-11 05:22",
-   "published_at": "2026-12-10T21:22:08+00:00",
-   "summary": "美联储本周顶住白宫施压，12比0全票通过今年第二次加息。 特朗普随即将矛头转向其亲自提名的主席沃什，指责他不敢对抗其他政策委员以争取降息。这是特朗普对沃什最直接、最具体的一次公开批评。特朗普还将股市的下跌归咎于美联储。 特朗普周四对记者表示，沃什\"不愿意挑战委员会\"，尽管他补充称沃什是\"好人\"，\"我大概也料到他会这样做，但他不应该这样\"。 同日晚些时候，特朗普还在社交平台发文称： 美联储理事会刚刚",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems",
@@ -93,17 +82,6 @@
    "summary": "arXiv:2612.15556v1 Announce Type: new Abstract: Six shipping agent-memory systems face the write-time identity decision that record linkage has studied since 1946; their mechanisms range from a rebuilt MinHash/LSH auto-merge pipeline to no conflict decision at all. This paper is a dated source review of the six at pinned versions, read from code, documentation, and maintainer threads. Every threshold examined is a hardcoded constant, not a value answerable to a stipulated false-link or false-non-link rate, a discipline in place since Fellegi and Sunter (1969). The systems that decide by LLM instead of threshold publish no error rate either. We introduce the Merge Accountability Criteria (MAC): does the system state an error rate for its identity decision, is a merge reversible from the system's own store, and is the threshold derived from a stated error budget. One mechanical predicate puts all six in scope. Of the sixteen applicable criterion-cells, fifteen are negative and one is partial: letta-code keeps every prior state in git but records no merge decision, a history with nothing to point at. We also examine LongMemEval's knowledge-update subset: its grading prompt accepts the superseded value alongside the new by design, and its 78 questions mix current-value with lookback questions. In a paired run of its own grader, \"store both and rank the newer first\" ties invalidation-as-deletion in aggregate (78.2% vs. 80.8%, p=0.83), and the tie is a cancellation: deletion wins the current-value stratum 11:0 and loses the lookback stratum 1:10, both significant. The challenge is falsifiable: name one agent-memory system at a pinnable version that publishes a false-merge rate at its threshold, or one that can reconstruct and undo a merge from its own store, or one hosted platform whose public documentation states such a rate. No memory system was run; every negative claim is scoped to the named systems, sources, and retrieval dates.",
    "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美股的理想剧本？美银：AI资本开支温和放缓，或推动美国经济走向“金发姑娘”！",
-   "link": "https://wallstreetcn.com/articles/3787877",
-   "time": "2026-12-11 14:16",
-   "published_at": "2026-12-11T06:16:57+00:00",
-   "summary": "美国经济目前正处于停滞状态，但距离增长与通胀完美平衡的“金发姑娘”情景，仅仅相差20个基点的国内生产总值（GDP）增速。美银量化团队指出， 人工智能（AI）资本开支的放缓而非崩盘，将拉长整个投资周期，这恰恰是通往“金发姑娘”经济的现实路径 。 根据美银最新发布的基金经理调查， 市场共识目前呈现出极度的分歧与悲观。 调查显示， 高达47%的投资者预计未来12个月将出现滞胀 （低增长伴随高通胀）， 4",
-   "comment": "",
-   "score": 53
   },
   {
    "group": "学术",
@@ -139,6 +117,17 @@
    "score": 51
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美股的理想剧本？美银：AI资本开支温和放缓，或推动美国经济走向“金发姑娘”！",
+   "link": "https://wallstreetcn.com/articles/3787877",
+   "time": "2026-12-11 14:16",
+   "published_at": "2026-12-11T06:16:57+00:00",
+   "summary": "美国经济目前正处于停滞状态，但距离增长与通胀完美平衡的“金发姑娘”情景，仅仅相差20个基点的国内生产总值（GDP）增速。美银量化团队指出， 人工智能（AI）资本开支的放缓而非崩盘，将拉长整个投资周期，这恰恰是通往“金发姑娘”经济的现实路径 。 根据美银最新发布的基金经理调查， 市场共识目前呈现出极度的分歧与悲观。 调查显示， 高达47%的投资者预计未来12个月将出现滞胀 （低增长伴随高通胀）， 4",
+   "comment": "",
+   "score": 49
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
@@ -148,6 +137,17 @@
    "summary": "arXiv:2612.16509v1 Announce Type: cross Abstract: As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty minimality, normative dominance, or self-model consistency. We introduce DTBrain, a seven-faculty cognitive framework comprising Raw Observation Sources (ROS), observations (Obs), a Knowledge Graph (KG), a Bayesian Network (BN), a Normative Reasoning Engine (NRE), Production Rules (PRE), and a Self-Model (SELF), partitioned across a Private ROS Compartment, a Public Epistemic Core, and a blind-to-ROS Shared Governance Spine. Using algebraic derivation, unclamped log-odds belief revision with temporal decay and 2-Wasserstein drift detection, and Kleene-Tarski fixed-point theory, we prove faculty minimality, generative sufficiency, and normative dominance. We formally verify twelve theorems and eleven lemmas in Lean 4 and evaluate a live engine across nine Digital Twin Query Language (DTQL) verbs on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs check completely; experiments achieve a 0.1200 Brier score and 0.7994 area under the ROC curve (AUROC), deterministic NRE overrides over optimistic BN predictions, causal intervention, and HTTP 403 peer refusal, demonstrating that strict governance coexists with calibrated inference. This paper contributes a provably minimal seven-faculty DT architecture, verified proofs, and a reproducible artifact.",
    "comment": "",
    "score": 49
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "加息已被定价！日本央行下周的议息会议该看什么?",
+   "link": "https://wallstreetcn.com/articles/3787867",
+   "time": "2026-12-11 11:59",
+   "published_at": "2026-12-11T03:59:42+00:00",
+   "summary": "日本央行下周将政策利率上调25个基点至1.5%，几乎已成定局。 追风交易台消息，12月10日，摩根大通日本经济研究Ayako Fujita团队报告指出，日本行长植田和男自10月会议以来反复使用\"在每次会议上做出适当决定，包括下一次会议\"这一表述，这应被视为刻意的沟通策略。 市场已完全消化本次12月加息，焦点转向之后的路径。 报告预计， 日本央行将维持季度加息节奏，继12月加息后，下一次加息将在明年",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "学术",
