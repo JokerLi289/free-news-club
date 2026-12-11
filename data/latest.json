@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-11 22:19",
+ "generated_at": "2026-12-11 23:18",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -51,17 +51,6 @@
    "score": 58
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "算力融资担忧暂缓，纳指100期货转涨，油价重挫5%，金银走高",
-   "link": "https://wallstreetcn.com/articles/3787870",
-   "time": "2026-12-11 18:26",
-   "published_at": "2026-12-11T10:26:20+00:00",
-   "summary": "AI基建可持续性担忧与美国顽固通胀共同施压，周五全球股市一度下挫，避险买盘推动主权债券价格走高。 周五，美股期货走高，纳斯达克100指数期货转涨，此前一度跌超1%。欧洲股市低开，韩国综合股价指数收盘大跌5.4%。贵金属价格走高，WTI原油日内跌幅达到5.0%。 市场抛售主要受到两方面因素冲击。一方面，AI基础设施投资的融资风险持续发酵。Nscale暂停与Anthropic相关的西弗吉尼亚州数据中心",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems",
@@ -73,17 +62,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "大幅砍仓英伟达、逢低加码Anthropic！175亿美元科技基金看好模型公司接棒AI行情",
-   "link": "https://wallstreetcn.com/articles/3787918",
-   "time": "2026-12-11 21:29",
-   "published_at": "2026-12-11T13:29:06+00:00",
-   "summary": "人工智能交易的下一段行情将由芯片股切换到前沿模型公司， 这是管理着175亿美元科技基金的Polar Capital基金经理Nick Evans的最新判断。 据彭博周五报道，他在Anthropic PBC与SpaceX的首次公开募股（IPO）中买入股票，并在股价回落时继续加仓，理由是企业级AI应用仍处于起步阶段。 Evans管理Polar Capital全球科技基金，该基金五年业绩跑赢97%的同业，",
-   "comment": "",
-   "score": 53
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "LLM Aggregators Count Copies Where They Should Count Sources",
@@ -93,6 +71,17 @@
    "summary": "arXiv:2612.15557v1 Announce Type: new Abstract: Four agents report the same sensor reading. Is that four measurements, or one measurement copied four times? The transcript rarely distinguishes them, and agent protocols manufacture the ambiguity: relays, shared memory, retrieval and debate all write a single reading into many messages. We audit three model families on a sensing task whose generative process is fully specified, so an exact Bayesian solution fixes both the belief an aggregator should hold and whether it should commit now or pay for one more measurement. On $1{,}000$ matched items per condition, replacing one shared sensor with several independent ones should move belief by $1.55$ in log odds; two of the models move by less than $0.30$, even though every record names its source. Merely restating that reading, by contrast, pushes the stated probability past the decision boundary on most items where another measurement is worth its cost, and more restatements push it further. Length, serialisation format and references that carry no value leave every item on the correct side of that boundary. One sentence declaring that a relay adds no evidence repairs the failure on all three models; a sentence of the same length describing the record format instead makes it worse than saying nothing. The fix that holds on all three models is structural: state each reading once, and point at it afterwards.",
    "comment": "",
    "score": 53
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "算力融资担忧暂缓，纳指上涨，中概指数涨超2%，油价重挫近7%，金银走高",
+   "link": "https://wallstreetcn.com/articles/3787870",
+   "time": "2026-12-11 22:43",
+   "published_at": "2026-12-11T14:43:47+00:00",
+   "summary": "AI基建可持续性担忧与美国顽固通胀共同施压，周五全球股市一度下挫，避险买盘推动主权债券价格走高。 周五美股盘初，标普500指数跌0.15%，道琼斯工业平均指数跌0.37%，纳斯达克综合指数涨0.10%，纳斯达克100指数涨0.1%，中概指数涨2.3%。 个股方面，英伟达跌0.1%，戴尔跌8.7%，谷歌A、Palantir、特斯拉至多跌2%，Anthropic、Cerebras系统、Meta、博通、",
+   "comment": "",
+   "score": 51
   },
   {
    "group": "学术",
@@ -130,11 +119,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "Anthropic下周迎华尔街“大考”：承销行开评，解禁潮随后来袭",
-   "link": "https://wallstreetcn.com/articles/3787920",
-   "time": "2026-12-11 21:52",
-   "published_at": "2026-12-11T13:52:48+00:00",
-   "summary": "Anthropic上市后的首场华尔街“大考”即将到来。随着IPO承销银行的静默期结束，分析师将于下周集中发布评级与目标价，检验这家AI明星公司的市场热度能否延续。 高盛和摩根士丹利等领衔承销Anthropic 1195亿美元IPO的银行，预计将于下周一启动研究覆盖。 此前，未参与IPO的投行已经陆续发布看多报告，承销商加入后，华尔街对这家Claude Code开发商的估值判断将进一步明朗。 不过，",
+   "title": "大幅砍仓英伟达、逢低加码Anthropic！175亿美元科技基金看好模型公司接棒AI行情",
+   "link": "https://wallstreetcn.com/articles/3787918",
+   "time": "2026-12-11 21:29",
+   "published_at": "2026-12-11T13:29:06+00:00",
+   "summary": "人工智能交易的下一段行情将由芯片股切换到前沿模型公司， 这是管理着175亿美元科技基金的Polar Capital基金经理Nick Evans的最新判断。 据彭博周五报道，他在Anthropic PBC与SpaceX的首次公开募股（IPO）中买入股票，并在股价回落时继续加仓，理由是企业级AI应用仍处于起步阶段。 Evans管理Polar Capital全球科技基金，该基金五年业绩跑赢97%的同业，",
+   "comment": "",
+   "score": 47
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "晶华微涉嫌欺诈发行，国泰海通拟联合两家中介机构先行赔付",
+   "link": "https://wallstreetcn.com/articles/3787927",
+   "time": "2026-12-11 22:58",
+   "published_at": "2026-12-11T14:58:16+00:00",
+   "summary": "12月11日，晶华微（688130.SH）收到浙江证监局下发的《行政处罚事先告知书》，因涉嫌欺诈发行及信息披露违法违规，面临重大违法强制退市风险。 成立于2005年的晶华微主要从事高性能模拟及数模混合集成电路的研发与销售，于2022年7月29日登陆科创板，IPO募集资金总额达10.48亿元。 监管调查发现，早在上市之前，晶华微便已涉嫌通过虚构业务虚增营业收入及利润。 2022年一季度，晶华微通过与",
    "comment": "",
    "score": 44
   },
