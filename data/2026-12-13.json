@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-13 05:15",
+ "generated_at": "2026-12-13 06:16",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -130,17 +130,6 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "5 Questions About The Economy & The Fed",
-   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-   "time": "2026-12-12 05:30",
-   "published_at": "2026-12-11T21:30:14+00:00",
-   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
    "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
    "time": "2026-12-09 21:00",
@@ -148,6 +137,17 @@
    "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
    "comment": "",
    "score": 34
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "5 Questions About The Economy & The Fed",
+   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
+   "time": "2026-12-12 05:30",
+   "published_at": "2026-12-11T21:30:14+00:00",
+   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "AI与数据",
