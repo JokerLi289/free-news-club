@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-12 21:16",
+ "generated_at": "2026-12-12 22:16",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -161,17 +161,6 @@
    "score": 26
   },
   {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #223",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
-   "time": "2026-12-11 21:21",
-   "published_at": "2026-12-11T13:21:41+00:00",
-   "summary": "The Merge Doc, NASA Images, Reta Phase III, Amca, absolute shtuki + Extra Doses",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
@@ -234,6 +223,17 @@
    "time": "2026-12-10 03:00",
    "published_at": "2026-12-09T19:00:00+00:00",
    "summary": "Federal Reserve issues FOMC statement",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Weekly Dose of Optimism #223",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
+   "time": "2026-12-11 21:21",
+   "published_at": "2026-12-11T13:21:41+00:00",
+   "summary": "The Merge Doc, NASA Images, Reta Phase III, Amca, absolute shtuki + Extra Doses",
    "comment": "",
    "score": 16
   },
