@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-12 09:21",
+ "generated_at": "2026-12-12 10:23",
  "raw_total": 247,
  "source_status": {
   "华尔街见闻": "ok",
@@ -20,24 +20,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "芯片股力撑纳指反弹1%，中概指数涨3%，油价大跌提振美航空股，“新云”重挫",
-   "link": "https://wallstreetcn.com/articles/3787870",
-   "time": "2026-12-12 07:47",
-   "published_at": "2026-12-11T23:47:19+00:00",
-   "summary": "受国际油价大幅回落及科技股逢低买盘推动，美股周五在经历前一交易日全线重挫后小幅收涨，但三大股指全周仍录得显著跌幅。 周五标普500涨0.28%，纳斯达克综合指数涨1.09%，道琼斯工业指数跌0.31% 。 费城半导体指数大涨4.24%，博通涨8.72%、美光涨6.62%领衔科技股收复失地；油价崩跌拖累能源板块，雪佛龙跌5.53%。 中东地缘政治局势出现缓和迹象，带动布伦特原油期货周五重挫约6%，跌",
-   "comment": "",
-   "score": 63
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普要求降息的邮件“读完就删了”，美联储理事Waller：由于鹰派点阵图才同意仅加息25基点",
+   "title": "美联储理事沃勒：特朗普要求降息的邮件\"读完就删了\"，鹰派点阵图促其同意仅加息25基点",
    "link": "https://wallstreetcn.com/articles/3787940",
-   "time": "2026-12-12 06:42",
-   "published_at": "2026-12-11T22:42:36+00:00",
-   "summary": "周五多位美联储官员表明强硬立场，无论来自政治层面的压力如何，货币政策路径将由数据主导。 美联储理事Christopher Waller周五表示，他收到了特朗普要求美联储降息的邮件，但看完后便将其删除，并认为这封邮件不会影响美联储官员的决策。 Waller还称，此前曾考虑支持更大幅度的加息，但美联储最新公布的鹰派点阵图已经释放出进一步收紧货币政策的信号，因此他最终支持仅加息25个基点。 通胀压力持续",
+   "time": "2026-12-12 09:45",
+   "published_at": "2026-12-12T01:45:19+00:00",
+   "summary": "周五多位美联储官员表明强硬立场，无论来自政治层面的压力如何，货币政策路径将由数据主导。 美联储理事沃勒（Christopher Waller）周五表示，他收到了特朗普要求美联储降息的邮件，但看完后便将其删除，并 警告若在此时听从降息呼吁，反而会刺激需求并恶化通胀，最终推高美国国债收益率及抵押贷款等长期借贷成本。 沃勒表示，此前曾考虑支持更大幅度的加息，但美联储最新公布的鹰派点阵图已经释放出进一步收",
    "comment": "",
-   "score": 60
+   "score": 72
   },
   {
    "group": "学术",
@@ -53,13 +42,35 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "芯片股力撑纳指反弹1%，中概指数涨3%，油价大跌提振美航空股，“新云”重挫",
+   "link": "https://wallstreetcn.com/articles/3787870",
+   "time": "2026-12-12 07:47",
+   "published_at": "2026-12-11T23:47:19+00:00",
+   "summary": "受国际油价大幅回落及科技股逢低买盘推动，美股周五在经历前一交易日全线重挫后小幅收涨，但三大股指全周仍录得显著跌幅。 周五标普500涨0.28%，纳斯达克综合指数涨1.09%，道琼斯工业指数跌0.31% 。 费城半导体指数大涨4.24%，博通涨8.72%、美光涨6.62%领衔科技股收复失地；油价崩跌拖累能源板块，雪佛龙跌5.53%。 中东地缘政治局势出现缓和迹象，带动布伦特原油期货周五重挫约6%，跌",
+   "comment": "",
+   "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "四季度企业产品营收比目标低42%！OpenAI承认GPT-6.2 Astra“反响不佳”，寄望于GPT-6.3 Astra",
+   "link": "https://wallstreetcn.com/articles/3787944",
+   "time": "2026-12-12 10:10",
+   "published_at": "2026-12-12T02:10:20+00:00",
+   "summary": "AI商业化进入深水区，技术领先和用户增长之外，持续创造收入正成为更大的考验。 据《华尔街日报》近日获得的内部数据，OpenAI第四季度多项业务均未达到内部目标。 10月和11月，企业客户销售额环比仅增长1%，消费者业务增长6%，公司整体营收增速降至3%，较夏季和初秋明显放缓。其中，企业产品营收较目标低42%，是本季度业绩不及预期的主要体现。 增长放缓与GPT-6.2 Astra发布后的市场反响不佳",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "美元或迎七周连涨，创特朗普胜选以来最长周线连涨记录",
    "link": "https://wallstreetcn.com/articles/3787931",
    "time": "2026-12-12 05:07",
    "published_at": "2026-12-11T21:07:57+00:00",
    "summary": "美元正迎来特朗普2024年赢得总统大选以来最长的一轮周线连涨行情。美国通胀数据强化了市场对美联储明年进一步加息的预期，美联储近期鹰派加息决定、AI投资热潮带来的经济增长优势，以及市场避险需求，共同推动美元走强。 彭博美元现货指数本周有望上涨约0.5%，实现连续第七周上涨。尽管周五美元有所回落，部分交易员开始平仓了结获利，但此前的连续上涨势头已接近2024年11月22日结束的八周连涨纪录。 本轮美元",
    "comment": "",
-   "score": 56
+   "score": 54
   },
   {
    "group": "学术",
@@ -108,11 +119,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
-   "link": "https://wallstreetcn.com/articles/3787929",
-   "time": "2026-12-12 06:05",
-   "published_at": "2026-12-11T22:05:35+00:00",
-   "summary": "美联储内部鹰派声音持续升温。在本周再度加息后，两位官员周五发出信号，认为价格压力持续，但对后续加息节奏的表态存在分歧。 周五，芝加哥联储主席Austan Goolsbee表示， 服务价格涨势令人\"不安\"，通胀不仅未能持续降温，甚至可能正在重新升温。他警告，若当前局面未能改善，美联储\"前进的路径将更加陡峭\"。 同日，里士满联储主席Tom Barkin指出， 企业正面临广泛的成本上涨压力，且有意将其转",
+   "title": "英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累",
+   "link": "https://wallstreetcn.com/articles/3787943",
+   "time": "2026-12-12 09:26",
+   "published_at": "2026-12-12T01:26:26+00:00",
+   "summary": "AI算力基础设施的扩张模式正在发生变化。英伟达调整芯片销售策略，拟对部分区域云服务商采取“以租代售”，算力云厂商的资金需求、收入模式和盈利空间都将受到影响。 黄仁勋本周在美国众议院情报委员会开门陈词时宣布， 英伟达将对交付给区域云服务商的完整计算系统保留终身所有权，不再直接出售相关硬件，而是通过租赁方式提供。 新方案还包括定期实地检查，以及利用Fleet Intelligence系统持续核验GPU",
    "comment": "",
    "score": 49
   },
@@ -130,22 +141,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "周三加息，周五印钞？美联储重启100亿美元短债购买，华尔街认为明年将大幅加码",
-   "link": "https://wallstreetcn.com/articles/3787936",
-   "time": "2026-12-12 08:51",
-   "published_at": "2026-12-12T00:51:59+00:00",
-   "summary": "美联储主席沃什宣布加息25个基点仅两天后，纽约联储公开市场操作台于周五公布最新购债计划。 12月11日周五，纽约联储公开市场操作台在其网站上公布最新储备管理购债（RMP）计划， 宣布将在12月14日至明年1月14日的月度周期内额外购买约100亿美元美国国库券，用于储备管理，并同步进行约124亿美元的到期再投资购买。 两项合计224亿美元的短债购买将分六次操作实施，其中四分之三集中于剩余期限在四个月",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "“芯片美元”撑起强势美元，也埋下新软肋：一旦AI股票回调，资金流向或逆转",
-   "link": "https://wallstreetcn.com/articles/3787926",
-   "time": "2026-12-12 01:10",
-   "published_at": "2026-12-11T17:10:28+00:00",
-   "summary": "美元的支撑逻辑正在发生变化，半导体产业链与AI投资热潮带来的资本流动，正成为支撑美元需求的重要力量。 德意志银行在近日发布的报告中提出“芯片美元”概念，指出传统石油美元正在部分让位于由半导体产业链驱动的资本循环。 外国投资者购买美国股票的规模已超过购买美国国债的两倍，亚洲投资者是新增资金的主要来源。这一趋势既为美元提供了支撑，也为美国AI投资热潮带来了资金。 但与主要流向固定收益资产的石油美元不同",
+   "title": "美联储Goolsbee警告通胀恶化或需更激进加息，Barkin主张缓慢稳步收紧",
+   "link": "https://wallstreetcn.com/articles/3787929",
+   "time": "2026-12-12 06:05",
+   "published_at": "2026-12-11T22:05:35+00:00",
+   "summary": "美联储内部鹰派声音持续升温。在本周再度加息后，两位官员周五发出信号，认为价格压力持续，但对后续加息节奏的表态存在分歧。 周五，芝加哥联储主席Austan Goolsbee表示， 服务价格涨势令人\"不安\"，通胀不仅未能持续降温，甚至可能正在重新升温。他警告，若当前局面未能改善，美联储\"前进的路径将更加陡峭\"。 同日，里士满联储主席Tom Barkin指出， 企业正面临广泛的成本上涨压力，且有意将其转",
    "comment": "",
    "score": 44
   },
@@ -250,17 +250,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-   "link": "https://latent.space/p/lovable/",
-   "time": "2026-12-11 05:51",
-   "published_at": "2026-12-10T21:51:50+00:00",
-   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable c",
-   "comment": "",
-   "score": 26
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "These organizations are applying AI to climate and nature solutions",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
@@ -273,24 +262,13 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-   "link": "https://latent.space/p/decision-models-security/",
-   "time": "2026-12-10 22:00",
-   "published_at": "2026-12-10T14:00:00+00:00",
-   "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "link": "https://latent.space/p/lovable/",
+   "time": "2026-12-11 05:51",
+   "published_at": "2026-12-10T21:51:50+00:00",
+   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable c",
    "comment": "",
    "score": 25
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "国家统计局关于2026年粮食产量数据的公告",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
-   "time": "2026-12-11 09:30",
-   "published_at": "2026-12-11T09:30:01+08:00",
-   "summary": "根据对全国31个省（区、市）的调查，2026年全国粮食播种面积、单位面积产量和总产量分别如下： 一、全国粮食播种面积119592千公顷（179388万亩），比2025年增加183千公顷（275万亩），增长0.2%。其中谷物[1]播种面积101401千公顷（152102万亩），比2025年增加782千公顷（1174万亩），增长0.8%。 二、全国...",
-   "comment": "",
-   "score": 24
   },
   {
    "group": "财经深度",
@@ -300,6 +278,28 @@
    "time": "2026-12-11 21:21",
    "published_at": "2026-12-11T13:21:41+00:00",
    "summary": "The Merge Doc, NASA Images, Reta Phase III, Amca, absolute shtuki + Extra Doses",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] TRACE Act tracks Open Weights Downloads",
+   "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+   "time": "2026-12-12 09:57",
+   "published_at": "2026-12-12T01:57:00+00:00",
+   "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+   "link": "https://latent.space/p/decision-models-security/",
+   "time": "2026-12-10 22:00",
+   "published_at": "2026-12-10T14:00:00+00:00",
+   "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
    "comment": "",
    "score": 24
   },
@@ -326,15 +326,15 @@
    "score": 23
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Nano Banana 3: Editability is All You Need",
-   "link": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/",
-   "time": "2026-12-09 20:07",
-   "published_at": "2026-12-09T12:07:44+00:00",
-   "summary": "December 8, 2026 — Google's SOTA Image gen model gets its annual refresh and creeps ever closer to replacing Photoshop",
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "国家统计局关于2026年粮食产量数据的公告",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
+   "time": "2026-12-11 09:30",
+   "published_at": "2026-12-11T09:30:01+08:00",
+   "summary": "根据对全国31个省（区、市）的调查，2026年全国粮食播种面积、单位面积产量和总产量分别如下： 一、全国粮食播种面积119592千公顷（179388万亩），比2025年增加183千公顷（275万亩），增长0.2%。其中谷物[1]播种面积101401千公顷（152102万亩），比2025年增加782千公顷（1174万亩），增长0.8%。 二、全国...",
    "comment": "",
-   "score": 23
+   "score": 16
   },
   {
    "group": "快讯",
