@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-13 12:20",
+ "generated_at": "2026-12-13 13:17",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -84,17 +84,6 @@
    "score": 46
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-   "time": "2026-12-12 12:30",
-   "published_at": "2026-12-12T04:30:34+00:00",
-   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.50: Apple, Apps, and AI",
@@ -102,6 +91,17 @@
    "time": "2026-12-12 02:00",
    "published_at": "2026-12-11T18:00:00+00:00",
    "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+   "comment": "",
+   "score": 36
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "time": "2026-12-12 12:30",
+   "published_at": "2026-12-12T04:30:34+00:00",
+   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
    "comment": "",
    "score": 36
   },
