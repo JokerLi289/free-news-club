@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-14 00:18",
+ "generated_at": "2026-12-14 01:15",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -136,18 +136,7 @@
    "published_at": "2026-12-09T13:00:53+00:00",
    "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
    "comment": "",
-   "score": 34
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "5 Questions About The Economy & The Fed",
-   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-   "time": "2026-12-12 05:30",
-   "published_at": "2026-12-11T21:30:14+00:00",
-   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 26
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -162,12 +151,34 @@
   },
   {
    "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "5 Questions About The Economy & The Fed",
+   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
+   "time": "2026-12-12 05:30",
+   "published_at": "2026-12-11T21:30:14+00:00",
+   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "财经深度",
    "source": "Not Boring",
    "title": "Ridicule is a Feature",
    "link": "https://www.notboring.co/p/ridicule-is-a-feature",
    "time": "2026-12-13 22:03",
    "published_at": "2026-12-13T14:03:18+00:00",
    "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Where Have All the Recessions Gone?",
+   "link": "https://awealthofcommonsense.com/2026/12/where-have-all-the-recessions-gone/",
+   "time": "2026-12-14 00:25",
+   "published_at": "2026-12-13T16:25:26+00:00",
+   "summary": "My wife and I were in New York City this past week for our live Broadway show. The Big Apple is magical around the holidays with all of the lights, decorations and such so we spent some time walking t",
    "comment": "",
    "score": 24
   },
@@ -278,17 +289,6 @@
    "time": "2026-12-11 21:21",
    "published_at": "2026-12-11T13:21:41+00:00",
    "summary": "The Merge Doc, NASA Images, Reta Phase III, Amca, absolute shtuki + Extra Doses",
-   "comment": "",
-   "score": 15
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Pretax or Roth 401k?",
-   "link": "https://awealthofcommonsense.com/2026/12/pretax-or-roth-401k/",
-   "time": "2026-12-11 04:38",
-   "published_at": "2026-12-10T20:38:19+00:00",
-   "summary": "At what point in time does it make more sense to contribute to your 401(k) pretax versus Roth? Is there a certain tax bracket that the break even just doesn't make sense anymore to do Roth? The post P",
    "comment": "",
    "score": 15
   },
