@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-13 21:16",
+ "generated_at": "2026-12-13 22:16",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -161,6 +161,17 @@
    "score": 26
   },
   {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Ridicule is a Feature",
+   "link": "https://www.notboring.co/p/ridicule-is-a-feature",
+   "time": "2026-12-13 22:03",
+   "published_at": "2026-12-13T14:03:18+00:00",
+   "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
+   "comment": "",
+   "score": 24
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
@@ -227,17 +238,6 @@
    "score": 16
   },
   {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #223",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
-   "time": "2026-12-11 21:21",
-   "published_at": "2026-12-11T13:21:41+00:00",
-   "summary": "The Merge Doc, NASA Images, Reta Phase III, Amca, absolute shtuki + Extra Doses",
-   "comment": "",
-   "score": 16
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
@@ -273,11 +273,11 @@
   {
    "group": "财经深度",
    "source": "Not Boring",
-   "title": "The Shape of Cars to Come",
-   "link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
-   "time": "2026-12-08 21:57",
-   "published_at": "2026-12-08T13:57:07+00:00",
-   "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
+   "title": "Weekly Dose of Optimism #223",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
+   "time": "2026-12-11 21:21",
+   "published_at": "2026-12-11T13:21:41+00:00",
+   "summary": "The Merge Doc, NASA Images, Reta Phase III, Amca, absolute shtuki + Extra Doses",
    "comment": "",
    "score": 15
   },
@@ -315,6 +315,17 @@
    "score": 14
   },
   {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "The Shape of Cars to Come",
+   "link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+   "time": "2026-12-08 21:57",
+   "published_at": "2026-12-08T13:57:07+00:00",
+   "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
+   "comment": "",
+   "score": 14
+  },
+  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Thoughts on Verification Engineering in the Agentic SDLC",
@@ -346,17 +357,6 @@
    "summary": "[Updated on 2023-01-24: add a small section on Distillation .] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to t",
    "comment": "",
    "score": 0
-  },
-  {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "My Essay on Michael Levin in LIFE",
-   "link": "https://www.notboring.co/p/my-essay-on-michael-levin-in-life",
-   "time": "2026-12-02 21:57",
-   "published_at": "2026-12-02T13:57:37+00:00",
-   "summary": "Bioelectricity, worms, evolution, minds, the future of humans, and more",
-   "comment": "",
-   "score": -5
   },
   {
    "group": "学术",
