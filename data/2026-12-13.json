@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-13 09:22",
+ "generated_at": "2026-12-13 10:24",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "ok",
@@ -20,13 +20,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "资深央行记者：压不住通胀，美联储可能扼杀美国经济",
+   "link": "https://wallstreetcn.com/articles/3787971",
+   "time": "2026-12-13 09:46",
+   "published_at": "2026-12-13T01:46:49+00:00",
+   "summary": "尽管美国经济依然保持强劲增长且失业率处于低位，但由于通胀问题迟迟未解，衰退风险正在显著上升。美联储已准备好持续加息直至击退通胀，这使其成为当前美国经济扩张面临的最大威胁。 这一威胁在近期被进一步放大。美联储在上周将基准利率上调25个基点至4%至4.25%区间，为年内第二次加息。更关键的是， 决策者明确释放信号，指出高通胀将持续存在，未来还需进行多次加息。由美联储主席Kevin Warsh领导的央行",
+   "comment": "",
+   "score": 73
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "美联储理事沃勒：特朗普要求降息的邮件\"读完就删了\"，鹰派点阵图促其同意仅加息25基点",
    "link": "https://wallstreetcn.com/articles/3787940",
    "time": "2026-12-12 09:45",
    "published_at": "2026-12-12T01:45:19+00:00",
    "summary": "周五多位美联储官员表明强硬立场，无论来自政治层面的压力如何，货币政策路径将由数据主导。 美联储理事沃勒（Christopher Waller）周五表示，他收到了特朗普要求美联储降息的邮件，但看完后便将其删除，并 警告若在此时听从降息呼吁，反而会刺激需求并恶化通胀，最终推高美国国债收益率及抵押贷款等长期借贷成本。 沃勒表示，此前曾考虑支持更大幅度的加息，但美联储最新公布的鹰派点阵图已经释放出进一步收",
    "comment": "",
-   "score": 64
+   "score": 56
   },
   {
    "group": "快讯",
@@ -37,7 +48,7 @@
    "published_at": "2026-12-12T12:52:15+00:00",
    "summary": "美联储主席沃什一句“我不会说我对股市本身特别关注”，迅速引发华尔街热议。 这番表态不禁让人想起2018年第四季度：当时，鲍威尔领导下的美联储坚持鹰派立场，即使股市大幅下跌、金融条件持续收紧，仍继续加息，最终在2019年初转向。 12月9日，在最新一次FOMC新闻发布会上，沃什表示，相比股市本身，他更关注金融市场整体状况，通过债券、外汇和大宗商品等多个市场衡量金融条件。这意味着，股市涨跌并非其判断货",
    "comment": "",
-   "score": 52
+   "score": 50
   },
   {
    "group": "快讯",
@@ -69,17 +80,6 @@
    "time": "2026-12-12 14:46",
    "published_at": "2026-12-12T06:46:08+00:00",
    "summary": "利率居高不下与AI投资回报存疑，正成为美国经济2027年面临的两大潜在风险。 阿波罗全球管理公司首席经济学家Torsten Slok在最新发布的2027年展望报告中指出， 市场普遍预计明年美国经济增长约2%、通胀维持在3%左右，但这一基准情景面临两大考验：能源供应、财政赤字和债券供需变化可能使利率长期维持高位；与此同时，AI投资规模持续膨胀，但终端需求和实际回报尚未跟上。 在油市方面，霍尔木兹海峡",
-   "comment": "",
-   "score": 45
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "英伟达“以租代售”，Nscale加剧“债务危机”！AI云连续重挫，戴尔也遭拖累",
-   "link": "https://wallstreetcn.com/articles/3787943",
-   "time": "2026-12-12 10:24",
-   "published_at": "2026-12-12T02:24:14+00:00",
-   "summary": "AI算力基础设施的扩张模式正在发生变化。英伟达调整芯片销售策略，拟对部分区域云服务商采取“以租代售”，算力云厂商的资金需求、收入模式和盈利空间都将受到影响。 黄仁勋本周在美国众议院情报委员会开门陈词时宣布， 英伟达将对交付给区域云服务商的完整计算系统保留终身所有权，不再直接出售相关硬件，而是通过租赁方式提供。 新方案还包括定期实地检查，以及利用Fleet Intelligence系统持续核验GPU",
    "comment": "",
    "score": 44
   },
@@ -196,11 +196,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "[AINews] TRACE Act tracks Open Weights Downloads",
-   "link": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-   "time": "2026-12-12 09:57",
-   "published_at": "2026-12-12T01:57:00+00:00",
-   "summary": "December 10, 2026 — The TRACE Act has different rules for the person who uploads the weights and the one who downloads them.",
+   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+   "link": "https://latent.space/p/decision-models-security/",
+   "time": "2026-12-10 22:00",
+   "published_at": "2026-12-10T14:00:00+00:00",
+   "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
    "comment": "",
    "score": 23
   },
