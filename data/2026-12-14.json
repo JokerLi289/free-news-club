@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-14 15:29",
+ "generated_at": "2026-12-14 16:25",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -30,17 +30,6 @@
    "score": 66
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指午后一度翻绿，科创50跌1%，千元股只剩茅台，电力爆发，恒科指涨2%，科网股普遍上涨",
-   "link": "https://wallstreetcn.com/articles/3788006",
-   "time": "2026-12-14 14:55",
-   "published_at": "2026-12-14T06:55:14+00:00",
-   "summary": "12月14日，A股三大股指午后集体翻绿，深成指早盘涨超1%，创业板盘初则涨超1.5%，汽车、电力等板块爆发，特高压、智能电网等概念股拉升，物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体午后跌幅扩大回落，半导体设备、ASIC芯片、HBM、GPU概念股下挫，寒武纪跌超3%，摩尔线程、燧原科技跌超5%，科创50跌超2%。 港股午后延续震荡上涨势头，恒指高开之后盘初低走，接近转跌，随后",
-   "comment": "",
-   "score": 64
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "GRACE: A Dynamic Coreset Selection Framework for Large Language Model Training Optimization",
@@ -50,6 +39,28 @@
    "summary": "arXiv:2604.11810v2 Announce Type: replace Abstract: Large Language Models (LLMs) have shown strong potential in database-facing tasks such as data access, exploration, and database administration. However, their immense number of parameters and complex transformer-based architectures result in significant resource demands and computational complexity during training, making it challenging to optimize them efficiently on large datasets. To reduce fine-tuning costs while preserving performance, researchers have investigated coreset selection techniques, which aim to identify small, representative subsets of the entire training dataset to accelerate task-specific adaptation. However, existing coreset selection methods fail to adapt to the dynamic nature of fine-tuning and often struggle with scalability for models of this size. To address these limitations, we propose a graph-guided adaptive and dynamic coreset selection framework for LoRA-based supervised fine-tuning of LLMs, namely GRACE. GRACE dynamically constructs and updates coresets by combining representation diversity with gradient-based importance metrics, ensuring both informativeness and efficiency. To mitigate the computational cost of frequent updates, GRACE leverages a $k$-NN graph-based propagation mechanism and selectively updates scores and embeddings, adapting to evolving training dynamics. Extensive experiments on LoRA-based supervised fine-tuning across text-to-SQL benchmarks and a math benchmark demonstrate strong downstream performance across diverse LLMs and tasks. Under the matched efficiency setting, GRACE has lower end-to-end cost than full-refresh dynamic baselines.",
    "comment": "",
    "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "港股物理AI概念走强，OpenAI新模型强化机器人推理能力",
+   "link": "https://wallstreetcn.com/articles/3788037",
+   "time": "2026-12-14 15:19",
+   "published_at": "2026-12-14T07:19:37+00:00",
+   "summary": "港股物理AI概念12月14日集体走强，OpenAI新一代旗舰模型GPT-6.3 Astra发布推动板块情绪。 美国当地时间12月11日（周五），OpenAI发布新一代旗舰模型GPT-6.3 Astra，引入最长可持续24小时的自主推理模式，同时在三维工程、仿真和编码等领域实现全面升级。该模型在第三方评测AA-Robotics v0.1中达到96分，较上一代GPT-6.2 Astra提高17分。 1",
+   "comment": "",
+   "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指午后一度翻绿，科创50跌1%，千元股只剩茅台，电力爆发，恒科指涨2%，科网股普遍上涨",
+   "link": "https://wallstreetcn.com/articles/3788006",
+   "time": "2026-12-14 14:55",
+   "published_at": "2026-12-14T06:55:14+00:00",
+   "summary": "12月14日，A股三大股指午后集体翻绿，深成指早盘涨超1%，创业板盘初则涨超1.5%，汽车、电力等板块爆发，特高压、智能电网等概念股拉升，物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体午后跌幅扩大回落，半导体设备、ASIC芯片、HBM、GPU概念股下挫，寒武纪跌超3%，摩尔线程、燧原科技跌超5%，科创50跌超2%。 港股午后延续震荡上涨势头，恒指高开之后盘初低走，接近转跌，随后",
+   "comment": "",
+   "score": 58
   },
   {
    "group": "学术",
@@ -72,17 +83,6 @@
    "summary": "arXiv:2612.17378v1 Announce Type: new Abstract: Summary graphs have shown to be a valuable tool in graph analysis and processing, with applications in query optimization, retrieval, and visualization, among others. Many summarization approaches are based on the concept of stratified bisimulation, which determines vertex equivalence based on outgoing paths of length k. Summaries based on bisimulation typically also store information about all paths of length less than k, and thus explicitly encode the 1, 2, ..., k bisimulations. To this end, we introduce condensed summaries: a formal model for representing stratified bisimulations in a compact manner. By leveraging repeating structures between consecutive bisimulation levels, condensed summaries represent all levels of bisimulation up to some k, while containing O(|V|) vertices, independent of k. We also prove that condensed summaries are equivalent to an established, uncondensed representation. Furthermore, we provide an algorithm for computing condensed summaries, along with an optimization that can yield a 20-fold speed-up. To demonstrate the efficacy of our model and algorithm, we provide experimental results on various edge-labelled graphs with up to 28 billion edges and a bisimulation depth of up to 4,757. All experiments successfully reached full bisimulation in less than 10 hours, while those with up to 1 billion edges only took minutes or even seconds, with no more than 64 GiB of memory. The resulting summaries were all substantially smaller than the original graphs, sometimes with a 95% reduction in vertices and edges. Code is available at: https://github.com/R-van-Bakel/Multi-Summaries.",
    "comment": "",
    "score": 58
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "下周，欧英日一起加息？",
-   "link": "https://wallstreetcn.com/articles/3787974",
-   "time": "2026-12-13 11:02",
-   "published_at": "2026-12-13T03:02:22+00:00",
-   "summary": "下周，欧洲央行、英国央行与日本央行预计将同步加息，发达经济体正以协同的鹰派立场为2026年画上句号，以全面控制通胀。 继美联储和加拿大央行近期上调借贷成本后， 市场预期欧洲央行和英国央行将于周四采取行动，日本央行则将于周五紧随其后。这一系列举措凸显出七国集团（G7）在应对消费者价格上涨方面的强硬态度，进一步强化了投资者对于高利率环境将延续至2027年的预期。 此次全球货币政策的同步收紧，与今年年初",
-   "comment": "",
-   "score": 56
   },
   {
    "group": "快讯",
@@ -118,17 +118,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "全球股市谨慎反弹，日韩股市收涨，布油上涨1%，现货黄金小幅下跌",
-   "link": "https://wallstreetcn.com/articles/3788013",
-   "time": "2026-12-14 14:41",
-   "published_at": "2026-12-14T06:41:31+00:00",
-   "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 纳斯达克100指数期货与标普500指数期货分别上涨0.3%和0.5%，日韩股市领涨亚太地区，日经225指数收涨1.94%，报58683.56点，韩国KOSPI指数收涨1.32%，报5131.24点。涵盖全球最广泛股票的MSCI全球指数仅微涨0.1%，12月以来累计跌幅仍超3%，料创下2016",
-   "comment": "",
-   "score": 51
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
@@ -138,6 +127,28 @@
    "summary": "arXiv:2612.17584v1 Announce Type: new Abstract: Logs are the language of engineered systems. In 5G networks, log traces can span millions of lines and use implementation-specific formats. Answering an analytical question, such as how many packets of one user crossed a layer or how long a step took, requires evidence scattered across the log trace. A database makes full-log computation possible, but a language model must still translate the request into implementation events, identify the relevant records, and relate them correctly. Sensitive operational detail motivates processing near the network on operator-controlled infrastructure, where limited compute favors smaller open-weight models. We present LENS, a neuro-symbolic agentic pipeline whose ontology connects operator descriptions to implementation events and identifies the relationships needed to assemble evidence. At query time, an ontology-guided Translator produces a structured question, a Planner specifies the evidence and computation, and an Executor realizes the checked plan through SQL over DuckDB. We evaluate LENS on three one-million-line 5G log traces and 300 analytical tasks, with answers and both technical and natural-language question forms verified by humans. Aggregated across the three captures, LENS raises a 31B open model's natural-language accuracy from 41.3% to 87.7% over direct SQL access to raw records, while tokens per correct answer fall from 280k to 27k. Technical accuracy rises from 65.7% to 97.7%, with tokens per correct answer falling from 81k to 25k. The open models gain accuracy on every capture and both question forms, while the frontier model performs better with direct SQL access.",
    "comment": "",
    "score": 47
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "全球股市谨慎反弹，日韩股市收涨，布油上涨1%，现货黄金小幅下跌",
+   "link": "https://wallstreetcn.com/articles/3788013",
+   "time": "2026-12-14 14:41",
+   "published_at": "2026-12-14T06:41:31+00:00",
+   "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 纳斯达克100指数期货与标普500指数期货分别上涨0.3%和0.5%，日韩股市领涨亚太地区，日经225指数收涨1.94%，报58683.56点，韩国KOSPI指数收涨1.32%，报5131.24点。涵盖全球最广泛股票的MSCI全球指数仅微涨0.1%，12月以来累计跌幅仍超3%，料创下2016",
+   "comment": "",
+   "score": 45
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达GPU“只租不卖”，下财年收入或将大幅缩水246亿美元",
+   "link": "https://wallstreetcn.com/articles/3788039",
+   "time": "2026-12-14 15:58",
+   "published_at": "2026-12-14T07:58:48+00:00",
+   "summary": "英伟达宣布对海外区域性云服务商推行GPU\"只租不卖\"模式，从下一代 Vera Rubin服务器 起正式实施。据StoneX分析师Cody Acree测算， 英伟达2028财年营收将减少约246亿美元 ，当年增速预测从76%大幅收窄至70.2%。 据媒体报道，英伟达首席执行官黄仁勋日前宣布，将针对海外区域性云服务商把GPU直接出售改为出租，在设备使用期间由英伟达保留所有权。云服务商须接受英伟达定期现",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "快讯",
@@ -160,17 +171,6 @@
    "summary": "arXiv:2612.17696v1 Announce Type: new Abstract: Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with synthetic PII spanning five training stages and three modalities. We adapt a state-of-the-art membership inference attack and propose a framework for measuring privacy risk across the training pipeline. With this framework, we perform the first empirical privacy audit across training stages and modalities on 158 LMMs trained with P4Ms. We find that privacy risks vary across these dimensions, with the final multimodal adaptation and the vision and speech modalities contributing most to overall leakage. In the cross-modal setup, we find asymmetric leakage, with visual queries exposing speech training data more than the reverse. We then measure whether LMMs can recall and expose PII from training data using greedy extraction. We extract up to 42.0% of PII, with the success increasing sharply once training crosses a threshold. To mitigate these risks, we evaluate both data-level and model-level defenses on the most vulnerable models. Scrubbing can increase observed membership-inference leakage among surviving PII. Model-level defenses provide modest protection at varying utility costs.",
    "comment": "",
    "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "41.74亿元海外补贴到账，长城汽车涨停",
-   "link": "https://wallstreetcn.com/articles/3788030",
-   "time": "2026-12-14 14:02",
-   "published_at": "2026-12-14T06:02:58+00:00",
-   "summary": "一笔超过前三季度净利润的海外税收补贴，让长城汽车的全年业绩有了新的看点。 12月14日，长城汽车A股早盘涨停。 12月11日晚间，长城汽车公告称，公司已收到海外税收政策补贴约41.74亿元，相当于2025年归母净利润的42.31%。上述补贴拟计入2026年当期损益，最终影响以年度审计结果为准。 这笔补贴的到账，缓解了长城汽车今年以来的业绩压力。 今年前三季度，长城汽车实现营收1598.6亿元，归母",
-   "comment": "",
-   "score": 39
   },
   {
    "group": "财经深度",
