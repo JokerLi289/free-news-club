@@ -15,7 +15,7 @@ def item(title="新的行业资讯", link="https://example.test/a", source="示�
 
 class NewsTests(unittest.TestCase):
     def test_retired_feed_is_not_configured(self):
-        self.assertEqual(len(fetch.FEEDS), 12)
+        self.assertEqual(len(fetch.FEEDS), 13)
         self.assertNotIn("Import AI", {source for _, source, _ in fetch.FEEDS})
 
     def test_tracking_parameters_do_not_prevent_deduplication(self):

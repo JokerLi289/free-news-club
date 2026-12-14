@@ -1,6 +1,6 @@
 # Free News Club
 
-免费的中文资讯聚合站。每小时从 12 个 RSS 源抓取候选，综合发布时间与关键词评分，跨源去重后生成静态页面。
+免费的中文资讯聚合站。每小时从 13 个 RSS 源抓取候选，综合发布时间与关键词评分，跨源去重后生成静态页面。
 
 - 🌐 站点：https://jokerli289.github.io/free-news-club/
 - 🗂 分组：快讯 / 财经深度 / AI 与数据 / 学术
@@ -10,6 +10,7 @@
   [美联储货币政策公告](https://www.federalreserve.gov/newsevents/pressreleases.htm)及
   [Google DeepMind 官方博客](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/)。
 - ⏱ GitHub Actions 每小时更新。同日没有内容或信源状态变化时不重复提交；单个信源失败时标明是否沿用上期，全部失败时保留线上上一期。
+- 📊 七日看板：`dashboard.html` 汇总最近七个日历日的每日最近一期、栏目分布和连续出现的标题主题；链接跨日去重，不代表全网热度。
 - 📚 历史存档：`archive.html` 索引；每日最近一期快照在 `archive/`，结构化数据在 `data/<日期>.json`。
 
 生成器在 `scripts/fetch.py`，阅读筛选器在 `assets/reader.js`，版式与原创配图在 `assets/editorial*`。摘要来自各源 RSS，标题指向原文。站点沿用仓库的 GitHub Pages，不需要新服务或 API 密钥。

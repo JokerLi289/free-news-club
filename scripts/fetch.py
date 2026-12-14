@@ -20,6 +20,11 @@ from urllib.request import Request, urlopen
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
+if __package__:
+    from .dashboard import build as build_dashboard
+else:
+    from dashboard import build as build_dashboard
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = ZoneInfo("Asia/Shanghai")
 FORMAT_VERSION = 3
@@ -35,13 +40,14 @@ FEEDS = [
     ("AI与数据", "Lil'Log", "https://lilianweng.github.io/index.xml"),
     ("AI与数据", "Latent Space", "https://www.latent.space/feed"),
     ("AI与数据", "Data Engineering Weekly", "https://www.dataengineeringweekly.com/feed"),
+    ("AI与数据", "Hugging Face", "https://huggingface.co/blog/feed.xml"),
     ("AI与数据", "Google DeepMind", "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/rss/"),
     ("学术", "arXiv cs.LG", "https://rss.arxiv.org/rss/cs.LG"),
     ("学术", "arXiv cs.DB", "https://rss.arxiv.org/rss/cs.DB"),
 ]
 QUOTA = {"华尔街见闻": 6, "Stratechery": 3, "Not Boring": 3, "A Wealth of Common Sense": 3,
          "Lil'Log": 2, "Latent Space": 3, "Data Engineering Weekly": 3,
-         "国家统计局": 3, "美联储货币政策": 2, "Google DeepMind": 3,
+         "国家统计局": 3, "美联储货币政策": 2, "Google DeepMind": 3, "Hugging Face": 2,
          "arXiv cs.LG": 5, "arXiv cs.DB": 5}
 THEMES = {
     "快讯":    dict(icon="⚡", c1="#d32f2f", c2="#f4511e", tag="7×24 全球市场与政策动态", anchor="news", img="editorial-news.svg", no="01"),
@@ -54,6 +60,7 @@ SOURCE_DESC = {
     "国家统计局": "中国宏观经济数据 · 官方发布",
     "美联储货币政策": "货币政策、利率与公开市场操作 · 官方发布",
     "Google DeepMind": "模型、科研与工程进展 · 官方博客",
+    "Hugging Face": "模型、数据集与开源工程 · 平台博客（含客座文章）",
     "Stratechery": "Ben Thompson · 科技商业战略分析",
     "Not Boring": "Packy McCormick · 科技公司与趋势长文",
     "A Wealth of Common Sense": "Ben Carlson · 个人理财与市场常识",
@@ -372,6 +379,7 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href=
          f'<span class="chip update">● 已更新 {total} 条</span>'
          f'<span class="chip">从 {raw_total} 条候选中精选</span>'
          f'<span class="chip">更新时间（北京时间）：{gen_time}</span>'
+         f'<span class="chip"><a href="{archive_href.replace("archive.html", "dashboard.html")}">近 7 天看板 ↗</a></span>'
          f'<span class="chip"><a href="{archive_href}">历史存档 ↗</a></span></div></div></header>']
     btns = '<button onclick="goNav(\'top\')" style="background:#0d1b2e;border:1px solid #e8b64c;color:#e8b64c">⭐ 本期重点</button>'
     btns += "".join(
@@ -420,7 +428,7 @@ def build_archive_index(dates):
             "<title>Free News Club · 历史存档</title>"
             '<link rel="stylesheet" href="assets/archive.css"></head><body class="archive-index">'
             '<main class="archive-shell"><p class="archive-kicker">FREE NEWS CLUB / ARCHIVE</p>'
-            '<h1>历史存档</h1><p>每天保留最近一期资讯。<a href="index.html">返回首页 ↗</a></p>'
+            '<h1>历史存档</h1><p>每天保留最近一期资讯。<a href="index.html">返回首页 ↗</a> · <a href="dashboard.html">近 7 天看板 ↗</a></p>'
             f'<ul>{rows}</ul></main></body></html>')
 
 
@@ -454,6 +462,7 @@ def main():
     if (not offline and previous.get("format_version") == FORMAT_VERSION
             and previous.get("generated_at", "")[:10] == day
             and items == previous.get("items") and source_status == previous.get("source_status")):
+        build_dashboard(ROOT)
         print("no change in edition and source status; skip write")
         return 0
     os.makedirs(os.path.join(ROOT, "data"), exist_ok=True)
@@ -472,6 +481,7 @@ def main():
              if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", fn)]
     with open(os.path.join(ROOT, "archive.html"), "w", encoding="utf-8") as f:
         f.write(build_archive_index(dates))
+    build_dashboard(ROOT)
     print(f"done: {len(items)} items from {raw_total} candidates, day={day}")
     return 0
 
