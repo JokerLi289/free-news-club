@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-14 21:21",
+ "generated_at": "2026-12-14 22:21",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -39,6 +39,17 @@
    "summary": "arXiv:2604.11810v2 Announce Type: replace Abstract: Large Language Models (LLMs) have shown strong potential in database-facing tasks such as data access, exploration, and database administration. However, their immense number of parameters and complex transformer-based architectures result in significant resource demands and computational complexity during training, making it challenging to optimize them efficiently on large datasets. To reduce fine-tuning costs while preserving performance, researchers have investigated coreset selection techniques, which aim to identify small, representative subsets of the entire training dataset to accelerate task-specific adaptation. However, existing coreset selection methods fail to adapt to the dynamic nature of fine-tuning and often struggle with scalability for models of this size. To address these limitations, we propose a graph-guided adaptive and dynamic coreset selection framework for LoRA-based supervised fine-tuning of LLMs, namely GRACE. GRACE dynamically constructs and updates coresets by combining representation diversity with gradient-based importance metrics, ensuring both informativeness and efficiency. To mitigate the computational cost of frequent updates, GRACE leverages a $k$-NN graph-based propagation mechanism and selectively updates scores and embeddings, adapting to evolving training dynamics. Extensive experiments on LoRA-based supervised fine-tuning across text-to-SQL benchmarks and a math benchmark demonstrate strong downstream performance across diverse LLMs and tasks. Under the matched efficiency setting, GRACE has lower end-to-end cost than full-refresh dynamic baselines.",
    "comment": "",
    "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国圣路易斯联储主席Musalem：要将通胀率降至2%，我们需要“几次”加息",
+   "link": "https://wallstreetcn.com/articles/3788061",
+   "time": "2026-12-14 21:27",
+   "published_at": "2026-12-14T13:27:31+00:00",
+   "summary": "美国圣路易斯联储主席Alberto Musalem表示， 当前利率水平仍在刺激经济，美联储需要进一步加息才能及时将通胀率降至2%的目标水平。 Musalem周一接受CNBC采访时表示：\"我认为我们需要在春季之前做更多工作。因此我认为需要再加息几次。这是基于经济保持当前强劲状态、劳动力市场保持平衡的前提。\"这一表态较市场普遍预期更为鹰派。 美联储官员上周一致投票决定将基准利率上调25个基点，这是今年",
+   "comment": "",
+   "score": 59
   },
   {
    "group": "学术",
@@ -107,28 +118,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街策略师的\"艰难一年\"：反复翻多翻空，市场依然不买账",
-   "link": "https://wallstreetcn.com/articles/3788052",
-   "time": "2026-12-14 20:06",
-   "published_at": "2026-12-14T12:06:02+00:00",
-   "summary": "2026年美股市场跌宕起伏，中东战事、油价冲击与人工智能热潮轮番扰动市场，只有最灵活的华尔街预测者才得以全身而退。 这一年，美国空袭伊朗引发油价飙升，美联储三年来首度转向加息，30年期美债收益率一度攀至24年高位。摩根士丹利策略师 Mike Wilson 在市场底部精准翻多，随后又在高位警示选举风险，两度判断均获验证；RBC的 Lori Calvasina 在科技股高位果断下调评级，此后纳斯达克1",
-   "comment": "",
-   "score": 49
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "从发布到接入只要一天，大模型“首发”竞赛里谁在给Agent验收",
-   "link": "https://wallstreetcn.com/articles/3788050",
-   "time": "2026-12-14 18:37",
-   "published_at": "2026-12-14T10:37:43+00:00",
-   "summary": "2020年12月1日高通发布骁龙888，雷军当天就在微博上宣布小米11将全球首发这颗芯片。没过多久时任小米中国区总裁的卢伟冰也在微博上补了一句，说首发和首批发布“还是有很大区别的”。 到了月底小米干脆把一枚真实的骁龙888嵌进卡片，做成限量100份的发布会邀请函，用雷军的话说，这是要证明小米11既是真首发也真有货。 这是国内手机行业用了许多年的一门修辞，2019年的小米9要“全球真首发”骁龙855",
-   "comment": "",
-   "score": 48
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
@@ -142,22 +131,33 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "全球股市情绪谨慎，美股盘前存储板块多数下跌，日韩股市收涨，布油上涨1%，现货黄金小幅下跌",
-   "link": "https://wallstreetcn.com/articles/3788013",
-   "time": "2026-12-14 14:41",
-   "published_at": "2026-12-14T06:41:31+00:00",
-   "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 纳斯达克100指数期货与标普500指数期货分别上涨0.3%和0.5%，日韩股市领涨亚太地区，日经225指数收涨1.94%，报58683.56点，韩国KOSPI指数收涨1.32%，报5131.24点。涵盖全球最广泛股票的MSCI全球指数仅微涨0.1%，12月以来累计跌幅仍超3%，料创下2016",
+   "title": "华尔街策略师的\"艰难一年\"：反复翻多翻空，市场依然不买账",
+   "link": "https://wallstreetcn.com/articles/3788052",
+   "time": "2026-12-14 20:06",
+   "published_at": "2026-12-14T12:06:02+00:00",
+   "summary": "2026年美股市场跌宕起伏，中东战事、油价冲击与人工智能热潮轮番扰动市场，只有最灵活的华尔街预测者才得以全身而退。 这一年，美国空袭伊朗引发油价飙升，美联储三年来首度转向加息，30年期美债收益率一度攀至24年高位。摩根士丹利策略师 Mike Wilson 在市场底部精准翻多，随后又在高位警示选举风险，两度判断均获验证；RBC的 Lori Calvasina 在科技股高位果断下调评级，此后纳斯达克1",
    "comment": "",
    "score": 44
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "贾跃亭不造车了",
-   "link": "https://wallstreetcn.com/articles/3788012",
-   "time": "2026-12-14 11:09",
-   "published_at": "2026-12-14T03:09:23+00:00",
-   "summary": "坚持造车12年后，贾跃亭创立的法拉第未来计划出售整车业务，退出整车制造。 12月14日，法拉第未来（Faraday Future，以下简称FF）宣布，计划整体出售整车业务及相关资产，退出整车制造业务，进一步聚焦机器人产业链AI技术、AI视舱平台应用及物理AI投资控股业务。 FF表示，公司已与一家投资银行签约，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达收购兴趣。公司创始人贾跃亭目前仍担任",
+   "title": "从发布到接入只要一天，大模型“首发”竞赛里谁在给Agent验收",
+   "link": "https://wallstreetcn.com/articles/3788050",
+   "time": "2026-12-14 18:37",
+   "published_at": "2026-12-14T10:37:43+00:00",
+   "summary": "2020年12月1日高通发布骁龙888，雷军当天就在微博上宣布小米11将全球首发这颗芯片。没过多久时任小米中国区总裁的卢伟冰也在微博上补了一句，说首发和首批发布“还是有很大区别的”。 到了月底小米干脆把一枚真实的骁龙888嵌进卡片，做成限量100份的发布会邀请函，用雷军的话说，这是要证明小米11既是真首发也真有货。 这是国内手机行业用了许多年的一门修辞，2019年的小米9要“全球真首发”骁龙855",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "全球股市情绪谨慎，美股盘前存储板块多数下跌，日韩股市收涨，布油上涨1%，现货黄金小幅下跌",
+   "link": "https://wallstreetcn.com/articles/3788013",
+   "time": "2026-12-14 14:41",
+   "published_at": "2026-12-14T06:41:31+00:00",
+   "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 纳斯达克100指数期货与标普500指数期货分别上涨0.3%和0.5%，日韩股市领涨亚太地区，日经225指数收涨1.94%，报58683.56点，韩国KOSPI指数收涨1.32%，报5131.24点。涵盖全球最广泛股票的MSCI全球指数仅微涨0.1%，12月以来累计跌幅仍超3%，料创下2016",
    "comment": "",
    "score": 44
   },
@@ -295,17 +295,6 @@
   },
   {
    "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Ridicule is a Feature",
-   "link": "https://www.notboring.co/p/ridicule-is-a-feature",
-   "time": "2026-12-13 22:03",
-   "published_at": "2026-12-13T14:03:18+00:00",
-   "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Where Have All the Recessions Gone?",
    "link": "https://awealthofcommonsense.com/2026/12/where-have-all-the-recessions-gone/",
@@ -389,6 +378,17 @@
    "time": "2026-12-10 03:00",
    "published_at": "2026-12-09T19:00:00+00:00",
    "summary": "Federal Reserve issues FOMC statement",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Ridicule is a Feature",
+   "link": "https://www.notboring.co/p/ridicule-is-a-feature",
+   "time": "2026-12-13 22:03",
+   "published_at": "2026-12-13T14:03:18+00:00",
+   "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
    "comment": "",
    "score": 16
   },
