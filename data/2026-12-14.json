@@ -1,9 +1,9 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-14 14:02",
- "raw_total": 254,
+ "generated_at": "2026-12-14 14:39",
+ "raw_total": 284,
  "source_status": {
-  "华尔街见闻": "cached",
+  "华尔街见闻": "ok",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
@@ -41,6 +41,17 @@
    "score": 64
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指午后集体翻绿，科创50跌2%，汽车、电力爆发，恒科指涨超1%，科网股普遍上涨，",
+   "link": "https://wallstreetcn.com/articles/3788006",
+   "time": "2026-12-14 13:44",
+   "published_at": "2026-12-14T05:44:35+00:00",
+   "summary": "12月14日，A股三大股指午后集体翻绿，深成指早盘涨超1%，创业板盘初则涨超1.5%，汽车、电力等板块爆发，特高压、智能电网等概念股拉升，物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体午后跌幅扩大回落，半导体设备、ASIC芯片、HBM、GPU概念股下挫，摩尔线程、燧原科技跌超5%，科创50跌超2%。 港股午后延续震荡上涨势头，恒指高开之后盘初低走，接近转跌，随后拉升，午盘再度回",
+   "comment": "",
+   "score": 63
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
@@ -61,6 +72,39 @@
    "summary": "arXiv:2612.17378v1 Announce Type: new Abstract: Summary graphs have shown to be a valuable tool in graph analysis and processing, with applications in query optimization, retrieval, and visualization, among others. Many summarization approaches are based on the concept of stratified bisimulation, which determines vertex equivalence based on outgoing paths of length k. Summaries based on bisimulation typically also store information about all paths of length less than k, and thus explicitly encode the 1, 2, ..., k bisimulations. To this end, we introduce condensed summaries: a formal model for representing stratified bisimulations in a compact manner. By leveraging repeating structures between consecutive bisimulation levels, condensed summaries represent all levels of bisimulation up to some k, while containing O(|V|) vertices, independent of k. We also prove that condensed summaries are equivalent to an established, uncondensed representation. Furthermore, we provide an algorithm for computing condensed summaries, along with an optimization that can yield a 20-fold speed-up. To demonstrate the efficacy of our model and algorithm, we provide experimental results on various edge-labelled graphs with up to 28 billion edges and a bisimulation depth of up to 4,757. All experiments successfully reached full bisimulation in less than 10 hours, while those with up to 1 billion edges only took minutes or even seconds, with no more than 64 GiB of memory. The resulting summaries were all substantially smaller than the original graphs, sometimes with a 95% reduction in vertices and edges. Code is available at: https://github.com/R-van-Bakel/Multi-Summaries.",
    "comment": "",
    "score": 58
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "下周，欧英日一起加息？",
+   "link": "https://wallstreetcn.com/articles/3787974",
+   "time": "2026-12-13 11:02",
+   "published_at": "2026-12-13T03:02:22+00:00",
+   "summary": "下周，欧洲央行、英国央行与日本央行预计将同步加息，发达经济体正以协同的鹰派立场为2026年画上句号，以全面控制通胀。 继美联储和加拿大央行近期上调借贷成本后， 市场预期欧洲央行和英国央行将于周四采取行动，日本央行则将于周五紧随其后。这一系列举措凸显出七国集团（G7）在应对消费者价格上涨方面的强硬态度，进一步强化了投资者对于高利率环境将延续至2027年的预期。 此次全球货币政策的同步收紧，与今年年初",
+   "comment": "",
+   "score": 56
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "资深央行记者：压不住通胀，美联储可能扼杀美国经济",
+   "link": "https://wallstreetcn.com/articles/3787971",
+   "time": "2026-12-13 09:46",
+   "published_at": "2026-12-13T01:46:49+00:00",
+   "summary": "尽管美国经济依然保持强劲增长且失业率处于低位，但由于通胀问题迟迟未解，衰退风险正在显著上升。美联储已准备好持续加息直至击退通胀，这使其成为当前美国经济扩张面临的最大威胁。 这一威胁在近期被进一步放大。美联储在上周将基准利率上调25个基点至4%至4.25%区间，为年内第二次加息。更关键的是， 决策者明确释放信号，指出高通胀将持续存在，未来还需进行多次加息。由美联储主席Kevin Warsh领导的央行",
+   "comment": "",
+   "score": 56
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "本周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报",
+   "link": "https://wallstreetcn.com/articles/3787880",
+   "time": "2026-12-13 20:09",
+   "published_at": "2026-12-13T12:09:34+00:00",
+   "summary": "12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒本周重点关注： G20峰会开幕。 14日至15日在迈阿密举行，特朗普主持。据新华社，中方将出席。俄方由拉夫罗夫率团，普京是否出席未定；场边还有美墨贸易谈判。 日本央行预计加息。 市场预期加息25个基点至1.5%，为1995年以来最高，央行行长对2027年路径的表述是看点。欧洲和英国央行利率决议同周出炉。 国内数",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "学术",
@@ -85,6 +129,17 @@
    "score": 54
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "贾跃亭不造车了",
+   "link": "https://wallstreetcn.com/articles/3788012",
+   "time": "2026-12-14 11:09",
+   "published_at": "2026-12-14T03:09:23+00:00",
+   "summary": "坚持造车12年后，贾跃亭创立的法拉第未来计划出售整车业务，退出整车制造。 12月14日，法拉第未来（Faraday Future，以下简称FF）宣布，计划整体出售整车业务及相关资产，退出整车制造业务，进一步聚焦机器人产业链AI技术、AI视舱平台应用及物理AI投资控股业务。 FF表示，公司已与一家投资银行签约，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达收购兴趣。公司创始人贾跃亭目前仍担任",
+   "comment": "",
+   "score": 47
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
@@ -105,6 +160,17 @@
    "summary": "arXiv:2612.17696v1 Announce Type: new Abstract: Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with synthetic PII spanning five training stages and three modalities. We adapt a state-of-the-art membership inference attack and propose a framework for measuring privacy risk across the training pipeline. With this framework, we perform the first empirical privacy audit across training stages and modalities on 158 LMMs trained with P4Ms. We find that privacy risks vary across these dimensions, with the final multimodal adaptation and the vision and speech modalities contributing most to overall leakage. In the cross-modal setup, we find asymmetric leakage, with visual queries exposing speech training data more than the reverse. We then measure whether LMMs can recall and expose PII from training data using greedy extraction. We extract up to 42.0% of PII, with the success increasing sharply once training crosses a threshold. To mitigate these risks, we evaluate both data-level and model-level defenses on the most vulnerable models. Scrubbing can increase observed membership-inference leakage among surviving PII. Model-level defenses provide modest protection at varying utility costs.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "并购两大美容品牌后，美丽田园试探更轻的扩张模式",
+   "link": "https://wallstreetcn.com/articles/3788026",
+   "time": "2026-12-14 13:31",
+   "published_at": "2026-12-14T05:31:43+00:00",
+   "summary": "过去两年，美丽田园通过收购奈瑞儿、思妍丽，完成了对国内美容服务行业前三大品牌的整合。 如今，这家港股上市的美容服务集团进一步将业务触角伸向独立经营的美容机构。 12月11日，美丽田园启动第二季“寻找100位美业同行者”计划。 相比今年3月的第一季，美丽田园进一步明确了股权及资产收购之外的合作方式，包括对其他美业机构开放加盟、提供消费医疗及经营管理服务。 合作范围也同步扩大，涉及中医养生、按摩、产后",
+   "comment": "",
+   "score": 42
   },
   {
    "group": "财经深度",
@@ -424,78 +490,6 @@
    "summary": "[Updated on 2023-01-24: add a small section on Distillation .] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to t",
    "comment": "",
    "score": 0
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "下周，欧英日一起加息？",
-   "link": "https://wallstreetcn.com/articles/3787974",
-   "time": "2026-12-13 11:02",
-   "published_at": "2026-12-13T03:02:22+00:00",
-   "summary": "下周，欧洲央行、英国央行与日本央行预计将同步加息，发达经济体正以协同的鹰派立场为2026年画上句号，以全面控制通胀。 继美联储和加拿大央行近期上调借贷成本后， 市场预期欧洲央行和英国央行将于周四采取行动，日本央行则将于周五紧随其后。这一系列举措凸显出七国集团（G7）在应对消费者价格上涨方面的强硬态度，进一步强化了投资者对于高利率环境将延续至2027年的预期。 此次全球货币政策的同步收紧，与今年年初",
-   "comment": "",
-   "score": 66,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "资深央行记者：压不住通胀，美联储可能扼杀美国经济",
-   "link": "https://wallstreetcn.com/articles/3787971",
-   "time": "2026-12-13 09:46",
-   "published_at": "2026-12-13T01:46:49+00:00",
-   "summary": "尽管美国经济依然保持强劲增长且失业率处于低位，但由于通胀问题迟迟未解，衰退风险正在显著上升。美联储已准备好持续加息直至击退通胀，这使其成为当前美国经济扩张面临的最大威胁。 这一威胁在近期被进一步放大。美联储在上周将基准利率上调25个基点至4%至4.25%区间，为年内第二次加息。更关键的是， 决策者明确释放信号，指出高通胀将持续存在，未来还需进行多次加息。由美联储主席Kevin Warsh领导的央行",
-   "comment": "",
-   "score": 65,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "本周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报",
-   "link": "https://wallstreetcn.com/articles/3787880",
-   "time": "2026-12-13 20:09",
-   "published_at": "2026-12-13T12:09:34+00:00",
-   "summary": "12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒本周重点关注： G20峰会开幕。 14日至15日在迈阿密举行，特朗普主持。据新华社，中方将出席。俄方由拉夫罗夫率团，普京是否出席未定；场边还有美墨贸易谈判。 日本央行预计加息。 市场预期加息25个基点至1.5%，为1995年以来最高，央行行长对2027年路径的表述是看点。欧洲和英国央行利率决议同周出炉。 国内数",
-   "comment": "",
-   "score": 62,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指早盘冲高回落，沪指接近平盘，汽车、电力爆发，恒科指涨超1%，科网股普遍上涨，",
-   "link": "https://wallstreetcn.com/articles/3788006",
-   "time": "2026-12-14 12:02",
-   "published_at": "2026-12-14T04:02:08+00:00",
-   "summary": "12月14日，A股早盘集体高开，三大股指盘初上涨，深成指涨超1%，午盘三大股指冲高回落，沪指接近平盘，汽车、电力等板块爆发，特高压、智能电网等概念股拉升，物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体回落，GPU概念股下挫，摩尔线程、燧原科技跌超5%。 港股震荡上涨，恒指高开之后盘初低走，接近转跌，随后拉升，午盘再度回落，恒科指一度涨超2%，权重科网股多数反弹，百度、网易、阿里",
-   "comment": "",
-   "score": 51,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "贾跃亭不造车了",
-   "link": "https://wallstreetcn.com/articles/3788012",
-   "time": "2026-12-14 11:09",
-   "published_at": "2026-12-14T03:09:23+00:00",
-   "summary": "坚持造车12年后，贾跃亭创立的法拉第未来计划出售整车业务，退出整车制造。 12月14日，法拉第未来（Faraday Future，以下简称FF）宣布，计划整体出售整车业务及相关资产，退出整车制造业务，进一步聚焦机器人产业链AI技术、AI视舱平台应用及物理AI投资控股业务。 FF表示，公司已与一家投资银行签约，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达收购兴趣。公司创始人贾跃亭目前仍担任",
-   "comment": "",
-   "score": 50,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "科技股反弹，日韩股市双双走高，韩国KOSPI指数涨超2%，SK海力士涨超4%",
-   "link": "https://wallstreetcn.com/articles/3788013",
-   "time": "2026-12-14 11:52",
-   "published_at": "2026-12-14T03:52:10+00:00",
-   "summary": "亚太股市周一整体走强，科技股从上周跌势中企稳回升，推动日经225指数收涨2.1%，韩国KOSPI指数涨幅维持逾1.76%，芯片龙头SK海力士与三星电子双双高开领涨，市场焦点随即转向本周密集的央行议息会议与G20峰会。 SK海力士涨超4%，三星电子涨超2%，台积电亦同步走强，科技板块成为此轮反弹的主要推手，MSCI亚太指数涨约1%。美股期货跟涨，标普500期货上涨0.5%，此前纳斯达克100及标普5",
-   "comment": "",
-   "score": 39,
-   "cached": true
   }
  ]
 }
