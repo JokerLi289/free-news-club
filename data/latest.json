@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-14 19:19",
+ "generated_at": "2026-12-14 20:26",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -41,17 +41,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板冲高回落涨0.25%，千亿汽车龙头涨停，千元股只剩茅台，恒科指涨超2%，智谱大涨近9%",
-   "link": "https://wallstreetcn.com/articles/3788006",
-   "time": "2026-12-14 16:23",
-   "published_at": "2026-12-14T08:23:56+00:00",
-   "summary": "长城汽车A股涨停，H股涨超14%，汽车板块爆发，此前公告称，公司已收到海外税收政策补贴约41.74亿元。这一数字超前三季度净利润总和。 12月14日，A股三大指数集体收涨，早盘一度冲高，创业板指、深证成指盘中涨超1%，午后涨幅收窄，一度集体翻绿。汽车、电力等板块爆发，长城汽车涨停，特高压、智能电网等概念股拉升。物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体午后跌幅扩大回落，半导",
-   "comment": "",
-   "score": 59
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
@@ -76,13 +65,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "从发布到接入只要一天，大模型“首发”竞赛里谁在给Agent验收",
-   "link": "https://wallstreetcn.com/articles/3788050",
-   "time": "2026-12-14 18:37",
-   "published_at": "2026-12-14T10:37:43+00:00",
-   "summary": "2020年12月1日高通发布骁龙888，雷军当天就在微博上宣布小米11将全球首发这颗芯片。没过多久时任小米中国区总裁的卢伟冰也在微博上补了一句，说首发和首批发布“还是有很大区别的”。 到了月底小米干脆把一枚真实的骁龙888嵌进卡片，做成限量100份的发布会邀请函，用雷军的话说，这是要证明小米11既是真首发也真有货。 这是国内手机行业用了许多年的一门修辞，2019年的小米9要“全球真首发”骁龙855",
+   "title": "创业板冲高回落涨0.25%，千亿汽车龙头涨停，千元股只剩茅台，恒科指涨超2%，智谱大涨近9%",
+   "link": "https://wallstreetcn.com/articles/3788006",
+   "time": "2026-12-14 16:23",
+   "published_at": "2026-12-14T08:23:56+00:00",
+   "summary": "长城汽车A股涨停，H股涨超14%，汽车板块爆发，此前公告称，公司已收到海外税收政策补贴约41.74亿元。这一数字超前三季度净利润总和。 12月14日，A股三大指数集体收涨，早盘一度冲高，创业板指、深证成指盘中涨超1%，午后涨幅收窄，一度集体翻绿。汽车、电力等板块爆发，长城汽车涨停，特高压、智能电网等概念股拉升。物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体午后跌幅扩大回落，半导",
    "comment": "",
-   "score": 54
+   "score": 57
   },
   {
    "group": "快讯",
@@ -118,6 +107,28 @@
    "score": 54
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街策略师的\"艰难一年\"：反复翻多翻空，市场依然不买账",
+   "link": "https://wallstreetcn.com/articles/3788052",
+   "time": "2026-12-14 20:06",
+   "published_at": "2026-12-14T12:06:02+00:00",
+   "summary": "2026年美股市场跌宕起伏，中东战事、油价冲击与人工智能热潮轮番扰动市场，只有最灵活的华尔街预测者才得以全身而退。 这一年，美国空袭伊朗引发油价飙升，美联储三年来首度转向加息，30年期美债收益率一度攀至24年高位。摩根士丹利策略师 Mike Wilson 在市场底部精准翻多，随后又在高位警示选举风险，两度判断均获验证；RBC的 Lori Calvasina 在科技股高位果断下调评级，此后纳斯达克1",
+   "comment": "",
+   "score": 53
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "从发布到接入只要一天，大模型“首发”竞赛里谁在给Agent验收",
+   "link": "https://wallstreetcn.com/articles/3788050",
+   "time": "2026-12-14 18:37",
+   "published_at": "2026-12-14T10:37:43+00:00",
+   "summary": "2020年12月1日高通发布骁龙888，雷军当天就在微博上宣布小米11将全球首发这颗芯片。没过多久时任小米中国区总裁的卢伟冰也在微博上补了一句，说首发和首批发布“还是有很大区别的”。 到了月底小米干脆把一枚真实的骁龙888嵌进卡片，做成限量100份的发布会邀请函，用雷军的话说，这是要证明小米11既是真首发也真有货。 这是国内手机行业用了许多年的一门修辞，2019年的小米9要“全球真首发”骁龙855",
+   "comment": "",
+   "score": 52
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
@@ -131,22 +142,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "全球股市情绪谨慎，美股盘前存储板块多数下跌，日韩股市收涨，布油上涨1%，现货黄金小幅下跌",
-   "link": "https://wallstreetcn.com/articles/3788013",
-   "time": "2026-12-14 14:41",
-   "published_at": "2026-12-14T06:41:31+00:00",
-   "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 纳斯达克100指数期货与标普500指数期货分别上涨0.3%和0.5%，日韩股市领涨亚太地区，日经225指数收涨1.94%，报58683.56点，韩国KOSPI指数收涨1.32%，报5131.24点。涵盖全球最广泛股票的MSCI全球指数仅微涨0.1%，12月以来累计跌幅仍超3%，料创下2016",
+   "title": "延迟IPO与巨额资金缺口，Nscale能否等来“英伟达银行”再次出手",
+   "link": "https://wallstreetcn.com/articles/3788054",
+   "time": "2026-12-14 20:16",
+   "published_at": "2026-12-14T12:16:09+00:00",
+   "summary": "英国数据中心初创企业Nscale Plc深陷融资困境： IPO计划搁浅，为Anthropic兴建的巨型数据中心被迫暂停施工，履行一份价值450亿美元合同所需的资金尚未落实。 这家成立仅两年半的新兴云计算租赁商，能否等来最大金主英伟达再度伸出援手，已成为悬在公司命运上方的关键变量。 Nscale因投资者对AI基础设施建设高昂成本感到忧虑，被迫推迟了原计划追求350亿美元估值的IPO。与此同时，公司正",
    "comment": "",
    "score": 44
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "贾跃亭不造车了",
-   "link": "https://wallstreetcn.com/articles/3788012",
-   "time": "2026-12-14 11:09",
-   "published_at": "2026-12-14T03:09:23+00:00",
-   "summary": "坚持造车12年后，贾跃亭创立的法拉第未来计划出售整车业务，退出整车制造。 12月14日，法拉第未来（Faraday Future，以下简称FF）宣布，计划整体出售整车业务及相关资产，退出整车制造业务，进一步聚焦机器人产业链AI技术、AI视舱平台应用及物理AI投资控股业务。 FF表示，公司已与一家投资银行签约，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达收购兴趣。公司创始人贾跃亭目前仍担任",
+   "title": "全球股市情绪谨慎，美股盘前存储板块多数下跌，日韩股市收涨，布油上涨1%，现货黄金小幅下跌",
+   "link": "https://wallstreetcn.com/articles/3788013",
+   "time": "2026-12-14 14:41",
+   "published_at": "2026-12-14T06:41:31+00:00",
+   "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 纳斯达克100指数期货与标普500指数期货分别上涨0.3%和0.5%，日韩股市领涨亚太地区，日经225指数收涨1.94%，报58683.56点，韩国KOSPI指数收涨1.32%，报5131.24点。涵盖全球最广泛股票的MSCI全球指数仅微涨0.1%，12月以来累计跌幅仍超3%，料创下2016",
    "comment": "",
    "score": 44
   },
@@ -162,28 +173,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI全面崩盘、主权债危机、网络攻击风暴…一文盘点2027年十大潜在“黑天鹅”",
-   "link": "https://wallstreetcn.com/articles/3788045",
-   "time": "2026-12-14 17:03",
-   "published_at": "2026-12-14T09:03:09+00:00",
-   "summary": "2027年全球经济面临的尾部风险已触及数十年来罕见的高度。从AI投资泡沫可能的全面崩溃，到美欧主权债务市场的潜在动荡，再到网络黑客攻击威胁关键基础设施，媒体机构的情景分析均指向同一判断：任何单一尾部风险的失控，都可能在全球范围引发连锁反应。 在上述风险中，AI泡沫破裂的潜在冲击尤为受到关注。据彭博经济学测算， 若AI投资崩溃演变为类似2008年全球金融危机的信贷紧缩，全球GDP增速可能被削减近3个",
-   "comment": "",
-   "score": 42
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.50: Apple, Apps, and AI",
-   "link": "https://stratechery.com/2026/apple-apps-and-ai/",
-   "time": "2026-12-12 02:00",
-   "published_at": "2026-12-11T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
-   "comment": "",
-   "score": 36
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
@@ -197,11 +186,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-   "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
-   "time": "2026-12-11 19:00",
-   "published_at": "2026-12-11T11:00:00+00:00",
-   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "title": "2026.50: Apple, Apps, and AI",
+   "link": "https://stratechery.com/2026/apple-apps-and-ai/",
+   "time": "2026-12-12 02:00",
+   "published_at": "2026-12-11T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
    "comment": "",
    "score": 35
   },
@@ -215,6 +204,28 @@
    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
    "comment": "",
    "score": 35
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "AI Computers",
+   "link": "https://stratechery.com/2026/ai-computers/",
+   "time": "2026-12-14 19:45",
+   "published_at": "2026-12-14T11:45:43+00:00",
+   "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+   "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+   "time": "2026-12-11 19:00",
+   "published_at": "2026-12-11T11:00:00+00:00",
+   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "学术",
@@ -336,17 +347,6 @@
    "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
    "comment": "",
    "score": 24
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "iOS and AI, The App Inversion, AI Abstraction",
-   "link": "https://stratechery.com/2026/ios-and-ai-the-app-inversion-ai-abstraction/",
-   "time": "2026-12-09 19:00",
-   "published_at": "2026-12-09T11:00:00+00:00",
-   "summary": "Mark Gurman argues that iOS needs to be rethought for AI; I think he's right, and I think that Apple's software position is more dire than anyone — including Apple — understands.",
-   "comment": "",
-   "score": 23
   },
   {
    "group": "AI与数据",
