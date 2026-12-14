@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-14 17:25",
- "raw_total": 264,
+ "generated_at": "2026-12-14 18:19",
+ "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -13,7 +13,7 @@
   "Latent Space": "ok",
   "Data Engineering Weekly": "ok",
   "Hugging Face": "ok",
-  "Google DeepMind": "cached",
+  "Google DeepMind": "ok",
   "arXiv cs.LG": "ok",
   "arXiv cs.DB": "ok"
  },
@@ -131,7 +131,7 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "全球股市谨慎反弹，日韩股市收涨，布油上涨1%，现货黄金小幅下跌",
+   "title": "全球股市情绪谨慎，美股盘前存储板块多数下跌，日韩股市收涨，布油上涨1%，现货黄金小幅下跌",
    "link": "https://wallstreetcn.com/articles/3788013",
    "time": "2026-12-14 14:41",
    "published_at": "2026-12-14T06:41:31+00:00",
@@ -206,6 +206,17 @@
    "score": 35
   },
   {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "time": "2026-12-10 06:30",
+   "published_at": "2026-12-09T22:30:00+00:00",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
+   "comment": "",
+   "score": 35
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
@@ -237,6 +248,17 @@
    "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
    "comment": "",
    "score": 33
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "These organizations are applying AI to climate and nature solutions",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+   "time": "2026-12-10 10:00",
+   "published_at": "2026-12-10T02:00:00+00:00",
+   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "财经深度",
@@ -301,6 +323,17 @@
    "time": "2026-12-14 13:48",
    "published_at": "2026-12-14T05:48:43+00:00",
    "summary": "The Weekly Data Engineering Newsletter",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+   "time": "2026-12-10 01:00",
+   "published_at": "2026-12-09T17:00:00+00:00",
+   "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
    "comment": "",
    "score": 24
   },
@@ -457,42 +490,6 @@
    "summary": "[Updated on 2023-01-24: add a small section on Distillation .] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to t",
    "comment": "",
    "score": 0
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "time": "2026-12-10 06:30",
-   "published_at": "2026-12-09T22:30:00+00:00",
-   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
-   "comment": "",
-   "score": 36,
-   "cached": true
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "These organizations are applying AI to climate and nature solutions",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-   "time": "2026-12-10 10:00",
-   "published_at": "2026-12-10T02:00:00+00:00",
-   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
-   "comment": "",
-   "score": 25,
-   "cached": true
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
-   "time": "2026-12-10 01:00",
-   "published_at": "2026-12-09T17:00:00+00:00",
-   "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
-   "comment": "",
-   "score": 24,
-   "cached": true
   }
  ]
 }
