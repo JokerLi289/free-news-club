@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-14 16:25",
- "raw_total": 284,
+ "generated_at": "2026-12-14 17:25",
+ "raw_total": 264,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -13,7 +13,7 @@
   "Latent Space": "ok",
   "Data Engineering Weekly": "ok",
   "Hugging Face": "ok",
-  "Google DeepMind": "ok",
+  "Google DeepMind": "cached",
   "arXiv cs.LG": "ok",
   "arXiv cs.DB": "ok"
  },
@@ -43,24 +43,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "港股物理AI概念走强，OpenAI新模型强化机器人推理能力",
-   "link": "https://wallstreetcn.com/articles/3788037",
-   "time": "2026-12-14 15:19",
-   "published_at": "2026-12-14T07:19:37+00:00",
-   "summary": "港股物理AI概念12月14日集体走强，OpenAI新一代旗舰模型GPT-6.3 Astra发布推动板块情绪。 美国当地时间12月11日（周五），OpenAI发布新一代旗舰模型GPT-6.3 Astra，引入最长可持续24小时的自主推理模式，同时在三维工程、仿真和编码等领域实现全面升级。该模型在第三方评测AA-Robotics v0.1中达到96分，较上一代GPT-6.2 Astra提高17分。 1",
-   "comment": "",
-   "score": 60
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指午后一度翻绿，科创50跌1%，千元股只剩茅台，电力爆发，恒科指涨2%，科网股普遍上涨",
+   "title": "创业板冲高回落涨0.25%，千亿汽车龙头涨停，千元股只剩茅台，恒科指涨超2%，智谱大涨近9%",
    "link": "https://wallstreetcn.com/articles/3788006",
-   "time": "2026-12-14 14:55",
-   "published_at": "2026-12-14T06:55:14+00:00",
-   "summary": "12月14日，A股三大股指午后集体翻绿，深成指早盘涨超1%，创业板盘初则涨超1.5%，汽车、电力等板块爆发，特高压、智能电网等概念股拉升，物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体午后跌幅扩大回落，半导体设备、ASIC芯片、HBM、GPU概念股下挫，寒武纪跌超3%，摩尔线程、燧原科技跌超5%，科创50跌超2%。 港股午后延续震荡上涨势头，恒指高开之后盘初低走，接近转跌，随后",
+   "time": "2026-12-14 16:23",
+   "published_at": "2026-12-14T08:23:56+00:00",
+   "summary": "长城汽车A股涨停，H股涨超14%，汽车板块爆发，此前公告称，公司已收到海外税收政策补贴约41.74亿元。这一数字超前三季度净利润总和。 12月14日，A股三大指数集体收涨，早盘一度冲高，创业板指、深证成指盘中涨超1%，午后涨幅收窄，一度集体翻绿。汽车、电力等板块爆发，长城汽车涨停，特高压、智能电网等概念股拉升。物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体午后跌幅扩大回落，半导",
    "comment": "",
-   "score": 58
+   "score": 61
   },
   {
    "group": "学术",
@@ -87,13 +76,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "本周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报",
-   "link": "https://wallstreetcn.com/articles/3787880",
-   "time": "2026-12-13 20:09",
-   "published_at": "2026-12-13T12:09:34+00:00",
-   "summary": "12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒本周重点关注： G20峰会开幕。 14日至15日在迈阿密举行，特朗普主持。据新华社，中方将出席。俄方由拉夫罗夫率团，普京是否出席未定；场边还有美墨贸易谈判。 日本央行预计加息。 市场预期加息25个基点至1.5%，为1995年以来最高，央行行长对2027年路径的表述是看点。欧洲和英国央行利率决议同周出炉。 国内数",
+   "title": "港股物理AI概念走强，OpenAI新模型强化机器人推理能力",
+   "link": "https://wallstreetcn.com/articles/3788037",
+   "time": "2026-12-14 15:19",
+   "published_at": "2026-12-14T07:19:37+00:00",
+   "summary": "港股物理AI概念12月14日集体走强，OpenAI新一代旗舰模型GPT-6.3 Astra发布推动板块情绪。 美国当地时间12月11日（周五），OpenAI发布新一代旗舰模型GPT-6.3 Astra，引入最长可持续24小时的自主推理模式，同时在三维工程、仿真和编码等领域实现全面升级。该模型在第三方评测AA-Robotics v0.1中达到96分，较上一代GPT-6.2 Astra提高17分。 1",
    "comment": "",
-   "score": 54
+   "score": 56
   },
   {
    "group": "学术",
@@ -131,22 +120,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "AI全面崩盘、主权债危机、网络攻击风暴…一文盘点2027年十大潜在“黑天鹅”",
+   "link": "https://wallstreetcn.com/articles/3788045",
+   "time": "2026-12-14 17:03",
+   "published_at": "2026-12-14T09:03:09+00:00",
+   "summary": "2027年全球经济面临的尾部风险已触及数十年来罕见的高度。从AI投资泡沫可能的全面崩溃，到美欧主权债务市场的潜在动荡，再到网络黑客攻击威胁关键基础设施，媒体机构的情景分析均指向同一判断：任何单一尾部风险的失控，都可能在全球范围引发连锁反应。 在上述风险中，AI泡沫破裂的潜在冲击尤为受到关注。据彭博经济学测算， 若AI投资崩溃演变为类似2008年全球金融危机的信贷紧缩，全球GDP增速可能被削减近3个",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "全球股市谨慎反弹，日韩股市收涨，布油上涨1%，现货黄金小幅下跌",
    "link": "https://wallstreetcn.com/articles/3788013",
    "time": "2026-12-14 14:41",
    "published_at": "2026-12-14T06:41:31+00:00",
    "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 纳斯达克100指数期货与标普500指数期货分别上涨0.3%和0.5%，日韩股市领涨亚太地区，日经225指数收涨1.94%，报58683.56点，韩国KOSPI指数收涨1.32%，报5131.24点。涵盖全球最广泛股票的MSCI全球指数仅微涨0.1%，12月以来累计跌幅仍超3%，料创下2016",
-   "comment": "",
-   "score": 45
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "英伟达GPU“只租不卖”，下财年收入或将大幅缩水246亿美元",
-   "link": "https://wallstreetcn.com/articles/3788039",
-   "time": "2026-12-14 15:58",
-   "published_at": "2026-12-14T07:58:48+00:00",
-   "summary": "英伟达宣布对海外区域性云服务商推行GPU\"只租不卖\"模式，从下一代 Vera Rubin服务器 起正式实施。据StoneX分析师Cody Acree测算， 英伟达2028财年营收将减少约246亿美元 ，当年增速预测从76%大幅收窄至70.2%。 据媒体报道，英伟达首席执行官黄仁勋日前宣布，将针对海外区域性云服务商把GPU直接出售改为出租，在设备使用期间由英伟达保留所有权。云服务商须接受英伟达定期现",
    "comment": "",
    "score": 44
   },
@@ -171,6 +160,17 @@
    "summary": "arXiv:2612.17696v1 Announce Type: new Abstract: Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with synthetic PII spanning five training stages and three modalities. We adapt a state-of-the-art membership inference attack and propose a framework for measuring privacy risk across the training pipeline. With this framework, we perform the first empirical privacy audit across training stages and modalities on 158 LMMs trained with P4Ms. We find that privacy risks vary across these dimensions, with the final multimodal adaptation and the vision and speech modalities contributing most to overall leakage. In the cross-modal setup, we find asymmetric leakage, with visual queries exposing speech training data more than the reverse. We then measure whether LMMs can recall and expose PII from training data using greedy extraction. We extract up to 42.0% of PII, with the success increasing sharply once training crosses a threshold. To mitigate these risks, we evaluate both data-level and model-level defenses on the most vulnerable models. Scrubbing can increase observed membership-inference leakage among surviving PII. Model-level defenses provide modest protection at varying utility costs.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "高盛专家会：人形机器人2027年出货有望翻倍至20万台，触觉数据将是最稀缺资源",
+   "link": "https://wallstreetcn.com/articles/3788034",
+   "time": "2026-12-14 16:27",
+   "published_at": "2026-12-14T08:27:59+00:00",
+   "summary": "高盛于12月7日至9日连办八场具身智能数据采集专家会，参与专家给出的2027年全球人形机器人出货量约 20万台 ，比高盛自身 约15万台 的预测高出约三分之一。需求图景之外，这一轮调研揭示出更关键的制约因素： 触觉与力觉嵌入的多模态数据 将成为放量节奏的核心稀缺资源。 据追风交易台消息，高盛12月14日发布的《CHINA AI ROBOTICS》报告，参与专家预计2027年全球人形机器人出货量较2",
+   "comment": "",
+   "score": 43
   },
   {
    "group": "财经深度",
@@ -206,17 +206,6 @@
    "score": 35
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "time": "2026-12-10 06:30",
-   "published_at": "2026-12-09T22:30:00+00:00",
-   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
-   "comment": "",
-   "score": 35
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
@@ -248,17 +237,6 @@
    "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
    "comment": "",
    "score": 33
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "These organizations are applying AI to climate and nature solutions",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-   "time": "2026-12-10 10:00",
-   "published_at": "2026-12-10T02:00:00+00:00",
-   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
-   "comment": "",
-   "score": 26
   },
   {
    "group": "财经深度",
@@ -323,17 +301,6 @@
    "time": "2026-12-14 13:48",
    "published_at": "2026-12-14T05:48:43+00:00",
    "summary": "The Weekly Data Engineering Newsletter",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
-   "time": "2026-12-10 01:00",
-   "published_at": "2026-12-09T17:00:00+00:00",
-   "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
    "comment": "",
    "score": 24
   },
@@ -490,6 +457,42 @@
    "summary": "[Updated on 2023-01-24: add a small section on Distillation .] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to t",
    "comment": "",
    "score": 0
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "time": "2026-12-10 06:30",
+   "published_at": "2026-12-09T22:30:00+00:00",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
+   "comment": "",
+   "score": 36,
+   "cached": true
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "These organizations are applying AI to climate and nature solutions",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+   "time": "2026-12-10 10:00",
+   "published_at": "2026-12-10T02:00:00+00:00",
+   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
+   "comment": "",
+   "score": 25,
+   "cached": true
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
+   "time": "2026-12-10 01:00",
+   "published_at": "2026-12-09T17:00:00+00:00",
+   "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+   "comment": "",
+   "score": 24,
+   "cached": true
   }
  ]
 }
