@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 06:16",
+ "generated_at": "2026-12-15 07:16",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,17 +18,6 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美股上涨，闪迪涨超8%，Anthropic面临大规模解禁跌3%，美债走强，油价上涨，黄金下跌",
-   "link": "https://wallstreetcn.com/articles/3788013",
-   "time": "2026-12-14 22:46",
-   "published_at": "2026-12-14T14:46:59+00:00",
-   "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 美股盘初，标普500指数涨0.22%，道琼斯工业平均指数涨0.05%，纳斯达克综合指数涨0.15%，纳斯达克100指数涨0.1%。 美股存储芯片指数涨超3%，闪迪涨超8.2%，西部数据涨5.4%，美光涨5.1%，SK海力士ADR涨1.8%。 Anthropic跌3%，明天面临首轮大规模解禁，",
-   "comment": "",
-   "score": 69
-  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -96,17 +85,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "港股物理AI概念走强，OpenAI新模型强化机器人推理能力",
-   "link": "https://wallstreetcn.com/articles/3788037",
-   "time": "2026-12-14 15:19",
-   "published_at": "2026-12-14T07:19:37+00:00",
-   "summary": "港股物理AI概念12月14日集体走强，OpenAI新一代旗舰模型GPT-6.3 Astra发布推动板块情绪。 美国当地时间12月11日（周五），OpenAI发布新一代旗舰模型GPT-6.3 Astra，引入最长可持续24小时的自主推理模式，同时在三维工程、仿真和编码等领域实现全面升级。该模型在第三方评测AA-Robotics v0.1中达到96分，较上一代GPT-6.2 Astra提高17分。 1",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching",
@@ -129,6 +107,17 @@
    "score": 54
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "MiniMax推出M4高速版：智能水平不变，输出速度达原版2至3倍，API价格翻倍",
+   "link": "https://wallstreetcn.com/articles/3788089",
+   "time": "2026-12-15 07:03",
+   "published_at": "2026-12-14T23:03:11+00:00",
+   "summary": "MiniMax正在为AI模型的推理速度单独定价。 北京时间12月14日晚，MiniMax在社交平台X宣布，正式推出旗舰大模型M4的高速版本MiniMax M4 Highspeed，并同步开放API调用。 据官方介绍， M4 Highspeed在保持与M4相同智能水平的情况下，每秒可输出超过200个Token，输出速度达到标准版的2至3倍。 更快的推理速度也意味着更高的调用成本。MiniMax最新官",
+   "comment": "",
+   "score": 53
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
@@ -138,6 +127,17 @@
    "summary": "arXiv:2612.17584v1 Announce Type: new Abstract: Logs are the language of engineered systems. In 5G networks, log traces can span millions of lines and use implementation-specific formats. Answering an analytical question, such as how many packets of one user crossed a layer or how long a step took, requires evidence scattered across the log trace. A database makes full-log computation possible, but a language model must still translate the request into implementation events, identify the relevant records, and relate them correctly. Sensitive operational detail motivates processing near the network on operator-controlled infrastructure, where limited compute favors smaller open-weight models. We present LENS, a neuro-symbolic agentic pipeline whose ontology connects operator descriptions to implementation events and identifies the relationships needed to assemble evidence. At query time, an ontology-guided Translator produces a structured question, a Planner specifies the evidence and computation, and an Executor realizes the checked plan through SQL over DuckDB. We evaluate LENS on three one-million-line 5G log traces and 300 analytical tasks, with answers and both technical and natural-language question forms verified by humans. Aggregated across the three captures, LENS raises a 31B open model's natural-language accuracy from 41.3% to 87.7% over direct SQL access to raw records, while tokens per correct answer fall from 280k to 27k. Technical accuracy rises from 65.7% to 97.7%, with tokens per correct answer falling from 81k to 25k. The open models gain accuracy on every capture and both question forms, while the frontier model performs better with direct SQL access.",
    "comment": "",
    "score": 47
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌",
+   "link": "https://wallstreetcn.com/articles/3788013",
+   "time": "2026-12-15 07:05",
+   "published_at": "2026-12-14T23:05:13+00:00",
+   "summary": "周一美股全线收低，芯片制造商及其他AI概念股在经历上周抛售后继续承压，拖累标普500指数与道琼斯工业平均指数双双跌入回调区间。 截至收盘，标普500指跌幅1.17%，纳斯达克综合指数下跌1.19%，道指下跌1.01%。 标普500指数与道指，继纳斯达克100指数和罗素2000指数之后，正式加入回调行列，较近期高点下跌逾10%。 在风险厌恶情绪升温的推动下，资金涌入长期美债，30年期美债收益率跌至5",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "快讯",
