@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 03:16",
+ "generated_at": "2026-12-15 05:16",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-14T14:46:59+00:00",
    "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 美股盘初，标普500指数涨0.22%，道琼斯工业平均指数涨0.05%，纳斯达克综合指数涨0.15%，纳斯达克100指数涨0.1%。 美股存储芯片指数涨超3%，闪迪涨超8.2%，西部数据涨5.4%，美光涨5.1%，SK海力士ADR涨1.8%。 Anthropic跌3%，明天面临首轮大规模解禁，",
    "comment": "",
-   "score": 71
+   "score": 69
   },
   {
    "group": "学术",
@@ -143,9 +143,9 @@
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI",
-   "link": "https://wallstreetcn.com/articles/3788076",
-   "time": "2026-12-15 02:58",
-   "published_at": "2026-12-14T18:58:00+00:00",
+   "link": "https://wallstreetcn.com/articles/3788072",
+   "time": "2026-12-15 05:11",
+   "published_at": "2026-12-14T21:11:18+00:00",
    "summary": "Alphabet旗下Google正式推出面向消费者的Gemini AI智能体，直接切入AI代理这一当下科技行业竞争最激烈的新赛道，标志着其从信息提供者向\"行动执行者\"的战略转型迈出实质性一步。 Google周一宣布，新发布的Gemini智能体可以代替用户拨打电话、预约服务、追踪优惠并自动完成购物结账等日常琐事。 Google Labs及Gemini应用副总裁Josh Woodward在发布前的媒体",
    "comment": "",
    "score": 44
