@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-14 22:21",
+ "generated_at": "2026-12-14 23:18",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,6 +18,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美股上涨，闪迪涨超8%，Anthropic面临大规模解禁跌3%，美债走强，油价上涨，黄金下跌",
+   "link": "https://wallstreetcn.com/articles/3788013",
+   "time": "2026-12-14 22:46",
+   "published_at": "2026-12-14T14:46:59+00:00",
+   "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 美股盘初，标普500指数涨0.22%，道琼斯工业平均指数涨0.05%，纳斯达克综合指数涨0.15%，纳斯达克100指数涨0.1%。 美股存储芯片指数涨超3%，闪迪涨超8.2%，西部数据涨5.4%，美光涨5.1%，SK海力士ADR涨1.8%。 Anthropic跌3%，明天面临首轮大规模解禁，",
+   "comment": "",
+   "score": 74
+  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -41,17 +52,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国圣路易斯联储主席Musalem：要将通胀率降至2%，我们需要“几次”加息",
-   "link": "https://wallstreetcn.com/articles/3788061",
-   "time": "2026-12-14 21:27",
-   "published_at": "2026-12-14T13:27:31+00:00",
-   "summary": "美国圣路易斯联储主席Alberto Musalem表示， 当前利率水平仍在刺激经济，美联储需要进一步加息才能及时将通胀率降至2%的目标水平。 Musalem周一接受CNBC采访时表示：\"我认为我们需要在春季之前做更多工作。因此我认为需要再加息几次。这是基于经济保持当前强劲状态、劳动力市场保持平衡的前提。\"这一表态较市场普遍预期更为鹰派。 美联储官员上周一致投票决定将基准利率上调25个基点，这是今年",
-   "comment": "",
-   "score": 59
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
@@ -72,6 +72,17 @@
    "summary": "arXiv:2612.17378v1 Announce Type: new Abstract: Summary graphs have shown to be a valuable tool in graph analysis and processing, with applications in query optimization, retrieval, and visualization, among others. Many summarization approaches are based on the concept of stratified bisimulation, which determines vertex equivalence based on outgoing paths of length k. Summaries based on bisimulation typically also store information about all paths of length less than k, and thus explicitly encode the 1, 2, ..., k bisimulations. To this end, we introduce condensed summaries: a formal model for representing stratified bisimulations in a compact manner. By leveraging repeating structures between consecutive bisimulation levels, condensed summaries represent all levels of bisimulation up to some k, while containing O(|V|) vertices, independent of k. We also prove that condensed summaries are equivalent to an established, uncondensed representation. Furthermore, we provide an algorithm for computing condensed summaries, along with an optimization that can yield a 20-fold speed-up. To demonstrate the efficacy of our model and algorithm, we provide experimental results on various edge-labelled graphs with up to 28 billion edges and a bisimulation depth of up to 4,757. All experiments successfully reached full bisimulation in less than 10 hours, while those with up to 1 billion edges only took minutes or even seconds, with no more than 64 GiB of memory. The resulting summaries were all substantially smaller than the original graphs, sometimes with a 95% reduction in vertices and edges. Code is available at: https://github.com/R-van-Bakel/Multi-Summaries.",
    "comment": "",
    "score": 58
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国圣路易斯联储主席Musalem：要将通胀率降至2%，我们需要“几次”加息",
+   "link": "https://wallstreetcn.com/articles/3788061",
+   "time": "2026-12-14 21:27",
+   "published_at": "2026-12-14T13:27:31+00:00",
+   "summary": "美国圣路易斯联储主席Alberto Musalem表示， 当前利率水平仍在刺激经济，美联储需要进一步加息才能及时将通胀率降至2%的目标水平。 Musalem周一接受CNBC采访时表示：\"我认为我们需要在春季之前做更多工作。因此我认为需要再加息几次。这是基于经济保持当前强劲状态、劳动力市场保持平衡的前提。\"这一表态较市场普遍预期更为鹰派。 美联储官员上周一致投票决定将基准利率上调25个基点，这是今年",
+   "comment": "",
+   "score": 57
   },
   {
    "group": "快讯",
@@ -151,17 +162,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "全球股市情绪谨慎，美股盘前存储板块多数下跌，日韩股市收涨，布油上涨1%，现货黄金小幅下跌",
-   "link": "https://wallstreetcn.com/articles/3788013",
-   "time": "2026-12-14 14:41",
-   "published_at": "2026-12-14T06:41:31+00:00",
-   "summary": "全球股市周一从上周大跌中小幅回稳，但AI交易信心动摇、多国央行同步收紧政策的预期，令市场难以摆脱年末阴霾。 纳斯达克100指数期货与标普500指数期货分别上涨0.3%和0.5%，日韩股市领涨亚太地区，日经225指数收涨1.94%，报58683.56点，韩国KOSPI指数收涨1.32%，报5131.24点。涵盖全球最广泛股票的MSCI全球指数仅微涨0.1%，12月以来累计跌幅仍超3%，料创下2016",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
@@ -228,6 +228,17 @@
    "score": 34
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Talk Your Book: Investing Beyond the Agg",
+   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
+   "time": "2026-12-14 21:00",
+   "published_at": "2026-12-14T13:00:18+00:00",
+   "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
+   "comment": "",
+   "score": 34
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
@@ -258,7 +269,7 @@
    "published_at": "2026-12-09T13:00:53+00:00",
    "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
    "comment": "",
-   "score": 33
+   "score": 32
   },
   {
    "group": "AI与数据",
@@ -270,17 +281,6 @@
    "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
    "comment": "",
    "score": 26
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "5 Questions About The Economy & The Fed",
-   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-   "time": "2026-12-12 05:30",
-   "published_at": "2026-12-11T21:30:14+00:00",
-   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 25
   },
   {
    "group": "快讯",
@@ -296,11 +296,11 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Where Have All the Recessions Gone?",
-   "link": "https://awealthofcommonsense.com/2026/12/where-have-all-the-recessions-gone/",
-   "time": "2026-12-14 00:25",
-   "published_at": "2026-12-13T16:25:26+00:00",
-   "summary": "My wife and I were in New York City this past week for our live Broadway show. The Big Apple is magical around the holidays with all of the lights, decorations and such so we spent some time walking t",
+   "title": "5 Questions About The Economy & The Fed",
+   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
+   "time": "2026-12-12 05:30",
+   "published_at": "2026-12-11T21:30:14+00:00",
+   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 24
   },
