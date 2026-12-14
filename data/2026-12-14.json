@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-14 12:23",
- "raw_total": 205,
+ "generated_at": "2026-12-14 13:20",
+ "raw_total": 254,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -13,10 +13,54 @@
   "Latent Space": "ok",
   "Data Engineering Weekly": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "cached",
-  "arXiv cs.DB": "cached"
+  "arXiv cs.LG": "ok",
+  "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Cypher2Text: Schema-Guided Generation with Structural Encoding and Large Language Models",
+   "link": "https://arxiv.org/abs/2612.18626",
+   "time": "2026-12-14 13:00",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.18626v1 Announce Type: new Abstract: Cypher, Neo4j's graph query language, represents directed paths, variable-length traversals, and topological constraints that differ fundamentally from SQL. Although Text2Cypher generation has received growing attention, the reverse task, Cypher2Text, translating Cypher queries into faithful natural language explanations, remains largely unexplored. We propose CSEncoder, a schema-aware retrieval-augmented framework that models Cypher's structural and directional properties. It integrates semantic embeddings, AST-based shortest-path features, Magnetic Laplacian positional encodings, and an IDF-based rarity-aware bias, combined with structure-aware contrastive fine-tuning, to retrieve structurally aligned Cypher-text exemplars. These examples are used with schema-conditioned chain-of-thought prompting under full, pruned, and no-schema settings. Using a Round-Trip evaluation protocol (Cypher $\\rightarrow$ Text $\\rightarrow$ Cypher), CSEncoder improves Execution Accuracy and Exact Match across benchmark datasets, demonstrating the importance of structure-aware retrieval and schema context for reliable Cypher2Text generation. Our code and data are available at https://github.com/iamsriom/KDD2027_Cypher2Text.",
+   "comment": "",
+   "score": 66
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "GRACE: A Dynamic Coreset Selection Framework for Large Language Model Training Optimization",
+   "link": "https://arxiv.org/abs/2604.11810",
+   "time": "2026-12-14 13:00",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2604.11810v2 Announce Type: replace Abstract: Large Language Models (LLMs) have shown strong potential in database-facing tasks such as data access, exploration, and database administration. However, their immense number of parameters and complex transformer-based architectures result in significant resource demands and computational complexity during training, making it challenging to optimize them efficiently on large datasets. To reduce fine-tuning costs while preserving performance, researchers have investigated coreset selection techniques, which aim to identify small, representative subsets of the entire training dataset to accelerate task-specific adaptation. However, existing coreset selection methods fail to adapt to the dynamic nature of fine-tuning and often struggle with scalability for models of this size. To address these limitations, we propose a graph-guided adaptive and dynamic coreset selection framework for LoRA-based supervised fine-tuning of LLMs, namely GRACE. GRACE dynamically constructs and updates coresets by combining representation diversity with gradient-based importance metrics, ensuring both informativeness and efficiency. To mitigate the computational cost of frequent updates, GRACE leverages a $k$-NN graph-based propagation mechanism and selectively updates scores and embeddings, adapting to evolving training dynamics. Extensive experiments on LoRA-based supervised fine-tuning across text-to-SQL benchmarks and a math benchmark demonstrate strong downstream performance across diverse LLMs and tasks. Under the matched efficiency setting, GRACE has lower end-to-end cost than full-refresh dynamic baselines.",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures",
+   "link": "https://arxiv.org/abs/2612.17576",
+   "time": "2026-12-14 13:00",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17576v1 Announce Type: new Abstract: Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \\emph{de novo} 3D molecular design and structure-based generative modeling. While many generative systems rely on $SE(3)$-equivariant graph neural networks for molecular generation, recent Latent Diffusion Model (LDM) architectures have demonstrated that unconstrained, Transformer-based networks operating over continuous latent spaces can achieve competitive generative performance. Such two-stage frameworks typically pair a high-capacity Variational Autoencoder (VAE) with an accompanying Diffusion Transformer (DiT). Drawing inspiration from the paradigm of Small Language Models (SLMs), rooted in targeted parameter reduction to yield competitive representational capability at lower computational cost, we investigate the parameter and dimensional ablation of the open LDM molecular generator All-atom Diffusion Transformer (ADiT). We construct a controlled hierarchy of ablated VAE configurations, reducing model depth, hidden dimensions, and continuous latent channel bottlenecks down to compact variants of 6.5M and 1.65M parameters. When evaluated on QM9 small molecules and MP20 crystals, our results reveal that an $8\\times$ parameter reduction in the VAE backbone (6.5M parameters) preserves near-perfect reconstruction and achieves downstream crystal generation validity virtually identical to that of the 51M-parameter baseline. In conclusion, we show that even shallow transformer-based VAE models are highly efficient at three-dimensional molecular representation, enabling fast and lightweight molecular generative pipelines.",
+   "comment": "",
+   "score": 58
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "A Theoretical Framework and Efficient Algorithm for Computing Condensed Multi-Level Bisimulation Graph Summaries",
+   "link": "https://arxiv.org/abs/2612.17378",
+   "time": "2026-12-14 13:00",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17378v1 Announce Type: new Abstract: Summary graphs have shown to be a valuable tool in graph analysis and processing, with applications in query optimization, retrieval, and visualization, among others. Many summarization approaches are based on the concept of stratified bisimulation, which determines vertex equivalence based on outgoing paths of length k. Summaries based on bisimulation typically also store information about all paths of length less than k, and thus explicitly encode the 1, 2, ..., k bisimulations. To this end, we introduce condensed summaries: a formal model for representing stratified bisimulations in a compact manner. By leveraging repeating structures between consecutive bisimulation levels, condensed summaries represent all levels of bisimulation up to some k, while containing O(|V|) vertices, independent of k. We also prove that condensed summaries are equivalent to an established, uncondensed representation. Furthermore, we provide an algorithm for computing condensed summaries, along with an optimization that can yield a 20-fold speed-up. To demonstrate the efficacy of our model and algorithm, we provide experimental results on various edge-labelled graphs with up to 28 billion edges and a bisimulation depth of up to 4,757. All experiments successfully reached full bisimulation in less than 10 hours, while those with up to 1 billion edges only took minutes or even seconds, with no more than 64 GiB of memory. The resulting summaries were all substantially smaller than the original graphs, sometimes with a 95% reduction in vertices and edges. Code is available at: https://github.com/R-van-Bakel/Multi-Summaries.",
+   "comment": "",
+   "score": 58
+  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -42,17 +86,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股三大股指早盘冲高回落，沪指接近平盘，汽车、电力爆发，恒科指涨超1%，科网股普遍上涨，",
-   "link": "https://wallstreetcn.com/articles/3788006",
-   "time": "2026-12-14 12:02",
-   "published_at": "2026-12-14T04:02:08+00:00",
-   "summary": "12月14日，A股早盘集体高开，三大股指盘初上涨，深成指涨超1%，午盘三大股指冲高回落，沪指接近平盘，汽车、电力等板块爆发，特高压、智能电网等概念股拉升，物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体回落，GPU概念股下挫，摩尔线程、燧原科技跌超5%。 港股震荡上涨，恒指高开之后盘初低走，接近转跌，随后拉升，午盘再度回落，恒科指一度涨超2%，权重科网股多数反弹，百度、网易、阿里",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "本周重磅日程：迈阿密G20峰会、欧日英或加息、甲骨文美光财报",
    "link": "https://wallstreetcn.com/articles/3787880",
    "time": "2026-12-13 20:09",
@@ -60,6 +93,39 @@
    "summary": "12月13日 - 12月21日当周重磅财经事件一览，以下均为北京时间： 见闻财经日历提醒本周重点关注： G20峰会开幕。 14日至15日在迈阿密举行，特朗普主持。据新华社，中方将出席。俄方由拉夫罗夫率团，普京是否出席未定；场边还有美墨贸易谈判。 日本央行预计加息。 市场预期加息25个基点至1.5%，为1995年以来最高，央行行长对2027年路径的表述是看点。欧洲和英国央行利率决议同周出炉。 国内数",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching",
+   "link": "https://arxiv.org/abs/2612.17357",
+   "time": "2026-12-14 13:00",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17357v1 Announce Type: new Abstract: Position-independent caching (PIC) accelerates large language model serving by compiling reusable context chunks once and assembling their key-value (KV) caches on demand. This suits retrieval-augmented generation, where requests reuse overlapping documents in different orders. However, PIC introduces context staleness: independently compiled chunks encode local positions, so linked caches suffer positional misalignment and repeated position-zero attention sinks. Prior link-time repair engines differ only in which tokens they recompute, yet all assemble every cached chunk regardless of relevance to the query. A request therefore retains context the model does not need: in our workloads, 74-94% of chunks are irrelevant to the query. Repair cannot remove this dilution, the spread of attention over keys the query does not need, and full assembly pins resident KV at the full context size. We propose CARE-PIC (Context-Adaptive Reuse Engine for Position-Independent Caching), a link-time engine that decides which cached chunks to reuse before repairing them. At the coarse chunk level, it ranks cached chunks against the query with a lightweight encoder and keeps the highest-ranked whole chunks within a token budget, in their original order. At the fine-grained token level, it repairs only the survivors, recomputing their leading tokens under correct global positions. Resident KV and downstream attention then scale with the retained chunks, not the full context. CARE-PIC preserves 94.6% of full-recompute QA-F1 at a 4.25x time-to-first-token (TTFT) speedup and 40.5% of full-context KV across four question-answering workloads and three models. Relative to EPIC-128, the strongest repair-only baseline, it cuts TTFT by 25% with less than half the resident KV at matched quality, and a matched random control attributes +9.18 QA-F1 points to relevance ranking, not to shortening the context.",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion",
+   "link": "https://arxiv.org/abs/2612.18850",
+   "time": "2026-12-14 13:00",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.18850v1 Announce Type: cross Abstract: Relational databases (RDBs) have attracted increasing attention for representing structured tabular data through multiple tables connected by primary-foreign key relations. Despite recent advances in predictive learning, RDB missing value imputation remains largely unexplored. Unlike single-table imputation, RDB imputation faces several unique challenges, including cross-table dependency capture, complex relational topology learning, and the trade-off between distribution alignment and imputation quality. To address these challenges, we propose the first generative and conditional heterogeneous graph learning framework for relational database imputation, namely conditional heterogeneous Graph diffusion based Relational Database Imputation, dubbed GReDI. Specifically, our proposed GReDI contains three core submodules, including (1) dynamic observation-aware diffusion, (2) intra-table attribute dependency modeling, and (3) distribution-imputation representation consistency, enabling effective and accurate imputation of missing values in RDBs. We further introduce a comprehensive evaluation scheme covering four real-world RDB datasets with four missingness ratios, eleven baseline methods, and three evaluation metrics. Across more than 700 experimental cases, GReDI consistently demonstrates its superior performance for RDB imputation.",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指早盘冲高回落，沪指接近平盘，汽车、电力爆发，恒科指涨超1%，科网股普遍上涨，",
+   "link": "https://wallstreetcn.com/articles/3788006",
+   "time": "2026-12-14 12:02",
+   "published_at": "2026-12-14T04:02:08+00:00",
+   "summary": "12月14日，A股早盘集体高开，三大股指盘初上涨，深成指涨超1%，午盘三大股指冲高回落，沪指接近平盘，汽车、电力等板块爆发，特高压、智能电网等概念股拉升，物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体回落，GPU概念股下挫，摩尔线程、燧原科技跌超5%。 港股震荡上涨，恒指高开之后盘初低走，接近转跌，随后拉升，午盘再度回落，恒科指一度涨超2%，权重科网股多数反弹，百度、网易、阿里",
+   "comment": "",
+   "score": 53
   },
   {
    "group": "快讯",
@@ -70,7 +136,29 @@
    "published_at": "2026-12-14T03:09:23+00:00",
    "summary": "坚持造车12年后，贾跃亭创立的法拉第未来计划出售整车业务，退出整车制造。 12月14日，法拉第未来（Faraday Future，以下简称FF）宣布，计划整体出售整车业务及相关资产，退出整车制造业务，进一步聚焦机器人产业链AI技术、AI视舱平台应用及物理AI投资控股业务。 FF表示，公司已与一家投资银行签约，面向全球发出公开竞争性出售邀请函，目前已有数家公司表达收购兴趣。公司创始人贾跃亭目前仍担任",
    "comment": "",
-   "score": 52
+   "score": 51
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces",
+   "link": "https://arxiv.org/abs/2612.17584",
+   "time": "2026-12-14 13:00",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17584v1 Announce Type: new Abstract: Logs are the language of engineered systems. In 5G networks, log traces can span millions of lines and use implementation-specific formats. Answering an analytical question, such as how many packets of one user crossed a layer or how long a step took, requires evidence scattered across the log trace. A database makes full-log computation possible, but a language model must still translate the request into implementation events, identify the relevant records, and relate them correctly. Sensitive operational detail motivates processing near the network on operator-controlled infrastructure, where limited compute favors smaller open-weight models. We present LENS, a neuro-symbolic agentic pipeline whose ontology connects operator descriptions to implementation events and identifies the relationships needed to assemble evidence. At query time, an ontology-guided Translator produces a structured question, a Planner specifies the evidence and computation, and an Executor realizes the checked plan through SQL over DuckDB. We evaluate LENS on three one-million-line 5G log traces and 300 analytical tasks, with answers and both technical and natural-language question forms verified by humans. Aggregated across the three captures, LENS raises a 31B open model's natural-language accuracy from 41.3% to 87.7% over direct SQL access to raw records, while tokens per correct answer fall from 280k to 27k. Technical accuracy rises from 65.7% to 97.7%, with tokens per correct answer falling from 81k to 25k. The open models gain accuracy on every capture and both question forms, while the frontier model performs better with direct SQL access.",
+   "comment": "",
+   "score": 47
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "P4Ms: Privacy Measurements for Multistage and Multimodal Models",
+   "link": "https://arxiv.org/abs/2612.17696",
+   "time": "2026-12-14 13:00",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17696v1 Announce Type: new Abstract: Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with synthetic PII spanning five training stages and three modalities. We adapt a state-of-the-art membership inference attack and propose a framework for measuring privacy risk across the training pipeline. With this framework, we perform the first empirical privacy audit across training stages and modalities on 158 LMMs trained with P4Ms. We find that privacy risks vary across these dimensions, with the final multimodal adaptation and the vision and speech modalities contributing most to overall leakage. In the cross-modal setup, we find asymmetric leakage, with visual queries exposing speech training data more than the reverse. We then measure whether LMMs can recall and expose PII from training data using greedy extraction. We extract up to 42.0% of PII, with the success increasing sharply once training crosses a threshold. To mitigate these risks, we evaluate both data-level and model-level defenses on the most vulnerable models. Scrubbing can increase observed membership-inference leakage among surviving PII. Model-level defenses provide modest protection at varying utility costs.",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "快讯",
@@ -81,7 +169,7 @@
    "published_at": "2026-12-14T03:52:10+00:00",
    "summary": "亚太股市周一整体走强，科技股从上周跌势中企稳回升，推动日经225指数收涨2.1%，韩国KOSPI指数涨幅维持逾1.76%，芯片龙头SK海力士与三星电子双双高开领涨，市场焦点随即转向本周密集的央行议息会议与G20峰会。 SK海力士涨超4%，三星电子涨超2%，台积电亦同步走强，科技板块成为此轮反弹的主要推手，MSCI亚太指数涨约1%。美股期货跟涨，标普500期货上涨0.5%，此前纳斯达克100及标普5",
    "comment": "",
-   "score": 43
+   "score": 42
   },
   {
    "group": "财经深度",
@@ -126,6 +214,28 @@
    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
    "comment": "",
    "score": 35
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "GLSense: Continual WiFi Sensing under Activity and Domain Changes",
+   "link": "https://arxiv.org/abs/2612.17504",
+   "time": "2026-12-14 13:00",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17504v1 Announce Type: new Abstract: WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined activity and domain changes, which may occur simultaneously within a learning stage, without suffering from catastrophic forgetting. To address this challenge, we propose GLSense, a continual WiFi sensing framework that separates domain adaptation from activity expansion. Motivated by the inherent separability of WiFi sensing domains, GLSense assigns each domain a dedicated analytic expert consisting of a learnable projection layer constructed using Redundancy-Aware Task-Aligned Projection (RTAP) and a recursive least squares (RLS) classifier. The RTAP module constructs a domain-specific projection space by selecting informative basis nodes while discouraging redundant responses. The RLS classifier enables efficient closed-form updates for sequentially arriving activities, yielding a solution equivalent to joint training on all observed data. Extensive experiments demonstrate that GLSense achieves superior performance compared to state-of-the-art methods in continual WiFi sensing under intertwined activity and domain changes.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Label-Free Corrections for Embedding Routers and Decision Models",
+   "link": "https://arxiv.org/abs/2612.17661",
+   "time": "2026-12-14 13:00",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "arXiv:2612.17661v1 Announce Type: new Abstract: Embedding routers send each query to the closest option, and a few options win far more often than they should. Label-free corrections re-score the options from a bank of past queries and need no labels at serving time. We test them in a pre-registered study of four intent datasets and eight encoders, extended post hoc, on development splits, to 29 later models that include LLM decision models. Without a prior, kNN smoothing added about 6 points for open encoders, and test-time template adjustment (T3A) about 8 (both exploratory). Within a dataset, the gain grew with the number of options, as pre-registered, and roughly in step with the raw router's error (post hoc). Balancing corrections, which even out how often each option is picked, backfire on skewed traffic: in a controlled study, Sinkhorn lost about 19 points once the busiest intent drew 16-27 times the mean share. Given the traffic prior as its target, it kept gaining at every skew level (exploratory). Most pre-registered predictions about hubs themselves failed. When the prior is unknown, subtracting the mean query embedding is the conservative default, though it too loses under strong skew. Code and results: https://github.com/BjBodner/label-free-router-corrections",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "财经深度",
@@ -293,17 +403,6 @@
    "score": 15
   },
   {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "Data Engineering Weekly #299",
-   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
-   "time": "2026-12-07 12:31",
-   "published_at": "2026-12-07T04:31:01+00:00",
-   "summary": "The Weekly Data Engineering Newsletter",
-   "comment": "",
-   "score": 15
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年11月份居民消费价格同比上涨0.6%",
@@ -359,124 +458,15 @@
    "score": 0
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "HESTIA: Storage-Centric Algorithm-Hardware Co-Design for Efficient Query Processing on Homomorphically Encrypted Databases",
-   "link": "https://arxiv.org/abs/2612.16627",
-   "time": "2026-12-11 13:00",
-   "published_at": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16627v1 Announce Type: cross Abstract: Homomorphic encryption (HE) enables relational queries to run directly on an encrypted database without decryption, providing strong privacy for analytics over sensitive data. However, query processing on HE databases suffers from two key limitations. First, prior encrypted database systems fix the operand width of every column at encryption time, which forces a tradeoff between equality and range comparisons: 16-bit operands keep equality cheap but make range comparisons deep and slow, whereas small sliced digits do the opposite. Second, HE increases the database size by 100-1000x, so storage I/O dominates execution time for large encrypted scans. Processing inside a solid-state drive (SSD) avoids this transfer, but existing in-storage HE designs either cannot evaluate relational predicates or leave much of their logic idle. We propose HESTIA, a storage-centric algorithm-hardware co-designed system for high-performance and energy-efficient relational analytics on encrypted databases. First, HESTIA lays out each wide column as small fixed-width digits before encryption, replacing one deep homomorphic comparison with several shallow ones, and merges multiple equality tests at runtime into a single test whenever its cost model predicts a gain. Second, because shallow predicates keep ciphertexts and evaluation keys small, HESTIA fits its accelerator inside the power and thermal budget of a NAND-flash-based SSD, streaming ciphertexts directly from flash and holding the active evaluation keys in on-chip SRAM. On nine TPC-H and TPC-DS filter-aggregate queries, our software-only implementation outperforms state-of-the-art exact software by 5.9x on a CPU and 5.8x on a GPU (up to 28.7x and 57.5x). Our modeled in-SSD accelerator further outperforms the GPU by 152x and the best-performing prior ASIC with a 15.6 GB/s storage link by 1.5x on average, and reduces energy consumption by 23.6x.",
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "Data Engineering Weekly #299",
+   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-299",
+   "time": "2026-12-07 12:31",
+   "published_at": "2026-12-07T04:31:01+00:00",
+   "summary": "The Weekly Data Engineering Newsletter",
    "comment": "",
-   "score": 56,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "When Do Two Hops Suffice?Learning Reusable Composition in Looped Transformers",
-   "link": "https://arxiv.org/abs/2612.15632",
-   "time": "2026-12-11 13:00",
-   "published_at": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.15632v1 Announce Type: new Abstract: Systematic reasoning requires chaining learned atomic operations far beyond the depths seen in training. Weight-shared looped Transformers offer a natural substrate by applying one shared block per step, yet under shallow ($\\le 2$-hop) supervision they collapse immediately past the training horizon. Through causal interventions, we trace this collapse to a representation-interface failure rather than missing atomic competence: semantic decodability does not guarantee continuous composability. Even when single-step states decode to the right tokens, hidden representations drift across loops, corrupting not only newly written outputs but, crucially, unexecuted operations that must wait through preceding loops before their inputs arrive. Without routing gates, test-time discretization, or deeper labels, we train a standard full-causal looped Transformer from $\\le 2$-hop answers by pairing shallow execution alignment with Waiting-State Consistency (Wait-CS), a label-free self-supervised objective on clean or noise-perturbed synthetic states that preserves and locally contracts waiting operations around an unconstrained execution frontier. Trained on $\\le 2$-hop answers alone, the model extrapolates 1,024$\\times$ beyond its training depth (99.92% accuracy at 2,048 hops, where chain-of-thought, deeper supervision, reinforcement learning, and prior recurrent objectives hit sharp depth walls) and transfers the same shallow recipe to non-bijective navigation and dynamic in-context lookup. Read-tolerance probes further reveal that generalizing and failing loops share essentially the same single-step read tolerance: deep composition turns on once waiting drift and write error fall below this threshold ($\\rho < 1$) and saturates inside a locally contractive basin. Two hops thus suffice once a looped network learns to keep both waiting operations and written outputs readable across loops.",
-   "comment": "",
-   "score": 46,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Accelerating QSAR Modeling with Human-AI Collaboration: A Case Study from a Computational Blind Challenge",
-   "link": "https://arxiv.org/abs/2612.15914",
-   "time": "2026-12-11 13:00",
-   "published_at": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.15914v1 Announce Type: new Abstract: Large language models (LLMs) enable agents that can accelerate research in formally verifiable domains, but their utility in empirical or noisy settings such as drug discovery remains less well characterized. We examine this question through our participation in the activity track of the OpenADMET Pregnane X Receptor (PXR) Blind Challenge, which required predicting PXR induction potency ($pEC_{50}$) from given molecular structures. Over an approximately 12-day campaign, our approach coupled an LLM-powered agent with human strategic guidance. Our submission ranked 13th among 100 evaluated entries and was placed in Tier 1, the highest-performing statistical group, with a reported MAE of $0.4221 \\pm 0.0285$ on the 260-compound AS2 set, whose structures were visible but labels remained hidden through submission. In this work, we study the discovery process by illustrating our modeling strategy, highlighting our lessons learned during the challenge and providing post-competition analysis of human-agent interactions. The human authors framed the problem, seeded and prioritized modeling hypotheses, revised evaluation policies, and authorized the final submission, while the agent implemented, orchestrated, and debugged experiments. This case study demonstrates the potential of mixed-initiative human-agent workflows to produce competitive solutions in scientific machine learning while retaining human oversight.",
-   "comment": "",
-   "score": 45,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Merge Without Measure: Entity Resolution and Deduplication in Six Agent-Memory Systems",
-   "link": "https://arxiv.org/abs/2612.15556",
-   "time": "2026-12-11 13:00",
-   "published_at": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.15556v1 Announce Type: new Abstract: Six shipping agent-memory systems face the write-time identity decision that record linkage has studied since 1946; their mechanisms range from a rebuilt MinHash/LSH auto-merge pipeline to no conflict decision at all. This paper is a dated source review of the six at pinned versions, read from code, documentation, and maintainer threads. Every threshold examined is a hardcoded constant, not a value answerable to a stipulated false-link or false-non-link rate, a discipline in place since Fellegi and Sunter (1969). The systems that decide by LLM instead of threshold publish no error rate either. We introduce the Merge Accountability Criteria (MAC): does the system state an error rate for its identity decision, is a merge reversible from the system's own store, and is the threshold derived from a stated error budget. One mechanical predicate puts all six in scope. Of the sixteen applicable criterion-cells, fifteen are negative and one is partial: letta-code keeps every prior state in git but records no merge decision, a history with nothing to point at. We also examine LongMemEval's knowledge-update subset: its grading prompt accepts the superseded value alongside the new by design, and its 78 questions mix current-value with lookback questions. In a paired run of its own grader, \"store both and rank the newer first\" ties invalidation-as-deletion in aggregate (78.2% vs. 80.8%, p=0.83), and the tie is a cancellation: deletion wins the current-value stratum 11:0 and loses the lookback stratum 1:10, both significant. The challenge is falsifiable: name one agent-memory system at a pinnable version that publishes a false-merge rate at its threshold, or one that can reconstruct and undo a merge from its own store, or one hosted platform whose public documentation states such a rate. No memory system was run; every negative claim is scoped to the named systems, sources, and retrieval dates.",
-   "comment": "",
-   "score": 45,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Who explains the explanations? Correctness, Memory, Shape and Streams",
-   "link": "https://arxiv.org/abs/2612.15941",
-   "time": "2026-12-11 13:00",
-   "published_at": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.15941v1 Announce Type: new Abstract: Explainability matters most when a decision is about to be acted on. We posit that algorithms that produce a quantity should explain it themselves. In many legacy ML applications, however, third-party explainers fill the gap, often with assumptions and methods that may not fit the context. TreeSHAP gives a concrete case. Its fast implementations integrate over exponentially many subsets with powerful but context-limited numerical methods: fixed quadrature rules, roots of unity, and long products of small probabilities. Each is exact only under conditions, a bounded degree or infinite precision, that are checked on finite benchmarks before use. Fixing parameters on benchmarks leaves correctness a derived, unchecked quantity. Where the computation succeeds, checking it is cheap; the failures likely need different, correct algorithms. Explanations are sought precisely when simple downstream rules have failed and imminent action is considered; benchmark averages do not represent how these algorithms behave in actual use. This issue will be increasingly germane in decentralized, agentic ML. One-pass streaming algorithms meet the same issue by certifying their own work and replaying under a revised guess. We apply this to tree explanations: each answer carries a bound, a decision is released only when the bound certifies it, and otherwise the query moves to a costlier rung or is returned undecided. Formats, quadrature orders and schedules become rungs, so correctness stays fixed while time and memory vary. We provide space-efficient midpoint recovery for low-resource settings, a subset table for squared loss on forests, and certification on a GPU (Apple Metal). Designed in, certification is not only inexpensive, but also allows for optimization and some of our certified kernels improve the state of the art in several cases.",
-   "comment": "",
-   "score": 44,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "LLM Aggregators Count Copies Where They Should Count Sources",
-   "link": "https://arxiv.org/abs/2612.15557",
-   "time": "2026-12-11 13:00",
-   "published_at": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.15557v1 Announce Type: new Abstract: Four agents report the same sensor reading. Is that four measurements, or one measurement copied four times? The transcript rarely distinguishes them, and agent protocols manufacture the ambiguity: relays, shared memory, retrieval and debate all write a single reading into many messages. We audit three model families on a sensing task whose generative process is fully specified, so an exact Bayesian solution fixes both the belief an aggregator should hold and whether it should commit now or pay for one more measurement. On $1{,}000$ matched items per condition, replacing one shared sensor with several independent ones should move belief by $1.55$ in log odds; two of the models move by less than $0.30$, even though every record names its source. Merely restating that reading, by contrast, pushes the stated probability past the decision boundary on most items where another measurement is worth its cost, and more restatements push it further. Length, serialisation format and references that carry no value leave every item on the correct side of that boundary. One sentence declaring that a relay adds no evidence repairs the failure on all three models; a sentence of the same length describing the record format instead makes it worse than saying nothing. The fix that holds on all three models is structural: state each reading once, and point at it afterwards.",
-   "comment": "",
-   "score": 44,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "TFA: Adapting Tabular Foundation Models for Query Execution Time Prediction",
-   "link": "https://arxiv.org/abs/2612.17238",
-   "time": "2026-12-11 13:00",
-   "published_at": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.17238v1 Announce Type: new Abstract: Accurate query execution time prediction is important for effective database management. However, we identify three limitations in existing methods: insufficient operator dependency modeling, overlooked configuration effects, and limited adaptability to changing database environments. To overcome these limitations, we propose TFA, which adapts a pretrained tabular foundation model (PTFM) for query execution time prediction by incorporating query-specific execution modeling. It employs lightweight tree-based models to predict operator execution behaviors and explicitly captures their dependencies through top-down propagation rules. It also encodes database configurations and their interactions with query plans to capture configuration-dependent costs. TFA integrates these database-specific features with a frozen PTFM, leveraging in-context learning (ICL) and residual correction for execution time prediction. To adapt to new environments, TFA incorporates labeled target queries into the PTFM's context without updating any model parameters. Extensive experiments show that TFA achieves the best prediction accuracy among representative baselines while maintaining competitive inference latency. Cross-environment evaluations further demonstrate its effective adaptation across data scales, hardware instances and database schemas without model fine-tuning.",
-   "comment": "",
-   "score": 43,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
-   "link": "https://arxiv.org/abs/2612.16509",
-   "time": "2026-12-11 13:00",
-   "published_at": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.16509v1 Announce Type: cross Abstract: As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural models lacking formal guarantees or assembles ad-hoc reasoning pipelines without proving faculty minimality, normative dominance, or self-model consistency. We introduce DTBrain, a seven-faculty cognitive framework comprising Raw Observation Sources (ROS), observations (Obs), a Knowledge Graph (KG), a Bayesian Network (BN), a Normative Reasoning Engine (NRE), Production Rules (PRE), and a Self-Model (SELF), partitioned across a Private ROS Compartment, a Public Epistemic Core, and a blind-to-ROS Shared Governance Spine. Using algebraic derivation, unclamped log-odds belief revision with temporal decay and 2-Wasserstein drift detection, and Kleene-Tarski fixed-point theory, we prove faculty minimality, generative sufficiency, and normative dominance. We formally verify twelve theorems and eleven lemmas in Lean 4 and evaluate a live engine across nine Digital Twin Query Language (DTQL) verbs on industrial (AI4I 2020), smart-home (Appliances Energy 2017), and human (Twin-2K-500) cohorts. All proofs check completely; experiments achieve a 0.1200 Brier score and 0.7994 area under the ROC curve (AUROC), deterministic NRE overrides over optimistic BN predictions, causal intervention, and HTTP 403 peer refusal, demonstrating that strict governance coexists with calibrated inference. This paper contributes a provably minimal seven-faculty DT architecture, verified proofs, and a reproducible artifact.",
-   "comment": "",
-   "score": 42,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "ReForge: LLM-Guided Redesign of High-Strength Steels for Lower Raw-Material Cost",
-   "link": "https://arxiv.org/abs/2612.15802",
-   "time": "2026-12-11 13:00",
-   "published_at": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.15802v1 Announce Type: new Abstract: Ultra-high-strength steels are essential for defense and aerospace applications, but their high material costs limit broader use. Redesigning existing alloys for lower cost while retaining mechanical performance typically requires iterative experimentation and costly simulations. Machine learning has increasingly been applied to property prediction, inverse design, and agentic workflows, but these capabilities are largely developed separately, with predictors and optimizers confined to predefined data and search spaces and their combined reliability under-examined. We therefore present ReForge, a framework that couples these capabilities to redesign an existing steel for lower raw-material cost while retaining its mechanical properties. ReForge uses a large language model to define composition and processing search regions, within which a multi-objective optimizer finds candidates evaluated by a learned property predictor. To account for predictive uncertainty, the framework optimizes CV+-based lower bounds and applies a support-distance gate, keeping designs conservative. The predictor, pretrained on patent data and fine-tuned on curated ultra-high-strength steel data, achieves a lower mean absolute error than baseline models under source-grouped cross-validation, and LLM-proposed search regions yield a higher feasible hypervolume than both local search and randomly placed regions of equal size. We cast one redesign for each of four selected high-strength steels, with three retaining 86-95% of their anchor's estimated tensile strength at 37-74% lower raw-material cost. Together, these results demonstrate that coupling language-model guidance with uncertainty-aware prediction and multi-objective search yields viable lower-cost redesigns of existing steels.",
-   "comment": "",
-   "score": 33,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Module Map-Assisted Double Metric Learning for Graph Construction in Graph Neural Network-Based Particle Tracking",
-   "link": "https://arxiv.org/abs/2612.15804",
-   "time": "2026-12-11 13:00",
-   "published_at": "2026-12-11T05:00:00+00:00",
-   "summary": "arXiv:2612.15804v1 Announce Type: new Abstract: Graph neural network-based pipelines have emerged as a prominent approach for particle tracking at the High-Luminosity Large Hadron Collider. They typically consist of three stages: graph construction, edge classification, and graph segmentation. Two complementary approaches are used for graph construction. The Module Map approach constructs candidate edges using a lookup table of allowed module-to-module connections, followed by geometric cuts derived from simulation. It is computationally efficient because it relies on fast lookup operations and simple geometric cuts, but its edge selection can be limited by hand-crafted geometric features and criteria. In contrast, the Double Metric Learning (DML) approach uses a neural network trained on simulated data to embed detector hits into a learned latent space in which hits associated with the same particle trajectory are brought closer together. Candidate edges are constructed through nearest-neighbor search in this latent space. This trainable approach can capture the geometry of particle trajectories through learned latent representations of hits, but nearest-neighbor search is computationally expensive. We introduce a new edge-filtering method, the Latent Cut, which exploits the latent geometry learned by the DML model, and develop a Module Map-assisted Double Metric Learning approach that leverages the efficient candidate edge generation of the Module Map and filters these edges with the Latent Cut. Evaluation on $t\\bar{t}$ events from the ColliderML dataset shows that this approach achieves a graph construction efficiency comparable to that of the DML approach, while producing a much smaller graph and running substantially faster.",
-   "comment": "",
-   "score": 32,
-   "cached": true
+   "score": -3
   }
  ]
 }
