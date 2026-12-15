@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 10:24",
+ "generated_at": "2026-12-15 11:21",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -63,17 +63,6 @@
    "score": 58
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国圣路易斯联储主席Musalem：要将通胀率降至2%，我们需要“几次”加息",
-   "link": "https://wallstreetcn.com/articles/3788061",
-   "time": "2026-12-14 21:27",
-   "published_at": "2026-12-14T13:27:31+00:00",
-   "summary": "美国圣路易斯联储主席Alberto Musalem表示， 当前利率水平仍在刺激经济，美联储需要进一步加息才能及时将通胀率降至2%的目标水平。 Musalem周一接受CNBC采访时表示：\"我认为我们需要在春季之前做更多工作。因此我认为需要再加息几次。这是基于经济保持当前强劲状态、劳动力市场保持平衡的前提。\"这一表态较市场普遍预期更为鹰派。 美联储官员上周一致投票决定将基准利率上调25个基点，这是今年",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching",
@@ -129,28 +118,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？",
-   "link": "https://wallstreetcn.com/articles/3788088",
-   "time": "2026-12-15 08:55",
-   "published_at": "2026-12-15T00:55:15+00:00",
-   "summary": "OpenAI正加速推动AI从单纯的聊天工具向全能型智能体转型，全面争夺下一代人机交互与操作系统控制权。 北京时间周二凌晨， OpenAI宣布推出名为Skydive的全新ChatGPT功能，允许用户通过语音指令以匹配甚至超越人类的速度操控电脑。 这款名为Skydive的全新桌面级AI智能体，不仅让AI彻底长出了“手和眼”，更标志着OpenAI正加速全面争夺下一代人机交互与操作系统的控制权。 Sam ",
-   "comment": "",
-   "score": 39
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "甲骨文电话会： 提前交付OpenAI超级数据中心，预计2028财年下半年现金流转正",
-   "link": "https://wallstreetcn.com/articles/3788094",
-   "time": "2026-12-15 08:25",
-   "published_at": "2026-12-15T00:25:57+00:00",
-   "summary": "甲骨文在2027财年第二财季交出超预期业绩单，总营收同比增长38%至220亿美元，云业务营收同比增长80%至143亿美元，得益于AI算力交付快于预期 。 华尔街见闻提及 ，美东时间12月14日周一美股盘后，甲骨文公布截至2026年11月30日的公司2027财年第二财季业绩。当季营收同比增长38%至220.9亿美元，非GAAP口径调整后EPS同比增长33%至2.04美元，双双超出市场预期。 随后电话",
-   "comment": "",
-   "score": 37
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
@@ -182,6 +149,39 @@
    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
    "comment": "",
    "score": 35
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "9月下旬起抛售，卖掉近半黄金储备！澳大利亚会重蹈英国1999年覆辙吗？",
+   "link": "https://wallstreetcn.com/articles/3788104",
+   "time": "2026-12-15 10:57",
+   "published_at": "2026-12-15T02:57:15+00:00",
+   "summary": "澳大利亚储备银行（RBA）悄然抛售约36吨黄金，约为其持仓的一半，在全球央行持续大规模增持黄金之际选择减仓，引发市场对西方央行黄金操作时机与动机的再度审视。 RBA助理行长Christopher Kent在悉尼最新发布的讲话中， 披露此次抛售自9月下旬启动，共出售约36吨黄金，平均成交价为每盎司4140美元，套现约72亿澳元（约合46亿美元），所有收益以外汇形式持有，主要为美元。 RBA同步清仓了",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？",
+   "link": "https://wallstreetcn.com/articles/3788088",
+   "time": "2026-12-15 08:55",
+   "published_at": "2026-12-15T00:55:15+00:00",
+   "summary": "OpenAI正加速推动AI从单纯的聊天工具向全能型智能体转型，全面争夺下一代人机交互与操作系统控制权。 北京时间周二凌晨， OpenAI宣布推出名为Skydive的全新ChatGPT功能，允许用户通过语音指令以匹配甚至超越人类的速度操控电脑。 这款名为Skydive的全新桌面级AI智能体，不仅让AI彻底长出了“手和眼”，更标志着OpenAI正加速全面争夺下一代人机交互与操作系统的控制权。 Sam ",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "甲骨文电话会： 提前交付OpenAI超级数据中心，预计2028财年下半年现金流转正",
+   "link": "https://wallstreetcn.com/articles/3788094",
+   "time": "2026-12-15 08:25",
+   "published_at": "2026-12-15T00:25:57+00:00",
+   "summary": "甲骨文在2027财年第二财季交出超预期业绩单，总营收同比增长38%至220亿美元，云业务营收同比增长80%至143亿美元，得益于AI算力交付快于预期 。 华尔街见闻提及 ，美东时间12月14日周一美股盘后，甲骨文公布截至2026年11月30日的公司2027财年第二财季业绩。当季营收同比增长38%至220.9亿美元，非GAAP口径调整后EPS同比增长33%至2.04美元，双双超出市场预期。 随后电话",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "快讯",
@@ -296,11 +296,11 @@
   {
    "group": "快讯",
    "source": "国家统计局",
-   "title": "2026年11月份70个大中城市商品住宅销售价格变动情况",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966077.html",
-   "time": "2026-12-15 09:30",
-   "published_at": "2026-12-15T09:30:01+08:00",
-   "summary": "表1：2026年11月70个大中城市新建商品住宅销售价格指数 城市环比同比1-11月平均城市环比同比1-11月平均上月=100上年同月=100上年同期=100上月=100上年同月=100上年同期=100北 京99.897.797.7唐 山99.694.994.1天 津100.097.295.9秦 皇 岛99.794.994.8石 家 庄100.097.395.9包 头99.794.893.2太 原",
+   "title": "11月份经济运行总体平稳 向新向优态势明显",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+   "time": "2026-12-15 10:00",
+   "published_at": "2026-12-15T10:00:05+08:00",
+   "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
    "comment": "",
    "score": 24
   },
@@ -349,6 +349,17 @@
    "score": 24
   },
   {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年11月份规模以上工业增加值增长4.6%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+   "time": "2026-12-15 10:00",
+   "published_at": "2026-12-15T10:00:04+08:00",
+   "summary": "11月份，规模以上工业增加值同比实际增长4.6%（增加值增速均为扣除价格因素的实际增长率）。从环比看，11月份，规模以上工业增加值比上月增长0.31%。1—11月份，规模以上工业增加值同比增长5.2%。 分三大门类看，11月份，采矿业增加值同比增长0.3%，制造业增长4.8%，电力、热力、燃气及水生产和供应业增长7.3...",
+   "comment": "",
+   "score": 23
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
@@ -358,6 +369,17 @@
    "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
    "comment": "",
    "score": 23
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年1—11月份全国固定资产投资基本情况",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html",
+   "time": "2026-12-15 10:00",
+   "published_at": "2026-12-15T10:00:03+08:00",
+   "summary": "1—11月份，全国固定资产投资（不含农户）395107亿元，同比下降8.9%（按可比口径计算，详见附注7）。其中，知识产权产品投资同比增长9.4%。 分产业看，第一产业投资7575亿元，同比下降7.8%；第二产业投资155203亿元，下降4.4%；第三产业投资232329亿元，下降11.7%。 工业投资同比下降4.3%。其中，采矿业...",
+   "comment": "",
+   "score": 22
   },
   {
    "group": "AI与数据",
@@ -394,17 +416,6 @@
   },
   {
    "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年12月上旬流通领域重要生产资料市场价格变动情况",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261214_1966062.html",
-   "time": "2026-12-14 09:30",
-   "published_at": "2026-12-14T09:30:00+08:00",
-   "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年12月上旬与11月下旬相比，19种产品价格上涨，24种下降，7种持平。 2026年12月上旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
-   "comment": "",
-   "score": 15
-  },
-  {
-   "group": "快讯",
    "source": "美联储货币政策",
    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
@@ -435,17 +446,6 @@
    "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
    "comment": "",
    "score": 15
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "国家统计局关于2026年粮食产量数据的公告",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
-   "time": "2026-12-11 09:30",
-   "published_at": "2026-12-11T09:30:01+08:00",
-   "summary": "根据对全国31个省（区、市）的调查，2026年全国粮食播种面积、单位面积产量和总产量分别如下： 一、全国粮食播种面积119592千公顷（179388万亩），比2025年增加183千公顷（275万亩），增长0.2%。其中谷物[1]播种面积101401千公顷（152102万亩），比2025年增加782千公顷（1174万亩），增长0.8%。 二、全国...",
-   "comment": "",
-   "score": 14
   },
   {
    "group": "财经深度",
