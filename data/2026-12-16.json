@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 03:14",
+ "generated_at": "2026-12-16 04:17",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -38,7 +38,7 @@
    "published_at": "2026-12-15T18:17:09+00:00",
    "summary": "美国股市下跌，此前数据显示通胀持续存在，强化了美联储继续加息的理由。甲骨文公司好于预期的业绩在盘中早些时候短暂提振了市场情绪，但不足以支撑股市全面上涨。 美股盘中，道指跌0.8%，标普跌0.5%，纳指跌0.1%，半导体指数持平。 个股方面，英伟达下跌0.7%，较收盘历史最高位累计回撤大约50%。Anthropic涨幅扩大至7%，IPO以来首个限售股解禁窗口开启。特斯拉涨3.7%，Nebius集团涨",
    "comment": "",
-   "score": 73
+   "score": 72
   },
   {
    "group": "学术",
@@ -61,17 +61,6 @@
    "summary": "arXiv:2612.20425v1 Announce Type: new Abstract: Graph-based approximate nearest neighbor search (ANNS) is widely used in recommendation and retrieval-augmented generation. CXL shared memory is a promising substrate for serving dynamic ANNS graph indexes across hosts: load/store access to a single graph copy avoids the storage and update costs of replication and the cross-shard search overhead of sharding. However, shared CXL memory typically lacks cross-host cache coherence and atomics. Coordinating graph edits through locks or synchronous messages incurs costly round trips, while explicit cache-line invalidations slow queries and skipping them degrades recall. Our key insight is that ANNS tolerates temporary inconsistency in traversal state, requiring exact validation only on returned results and timely visibility rather than serialized edits. We build Clearline, a dynamic ANNS system for non-coherent shared CXL memory. State separation isolates single-owner exact metadata and vectors from mutable neighbor hints on separate cache lines, validating only the final k results. Visibility coordination refreshes modified lists strictly on access via local changed bits and decouples fast local updates from background sweeping via substitute-neighbor forwarding. Selective change processing curbs cross-host notification overhead by passing compact metadata over single-writer log rings and keeping route-preserving sweeps silent. On SIFT, DEEP, and SPACEV at 100M scale with a real CXL 2.0 device and eight emulated hosts sharing one index, Clearline achieves 8.6x-18.6x higher update throughput and 4.1x-8.0x higher search throughput than prior Vamana-based CXL ports and sharded baselines at matched recall. It retains 91% of local DRAM search throughput, keeps P99 search latency within 1.14x, and achieves sub-60 ms P99 remote update visibility, showing that non-coherent shared CXL memory supports scalable concurrent graph search and updates.",
    "comment": "",
    "score": 69
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储“三把手”威廉姆斯：需要继续加息来遏制通胀",
-   "link": "https://wallstreetcn.com/articles/3788185",
-   "time": "2026-12-16 02:45",
-   "published_at": "2026-12-15T18:45:40+00:00",
-   "summary": "纽约联邦储备银行行长约翰·威廉姆斯（John Williams）表示，美联储需要进一步上调利率，以控制过高的通胀。 威廉姆斯周二指出： “近期数据证实，潜在的通胀趋势尚未朝着理想的方向发展，与此同时，经济反而正在走强。明年进一步适度收紧政策立场可能是合适的，以支持我们实现双重使命目标。” 近几个月来，威廉姆斯及其同僚对持续的通胀压力日益感到担忧。上周，美联储将利率上调了25个基点——这是他们今年的",
-   "comment": "",
-   "score": 64
   },
   {
    "group": "学术",
@@ -98,22 +87,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美联储“三把手”威廉姆斯：需要继续加息来遏制通胀",
+   "link": "https://wallstreetcn.com/articles/3788185",
+   "time": "2026-12-16 02:45",
+   "published_at": "2026-12-15T18:45:40+00:00",
+   "summary": "纽约联邦储备银行行长约翰·威廉姆斯（John Williams）表示，美联储需要进一步上调利率，以控制过高的通胀。 威廉姆斯周二指出： “近期数据证实，潜在的通胀趋势尚未朝着理想的方向发展，与此同时，经济反而正在走强。明年进一步适度收紧政策立场可能是合适的，以支持我们实现双重使命目标。” 近几个月来，威廉姆斯及其同僚对持续的通胀压力日益感到担忧。上周，美联储将利率上调了25个基点——这是他们今年的",
+   "comment": "",
+   "score": 63
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？",
    "link": "https://wallstreetcn.com/articles/3788133",
    "time": "2026-12-15 15:11",
    "published_at": "2026-12-15T07:11:51+00:00",
    "summary": "AI基础设施建设正面临资金链紧绷的现实压力，而行业头部的“算力央行”们已开始实质性向市场释放流动性。两家处于AI生态核心的企业——英伟达和Anthropic通过放宽付款条件和补贴融资成本，实质性地开启了AI领域的“降准降息”周期。 过去短短24小时内，三大标志性事件集中浮现：据英国《金融时报》12月15日报道， 英伟达已向亚马逊提供最长364天的AI芯片付款期限 ，并给予Meta长达90天的账期 ",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美元站上106关口创21个月新高！市场观望欧日英央行决议",
-   "link": "https://wallstreetcn.com/articles/3788128",
-   "time": "2026-12-15 14:07",
-   "published_at": "2026-12-15T06:07:38+00:00",
-   "summary": "美元指数周二触及106，刷新21个月高位，年内涨幅超7.8%，居G10货币之首。 在美联储鹰派加息预期的持续推动下，本周欧洲央行、英国央行及日本央行相继公布利率决议，将直接检验美元升势能否突破并站稳106关口。 美联储12月9日以12比零全票通过加息25个基点，将联邦基金利率目标区间升至4.00%至4.25%，这是2026年的第二次加息。点阵图显示官员预计2027年还将再加息两次，逆转了9月所释放",
    "comment": "",
    "score": 54
   },
@@ -148,7 +137,7 @@
    "published_at": "2026-12-15T15:22:35+00:00",
    "summary": "阿斯利康迈出其历史上第二大并购交易，以最高112亿美元收购罕见病生物技术公司Rhythm Pharmaceuticals，进一步押注罕见病赛道，同时在专利悬崖来临前为未来营收夯实基础。 根据协议， 阿斯利康将以每股128美元的价格现金收购Rhythm全部股份，对应股权价值约101亿美元。若Rhythm达成特定监管里程碑，其股东还将额外获得每股14美元现金，合计约11亿美元。 两家公司的董事会均已一",
    "comment": "",
-   "score": 49
+   "score": 48
   },
   {
    "group": "快讯",
@@ -158,6 +147,17 @@
    "time": "2026-12-15 21:16",
    "published_at": "2026-12-15T13:16:49+00:00",
    "summary": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元， 已相当于美国页岩油繁荣期债务总量的三分之二， 并催生出一个全新的结构性融资资产类别。高盛与摩根士丹利预计， 这一规模在2027年将进一步膨胀至3000亿至3500亿美元以上。然而，这场融资狂潮背后，芯片快速折旧、担保方信用松动、二手GPU市场流动性匮乏等风险正在同步积聚。 据英国《金融时报》测算， 今年以来以英伟达等AI芯片为抵押品的借贷",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "高盛下调美国2027年增长预测，衰退概率升至20%",
+   "link": "https://wallstreetcn.com/articles/3788143",
+   "time": "2026-12-15 18:34",
+   "published_at": "2026-12-15T10:34:41+00:00",
+   "summary": "金融市场波动与AI投资降温，正为美国经济增长前景增添新的压力。 高盛最新报告表示， 将2027年美国经济增长预测下调30个基点至2%，并将未来12个月的经济衰退概率从15%上调至20%。 此次调整距离高盛发布2027年宏观展望报告仅一个多月，反映出金融市场波动、美联储加息以及AI投资前景转弱带来的压力。 报告指出，金融条件收紧是下调预测的直接原因，其中既包括美联储政策进一步趋紧，也包括市场对AI投",
    "comment": "",
    "score": 44
   },
