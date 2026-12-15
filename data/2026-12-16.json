@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 05:16",
+ "generated_at": "2026-12-16 06:17",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -60,7 +60,7 @@
    "published_at": "2026-12-15T18:17:09+00:00",
    "summary": "美国股市下跌，此前数据显示通胀持续存在，强化了美联储继续加息的理由。甲骨文公司好于预期的业绩在盘中早些时候短暂提振了市场情绪，但不足以支撑股市全面上涨。 美股盘中，道指跌0.8%，标普跌0.5%，纳指跌0.1%，半导体指数持平。 个股方面，英伟达下跌0.7%，较收盘历史最高位累计回撤大约50%。Anthropic涨幅扩大至7%，IPO以来首个限售股解禁窗口开启。特斯拉涨3.7%，Nebius集团涨",
    "comment": "",
-   "score": 68
+   "score": 67
   },
   {
    "group": "学术",
@@ -93,7 +93,7 @@
    "published_at": "2026-12-15T18:45:40+00:00",
    "summary": "纽约联邦储备银行行长约翰·威廉姆斯（John Williams）表示，美联储需要进一步上调利率，以控制过高的通胀。 威廉姆斯周二指出： “近期数据证实，潜在的通胀趋势尚未朝着理想的方向发展，与此同时，经济反而正在走强。明年进一步适度收紧政策立场可能是合适的，以支持我们实现双重使命目标。” 近几个月来，威廉姆斯及其同僚对持续的通胀压力日益感到担忧。上周，美联储将利率上调了25个基点——这是他们今年的",
    "comment": "",
-   "score": 59
+   "score": 58
   },
   {
    "group": "学术",
@@ -163,6 +163,17 @@
   },
   {
    "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "link": "https://latent.space/p/harbor/",
+   "time": "2026-12-16 05:51",
+   "published_at": "2026-12-15T21:51:03+00:00",
+   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "AI与数据",
    "source": "Hugging Face",
    "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
    "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
@@ -195,17 +206,6 @@
    "score": 36
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-   "time": "2026-12-12 12:30",
-   "published_at": "2026-12-12T04:30:34+00:00",
-   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-   "comment": "",
-   "score": 35
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.50: Apple, Apps, and AI",
@@ -219,11 +219,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
-   "link": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
-   "time": "2026-12-15 15:03",
-   "published_at": "2026-12-15T07:03:53+00:00",
-   "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "time": "2026-12-12 12:30",
+   "published_at": "2026-12-12T04:30:34+00:00",
+   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
    "comment": "",
    "score": 34
   },
@@ -251,6 +251,17 @@
   },
   {
    "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+   "link": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+   "time": "2026-12-15 15:03",
+   "published_at": "2026-12-15T07:03:53+00:00",
+   "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+   "comment": "",
+   "score": 33
+  },
+  {
+   "group": "AI与数据",
    "source": "Hugging Face",
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
@@ -269,7 +280,7 @@
    "published_at": "2026-12-09T13:00:53+00:00",
    "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
    "comment": "",
-   "score": 32
+   "score": 31
   },
   {
    "group": "AI与数据",
@@ -295,23 +306,23 @@
   },
   {
    "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: Investing Beyond the Agg",
-   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
-   "time": "2026-12-14 21:00",
-   "published_at": "2026-12-14T13:00:18+00:00",
-   "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
-   "comment": "",
-   "score": 26
-  },
-  {
-   "group": "财经深度",
    "source": "Stratechery",
    "title": "AI Computers",
    "link": "https://stratechery.com/2026/ai-computers/",
    "time": "2026-12-14 19:45",
    "published_at": "2026-12-14T11:45:43+00:00",
    "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Talk Your Book: Investing Beyond the Agg",
+   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
+   "time": "2026-12-14 21:00",
+   "published_at": "2026-12-14T13:00:18+00:00",
+   "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
    "comment": "",
    "score": 25
   },
@@ -329,11 +340,11 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "5 Questions About The Economy & The Fed",
-   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-   "time": "2026-12-12 05:30",
-   "published_at": "2026-12-11T21:30:14+00:00",
-   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
+   "title": "Questions to Ask Your Financial Advisor",
+   "link": "https://awealthofcommonsense.com/2026/12/questions-to-ask-your-financial-advisor/",
+   "time": "2026-12-16 05:40",
+   "published_at": "2026-12-15T21:40:23+00:00",
+   "summary": "A list of questions you should ask your wealth manager. The post Questions to Ask Your Financial Advisor appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 24
   },
@@ -356,17 +367,6 @@
    "time": "2026-12-15 10:00",
    "published_at": "2026-12-15T10:00:04+08:00",
    "summary": "11月份，规模以上工业增加值同比实际增长4.6%（增加值增速均为扣除价格因素的实际增长率）。从环比看，11月份，规模以上工业增加值比上月增长0.31%。1—11月份，规模以上工业增加值同比增长5.2%。 分三大门类看，11月份，采矿业增加值同比增长0.3%，制造业增长4.8%，电力、热力、燃气及水生产和供应业增长7.3...",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-   "link": "https://latent.space/p/lovable/",
-   "time": "2026-12-11 05:51",
-   "published_at": "2026-12-10T21:51:50+00:00",
-   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable c",
    "comment": "",
    "score": 23
   },
