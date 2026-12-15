@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 19:18",
+ "generated_at": "2026-12-15 20:25",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -82,17 +82,6 @@
    "published_at": "2026-12-15T07:11:51+00:00",
    "summary": "AI基础设施建设正面临资金链紧绷的现实压力，而行业头部的“算力央行”们已开始实质性向市场释放流动性。两家处于AI生态核心的企业——英伟达和Anthropic通过放宽付款条件和补贴融资成本，实质性地开启了AI领域的“降准降息”周期。 过去短短24小时内，三大标志性事件集中浮现：据英国《金融时报》12月15日报道， 英伟达已向亚马逊提供最长364天的AI芯片付款期限 ，并给予Meta长达90天的账期 ",
    "comment": "",
-   "score": 55
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "高盛下调美国2027年增长预测，衰退概率升至20%",
-   "link": "https://wallstreetcn.com/articles/3788143",
-   "time": "2026-12-15 18:34",
-   "published_at": "2026-12-15T10:34:41+00:00",
-   "summary": "金融市场波动与AI投资降温，正为美国经济增长前景增添新的压力。 高盛最新报告表示， 将2027年美国经济增长预测下调30个基点至2%，并将未来12个月的经济衰退概率从15%上调至20%。 此次调整距离高盛发布2027年宏观展望报告仅一个多月，反映出金融市场波动、美联储加息以及AI投资前景转弱带来的压力。 报告指出，金融条件收紧是下调预测的直接原因，其中既包括美联储政策进一步趋紧，也包括市场对AI投",
-   "comment": "",
    "score": 54
   },
   {
@@ -142,13 +131,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "高盛下调美国2027年增长预测，衰退概率升至20%",
+   "link": "https://wallstreetcn.com/articles/3788143",
+   "time": "2026-12-15 18:34",
+   "published_at": "2026-12-15T10:34:41+00:00",
+   "summary": "金融市场波动与AI投资降温，正为美国经济增长前景增添新的压力。 高盛最新报告表示， 将2027年美国经济增长预测下调30个基点至2%，并将未来12个月的经济衰退概率从15%上调至20%。 此次调整距离高盛发布2027年宏观展望报告仅一个多月，反映出金融市场波动、美联储加息以及AI投资前景转弱带来的压力。 报告指出，金融条件收紧是下调预测的直接原因，其中既包括美联储政策进一步趋紧，也包括市场对AI投",
+   "comment": "",
+   "score": 51
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "铜价跌至一年新低：AI支出疑虑与美联储加息预期双重施压",
    "link": "https://wallstreetcn.com/articles/3788152",
    "time": "2026-12-15 17:37",
    "published_at": "2026-12-15T09:37:14+00:00",
    "summary": "AI基础设施投资前景的不确定性与美联储加息预期升温，正共同打压铜市场情绪，铜价跌至一年低位。 12月15日，伦敦金属交易所铜价盘中一度下跌1.4%，至每吨11490.50美元，创一年以来最低水平。自9月触及每吨近15000美元的历史高位以来，铜价持续回落。 市场对AI资本开支能否维持高增长的疑虑，以及美联储可能进一步收紧货币政策的预期，成为压制铜价的两大因素。 据报道，圣路易斯联储行长Albert",
    "comment": "",
-   "score": 51
+   "score": 48
   },
   {
    "group": "快讯",
@@ -159,7 +159,7 @@
    "published_at": "2026-12-15T08:34:28+00:00",
    "summary": "12月15日，A股三大指数涨跌不一，全天探底回升，创业板指、深证成指午后翻红，此前一度跌超1%，科创50指数低开高走，盘中一度涨超1%，午后维持涨势，得益于权重股中芯国集、寒武纪等走高，半导体产业链的拉升。板块方面，人形机器人、半导体、先进封装、固态电池、汽车整车、燃气涨幅居前，旅游及景区、保险、影视院线、白酒、农林牧渔走弱。光模块、电路板、光通信、光芯片等算力硬件股午后回暖。 港股全天维持弱势，",
    "comment": "",
-   "score": 47
+   "score": 44
   },
   {
    "group": "学术",
@@ -263,17 +263,6 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "AI Computers",
-   "link": "https://stratechery.com/2026/ai-computers/",
-   "time": "2026-12-14 19:45",
-   "published_at": "2026-12-14T11:45:43+00:00",
-   "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
    "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
    "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
    "time": "2026-12-11 19:00",
@@ -303,6 +292,17 @@
    "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
    "comment": "",
    "score": 26
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "AI Computers",
+   "link": "https://stratechery.com/2026/ai-computers/",
+   "time": "2026-12-14 19:45",
+   "published_at": "2026-12-14T11:45:43+00:00",
+   "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+   "comment": "",
+   "score": 25
   },
   {
    "group": "快讯",
