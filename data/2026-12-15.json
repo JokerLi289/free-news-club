@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 21:19",
+ "generated_at": "2026-12-15 22:19",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -118,6 +118,17 @@
    "score": 54
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI芯片融资狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
+   "link": "https://wallstreetcn.com/articles/3788168",
+   "time": "2026-12-15 21:16",
+   "published_at": "2026-12-15T13:16:49+00:00",
+   "summary": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元， 已相当于美国页岩油繁荣期债务总量的三分之二， 并催生出一个全新的结构性融资资产类别。高盛与摩根士丹利预计， 这一规模在2027年将进一步膨胀至3000亿至3500亿美元以上。然而，这场融资狂潮背后，芯片快速折旧、担保方信用松动、二手GPU市场流动性匮乏等风险正在同步积聚。 据英国《金融时报》测算， 今年以来以英伟达等AI芯片为抵押品的借贷",
+   "comment": "",
+   "score": 52
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
@@ -137,7 +148,7 @@
    "published_at": "2026-12-15T10:34:41+00:00",
    "summary": "金融市场波动与AI投资降温，正为美国经济增长前景增添新的压力。 高盛最新报告表示， 将2027年美国经济增长预测下调30个基点至2%，并将未来12个月的经济衰退概率从15%上调至20%。 此次调整距离高盛发布2027年宏观展望报告仅一个多月，反映出金融市场波动、美联储加息以及AI投资前景转弱带来的压力。 报告指出，金融条件收紧是下调预测的直接原因，其中既包括美联储政策进一步趋紧，也包括市场对AI投",
    "comment": "",
-   "score": 49
+   "score": 46
   },
   {
    "group": "快讯",
@@ -147,17 +158,6 @@
    "time": "2026-12-15 17:37",
    "published_at": "2026-12-15T09:37:14+00:00",
    "summary": "AI基础设施投资前景的不确定性与美联储加息预期升温，正共同打压铜市场情绪，铜价跌至一年低位。 12月15日，伦敦金属交易所铜价盘中一度下跌1.4%，至每吨11490.50美元，创一年以来最低水平。自9月触及每吨近15000美元的历史高位以来，铜价持续回落。 市场对AI资本开支能否维持高增长的疑虑，以及美联储可能进一步收紧货币政策的预期，成为压制铜价的两大因素。 据报道，圣路易斯联储行长Albert",
-   "comment": "",
-   "score": 46
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板探底回升午后翻红，科创50逆势上涨，半导体、机器人拉升，恒科指跌超1%，MiniMax午后跳水大跌12%",
-   "link": "https://wallstreetcn.com/articles/3788107",
-   "time": "2026-12-15 16:34",
-   "published_at": "2026-12-15T08:34:28+00:00",
-   "summary": "12月15日，A股三大指数涨跌不一，全天探底回升，创业板指、深证成指午后翻红，此前一度跌超1%，科创50指数低开高走，盘中一度涨超1%，午后维持涨势，得益于权重股中芯国集、寒武纪等走高，半导体产业链的拉升。板块方面，人形机器人、半导体、先进封装、固态电池、汽车整车、燃气涨幅居前，旅游及景区、保险、影视院线、白酒、农林牧渔走弱。光模块、电路板、光通信、光芯片等算力硬件股午后回暖。 港股全天维持弱势，",
    "comment": "",
    "score": 44
   },
@@ -448,17 +448,6 @@
    "score": 15
   },
   {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "The Shape of Cars to Come",
-   "link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
-   "time": "2026-12-08 21:57",
-   "published_at": "2026-12-08T13:57:07+00:00",
-   "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
-   "comment": "",
-   "score": 14
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "Thoughts on Verification Engineering in the Agentic SDLC",
@@ -490,6 +479,17 @@
    "summary": "[Updated on 2023-01-24: add a small section on Distillation .] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to t",
    "comment": "",
    "score": 0
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "The Shape of Cars to Come",
+   "link": "https://www.notboring.co/p/the-shape-of-cars-to-come",
+   "time": "2026-12-08 21:57",
+   "published_at": "2026-12-08T13:57:07+00:00",
+   "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
+   "comment": "",
+   "score": -4
   }
  ]
 }
