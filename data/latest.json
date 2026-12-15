@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 23:18",
+ "generated_at": "2026-12-16 00:21",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,6 +18,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美股高开低走，Anthropic解锁日大涨7%，美元指数站上106关口，比特币击穿4.5万美元",
+   "link": "https://wallstreetcn.com/articles/3788130",
+   "time": "2026-12-15 23:44",
+   "published_at": "2026-12-15T15:44:02+00:00",
+   "summary": "美国股市下跌，此前数据显示通胀持续存在，强化了美联储继续加息的理由。甲骨文公司好于预期的业绩在盘中早些时候短暂提振了市场情绪，但不足以支撑股市全面上涨。 美股盘中，道指跌0.8%，标普跌0.5%，纳指跌0.1%，半导体指数持平。 个股方面，英伟达下跌0.7%，较收盘历史最高位累计回撤大约50%。Anthropic涨幅扩大至7%，IPO以来首个限售股解禁窗口开启。特斯拉涨3.7%，Nebius集团涨",
+   "comment": "",
+   "score": 74
+  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -107,6 +118,17 @@
    "score": 54
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "布局罕见肥胖症，阿斯利康签署最终协议，拟以最高112亿美元收购Rhythm",
+   "link": "https://wallstreetcn.com/articles/3788174",
+   "time": "2026-12-15 23:22",
+   "published_at": "2026-12-15T15:22:35+00:00",
+   "summary": "阿斯利康迈出其历史上第二大并购交易，以最高112亿美元收购罕见病生物技术公司Rhythm Pharmaceuticals，进一步押注罕见病赛道，同时在专利悬崖来临前为未来营收夯实基础。 根据协议， 阿斯利康将以每股128美元的价格现金收购Rhythm全部股份，对应股权价值约101亿美元。若Rhythm达成特定监管里程碑，其股东还将额外获得每股14美元现金，合计约11亿美元。 两家公司的董事会均已一",
+   "comment": "",
+   "score": 52
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
@@ -126,18 +148,7 @@
    "published_at": "2026-12-15T13:16:49+00:00",
    "summary": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元， 已相当于美国页岩油繁荣期债务总量的三分之二， 并催生出一个全新的结构性融资资产类别。高盛与摩根士丹利预计， 这一规模在2027年将进一步膨胀至3000亿至3500亿美元以上。然而，这场融资狂潮背后，芯片快速折旧、担保方信用松动、二手GPU市场流动性匮乏等风险正在同步积聚。 据英国《金融时报》测算， 今年以来以英伟达等AI芯片为抵押品的借贷",
    "comment": "",
-   "score": 50
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI挤压软件订阅收入，私募信贷也受伤：14%的软件私募贷款被减记至少两成",
-   "link": "https://wallstreetcn.com/articles/3788172",
-   "time": "2026-12-15 23:03",
-   "published_at": "2026-12-15T15:03:17+00:00",
-   "summary": "人工智能正在重塑企业软件行业的竞争格局，其影响也开始向私人信贷市场传导。随着AI工具加速渗透，部分传统软件公司的客户支出和现金流承压，相关贷款违约风险随之上升，养老基金、保险公司和大学捐赠基金等机构投资者面临的潜在损失也在扩大。 12月15日，据《华尔街日报》报道， MSCI独家数据显示，私人软件贷款的减记规模已升至近年来最高水平。截至今年第二季度，14%的相关贷款被减记20%以上，另有9%的贷款",
-   "comment": "",
-   "score": 44
+   "score": 47
   },
   {
    "group": "快讯",
@@ -147,17 +158,6 @@
    "time": "2026-12-15 18:34",
    "published_at": "2026-12-15T10:34:41+00:00",
    "summary": "金融市场波动与AI投资降温，正为美国经济增长前景增添新的压力。 高盛最新报告表示， 将2027年美国经济增长预测下调30个基点至2%，并将未来12个月的经济衰退概率从15%上调至20%。 此次调整距离高盛发布2027年宏观展望报告仅一个多月，反映出金融市场波动、美联储加息以及AI投资前景转弱带来的压力。 报告指出，金融条件收紧是下调预测的直接原因，其中既包括美联储政策进一步趋紧，也包括市场对AI投",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "铜价跌至一年新低：AI支出疑虑与美联储加息预期双重施压",
-   "link": "https://wallstreetcn.com/articles/3788152",
-   "time": "2026-12-15 17:37",
-   "published_at": "2026-12-15T09:37:14+00:00",
-   "summary": "AI基础设施投资前景的不确定性与美联储加息预期升温，正共同打压铜市场情绪，铜价跌至一年低位。 12月15日，伦敦金属交易所铜价盘中一度下跌1.4%，至每吨11490.50美元，创一年以来最低水平。自9月触及每吨近15000美元的历史高位以来，铜价持续回落。 市场对AI资本开支能否维持高增长的疑虑，以及美联储可能进一步收紧货币政策的预期，成为压制铜价的两大因素。 据报道，圣路易斯联储行长Albert",
    "comment": "",
    "score": 44
   },
@@ -213,6 +213,17 @@
    "time": "2026-12-15 15:03",
    "published_at": "2026-12-15T07:03:53+00:00",
    "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "time": "2026-12-15 23:47",
+   "published_at": "2026-12-15T15:47:52+00:00",
+   "summary": "",
    "comment": "",
    "score": 34
   },
@@ -327,17 +338,6 @@
    "score": 24
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "time": "2026-12-15 23:13",
-   "published_at": "2026-12-15T15:13:08+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年11月份规模以上工业增加值增长4.6%",
@@ -360,6 +360,17 @@
    "score": 23
   },
   {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "time": "2026-12-15 23:13",
+   "published_at": "2026-12-15T15:13:08+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 23
+  },
+  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年1—11月份全国固定资产投资基本情况",
@@ -369,17 +380,6 @@
    "summary": "1—11月份，全国固定资产投资（不含农户）395107亿元，同比下降8.9%（按可比口径计算，详见附注7）。其中，知识产权产品投资同比增长9.4%。 分产业看，第一产业投资7575亿元，同比下降7.8%；第二产业投资155203亿元，下降4.4%；第三产业投资232329亿元，下降11.7%。 工业投资同比下降4.3%。其中，采矿业...",
    "comment": "",
    "score": 22
-  },
-  {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
-   "link": "https://huggingface.co/blog/qvac/transcribepsy2",
-   "time": "2026-12-10 17:18",
-   "published_at": "2026-12-10T09:18:08+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 21
   },
   {
    "group": "快讯",
