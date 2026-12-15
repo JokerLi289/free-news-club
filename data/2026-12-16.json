@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 00:21",
+ "generated_at": "2026-12-16 02:21",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -162,6 +162,17 @@
    "score": 44
   },
   {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "time": "2026-12-16 02:00",
+   "published_at": "2026-12-15T18:00:53+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 44
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Tokenomics 1: The Arithmetic of Large Language Model Inference -- Roofline Limits, KV-Cache Economics, and What API Prices Reveal about Model Size",
@@ -217,39 +228,6 @@
    "score": 34
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "time": "2026-12-15 23:47",
-   "published_at": "2026-12-15T15:47:52+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "How scientists really use AI, according to new data",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "time": "2026-12-15 23:00",
-   "published_at": "2026-12-15T15:00:00+00:00",
-   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "time": "2026-12-10 06:30",
-   "published_at": "2026-12-09T22:30:00+00:00",
-   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Implementing Equivariant Neural Networks: A Survey of Representations, Operators, and Readouts",
@@ -272,6 +250,17 @@
    "score": 33
   },
   {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "time": "2026-12-15 23:47",
+   "published_at": "2026-12-15T15:47:52+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 33
+  },
+  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
@@ -281,6 +270,28 @@
    "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
    "comment": "",
    "score": 32
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "time": "2026-12-15 23:00",
+   "published_at": "2026-12-15T15:00:00+00:00",
+   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+   "comment": "",
+   "score": 31
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "time": "2026-12-10 06:30",
+   "published_at": "2026-12-09T22:30:00+00:00",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
+   "comment": "",
+   "score": 31
   },
   {
    "group": "财经深度",
@@ -301,17 +312,6 @@
    "time": "2026-12-14 19:45",
    "published_at": "2026-12-14T11:45:43+00:00",
    "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "These organizations are applying AI to climate and nature solutions",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-   "time": "2026-12-10 10:00",
-   "published_at": "2026-12-10T02:00:00+00:00",
-   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
    "comment": "",
    "score": 25
   },
@@ -338,6 +338,17 @@
    "score": 24
   },
   {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "time": "2026-12-16 02:00",
+   "published_at": "2026-12-15T18:00:00+00:00",
+   "summary": "Animated Lyria 4 blog header featuring the \"Lyria 4\" wordmark over colorful, layered musical note waveforms pulsing across a dotted staff grid.",
+   "comment": "",
+   "score": 24
+  },
+  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年11月份规模以上工业增加值增长4.6%",
@@ -356,17 +367,6 @@
    "time": "2026-12-11 05:51",
    "published_at": "2026-12-10T21:51:50+00:00",
    "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable c",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
-   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
-   "time": "2026-12-15 23:13",
-   "published_at": "2026-12-15T15:13:08+00:00",
-   "summary": "",
    "comment": "",
    "score": 23
   },
