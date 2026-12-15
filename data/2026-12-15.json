@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 14:29",
+ "generated_at": "2026-12-15 15:21",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -21,13 +21,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？",
+   "link": "https://wallstreetcn.com/articles/3788133",
+   "time": "2026-12-15 15:11",
+   "published_at": "2026-12-15T07:11:51+00:00",
+   "summary": "AI基础设施建设正面临资金链紧绷的现实压力，而行业头部的“算力央行”们已开始实质性向市场释放流动性。两家处于AI生态核心的企业——英伟达和Anthropic通过放宽付款条件和补贴融资成本，实质性地开启了AI领域的“降准降息”周期。 过去短短24小时内，三大标志性事件集中浮现：据英国《金融时报》12月15日报道， 英伟达已向亚马逊提供最长364天的AI芯片付款期限 ，并给予Meta长达90天的账期 ",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "甲骨文财报提振，美股期指集体拉升，金银油价上涨，美元指数站上106关口，比特币击穿4.5万美元",
    "link": "https://wallstreetcn.com/articles/3788130",
    "time": "2026-12-15 14:25",
    "published_at": "2026-12-15T06:25:33+00:00",
    "summary": "在全球货币紧缩预期持续升温、人工智能投资前景遭受质疑的双重压力下，市场情绪明显分化——甲骨文强劲的云业务财报提振美股期指集体反弹，但比特币大幅跳水、亚洲股市跌至三周低点，折射出投资者对高利率环境下资产估值的深层忧虑。 周二，标普500期货涨0.8%，纳斯达克100期货涨0.7%，此前两大指数周一均跌逾1%。甲骨文公布的截至11月底的季度财报显示，云基础设施业务营收翻逾一倍至100亿美元，超出分析师",
    "comment": "",
-   "score": 63
+   "score": 61
   },
   {
    "group": "快讯",
@@ -38,7 +49,7 @@
    "published_at": "2026-12-15T06:07:38+00:00",
    "summary": "美元指数周二触及106，刷新21个月高位，年内涨幅超7.8%，居G10货币之首。 在美联储鹰派加息预期的持续推动下，本周欧洲央行、英国央行及日本央行相继公布利率决议，将直接检验美元升势能否突破并站稳106关口。 美联储12月9日以12比零全票通过加息25个基点，将联邦基金利率目标区间升至4.00%至4.25%，这是2026年的第二次加息。点阵图显示官员预计2027年还将再加息两次，逆转了9月所释放",
    "comment": "",
-   "score": 62
+   "score": 59
   },
   {
    "group": "快讯",
@@ -49,7 +60,7 @@
    "published_at": "2026-12-15T05:35:02+00:00",
    "summary": "英伟达正以付款宽限换取超大规模云厂商的持续采购，以期在AI芯片市场竞争日趋激烈之际巩固主导地位。 据英国《金融时报》15日报道， 英伟达已向亚马逊提供最长364天的AI芯片付款期限，Meta则获得90天账期。两项安排均高于英伟达此前“产品交付后不久到期”的常规付款条件。 知情人士称，英伟达今年早些时候与亚马逊签订协议，允许后者在收到最先进GPU后364天内付款， 涉及金额达数百亿美元。 上述协议已",
    "comment": "",
-   "score": 50
+   "score": 47
   },
   {
    "group": "快讯",
@@ -60,7 +71,7 @@
    "published_at": "2026-12-15T04:10:54+00:00",
    "summary": "华尔街投行Jefferies认为，尽管谷歌新推出的Gemini个人Agent在早期实测中落后于竞争对手Meta旗下的Muse，但谷歌凭借庞大的用户基础、数据沉淀以及跨应用生态整合能力，在长期AI竞争中依然占据结构性优势 。 华尔街见闻提及 ， 当地时间12月14日，谷歌宣布推出全新Gemini智能体，首批面向美国、加拿大、澳大利亚和韩国用户免费开放。该智能体能够主动管理日程、致电商家询价、预约服务",
    "comment": "",
-   "score": 47
+   "score": 44
   },
   {
    "group": "快讯",
@@ -71,29 +82,7 @@
    "published_at": "2026-12-15T04:04:29+00:00",
    "summary": "12月15日，A股早间探底回升，三大股指盘初低开低走，创业板一度跌超1%，盘中震荡回升，午盘小幅下跌，科创50逆势拉升翻红，盘中一度涨超1%，半导体走强，中芯国际、寒武纪、华虹宏力等走高。物理AI爆发，人形机器人、具身智能等概念上涨。油气、港口等板块走强。光模块、电路板、光通信、光芯片等算力硬件股全线走低，隔夜美股全线收低，芯片制造商及其他AI概念股在经历上周抛售后继续承压。 港股亦低开低走，恒指",
    "comment": "",
-   "score": 46
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "时隔13年！韩国央行重启实物黄金采购，买入350公斤国产黄金",
-   "link": "https://wallstreetcn.com/articles/3788124",
-   "time": "2026-12-15 13:38",
-   "published_at": "2026-12-15T05:38:46+00:00",
-   "summary": "韩国央行12月14日宣布 从本土生产商购入350公斤黄金，时隔13年重启实物黄金采购，也是首次直接买入韩国国产黄金。 据韩联社报道，此次交易是韩国央行今年8月与本土黄金生产商LS MnM、韩国交易所及韩国证券存管院建立国内购金合作机制后完成的首笔交易。按照安排，生产商拿出原本计划出口、但未被国内市场消化的黄金，以韩元参照国际金价卖给央行，买卖双方提前协商价格与数量，通过交易所黄金市场以大宗交易方式",
-   "comment": "",
-   "score": 41
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-   "time": "2026-12-12 12:30",
-   "published_at": "2026-12-12T04:30:34+00:00",
-   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
-   "comment": "",
-   "score": 36
+   "score": 44
   },
   {
    "group": "财经深度",
@@ -103,6 +92,17 @@
    "time": "2026-12-12 02:00",
    "published_at": "2026-12-11T18:00:00+00:00",
    "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+   "comment": "",
+   "score": 35
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "time": "2026-12-12 12:30",
+   "published_at": "2026-12-12T04:30:34+00:00",
+   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
    "comment": "",
    "score": 35
   },
@@ -147,6 +147,17 @@
    "time": "2026-12-14 21:00",
    "published_at": "2026-12-14T13:00:18+00:00",
    "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
+   "link": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/",
+   "time": "2026-12-15 15:03",
+   "published_at": "2026-12-15T07:03:53+00:00",
+   "summary": "December 14, 2026 — What changes when you and the model can use the same Mac at the same time?",
    "comment": "",
    "score": 34
   },
@@ -207,17 +218,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
-   "link": "https://latent.space/p/lovable/",
-   "time": "2026-12-11 05:51",
-   "published_at": "2026-12-10T21:51:50+00:00",
-   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable c",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
@@ -241,11 +241,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
-   "link": "https://latent.space/p/decision-models-security/",
-   "time": "2026-12-10 22:00",
-   "published_at": "2026-12-10T14:00:00+00:00",
-   "summary": "We ran tests on Gemini, Jev and Clef to see which decision model best blocks hijacked tool calls without getting in the way of legit ones.",
+   "title": "Inside Lovable: Engineering the $13B Vibe Coding Machine — A Latent Space × Syntax.fm Special",
+   "link": "https://latent.space/p/lovable/",
+   "time": "2026-12-11 05:51",
+   "published_at": "2026-12-10T21:51:50+00:00",
+   "summary": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax to ask Lovable c",
    "comment": "",
    "score": 23
   },
