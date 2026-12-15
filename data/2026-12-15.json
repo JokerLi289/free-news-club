@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 11:21",
+ "generated_at": "2026-12-15 12:21",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -63,6 +63,17 @@
    "score": 58
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Gemini个人Agent：性能表现不如Muse，但谷歌有“秘密武器”",
+   "link": "https://wallstreetcn.com/articles/3788119",
+   "time": "2026-12-15 12:10",
+   "published_at": "2026-12-15T04:10:54+00:00",
+   "summary": "华尔街投行Jefferies认为，尽管谷歌新推出的Gemini个人Agent在早期实测中落后于竞争对手Meta旗下的Muse，但谷歌凭借庞大的用户基础、数据沉淀以及跨应用生态整合能力，在长期AI竞争中依然占据结构性优势 。 华尔街见闻提及 ， 当地时间12月14日，谷歌宣布推出全新Gemini智能体，首批面向美国、加拿大、澳大利亚和韩国用户免费开放。该智能体能够主动管理日程、致电商家询价、预约服务",
+   "comment": "",
+   "score": 54
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching",
@@ -83,6 +94,17 @@
    "summary": "arXiv:2612.18850v1 Announce Type: cross Abstract: Relational databases (RDBs) have attracted increasing attention for representing structured tabular data through multiple tables connected by primary-foreign key relations. Despite recent advances in predictive learning, RDB missing value imputation remains largely unexplored. Unlike single-table imputation, RDB imputation faces several unique challenges, including cross-table dependency capture, complex relational topology learning, and the trade-off between distribution alignment and imputation quality. To address these challenges, we propose the first generative and conditional heterogeneous graph learning framework for relational database imputation, namely conditional heterogeneous Graph diffusion based Relational Database Imputation, dubbed GReDI. Specifically, our proposed GReDI contains three core submodules, including (1) dynamic observation-aware diffusion, (2) intra-table attribute dependency modeling, and (3) distribution-imputation representation consistency, enabling effective and accurate imputation of missing values in RDBs. We further introduce a comprehensive evaluation scheme covering four real-world RDB datasets with four missingness ratios, eleven baseline methods, and three evaluation metrics. Across more than 700 experimental cases, GReDI consistently demonstrates its superior performance for RDB imputation.",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指早盘齐跌，红利股活跃，科创50逆势拉升，机器人爆发，恒指、恒科指均跌超1%，科网股普跌",
+   "link": "https://wallstreetcn.com/articles/3788107",
+   "time": "2026-12-15 12:04",
+   "published_at": "2026-12-15T04:04:29+00:00",
+   "summary": "12月15日，A股早间探底回升，三大股指盘初低开低走，创业板一度跌超1%，盘中震荡回升，午盘小幅下跌，科创50逆势拉升翻红，盘中一度涨超1%，半导体走强，中芯国际、寒武纪、华虹宏力等走高。物理AI爆发，人形机器人、具身智能等概念上涨。油气、港口等板块走强。光模块、电路板、光通信、光芯片等算力硬件股全线走低，隔夜美股全线收低，芯片制造商及其他AI概念股在经历上周抛售后继续承压。 港股亦低开低走，恒指",
+   "comment": "",
+   "score": 53
   },
   {
    "group": "学术",
@@ -116,6 +138,28 @@
    "summary": "arXiv:2612.17696v1 Announce Type: new Abstract: Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with synthetic PII spanning five training stages and three modalities. We adapt a state-of-the-art membership inference attack and propose a framework for measuring privacy risk across the training pipeline. With this framework, we perform the first empirical privacy audit across training stages and modalities on 158 LMMs trained with P4Ms. We find that privacy risks vary across these dimensions, with the final multimodal adaptation and the vision and speech modalities contributing most to overall leakage. In the cross-modal setup, we find asymmetric leakage, with visual queries exposing speech training data more than the reverse. We then measure whether LMMs can recall and expose PII from training data using greedy extraction. We extract up to 42.0% of PII, with the success increasing sharply once training crosses a threshold. To mitigate these risks, we evaluate both data-level and model-level defenses on the most vulnerable models. Scrubbing can increase observed membership-inference leakage among surviving PII. Model-level defenses provide modest protection at varying utility costs.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "德银：AI瓶颈或从芯片转向数据中心，2029年起美国容量或跟不上芯片存量",
+   "link": "https://wallstreetcn.com/articles/3788113",
+   "time": "2026-12-15 11:51",
+   "published_at": "2026-12-15T03:51:46+00:00",
+   "summary": "人工智能行业的首要制约因素正面临关键转换。德意志银行警告， AI领域的瓶颈可能即将从芯片供应端转向数据中心容量端 ，基础设施的建设速度将成为决定行业扩张的最终限制。 据追风交易台消息，德银研究部在12月14日发布的最新一期“每日图表”（DB CoTD）报告中称，当下数据中心运营商仍在全球范围内争抢英伟达领先的AI芯片，而据彭博新能源财经（BNEF）估算， 大约从2029年起，美国数据中心建设或将跟",
+   "comment": "",
+   "score": 42
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Cloudflare与一家未具名美国AI公司签超86亿美元协议，提供CPU算力",
+   "link": "https://wallstreetcn.com/articles/3788115",
+   "time": "2026-12-15 11:51",
+   "published_at": "2026-12-15T03:51:01+00:00",
+   "summary": "Cloudflare周一官网宣布， 已与一家美国领先的人工智能公司签署了一项为期七年、总价值超过86亿美元的重大协议，同时上调了2026财年第四季度及全年的业绩预期。 该协议核心内容包括一份价值79亿美元的CPU计算基础设施合同，以及一份超过7.5亿美元的云服务资金池协议。 按七年合约期计算， 该交易的年均合同价值超过12亿美元，相当于Cloudflare 2026财年最新营收指引的约41%。 在",
+   "comment": "",
+   "score": 40
   },
   {
    "group": "AI与数据",
@@ -153,55 +197,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "9月下旬起抛售，卖掉近半黄金储备！澳大利亚会重蹈英国1999年覆辙吗？",
-   "link": "https://wallstreetcn.com/articles/3788104",
-   "time": "2026-12-15 10:57",
-   "published_at": "2026-12-15T02:57:15+00:00",
-   "summary": "澳大利亚储备银行（RBA）悄然抛售约36吨黄金，约为其持仓的一半，在全球央行持续大规模增持黄金之际选择减仓，引发市场对西方央行黄金操作时机与动机的再度审视。 RBA助理行长Christopher Kent在悉尼最新发布的讲话中， 披露此次抛售自9月下旬启动，共出售约36吨黄金，平均成交价为每盎司4140美元，套现约72亿澳元（约合46亿美元），所有收益以外汇形式持有，主要为美元。 RBA同步清仓了",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？",
    "link": "https://wallstreetcn.com/articles/3788088",
    "time": "2026-12-15 08:55",
    "published_at": "2026-12-15T00:55:15+00:00",
    "summary": "OpenAI正加速推动AI从单纯的聊天工具向全能型智能体转型，全面争夺下一代人机交互与操作系统控制权。 北京时间周二凌晨， OpenAI宣布推出名为Skydive的全新ChatGPT功能，允许用户通过语音指令以匹配甚至超越人类的速度操控电脑。 这款名为Skydive的全新桌面级AI智能体，不仅让AI彻底长出了“手和眼”，更标志着OpenAI正加速全面争夺下一代人机交互与操作系统的控制权。 Sam ",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "甲骨文电话会： 提前交付OpenAI超级数据中心，预计2028财年下半年现金流转正",
-   "link": "https://wallstreetcn.com/articles/3788094",
-   "time": "2026-12-15 08:25",
-   "published_at": "2026-12-15T00:25:57+00:00",
-   "summary": "甲骨文在2027财年第二财季交出超预期业绩单，总营收同比增长38%至220亿美元，云业务营收同比增长80%至143亿美元，得益于AI算力交付快于预期 。 华尔街见闻提及 ，美东时间12月14日周一美股盘后，甲骨文公布截至2026年11月30日的公司2027财年第二财季业绩。当季营收同比增长38%至220.9亿美元，非GAAP口径调整后EPS同比增长33%至2.04美元，双双超出市场预期。 随后电话",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌",
-   "link": "https://wallstreetcn.com/articles/3788013",
-   "time": "2026-12-15 07:05",
-   "published_at": "2026-12-14T23:05:13+00:00",
-   "summary": "周一美股全线收低，芯片制造商及其他AI概念股在经历上周抛售后继续承压，拖累标普500指数与道琼斯工业平均指数双双跌入回调区间。 截至收盘，标普500指跌幅1.17%，纳斯达克综合指数下跌1.19%，道指下跌1.01%。 标普500指数与道指，继纳斯达克100指数和罗素2000指数之后，正式加入回调行列，较近期高点下跌逾10%。 在风险厌恶情绪升温的推动下，资金涌入长期美债，30年期美债收益率跌至5",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "谷歌免费推出Gemini智能体，正面迎战Meta和OpenAI，瞄准下一个数十亿用户",
-   "link": "https://wallstreetcn.com/articles/3788072",
-   "time": "2026-12-15 05:11",
-   "published_at": "2026-12-14T21:11:18+00:00",
-   "summary": "继Meta和OpenAI相继推出个人AI智能体后，谷歌终于入局，试图凭借庞大的应用生态和用户基础，在新一轮AI竞争中迎头赶上。 当地时间12月14日， 谷歌宣布推出全新Gemini智能体，首批面向美国、加拿大、澳大利亚和韩国用户免费开放。该智能体能够主动管理日程、致电商家询价、预约服务、监控商品折扣，甚至代替用户完成购物和支付。 谷歌负责Google Labs及Gemini应用的副总裁Josh W",
    "comment": "",
    "score": 34
   },
