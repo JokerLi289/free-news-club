@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 07:16",
+ "generated_at": "2026-12-15 08:41",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -74,17 +74,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板冲高回落涨0.25%，千亿汽车龙头涨停，千元股只剩茅台，恒科指涨超2%，智谱大涨近9%",
-   "link": "https://wallstreetcn.com/articles/3788006",
-   "time": "2026-12-14 16:23",
-   "published_at": "2026-12-14T08:23:56+00:00",
-   "summary": "长城汽车A股涨停，H股涨超14%，汽车板块爆发，此前公告称，公司已收到海外税收政策补贴约41.74亿元。这一数字超前三季度净利润总和。 12月14日，A股三大指数集体收涨，早盘一度冲高，创业板指、深证成指盘中涨超1%，午后涨幅收窄，一度集体翻绿。汽车、电力等板块爆发，长城汽车涨停，特高压、智能电网等概念股拉升。物理AI、人形机器人等概念股活跃。网络安全、银行等陷入调整。半导体午后跌幅扩大回落，半导",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "CARE-PIC: Context-Adaptive Reuse Engine for Position-Independent KV Caching",
@@ -115,7 +104,7 @@
    "published_at": "2026-12-14T23:03:11+00:00",
    "summary": "MiniMax正在为AI模型的推理速度单独定价。 北京时间12月14日晚，MiniMax在社交平台X宣布，正式推出旗舰大模型M4的高速版本MiniMax M4 Highspeed，并同步开放API调用。 据官方介绍， M4 Highspeed在保持与M4相同智能水平的情况下，每秒可输出超过200个Token，输出速度达到标准版的2至3倍。 更快的推理速度也意味着更高的调用成本。MiniMax最新官",
    "comment": "",
-   "score": 53
+   "score": 48
   },
   {
    "group": "学术",
@@ -131,11 +120,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌",
-   "link": "https://wallstreetcn.com/articles/3788013",
-   "time": "2026-12-15 07:05",
-   "published_at": "2026-12-14T23:05:13+00:00",
-   "summary": "周一美股全线收低，芯片制造商及其他AI概念股在经历上周抛售后继续承压，拖累标普500指数与道琼斯工业平均指数双双跌入回调区间。 截至收盘，标普500指跌幅1.17%，纳斯达克综合指数下跌1.19%，道指下跌1.01%。 标普500指数与道指，继纳斯达克100指数和罗素2000指数之后，正式加入回调行列，较近期高点下跌逾10%。 在风险厌恶情绪升温的推动下，资金涌入长期美债，30年期美债收益率跌至5",
+   "title": "甲骨文电话会： 提前交付OpenAI超级数据中心，预计2028财年下半年现金流转正",
+   "link": "https://wallstreetcn.com/articles/3788094",
+   "time": "2026-12-15 08:25",
+   "published_at": "2026-12-15T00:25:57+00:00",
+   "summary": "甲骨文在2027财年第二财季交出超预期业绩单，总营收同比增长38%至220亿美元，云业务营收同比增长80%至143亿美元，得益于AI算力交付快于预期 。 华尔街见闻提及 ，美东时间12月14日周一美股盘后，甲骨文公布截至2026年11月30日的公司2027财年第二财季业绩。当季营收同比增长38%至220.9亿美元，非GAAP口径调整后EPS同比增长33%至2.04美元，双双超出市场预期。 随后电话",
    "comment": "",
    "score": 44
   },
@@ -171,6 +160,17 @@
    "summary": "arXiv:2612.17696v1 Announce Type: new Abstract: Large Multimodal Models (LMMs) are commonly trained in several distinct stages, integrating data from diverse modalities. While privacy risks are well studied for unimodal, pre-trained Large Language Models (LLMs), there is a lack of similar analyses for the complex multistage, multimodal training pipelines of modern LMMs. To bridge this gap, we introduce Privacy Measurements for Multistage and Multimodal Models (P4Ms), a benchmark dataset with synthetic PII spanning five training stages and three modalities. We adapt a state-of-the-art membership inference attack and propose a framework for measuring privacy risk across the training pipeline. With this framework, we perform the first empirical privacy audit across training stages and modalities on 158 LMMs trained with P4Ms. We find that privacy risks vary across these dimensions, with the final multimodal adaptation and the vision and speech modalities contributing most to overall leakage. In the cross-modal setup, we find asymmetric leakage, with visual queries exposing speech training data more than the reverse. We then measure whether LMMs can recall and expose PII from training data using greedy extraction. We extract up to 42.0% of PII, with the success increasing sharply once training crosses a threshold. To mitigate these risks, we evaluate both data-level and model-level defenses on the most vulnerable models. Scrubbing can increase observed membership-inference leakage among surviving PII. Model-level defenses provide modest protection at varying utility costs.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "芯片股领跌拖累美股，标普、道指跌入调整区间，英伟达创年内新低，美债走强，黄金下跌",
+   "link": "https://wallstreetcn.com/articles/3788013",
+   "time": "2026-12-15 07:05",
+   "published_at": "2026-12-14T23:05:13+00:00",
+   "summary": "周一美股全线收低，芯片制造商及其他AI概念股在经历上周抛售后继续承压，拖累标普500指数与道琼斯工业平均指数双双跌入回调区间。 截至收盘，标普500指跌幅1.17%，纳斯达克综合指数下跌1.19%，道指下跌1.01%。 标普500指数与道指，继纳斯达克100指数和罗素2000指数之后，正式加入回调行列，较近期高点下跌逾10%。 在风险厌恶情绪升温的推动下，资金涌入长期美债，30年期美债收益率跌至5",
+   "comment": "",
+   "score": 39
   },
   {
    "group": "AI与数据",
