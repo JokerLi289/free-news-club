@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 22:19",
+ "generated_at": "2026-12-15 23:18",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -87,17 +87,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "甲骨文财报提振，美股期指集体拉升，金银油价上涨，美元指数站上106关口，比特币击穿4.5万美元",
-   "link": "https://wallstreetcn.com/articles/3788130",
-   "time": "2026-12-15 14:25",
-   "published_at": "2026-12-15T06:25:33+00:00",
-   "summary": "在全球货币紧缩预期持续升温、人工智能投资前景遭受质疑的双重压力下，市场情绪明显分化——甲骨文强劲的云业务财报提振美股期指集体反弹，但比特币大幅跳水、亚洲股市跌至三周低点，折射出投资者对高利率环境下资产估值的深层忧虑。 周二，标普500期货涨0.8%，纳斯达克100期货涨0.7%，此前两大指数周一均跌逾1%。甲骨文公布的截至11月底的季度财报显示，云基础设施业务营收翻逾一倍至100亿美元，超出分析师",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "美元站上106关口创21个月新高！市场观望欧日英央行决议",
    "link": "https://wallstreetcn.com/articles/3788128",
    "time": "2026-12-15 14:07",
@@ -118,17 +107,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI芯片融资狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
-   "link": "https://wallstreetcn.com/articles/3788168",
-   "time": "2026-12-15 21:16",
-   "published_at": "2026-12-15T13:16:49+00:00",
-   "summary": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元， 已相当于美国页岩油繁荣期债务总量的三分之二， 并催生出一个全新的结构性融资资产类别。高盛与摩根士丹利预计， 这一规模在2027年将进一步膨胀至3000亿至3500亿美元以上。然而，这场融资狂潮背后，芯片快速折旧、担保方信用松动、二手GPU市场流动性匮乏等风险正在同步积聚。 据英国《金融时报》测算， 今年以来以英伟达等AI芯片为抵押品的借贷",
-   "comment": "",
-   "score": 52
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
@@ -142,13 +120,35 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "AI芯片融资狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
+   "link": "https://wallstreetcn.com/articles/3788168",
+   "time": "2026-12-15 21:16",
+   "published_at": "2026-12-15T13:16:49+00:00",
+   "summary": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元， 已相当于美国页岩油繁荣期债务总量的三分之二， 并催生出一个全新的结构性融资资产类别。高盛与摩根士丹利预计， 这一规模在2027年将进一步膨胀至3000亿至3500亿美元以上。然而，这场融资狂潮背后，芯片快速折旧、担保方信用松动、二手GPU市场流动性匮乏等风险正在同步积聚。 据英国《金融时报》测算， 今年以来以英伟达等AI芯片为抵押品的借贷",
+   "comment": "",
+   "score": 50
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI挤压软件订阅收入，私募信贷也受伤：14%的软件私募贷款被减记至少两成",
+   "link": "https://wallstreetcn.com/articles/3788172",
+   "time": "2026-12-15 23:03",
+   "published_at": "2026-12-15T15:03:17+00:00",
+   "summary": "人工智能正在重塑企业软件行业的竞争格局，其影响也开始向私人信贷市场传导。随着AI工具加速渗透，部分传统软件公司的客户支出和现金流承压，相关贷款违约风险随之上升，养老基金、保险公司和大学捐赠基金等机构投资者面临的潜在损失也在扩大。 12月15日，据《华尔街日报》报道， MSCI独家数据显示，私人软件贷款的减记规模已升至近年来最高水平。截至今年第二季度，14%的相关贷款被减记20%以上，另有9%的贷款",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "高盛下调美国2027年增长预测，衰退概率升至20%",
    "link": "https://wallstreetcn.com/articles/3788143",
    "time": "2026-12-15 18:34",
    "published_at": "2026-12-15T10:34:41+00:00",
    "summary": "金融市场波动与AI投资降温，正为美国经济增长前景增添新的压力。 高盛最新报告表示， 将2027年美国经济增长预测下调30个基点至2%，并将未来12个月的经济衰退概率从15%上调至20%。 此次调整距离高盛发布2027年宏观展望报告仅一个多月，反映出金融市场波动、美联储加息以及AI投资前景转弱带来的压力。 报告指出，金融条件收紧是下调预测的直接原因，其中既包括美联储政策进一步趋紧，也包括市场对AI投",
    "comment": "",
-   "score": 46
+   "score": 44
   },
   {
    "group": "快讯",
@@ -195,17 +195,6 @@
    "score": 35
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "time": "2026-12-10 06:30",
-   "published_at": "2026-12-09T22:30:00+00:00",
-   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
-   "comment": "",
-   "score": 35
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.50: Apple, Apps, and AI",
@@ -229,12 +218,23 @@
   },
   {
    "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
-   "link": "https://huggingface.co/blog/ibm-research/programmatic-inference",
-   "time": "2026-12-15 05:49",
-   "published_at": "2026-12-14T21:49:44+00:00",
-   "summary": "",
+   "source": "Google DeepMind",
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "time": "2026-12-15 23:00",
+   "published_at": "2026-12-15T15:00:00+00:00",
+   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Try your Google AI Ultra plan in eligible coding agents",
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+   "time": "2026-12-10 06:30",
+   "published_at": "2026-12-09T22:30:00+00:00",
+   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
    "comment": "",
    "score": 34
   },
@@ -283,17 +283,6 @@
    "score": 26
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "These organizations are applying AI to climate and nature solutions",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-   "time": "2026-12-10 10:00",
-   "published_at": "2026-12-10T02:00:00+00:00",
-   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
-   "comment": "",
-   "score": 26
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "AI Computers",
@@ -301,6 +290,17 @@
    "time": "2026-12-14 19:45",
    "published_at": "2026-12-14T11:45:43+00:00",
    "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "These organizations are applying AI to climate and nature solutions",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+   "time": "2026-12-10 10:00",
+   "published_at": "2026-12-10T02:00:00+00:00",
+   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
    "comment": "",
    "score": 25
   },
@@ -328,12 +328,12 @@
   },
   {
    "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
-   "time": "2026-12-10 01:00",
-   "published_at": "2026-12-09T17:00:00+00:00",
-   "summary": "Google DeepMind and Cancer Research UK launch a data science fellowship to build agentic AI tools for cancer research. Get the details.",
+   "source": "Hugging Face",
+   "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+   "link": "https://huggingface.co/blog/ibm-research/rad-tfm",
+   "time": "2026-12-15 23:13",
+   "published_at": "2026-12-15T15:13:08+00:00",
+   "summary": "",
    "comment": "",
    "score": 24
   },
