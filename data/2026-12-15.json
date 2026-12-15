@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 13:20",
+ "generated_at": "2026-12-15 14:29",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -21,13 +21,46 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "甲骨文财报提振，美股期指集体拉升，金银油价上涨，美元指数站上106关口，比特币击穿4.5万美元",
+   "link": "https://wallstreetcn.com/articles/3788130",
+   "time": "2026-12-15 14:25",
+   "published_at": "2026-12-15T06:25:33+00:00",
+   "summary": "在全球货币紧缩预期持续升温、人工智能投资前景遭受质疑的双重压力下，市场情绪明显分化——甲骨文强劲的云业务财报提振美股期指集体反弹，但比特币大幅跳水、亚洲股市跌至三周低点，折射出投资者对高利率环境下资产估值的深层忧虑。 周二，标普500期货涨0.8%，纳斯达克100期货涨0.7%，此前两大指数周一均跌逾1%。甲骨文公布的截至11月底的季度财报显示，云基础设施业务营收翻逾一倍至100亿美元，超出分析师",
+   "comment": "",
+   "score": 63
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美元站上106关口创21个月新高！市场观望欧日英央行决议",
+   "link": "https://wallstreetcn.com/articles/3788128",
+   "time": "2026-12-15 14:07",
+   "published_at": "2026-12-15T06:07:38+00:00",
+   "summary": "美元指数周二触及106，刷新21个月高位，年内涨幅超7.8%，居G10货币之首。 在美联储鹰派加息预期的持续推动下，本周欧洲央行、英国央行及日本央行相继公布利率决议，将直接检验美元升势能否突破并站稳106关口。 美联储12月9日以12比零全票通过加息25个基点，将联邦基金利率目标区间升至4.00%至4.25%，这是2026年的第二次加息。点阵图显示官员预计2027年还将再加息两次，逆转了9月所释放",
+   "comment": "",
+   "score": 62
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达大幅延长账期：亚马逊获364天AI芯片付款期限，Meta获90天",
+   "link": "https://wallstreetcn.com/articles/3788123",
+   "time": "2026-12-15 13:35",
+   "published_at": "2026-12-15T05:35:02+00:00",
+   "summary": "英伟达正以付款宽限换取超大规模云厂商的持续采购，以期在AI芯片市场竞争日趋激烈之际巩固主导地位。 据英国《金融时报》15日报道， 英伟达已向亚马逊提供最长364天的AI芯片付款期限，Meta则获得90天账期。两项安排均高于英伟达此前“产品交付后不久到期”的常规付款条件。 知情人士称，英伟达今年早些时候与亚马逊签订协议，允许后者在收到最先进GPU后364天内付款， 涉及金额达数百亿美元。 上述协议已",
+   "comment": "",
+   "score": 50
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "Gemini个人Agent：性能表现不如Muse，但谷歌有“秘密武器”",
    "link": "https://wallstreetcn.com/articles/3788119",
    "time": "2026-12-15 12:10",
    "published_at": "2026-12-15T04:10:54+00:00",
    "summary": "华尔街投行Jefferies认为，尽管谷歌新推出的Gemini个人Agent在早期实测中落后于竞争对手Meta旗下的Muse，但谷歌凭借庞大的用户基础、数据沉淀以及跨应用生态整合能力，在长期AI竞争中依然占据结构性优势 。 华尔街见闻提及 ， 当地时间12月14日，谷歌宣布推出全新Gemini智能体，首批面向美国、加拿大、澳大利亚和韩国用户免费开放。该智能体能够主动管理日程、致电商家询价、预约服务",
    "comment": "",
-   "score": 54
+   "score": 47
   },
   {
    "group": "快讯",
@@ -38,40 +71,18 @@
    "published_at": "2026-12-15T04:04:29+00:00",
    "summary": "12月15日，A股早间探底回升，三大股指盘初低开低走，创业板一度跌超1%，盘中震荡回升，午盘小幅下跌，科创50逆势拉升翻红，盘中一度涨超1%，半导体走强，中芯国际、寒武纪、华虹宏力等走高。物理AI爆发，人形机器人、具身智能等概念上涨。油气、港口等板块走强。光模块、电路板、光通信、光芯片等算力硬件股全线走低，隔夜美股全线收低，芯片制造商及其他AI概念股在经历上周抛售后继续承压。 港股亦低开低走，恒指",
    "comment": "",
-   "score": 53
+   "score": 46
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "MiniMax推出M4高速版：智能水平不变，输出速度达原版2至3倍，API价格翻倍",
-   "link": "https://wallstreetcn.com/articles/3788089",
-   "time": "2026-12-15 07:03",
-   "published_at": "2026-12-14T23:03:11+00:00",
-   "summary": "MiniMax正在为AI模型的推理速度单独定价。 北京时间12月14日晚，MiniMax在社交平台X宣布，正式推出旗舰大模型M4的高速版本MiniMax M4 Highspeed，并同步开放API调用。 据官方介绍， M4 Highspeed在保持与M4相同智能水平的情况下，每秒可输出超过200个Token，输出速度达到标准版的2至3倍。 更快的推理速度也意味着更高的调用成本。MiniMax最新官",
+   "title": "时隔13年！韩国央行重启实物黄金采购，买入350公斤国产黄金",
+   "link": "https://wallstreetcn.com/articles/3788124",
+   "time": "2026-12-15 13:38",
+   "published_at": "2026-12-15T05:38:46+00:00",
+   "summary": "韩国央行12月14日宣布 从本土生产商购入350公斤黄金，时隔13年重启实物黄金采购，也是首次直接买入韩国国产黄金。 据韩联社报道，此次交易是韩国央行今年8月与本土黄金生产商LS MnM、韩国交易所及韩国证券存管院建立国内购金合作机制后完成的首笔交易。按照安排，生产商拿出原本计划出口、但未被国内市场消化的黄金，以韩元参照国际金价卖给央行，买卖双方提前协商价格与数量，通过交易所黄金市场以大宗交易方式",
    "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "德银：AI瓶颈或从芯片转向数据中心，2029年起美国容量或跟不上芯片存量",
-   "link": "https://wallstreetcn.com/articles/3788113",
-   "time": "2026-12-15 11:51",
-   "published_at": "2026-12-15T03:51:46+00:00",
-   "summary": "人工智能行业的首要制约因素正面临关键转换。德意志银行警告， AI领域的瓶颈可能即将从芯片供应端转向数据中心容量端 ，基础设施的建设速度将成为决定行业扩张的最终限制。 据追风交易台消息，德银研究部在12月14日发布的最新一期“每日图表”（DB CoTD）报告中称，当下数据中心运营商仍在全球范围内争抢英伟达领先的AI芯片，而据彭博新能源财经（BNEF）估算， 大约从2029年起，美国数据中心建设或将跟",
-   "comment": "",
-   "score": 42
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Cloudflare与一家未具名美国AI公司签超86亿美元协议，提供CPU算力",
-   "link": "https://wallstreetcn.com/articles/3788115",
-   "time": "2026-12-15 11:51",
-   "published_at": "2026-12-15T03:51:01+00:00",
-   "summary": "Cloudflare周一官网宣布， 已与一家美国领先的人工智能公司签署了一项为期七年、总价值超过86亿美元的重大协议，同时上调了2026财年第四季度及全年的业绩预期。 该协议核心内容包括一份价值79亿美元的CPU计算基础设施合同，以及一份超过7.5亿美元的云服务资金池协议。 按七年合约期计算， 该交易的年均合同价值超过12亿美元，相当于Cloudflare 2026财年最新营收指引的约41%。 在",
-   "comment": "",
-   "score": 40
+   "score": 41
   },
   {
    "group": "AI与数据",
@@ -105,17 +116,6 @@
    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
    "comment": "",
    "score": 35
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？",
-   "link": "https://wallstreetcn.com/articles/3788088",
-   "time": "2026-12-15 08:55",
-   "published_at": "2026-12-15T00:55:15+00:00",
-   "summary": "OpenAI正加速推动AI从单纯的聊天工具向全能型智能体转型，全面争夺下一代人机交互与操作系统控制权。 北京时间周二凌晨， OpenAI宣布推出名为Skydive的全新ChatGPT功能，允许用户通过语音指令以匹配甚至超越人类的速度操控电脑。 这款名为Skydive的全新桌面级AI智能体，不仅让AI彻底长出了“手和眼”，更标志着OpenAI正加速全面争夺下一代人机交互与操作系统的控制权。 Sam ",
-   "comment": "",
-   "score": 34
   },
   {
    "group": "财经深度",
@@ -218,17 +218,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "Data Engineering Weekly #300",
-   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
-   "time": "2026-12-14 13:48",
-   "published_at": "2026-12-14T05:48:43+00:00",
-   "summary": "The Weekly Data Engineering Newsletter",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science.",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship/",
@@ -301,6 +290,17 @@
    "time": "2026-12-13 22:03",
    "published_at": "2026-12-13T14:03:18+00:00",
    "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "Data Engineering Weekly #300",
+   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
+   "time": "2026-12-14 13:48",
+   "published_at": "2026-12-14T05:48:43+00:00",
+   "summary": "The Weekly Data Engineering Newsletter",
    "comment": "",
    "score": 16
   },
@@ -438,7 +438,7 @@
    "published_at": "2026-12-14T05:00:00+00:00",
    "summary": "arXiv:2612.18850v1 Announce Type: cross Abstract: Relational databases (RDBs) have attracted increasing attention for representing structured tabular data through multiple tables connected by primary-foreign key relations. Despite recent advances in predictive learning, RDB missing value imputation remains largely unexplored. Unlike single-table imputation, RDB imputation faces several unique challenges, including cross-table dependency capture, complex relational topology learning, and the trade-off between distribution alignment and imputation quality. To address these challenges, we propose the first generative and conditional heterogeneous graph learning framework for relational database imputation, namely conditional heterogeneous Graph diffusion based Relational Database Imputation, dubbed GReDI. Specifically, our proposed GReDI contains three core submodules, including (1) dynamic observation-aware diffusion, (2) intra-table attribute dependency modeling, and (3) distribution-imputation representation consistency, enabling effective and accurate imputation of missing values in RDBs. We further introduce a comprehensive evaluation scheme covering four real-world RDB datasets with four missingness ratios, eleven baseline methods, and three evaluation metrics. Across more than 700 experimental cases, GReDI consistently demonstrates its superior performance for RDB imputation.",
    "comment": "",
-   "score": 52,
+   "score": 53,
    "cached": true
   },
   {
@@ -474,7 +474,7 @@
    "published_at": "2026-12-14T05:00:00+00:00",
    "summary": "arXiv:2612.17357v1 Announce Type: new Abstract: Position-independent caching (PIC) accelerates large language model serving by compiling reusable context chunks once and assembling their key-value (KV) caches on demand. This suits retrieval-augmented generation, where requests reuse overlapping documents in different orders. However, PIC introduces context staleness: independently compiled chunks encode local positions, so linked caches suffer positional misalignment and repeated position-zero attention sinks. Prior link-time repair engines differ only in which tokens they recompute, yet all assemble every cached chunk regardless of relevance to the query. A request therefore retains context the model does not need: in our workloads, 74-94% of chunks are irrelevant to the query. Repair cannot remove this dilution, the spread of attention over keys the query does not need, and full assembly pins resident KV at the full context size. We propose CARE-PIC (Context-Adaptive Reuse Engine for Position-Independent Caching), a link-time engine that decides which cached chunks to reuse before repairing them. At the coarse chunk level, it ranks cached chunks against the query with a lightweight encoder and keeps the highest-ranked whole chunks within a token budget, in their original order. At the fine-grained token level, it repairs only the survivors, recomputing their leading tokens under correct global positions. Resident KV and downstream attention then scale with the retained chunks, not the full context. CARE-PIC preserves 94.6% of full-recompute QA-F1 at a 4.25x time-to-first-token (TTFT) speedup and 40.5% of full-context KV across four question-answering workloads and three models. Relative to EPIC-128, the strongest repair-only baseline, it cuts TTFT by 25% with less than half the resident KV at matched quality, and a matched random control attributes +9.18 QA-F1 points to relevance ranking, not to shortening the context.",
    "comment": "",
-   "score": 43,
+   "score": 42,
    "cached": true
   },
   {
@@ -486,7 +486,7 @@
    "published_at": "2026-12-14T05:00:00+00:00",
    "summary": "arXiv:2612.17661v1 Announce Type: new Abstract: Embedding routers send each query to the closest option, and a few options win far more often than they should. Label-free corrections re-score the options from a bank of past queries and need no labels at serving time. We test them in a pre-registered study of four intent datasets and eight encoders, extended post hoc, on development splits, to 29 later models that include LLM decision models. Without a prior, kNN smoothing added about 6 points for open encoders, and test-time template adjustment (T3A) about 8 (both exploratory). Within a dataset, the gain grew with the number of options, as pre-registered, and roughly in step with the raw router's error (post hoc). Balancing corrections, which even out how often each option is picked, backfire on skewed traffic: in a controlled study, Sinkhorn lost about 19 points once the busiest intent drew 16-27 times the mean share. Given the traffic prior as its target, it kept gaining at every skew level (exploratory). Most pre-registered predictions about hubs themselves failed. When the prior is unknown, subtracting the mean query embedding is the conservative default, though it too loses under strong skew. Code and results: https://github.com/BjBodner/label-free-router-corrections",
    "comment": "",
-   "score": 32,
+   "score": 33,
    "cached": true
   },
   {
@@ -498,7 +498,7 @@
    "published_at": "2026-12-14T05:00:00+00:00",
    "summary": "arXiv:2612.17504v1 Announce Type: new Abstract: WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined activity and domain changes, which may occur simultaneously within a learning stage, without suffering from catastrophic forgetting. To address this challenge, we propose GLSense, a continual WiFi sensing framework that separates domain adaptation from activity expansion. Motivated by the inherent separability of WiFi sensing domains, GLSense assigns each domain a dedicated analytic expert consisting of a learnable projection layer constructed using Redundancy-Aware Task-Aligned Projection (RTAP) and a recursive least squares (RLS) classifier. The RTAP module constructs a domain-specific projection space by selecting informative basis nodes while discouraging redundant responses. The RLS classifier enables efficient closed-form updates for sequentially arriving activities, yielding a solution equivalent to joint training on all observed data. Extensive experiments demonstrate that GLSense achieves superior performance compared to state-of-the-art methods in continual WiFi sensing under intertwined activity and domain changes.",
    "comment": "",
-   "score": 23,
+   "score": 22,
    "cached": true
   }
  ]
