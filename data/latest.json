@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-15 20:25",
+ "generated_at": "2026-12-15 21:19",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -137,7 +137,7 @@
    "published_at": "2026-12-15T10:34:41+00:00",
    "summary": "金融市场波动与AI投资降温，正为美国经济增长前景增添新的压力。 高盛最新报告表示， 将2027年美国经济增长预测下调30个基点至2%，并将未来12个月的经济衰退概率从15%上调至20%。 此次调整距离高盛发布2027年宏观展望报告仅一个多月，反映出金融市场波动、美联储加息以及AI投资前景转弱带来的压力。 报告指出，金融条件收紧是下调预测的直接原因，其中既包括美联储政策进一步趋紧，也包括市场对AI投",
    "comment": "",
-   "score": 51
+   "score": 49
   },
   {
    "group": "快讯",
@@ -148,7 +148,7 @@
    "published_at": "2026-12-15T09:37:14+00:00",
    "summary": "AI基础设施投资前景的不确定性与美联储加息预期升温，正共同打压铜市场情绪，铜价跌至一年低位。 12月15日，伦敦金属交易所铜价盘中一度下跌1.4%，至每吨11490.50美元，创一年以来最低水平。自9月触及每吨近15000美元的历史高位以来，铜价持续回落。 市场对AI资本开支能否维持高增长的疑虑，以及美联储可能进一步收紧货币政策的预期，成为压制铜价的两大因素。 据报道，圣路易斯联储行长Albert",
    "comment": "",
-   "score": 48
+   "score": 46
   },
   {
    "group": "快讯",
@@ -217,17 +217,6 @@
    "score": 34
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: Investing Beyond the Agg",
-   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
-   "time": "2026-12-14 21:00",
-   "published_at": "2026-12-14T13:00:18+00:00",
-   "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] OpenAI’s Skydive makes for 10x-26x faster Realtime Computer Use",
@@ -281,6 +270,17 @@
    "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
    "comment": "",
    "score": 32
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Talk Your Book: Investing Beyond the Agg",
+   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
+   "time": "2026-12-14 21:00",
+   "published_at": "2026-12-14T13:00:18+00:00",
+   "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "AI与数据",
