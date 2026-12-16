@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 00:13",
+ "generated_at": "2026-12-17 02:15",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -115,7 +115,7 @@
    "published_at": "2026-12-16T15:50:39+00:00",
    "summary": "美国杠杆贷款市场的议价权正在向债权人倾斜，融资环境收紧正加剧不同借款方之间的分化。 12月16日，据彭博报道，布鲁克菲尔德为收购澳大利亚管道配件供应商Reliance Worldwide筹集的13.5亿美元贷款，因投资者担忧其面临美国房地产市场疲软和盈利下滑，最终不得不下调发行价格，并增加多项债权人保护条款。类似情况也出现在ADT、Utz Brands等公司的融资交易中， 部分借款方正被迫接受更严",
    "comment": "",
-   "score": 52
+   "score": 51
   },
   {
    "group": "快讯",
@@ -140,17 +140,6 @@
    "score": 43
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "time": "2026-12-16 02:00",
-   "published_at": "2026-12-15T18:00:53+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 42
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Deep Latent State Propagation for Autoregressive Transformers",
@@ -170,7 +159,7 @@
    "published_at": "2026-12-16T14:42:24+00:00",
    "summary": "科技股回暖推动美股期货和亚太股市企稳，但分析人士对这轮反弹能否持续持保留态度，AI估值隐忧与全球货币政策收紧趋势并未消散。 美股盘初，标普500指数涨0.52%，道琼斯工业平均指数涨0.11%，纳斯达克综合指数涨1.05%，纳斯达克100指数涨1.5%，半导体指数涨5.3%。 个股方面，英伟达涨2.2%，美光涨6.5%，Cerebras系统、希捷科技、AMD、西部数据、SK海力士ADR、CoreW",
    "comment": "",
-   "score": 37
+   "score": 36
   },
   {
    "group": "学术",
@@ -186,11 +175,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "Meta Muse登陆印度！5亿WhatsApp用户成全球扩张重要支点，AI智能体可代办购物、旅行预订",
-   "link": "https://wallstreetcn.com/articles/3788243",
-   "time": "2026-12-16 18:15",
-   "published_at": "2026-12-16T10:15:18+00:00",
-   "summary": "Meta正加快AI智能体Muse的全球扩张，将印度作为其拓展海外市场的重要一站。凭借庞大的WhatsApp用户基础，Meta希望进一步推动Muse进入用户日常生活，拓展AI智能体的使用场景。 12月16日，据路透报道， Meta正式在印度推出Muse。这款AI智能体能够代替用户完成购物、旅行预订和发送邮件等任务，并已整合至Gmail、Google日历和Instagram，可通过独立应用及Whats",
+   "title": "豆包的生态攻防战",
+   "link": "https://wallstreetcn.com/articles/3788280",
+   "time": "2026-12-17 01:26",
+   "published_at": "2026-12-16T17:26:08+00:00",
+   "summary": "字节跳动的豆包大模型家族再度扩容。 12月16日，在上海举办的火山引擎FORCE原动力大会上，字节跳动发布了新一代视频生成模型Seedance 2.6、语言模型Seed 2.2 Turbo以及世界模型Seed-World 1.0 Preview等。 据火山引擎总裁谭待介绍，豆包大模型最新日均Tokens调用量已达400万亿，同比增长6倍。截至11月底，字节跳动大模型业务ARR（年度经常性收入）突破",
    "comment": "",
    "score": 34
   },
@@ -213,6 +202,17 @@
    "time": "2026-12-16 13:10",
    "published_at": "2026-12-16T05:10:37+00:00",
    "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "time": "2026-12-16 02:00",
+   "published_at": "2026-12-15T18:00:53+00:00",
+   "summary": "",
    "comment": "",
    "score": 34
   },
@@ -316,17 +316,6 @@
    "score": 24
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-   "time": "2026-12-16 02:00",
-   "published_at": "2026-12-15T18:00:00+00:00",
-   "summary": "Animated Lyria 4 blog header featuring the \"Lyria 4\" wordmark over colorful, layered musical note waveforms pulsing across a dotted staff grid.",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Questions to Ask Your Financial Advisor",
@@ -340,13 +329,24 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "Introducing Lyria 4 in Google Flow Music",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-   "time": "2026-12-16 02:00",
-   "published_at": "2026-12-15T18:00:00+00:00",
-   "summary": "Text \"Google Flow Music x Lyria 4\" next to a fast forward icon, all over a colorful blotted background",
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "time": "2026-12-15 23:00",
+   "published_at": "2026-12-15T15:00:00+00:00",
+   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
    "comment": "",
    "score": 23
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "These organizations are applying AI to climate and nature solutions",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
+   "time": "2026-12-10 10:00",
+   "published_at": "2026-12-10T02:00:00+00:00",
+   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
+   "comment": "",
+   "score": 22
   },
   {
    "group": "快讯",
