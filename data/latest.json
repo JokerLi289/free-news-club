@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 06:12",
+ "generated_at": "2026-12-17 07:11",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -87,11 +87,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "贝森特批评美联储缺乏前瞻性，暗示过度加息拖累美股",
-   "link": "https://wallstreetcn.com/articles/3788285",
-   "time": "2026-12-17 05:43",
-   "published_at": "2026-12-16T21:43:14+00:00",
-   "summary": "美国财政部长贝森特批评美联储在制定利率政策时缺乏前瞻性，并表示，市场对美联储过度加息的担忧，是近期美股遭遇抛售的原因之一。 当地时间周三，贝森特在迈阿密出席一场活动时表示， 汽车、住房等利率敏感型行业已开始显现放缓迹象，他希望美联储不要过度收紧货币政策，金融市场已经对此作出反应。 贝森特认为，近期美股下跌主要受到两大因素影响： 一是民主党在中期选举中获胜，引发投资者对未来加税和监管趋严的担忧；二是",
+   "title": "芯片利好点燃美股，纳指涨近1.5%止住两连跌，美元大涨，黄金比特币双挫",
+   "link": "https://wallstreetcn.com/articles/3788231",
+   "time": "2026-12-17 06:24",
+   "published_at": "2026-12-16T22:24:02+00:00",
+   "summary": "半导体板块大幅走强，带动纳指和标普500指数创下近三周最大单日涨幅，结束此前连续两个交易日的下跌。 美股AI板块的股价都显著上涨，其中光网络板块领涨。 美光科技与苹果达成85亿美元合作协议，提振存储芯片板块；与此同时，据媒体报道，特朗普表示，愿意向中国出口更多芯片。两则消息推动费城半导体指数大涨6%，英伟达、AMD和博通等芯片股同步走高。 经济数据则呈现喜忧参半的局面。美国11月零售销售环比持平，",
    "comment": "",
    "score": 54
   },
@@ -109,13 +109,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "贝森特批评美联储缺乏前瞻性，暗示过度加息拖累美股",
+   "link": "https://wallstreetcn.com/articles/3788285",
+   "time": "2026-12-17 05:43",
+   "published_at": "2026-12-16T21:43:14+00:00",
+   "summary": "美国财政部长贝森特批评美联储在制定利率政策时缺乏前瞻性，并表示，市场对美联储过度加息的担忧，是近期美股遭遇抛售的原因之一。 当地时间周三，贝森特在迈阿密出席一场活动时表示， 汽车、住房等利率敏感型行业已开始显现放缓迹象，他希望美联储不要过度收紧货币政策，金融市场已经对此作出反应。 贝森特认为，近期美股下跌主要受到两大因素影响： 一是民主党在中期选举中获胜，引发投资者对未来加税和监管趋严的担忧；二是",
+   "comment": "",
+   "score": 51
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "报道：SpaceX联手博通研发AI芯片，目标2028年完成设计，台积电或负责代工",
    "link": "https://wallstreetcn.com/articles/3788287",
    "time": "2026-12-17 05:33",
    "published_at": "2026-12-16T21:33:41+00:00",
    "summary": "SpaceX正加快AI算力布局。 12月16日，据路透社报道， SpaceX正在与博通合作开发自研AI芯片，目标是在2028年完成设计，并计划交由台积电负责制造。 如果消息属实，这将标志着SpaceX在AI硬件领域进一步向上游延伸。 这一消息也为博通近期留下的一个市场悬念提供了线索。 华尔街见闻提及 ，12月9日博通财报电话会上， CEO陈福阳（Hock Tan）曾透露公司正在与美国五家领先的前沿",
    "comment": "",
-   "score": 53
+   "score": 50
   },
   {
    "group": "快讯",
@@ -149,17 +160,6 @@
    "summary": "arXiv:2612.23076v1 Announce Type: new Abstract: We introduce Deep Latent State Propagation (DLSP), a doubled-width Prelude-Core-Coda autoregressive Transformer that passes a continuous latent state directly from near the output of one token to near the input of the next alongside causal self-attention. To train DLSP without distorting its sequential forward trajectory, we compare a parallel W-term Neumann backward solver (Neumann-4) and a batched exact reverse-time BPTT baseline (Reverse-BPTT) against an identical stateless control (NoState) across 35M and 125M models trained on 20B tokens. Carrying a latent state lowers pretraining perplexity by 10.5%-12.4%, carries that gain through instruction tuning, and improves 125M zero-shot accuracy by up to +1.28 pp at no additional per-token decode compute, at the cost of slower prompt prefill and per-step training. During initial constant-LR pretraining, higher token efficiency offsets solver overhead, requiring 13% fewer total training FLOPs to match NoState's Stage-0 loss and reaching wall-clock parity at 125M on RTX 5090 runs (1.04x projected on RTX 4090). Compared to exact Reverse-BPTT, Neumann-4 matches validation loss while running over 2x faster per full-context step (1.7x-1.9x end-to-end on packed runs) with less than half the peak memory. At inference, zero-retraining parallel Picard iteration accelerates single-prompt prefill by up to 20x. Finally, we discuss the alignment-monitoring risk posed by carrying continuous latent states across tokens outside the discrete text stream.",
    "comment": "",
    "score": 42
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "报道：美国司法部遭AI网络攻击，微软IIS漏洞波及全球56国",
-   "link": "https://wallstreetcn.com/articles/3788282",
-   "time": "2026-12-17 03:58",
-   "published_at": "2026-12-16T19:58:06+00:00",
-   "summary": "智能体AI正在加速网络攻击，美国司法部成为最新受害者。据《福布斯》报道， 黑客利用AI工具攻击美国司法部紧急警报系统，有证据显示联邦执法人员的数据遭到窃取。 此次攻击是过去一周针对多个美国政府机构的大规模AI网络攻击的一部分。 攻击源于微软互联网信息服务（IIS）Web服务器的一项严重漏洞。据网络安全公司Infrawatch披露，一个黑客组织上周末仅用13个小时，就对多达80台美国州及联邦政府服务",
-   "comment": "",
-   "score": 39
   },
   {
    "group": "学术",
@@ -272,17 +272,6 @@
    "score": 32
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Try your Google AI Ultra plan in eligible coding agents",
-   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-   "time": "2026-12-10 06:30",
-   "published_at": "2026-12-09T22:30:00+00:00",
-   "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
-   "comment": "",
-   "score": 31
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Skydive, The Transition Period, Claude Widgets",
@@ -378,6 +367,17 @@
    "time": "2026-12-14 13:48",
    "published_at": "2026-12-14T05:48:43+00:00",
    "summary": "The Weekly Data Engineering Newsletter",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "time": "2026-12-16 02:00",
+   "published_at": "2026-12-15T18:00:00+00:00",
+   "summary": "Animated Lyria 4 blog header featuring the \"Lyria 4\" wordmark over colorful, layered musical note waveforms pulsing across a dotted staff grid.",
    "comment": "",
    "score": 16
   },
