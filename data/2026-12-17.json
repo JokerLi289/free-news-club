@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 02:15",
+ "generated_at": "2026-12-17 03:11",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -360,17 +360,6 @@
    "score": 16
   },
   {
-   "group": "快讯",
-   "source": "美联储货币政策",
-   "title": "Federal Reserve issues FOMC statement",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-   "time": "2026-12-10 03:00",
-   "published_at": "2026-12-09T19:00:00+00:00",
-   "summary": "Federal Reserve issues FOMC statement",
-   "comment": "",
-   "score": 16
-  },
-  {
    "group": "财经深度",
    "source": "Not Boring",
    "title": "Ridicule is a Feature",
@@ -400,17 +389,6 @@
    "time": "2026-12-15 10:00",
    "published_at": "2026-12-15T10:00:04+08:00",
    "summary": "11月份，规模以上工业增加值同比实际增长4.6%（增加值增速均为扣除价格因素的实际增长率）。从环比看，11月份，规模以上工业增加值比上月增长0.31%。1—11月份，规模以上工业增加值同比增长5.2%。 分三大门类看，11月份，采矿业增加值同比增长0.3%，制造业增长4.8%，电力、热力、燃气及水生产和供应业增长7.3...",
-   "comment": "",
-   "score": 15
-  },
-  {
-   "group": "快讯",
-   "source": "美联储货币政策",
-   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
-   "time": "2026-12-10 03:00",
-   "published_at": "2026-12-09T19:00:00+00:00",
-   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "comment": "",
    "score": 15
   },
@@ -479,6 +457,28 @@
    "summary": "[Updated on 2023-01-24: add a small section on Distillation .] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to t",
    "comment": "",
    "score": 0
+  },
+  {
+   "group": "快讯",
+   "source": "美联储货币政策",
+   "title": "Federal Reserve issues FOMC statement",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+   "time": "2026-12-10 03:00",
+   "published_at": "2026-12-09T19:00:00+00:00",
+   "summary": "Federal Reserve issues FOMC statement",
+   "comment": "",
+   "score": -2
+  },
+  {
+   "group": "快讯",
+   "source": "美联储货币政策",
+   "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+   "time": "2026-12-10 03:00",
+   "published_at": "2026-12-09T19:00:00+00:00",
+   "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "comment": "",
+   "score": -3
   },
   {
    "group": "财经深度",
