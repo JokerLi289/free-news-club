@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 18:14",
+ "generated_at": "2026-12-16 19:14",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -49,7 +49,7 @@
    "published_at": "2026-12-16T08:04:39+00:00",
    "summary": "股市回调、油价下滑、美联储照样加息——这一幕似曾相识。市场上关于2018年圣诞节前夕暴跌重演的类比声音渐起，摩根大通在最新发布的全球宏观展望报告中明确表态： 当前局面与2018年的相似之处少于差异 ，并在配置上继续做多美元。 摩根大通全球市场策略团队在这份由Luis Oganes领衔撰写的报告中指出，美联储公开市场委员会（FOMC）对增长的上行风险判断处于 20年来的最高水平 ，通胀依然偏高，短端",
    "comment": "",
-   "score": 68
+   "score": 65
   },
   {
    "group": "学术",
@@ -61,17 +61,6 @@
    "summary": "arXiv:2612.23088v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures graph symmetries, self-attention is biased toward textual proximity instead of graph topology, and autoregressive decoding weakly constrains algorithmic traces. TRACER addresses these challenges at three coupled levels. At the input level, we introduce permutation-invariant graph encoding, which encourages the LLM to map different serialization variants of a graph to a shared internal graph representation, thereby preserving graph symmetries. At the representation level, we enhance self-attention with the Topology-aware Residual Attention mechanism to inject graph topological signals into the attention kernel. At the reasoning level, we employ process-reward RL to encourage faithful execution of graph algorithmic traces. Across linear-time, polynomial-time, and NP-complete graph tasks, TRACER delivers substantial gains over baselines. These results suggest that equipping LLMs with graph-aware internal computation offers a practical path toward reliable neural solvers for structured algorithmic reasoning.",
    "comment": "",
    "score": 65
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储“三把手”讲话后，高盛把本轮最后一次加息预期提前至明年1月",
-   "link": "https://wallstreetcn.com/articles/3788245",
-   "time": "2026-12-16 17:24",
-   "published_at": "2026-12-16T09:24:17+00:00",
-   "summary": "美国通胀回落之路再遇阻力，AI投资热潮带来的价格压力正成为新的通胀驱动因素。在经济增长保持强劲的背景下，美联储官员对通胀前景的担忧升温，进一步加息的可能性也随之增加。 当地时间12月15日，高盛发布报告， 将美联储本轮加息周期最后一次加息的时间预测从此前的3月提前至1月 。促使高盛调整判断的直接原因，是美联储“三把手”、纽约联储主席威廉姆斯当天释放的信号。 威廉姆斯当天在纽约出席活动时警告，通胀仍",
-   "comment": "",
-   "score": 64
   },
   {
    "group": "快讯",
@@ -120,13 +109,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美联储“三把手”转鹰后，高盛把本轮最后一次加息预期提前至明年1月",
+   "link": "https://wallstreetcn.com/articles/3788245",
+   "time": "2026-12-16 17:24",
+   "published_at": "2026-12-16T09:24:17+00:00",
+   "summary": "美国通胀回落之路再遇阻力，AI投资热潮带来的价格压力正成为新的通胀驱动因素。在经济增长保持强劲的背景下，美联储官员对通胀前景的担忧升温，进一步加息的可能性也随之增加。 当地时间12月15日，高盛发布报告， 将美联储本轮加息周期最后一次加息的时间预测从此前的3月提前至1月 。促使高盛调整判断的直接原因，是美联储“三把手”、纽约联储主席威廉姆斯当天释放的信号。 威廉姆斯当天在纽约出席活动时警告，通胀仍",
+   "comment": "",
+   "score": 61
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "创业板低开高走收涨超1%，算力硬件反弹、“易中天”齐涨，国债期货上涨，恒科指跌1%，权重科网股多数下跌",
    "link": "https://wallstreetcn.com/articles/3788214",
    "time": "2026-12-16 16:19",
    "published_at": "2026-12-16T08:19:32+00:00",
    "summary": "12月16日，A股沪指、双创指数早盘均低开，创业板一度跌1%，随后权重股率先登场稳住局面，临近午盘“易中天”等引领AI硬件侧连续发力，双创指数不断扩大涨幅，午后冲高回落，创业板涨1%，科创50平盘。电路板、覆铜板、光模块等算力硬件盘中拉升，“易中天”、源杰科技、联讯仪器、东山精密等表现突出。物理AI、锂矿、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调",
    "comment": "",
-   "score": 60
+   "score": 57
   },
   {
    "group": "学术",
@@ -148,7 +148,7 @@
    "published_at": "2026-12-16T09:02:59+00:00",
    "summary": "科技股回暖推动美股期货和亚太股市企稳，但分析人士对这轮反弹能否持续持保留态度，AI估值隐忧与全球货币政策收紧趋势并未消散。 Anthropic美股盘前涨近4%，领涨AI板块，市场围绕其潜在新模型Fable Next的讨论升温，叠加芯片需求前景乐观的分析师评论，提振市场情绪。纳斯达克100指数期货与标普500指数期货分别上涨1%和0.6%，此前两者已因AI投资可持续性担忧连跌两日。 在亚太地区，韩国",
    "comment": "",
-   "score": 53
+   "score": 50
   },
   {
    "group": "AI与数据",
@@ -195,17 +195,6 @@
    "score": 36
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.50: Apple, Apps, and AI",
-   "link": "https://stratechery.com/2026/apple-apps-and-ai/",
-   "time": "2026-12-12 02:00",
-   "published_at": "2026-12-11T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
@@ -241,11 +230,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-   "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
-   "time": "2026-12-11 19:00",
-   "published_at": "2026-12-11T11:00:00+00:00",
-   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "title": "2026.50: Apple, Apps, and AI",
+   "link": "https://stratechery.com/2026/apple-apps-and-ai/",
+   "time": "2026-12-12 02:00",
+   "published_at": "2026-12-11T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
    "comment": "",
    "score": 33
   },
@@ -270,6 +259,17 @@
    "summary": "",
    "comment": "",
    "score": 33
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+   "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+   "time": "2026-12-11 19:00",
+   "published_at": "2026-12-11T11:00:00+00:00",
+   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "comment": "",
+   "score": 32
   },
   {
    "group": "财经深度",
@@ -306,17 +306,6 @@
   },
   {
    "group": "财经深度",
-   "source": "Stratechery",
-   "title": "AI Computers",
-   "link": "https://stratechery.com/2026/ai-computers/",
-   "time": "2026-12-14 19:45",
-   "published_at": "2026-12-14T11:45:43+00:00",
-   "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Talk Your Book: Investing Beyond the Agg",
    "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
@@ -325,6 +314,17 @@
    "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
    "comment": "",
    "score": 25
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Skydive, The Transition Period, Claude Widgets",
+   "link": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
+   "time": "2026-12-16 19:00",
+   "published_at": "2026-12-16T11:00:00+00:00",
+   "summary": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
+   "comment": "",
+   "score": 24
   },
   {
    "group": "财经深度",
