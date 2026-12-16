@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 08:34",
+ "generated_at": "2026-12-16 09:15",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -126,18 +126,7 @@
    "published_at": "2026-12-15T23:44:51+00:00",
    "summary": "通胀压力重新升温与AI投资回报的不确定性共同打击市场风险偏好。尽管甲骨文强劲的业绩和云业务增长一度提振科技股，但市场对高利率、融资成本和AI资本开支的担忧仍占据上风，美股指全线收跌。 周二美股三大指数集体走低。道指下跌1.62%，连续第五个交易日收跌， 并自2026年以来首次转为年度累计下跌 ；纳斯达克综合指数下跌0.87%，连续第二个交易日走低， 11月20日以来一度重新收复年内跌幅，但如今再度",
    "comment": "",
-   "score": 51
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”",
-   "link": "https://wallstreetcn.com/articles/3788206",
-   "time": "2026-12-16 08:27",
-   "published_at": "2026-12-16T00:27:51+00:00",
-   "summary": "英伟达股价在不足50个交易日内跌去半壁江山，市值蒸发约2.9万亿美元，创下该公司本世纪最惨烈的相对表现纪录。围绕CEO黄仁勋的持续争议、国会调查、出口管制收紧以及AI需求前景的不确定性，多重压力叠加，令这家曾经的全球市值第一大公司深陷泥潭。 截至周二收盘，英伟达股价报119.18美元，较10月6日创下的历史高点239.24美元累计下跌50%，仅用49个交易日便完成了这一跌幅。 英伟达30日波动率已",
-   "comment": "",
-   "score": 44
+   "score": 49
   },
   {
    "group": "快讯",
@@ -193,6 +182,17 @@
    "summary": "arXiv:2612.19087v1 Announce Type: new Abstract: We derive, from first principles, the framework that sets the cost and speed of serving large language models, then invert it to ask what API prices reveal about closed-weight models. A roofline decomposition of decoding into weight fetch, KV-cache fetch, and arithmetic yields the latency and cost-per-token curves of every serving regime; a critical batch size of about 300 S for a mixture-of-experts model of sparsity S; a context length beyond which decoding cannot be compute-bound at any batch size; and a memory-capacity limit that often binds first. We treat tensor, expert, and pipeline parallelism, showing that the training pipeline bubble vanishes in steady-state decode but reappears as latency and required concurrency. From the roofline we derive a ceiling on KV-cache bytes per token, 2N_act/(L R), about 3.3 kB at 100B active parameters and 200K context, and show that five released full- or latent-attention models exceed their own ceilings at 128K context by 24-170x, while a hybrid linear-attention design comes within about 5x. Inverting the framework, direct conversion of price to parameter count errs by 2.5-12x on models with disclosed sizes; calibration against an open-weight anchor is more robust but remains an order-of-magnitude bracket. At prices current in November 2026 it gives about 70B (Claude Sonnet 5.5, GPT-6.1 Sol) to 350B (GPT-6 Astra) active parameters. We read cache-hit discounts, long-context surcharges, and fast-mode premiums through the same framework, show that tokens per second depends on batch size and context length, and argue that reasoning-effort controls allocate inference tokens rather than change architecture.",
    "comment": "",
    "score": 43
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”",
+   "link": "https://wallstreetcn.com/articles/3788206",
+   "time": "2026-12-16 08:27",
+   "published_at": "2026-12-16T00:27:51+00:00",
+   "summary": "英伟达股价在不足50个交易日内跌去半壁江山，市值蒸发约2.9万亿美元，创下该公司本世纪最惨烈的相对表现纪录。围绕CEO黄仁勋的持续争议、国会调查、出口管制收紧以及AI需求前景的不确定性，多重压力叠加，令这家曾经的全球市值第一大公司深陷泥潭。 截至周二收盘，英伟达股价报119.18美元，较10月6日创下的历史高点239.24美元累计下跌50%，仅用49个交易日便完成了这一跌幅。 英伟达30日波动率已",
+   "comment": "",
+   "score": 42
   },
   {
    "group": "学术",
