@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 20:18",
+ "generated_at": "2026-12-16 21:14",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -93,7 +93,7 @@
    "published_at": "2026-12-16T11:34:22+00:00",
    "summary": "作者 | 周智宇 12月16日，在2026火山引擎FORCE原动力大会上，火山引擎发布豆包座舱助手双擎版，首次将豆包大模型本体部署至车载端侧，同日完成座舱首秀的赛豆科技首款量产车AIVA ME7成为首搭车型。 此前豆包大模型装车量已超700万辆，但从特斯拉中国的云端对话，到10月上市的荣威家越07采用的“云端为主、端侧为辅”，核心推理都留在云端。纯云端省了车端芯片成本，却受困于唤醒词、弱网延迟和有",
    "comment": "",
-   "score": 59
+   "score": 56
   },
   {
    "group": "学术",
@@ -131,13 +131,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "科技股反弹提振市场，纳指期货上涨1%，Anthropic美股盘前涨近4%，美元上涨、金价下跌",
+   "title": "科技股反弹提振市场，纳指期货上涨1%，美光科技涨近5%，布油日内涨2%、金价下跌",
    "link": "https://wallstreetcn.com/articles/3788231",
-   "time": "2026-12-16 17:02",
-   "published_at": "2026-12-16T09:02:59+00:00",
-   "summary": "科技股回暖推动美股期货和亚太股市企稳，但分析人士对这轮反弹能否持续持保留态度，AI估值隐忧与全球货币政策收紧趋势并未消散。 Anthropic美股盘前涨近4%，领涨AI板块，市场围绕其潜在新模型Fable Next的讨论升温，叠加芯片需求前景乐观的分析师评论，提振市场情绪。纳斯达克100指数期货与标普500指数期货分别上涨1%和0.6%，此前两者已因AI投资可持续性担忧连跌两日。 在亚太地区，韩国",
+   "time": "2026-12-16 20:45",
+   "published_at": "2026-12-16T12:45:37+00:00",
+   "summary": "科技股回暖推动美股期货和亚太股市企稳，但分析人士对这轮反弹能否持续持保留态度，AI估值隐忧与全球货币政策收紧趋势并未消散。 美股半导体股盘前走高，AMD涨超5%，美光科技涨近5%，阿斯麦涨近4%，英特尔涨近4%，高通涨近3%。Anthropic涨约4%，此前社交媒体热议一款名为Fable Next的潜在新模型，同时在IPO后的禁售期结束之后，投资者对于卖压的担忧似乎有所缓解。纳斯达克100指数期货",
    "comment": "",
-   "score": 44
+   "score": 53
   },
   {
    "group": "快讯",
@@ -272,17 +272,6 @@
    "score": 32
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: Is Bitcoin Really Dead This Time?",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-is-bitcoin-really-dead-this-time/",
-   "time": "2026-12-09 21:00",
-   "published_at": "2026-12-09T13:00:53+00:00",
-   "summary": "On today’s show we discuss the AI risk for crypto and the banks, the psychology of owning Bitcoin, why social media brings so much doom, how many Fed hikes the market is pricing in, everyone knows the",
-   "comment": "",
-   "score": 31
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "How scientists really use AI, according to new data",
@@ -347,6 +336,17 @@
    "summary": "Animated Lyria 4 blog header featuring the \"Lyria 4\" wordmark over colorful, layered musical note waveforms pulsing across a dotted staff grid.",
    "comment": "",
    "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "5 Questions About The Economy & The Fed",
+   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
+   "time": "2026-12-12 05:30",
+   "published_at": "2026-12-11T21:30:14+00:00",
+   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 23
   },
   {
    "group": "快讯",
