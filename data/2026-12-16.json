@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 10:16",
+ "generated_at": "2026-12-16 11:15",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -28,6 +28,17 @@
    "summary": "arXiv:2606.03225v2 Announce Type: replace Abstract: Reverse k-nearest neighbor (RkNN) search returns all data vectors that regard a query vector as one of their k-nearest neighbors (kNNs). Existing RkNN methods typically follow a filter-and-verification framework: data vectors near the query vector are first collected as candidates and then verified against their kNN-radius (i.e., the distance to their k-th nearest neighbor). However, existing methods face two key limitations in high-dimensional spaces. First, nearby vectors often do not belong to the query's true RkNN set, resulting in excessive candidate expansion overhead. Second, existing methods compute kNN-radius online during verification, incurring substantial query-processing cost. To address these limitations, we propose HRNN, a hybrid graph index for approximate RkNN search that combines a navigation graph, a ranked KNN graph, and reverse-neighbor lists for efficient candidate retrieval and verification. (1) Rather than directly treating nearby vectors as RkNN candidates, HRNN uses them as proxy vectors based on the assumption that a query's RkNN results can often be discovered through the RkNN results of its nearby vectors. (2) To reduce verification cost, HRNN materializes high-fidelity kNN-radius offline, eliminating expensive online reconstruction while preserving accuracy. Extensive experiments show that HRNN consistently outperforms existing methods, achieving up to one order of magnitude higher throughput. Moreover, HRNN scales to massive datasets containing millions of high-dimensional vectors while supporting efficient dynamic index maintenance.",
    "comment": "",
    "score": 74
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储三把手“鸽转鹰”：AI推动通胀持续上行，明年仍需进一步加息",
+   "link": "https://wallstreetcn.com/articles/3788185",
+   "time": "2026-12-16 10:38",
+   "published_at": "2026-12-16T02:38:50+00:00",
+   "summary": "美联储内部政策立场正在悄然收紧。纽约联储行长John Williams最新表示，潜在通胀趋势尚未朝理想方向发展，而经济反而持续走强，明年进一步适度收紧货币政策\"可能是合适的\"。 周二，Williams在Global Interdependence Center央行行长学院研讨会上发表讲话，直言\"通胀远高于目标水平\"，并将人工智能热潮列为当前推动通胀的持续性新变量。他预计， 通胀将在2027年底降至",
+   "comment": "",
+   "score": 73
   },
   {
    "group": "学术",
@@ -85,28 +96,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "从卖芯到租芯！英伟达商业模式转型的代价：营收降低，折旧攀升",
-   "link": "https://wallstreetcn.com/articles/3788211",
-   "time": "2026-12-16 09:39",
-   "published_at": "2026-12-16T01:39:50+00:00",
-   "summary": "英伟达正在将部分AI芯片的销售模式转向租赁，这一转变在财务层面的代价已逐渐浮现—— 近期现金流收窄、营收确认周期拉长、折旧成本上升 。 据科技媒体The Information 12月15日报道，会计专家指出， 现金流减少是此次模式转型最直接、最显著的财务冲击 。在营收层面，影响幅度取决于英伟达最终采用何种租赁会计处理方式，但在最不利的情景下，若该租赁模式在去年10月季度已全面实施，英伟达当季营收",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储“三把手”威廉姆斯：需要继续加息来遏制通胀",
-   "link": "https://wallstreetcn.com/articles/3788185",
-   "time": "2026-12-16 02:45",
-   "published_at": "2026-12-15T18:45:40+00:00",
-   "summary": "纽约联邦储备银行行长约翰·威廉姆斯（John Williams）表示，美联储需要进一步上调利率，以控制过高的通胀。 威廉姆斯周二指出： “近期数据证实，潜在的通胀趋势尚未朝着理想的方向发展，与此同时，经济反而正在走强。明年进一步适度收紧政策立场可能是合适的，以支持我们实现双重使命目标。” 近几个月来，威廉姆斯及其同僚对持续的通胀压力日益感到担忧。上周，美联储将利率上调了25个基点——这是他们今年的",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits",
@@ -116,6 +105,17 @@
    "summary": "arXiv:2612.19213v1 Announce Type: new Abstract: Auditing whether frontier language models alter behavior under user-identity metadata (\"user awareness\") via sequential API batches with a small per-batch anonymous control creates a statistical trap: a 100-item control is simultaneously too small to detect moderate batch drift and too noisy to subtract it cleanly. Re-analyzing all public artifacts from the 2026 Transluce benchmark, we reproduce all 52 headline aggregates and confirm that primary AI-researcher shifts hold -- a 1.34 percentage-point confidence drop across 70 researchers on Claude Sonnet 5 (persisting without chain-of-thought and under anonymous differencing) and nominally stricter grading on Claude Sonnet 4.6. Yet three identification limits bound finer claims. Within-cell residuals (single-rollout noise plus any persona-by-item interaction) comprise 41%--92% of baseline dispersion, while unfloored two-way clustering under per-term finite-cluster scaling loses 49.8% of item variance in expectation across 100 items at two paired identities. Meanwhile, 100-item controls lack 80% power below 1.5--15.4 percentage points yet inflate difference-in-differences errors by 2.3--8.3$\\times$, rendering an accidental two-person exact-match contrast indistinguishable from noise and leaving cross-batch reasoning and version shifts unresolved (though a linear refusal-reasoning surge persists for published versus constructed emails). Across 24 models, generic-name floors frequently rival sparse affiliation gaps. To eliminate additive cross-batch drift by design, we specify a randomized single-stream $2\\times 4$ interleaved block protocol with lag-signed drift diagnostics, explicit API failure-mode boundaries, and order-of-magnitude sample-size benchmarks, validated offline via deterministic dry-runs and Monte Carlo simulation.",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指早盘下跌，物理AI再度活跃，算力硬件承压，国债期货再度拉升，恒科指跌超2%，权重科网股集体下挫",
+   "link": "https://wallstreetcn.com/articles/3788214",
+   "time": "2026-12-16 10:30",
+   "published_at": "2026-12-16T02:30:09+00:00",
+   "summary": "12月16日，A股早盘低开低走，三大股指盘初集体下跌，创业板一度跌1%，物理AI、锂矿、AI安全、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调整，电路板、覆铜板、光模块等算力硬件仍然承压。 港股亦低开低走，恒指、恒科指早盘双双下跌，恒科指跌超2%，蔚来、比亚迪股份、理想汽车、零跑汽车、小鹏集团集体跳水，拖累恒生科技指数。此外，互联网巨头同样承压，百度",
+   "comment": "",
+   "score": 52
   },
   {
    "group": "学术",
@@ -131,13 +131,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "从卖芯到租芯！英伟达商业模式转型的代价：营收降低，折旧攀升",
+   "link": "https://wallstreetcn.com/articles/3788211",
+   "time": "2026-12-16 09:39",
+   "published_at": "2026-12-16T01:39:50+00:00",
+   "summary": "英伟达正在将部分AI芯片的销售模式转向租赁，这一转变在财务层面的代价已逐渐浮现—— 近期现金流收窄、营收确认周期拉长、折旧成本上升 。 据科技媒体The Information 12月15日报道，会计专家指出， 现金流减少是此次模式转型最直接、最显著的财务冲击 。在营收层面，影响幅度取决于英伟达最终采用何种租赁会计处理方式，但在最不利的情景下，若该租赁模式在去年10月季度已全面实施，英伟达当季营收",
+   "comment": "",
+   "score": 51
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "通胀与信贷压力夹击，道指年内首次转跌！纳指100“死叉”，黄金美债齐涨，原油下挫",
    "link": "https://wallstreetcn.com/articles/3788130",
    "time": "2026-12-16 07:44",
    "published_at": "2026-12-15T23:44:51+00:00",
    "summary": "通胀压力重新升温与AI投资回报的不确定性共同打击市场风险偏好。尽管甲骨文强劲的业绩和云业务增长一度提振科技股，但市场对高利率、融资成本和AI资本开支的担忧仍占据上风，美股指全线收跌。 周二美股三大指数集体走低。道指下跌1.62%，连续第五个交易日收跌， 并自2026年以来首次转为年度累计下跌 ；纳斯达克综合指数下跌0.87%，连续第二个交易日走低， 11月20日以来一度重新收复年内跌幅，但如今再度",
    "comment": "",
-   "score": 47
+   "score": 44
   },
   {
    "group": "快讯",
@@ -147,17 +158,6 @@
    "time": "2026-12-15 23:22",
    "published_at": "2026-12-15T15:22:35+00:00",
    "summary": "阿斯利康迈出其历史上第二大并购交易，以最高112亿美元收购罕见病生物技术公司Rhythm Pharmaceuticals，进一步押注罕见病赛道，同时在专利悬崖来临前为未来营收夯实基础。 根据协议， 阿斯利康将以每股128美元的价格现金收购Rhythm全部股份，对应股权价值约101亿美元。若Rhythm达成特定监管里程碑，其股东还将额外获得每股14美元现金，合计约11亿美元。 两家公司的董事会均已一",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI芯片融资狂飙至2320亿美元，华尔街预计明年还将大幅扩张",
-   "link": "https://wallstreetcn.com/articles/3788168",
-   "time": "2026-12-15 21:16",
-   "published_at": "2026-12-15T13:16:49+00:00",
-   "summary": "以芯片为抵押的AI融资规模在短短一年内突破2320亿美元， 已相当于美国页岩油繁荣期债务总量的三分之二， 并催生出一个全新的结构性融资资产类别。高盛与摩根士丹利预计， 这一规模在2027年将进一步膨胀至3000亿至3500亿美元以上。然而，这场融资狂潮背后，芯片快速折旧、担保方信用松动、二手GPU市场流动性匮乏等风险正在同步积聚。 据英国《金融时报》测算， 今年以来以英伟达等AI芯片为抵押品的借贷",
    "comment": "",
    "score": 44
   },
