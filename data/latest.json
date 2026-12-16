@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 23:12",
+ "generated_at": "2026-12-17 00:13",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -50,17 +50,6 @@
    "summary": "arXiv:2612.23088v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures graph symmetries, self-attention is biased toward textual proximity instead of graph topology, and autoregressive decoding weakly constrains algorithmic traces. TRACER addresses these challenges at three coupled levels. At the input level, we introduce permutation-invariant graph encoding, which encourages the LLM to map different serialization variants of a graph to a shared internal graph representation, thereby preserving graph symmetries. At the representation level, we enhance self-attention with the Topology-aware Residual Attention mechanism to inject graph topological signals into the attention kernel. At the reasoning level, we employ process-reward RL to encourage faithful execution of graph algorithmic traces. Across linear-time, polynomial-time, and NP-complete graph tasks, TRACER delivers substantial gains over baselines. These results suggest that equipping LLMs with graph-aware internal computation offers a practical path toward reliable neural solvers for structured algorithmic reasoning.",
    "comment": "",
    "score": 65
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美股重演2018年圣诞暴跌？摩根大通警告：美联储“救市底线”抬高 ，坚定做多美元",
-   "link": "https://wallstreetcn.com/articles/3788235",
-   "time": "2026-12-16 16:04",
-   "published_at": "2026-12-16T08:04:39+00:00",
-   "summary": "股市回调、油价下滑、美联储照样加息——这一幕似曾相识。市场上关于2018年圣诞节前夕暴跌重演的类比声音渐起，摩根大通在最新发布的全球宏观展望报告中明确表态： 当前局面与2018年的相似之处少于差异 ，并在配置上继续做多美元。 摩根大通全球市场策略团队在这份由Luis Oganes领衔撰写的报告中指出，美联储公开市场委员会（FOMC）对增长的上行风险判断处于 20年来的最高水平 ，通胀依然偏高，短端",
-   "comment": "",
-   "score": 64
   },
   {
    "group": "学术",
@@ -120,13 +109,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "创业板低开高走收涨超1%，算力硬件反弹、“易中天”齐涨，国债期货上涨，恒科指跌1%，权重科网股多数下跌",
-   "link": "https://wallstreetcn.com/articles/3788214",
-   "time": "2026-12-16 16:19",
-   "published_at": "2026-12-16T08:19:32+00:00",
-   "summary": "12月16日，A股沪指、双创指数早盘均低开，创业板一度跌1%，随后权重股率先登场稳住局面，临近午盘“易中天”等引领AI硬件侧连续发力，双创指数不断扩大涨幅，午后冲高回落，创业板涨1%，科创50平盘。电路板、覆铜板、光模块等算力硬件盘中拉升，“易中天”、源杰科技、联讯仪器、东山精密等表现突出。物理AI、锂矿、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调",
+   "title": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率",
+   "link": "https://wallstreetcn.com/articles/3788276",
+   "time": "2026-12-16 23:50",
+   "published_at": "2026-12-16T15:50:39+00:00",
+   "summary": "美国杠杆贷款市场的议价权正在向债权人倾斜，融资环境收紧正加剧不同借款方之间的分化。 12月16日，据彭博报道，布鲁克菲尔德为收购澳大利亚管道配件供应商Reliance Worldwide筹集的13.5亿美元贷款，因投资者担忧其面临美国房地产市场疲软和盈利下滑，最终不得不下调发行价格，并增加多项债权人保护条款。类似情况也出现在ADT、Utz Brands等公司的融资交易中， 部分借款方正被迫接受更严",
    "comment": "",
-   "score": 54
+   "score": 52
   },
   {
    "group": "快讯",
@@ -136,28 +125,6 @@
    "time": "2026-12-16 21:14",
    "published_at": "2026-12-16T13:14:40+00:00",
    "summary": "摩根士丹利预计，美光科技的HBM芯片价格将在明年初长期合同重谈后接近翻倍，并将这一重定价视为美光下一财年业绩的核心驱动力。 据摩根士丹利分析， 美光此前在内存市场行情大涨前已与客户签订多年期长约，导致2026年其HBM报价相对平稳，而其他内存产品价格则大幅上涨。随着这批合同即将迎来重谈，摩根士丹利预计本轮定价调整将推动美光HBM价格上涨约100% 。 这一预判对美光的营收结构具有直接影响。摩根士丹",
-   "comment": "",
-   "score": 51
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "科技股反弹提振市场，纳指涨1%，美光涨超6%，布油涨3%、金价下跌",
-   "link": "https://wallstreetcn.com/articles/3788231",
-   "time": "2026-12-16 22:42",
-   "published_at": "2026-12-16T14:42:24+00:00",
-   "summary": "科技股回暖推动美股期货和亚太股市企稳，但分析人士对这轮反弹能否持续持保留态度，AI估值隐忧与全球货币政策收紧趋势并未消散。 美股盘初，标普500指数涨0.52%，道琼斯工业平均指数涨0.11%，纳斯达克综合指数涨1.05%，纳斯达克100指数涨1.5%，半导体指数涨5.3%。 个股方面，英伟达涨2.2%，美光涨6.5%，Cerebras系统、希捷科技、AMD、西部数据、SK海力士ADR、CoreW",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-   "time": "2026-12-16 02:00",
-   "published_at": "2026-12-15T18:00:53+00:00",
-   "summary": "",
    "comment": "",
    "score": 44
   },
@@ -173,6 +140,17 @@
    "score": 43
   },
   {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "link": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "time": "2026-12-16 02:00",
+   "published_at": "2026-12-15T18:00:53+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 42
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Deep Latent State Propagation for Autoregressive Transformers",
@@ -184,6 +162,17 @@
    "score": 42
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "科技股反弹提振市场，纳指涨1%，美光涨超6%，布油涨3%、金价下跌",
+   "link": "https://wallstreetcn.com/articles/3788231",
+   "time": "2026-12-16 22:42",
+   "published_at": "2026-12-16T14:42:24+00:00",
+   "summary": "科技股回暖推动美股期货和亚太股市企稳，但分析人士对这轮反弹能否持续持保留态度，AI估值隐忧与全球货币政策收紧趋势并未消散。 美股盘初，标普500指数涨0.52%，道琼斯工业平均指数涨0.11%，纳斯达克综合指数涨1.05%，纳斯达克100指数涨1.5%，半导体指数涨5.3%。 个股方面，英伟达涨2.2%，美光涨6.5%，Cerebras系统、希捷科技、AMD、西部数据、SK海力士ADR、CoreW",
+   "comment": "",
+   "score": 37
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
@@ -193,6 +182,17 @@
    "summary": "arXiv:2612.23087v1 Announce Type: new Abstract: Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. However, we identify two barriers that limit naive weight autoencoders: (1) continuous dimensionality-reducing bottlenecks (2x latent reduction in FP16) hit an information-theoretic approx 3.01 dB Signal-to-Noise Ratio (SNR) ceiling because trained LLM weight tiles are locally near-white rather than low-pass like natural images; and (2) standard Conv2d/ConvTranspose2d codecs require hundreds of multiply-accumulate operations (MACs) per reconstructed weight, making dequantization far costlier than microscaling formats such as MXFP6. We propose 2D-TCAE (2D Transform-Coding Autoencoder), an asymmetric single-codec architecture shared across all target linear layers of an LLM. Offline, a depthwise-separable 2D Conv encoder (98.5 MACs/weight) predicts residual outlier-smoothing corrections around an orthogonal 4x4 Walsh--Hadamard backbone over 8x8 weight tiles (64 dimensions preserved), trained under Straight-Through Estimator (STE) quantization and variance-normalized NMSE loss. Online, a lightweight split-matrix nonlinear decoder combines grouped 1x1 convolutions, SiLU activation, a zero-MAC cross-group transpose shuffle, and the inverse 4x4 Hadamard transform in only 8.0 MACs/weight (of which 4.0 are multiply-free additions) using fewer than 5K codec parameters (4,784 trainable parameters) for the entire model. Across INT8 (8.25 BPW) and packed INT4 (4.25 BPW) regimes, 2D-TCAE bridges the gap between neural weight codecs and fast hardware-friendly quantization.",
    "comment": "",
    "score": 36
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Meta Muse登陆印度！5亿WhatsApp用户成全球扩张重要支点，AI智能体可代办购物、旅行预订",
+   "link": "https://wallstreetcn.com/articles/3788243",
+   "time": "2026-12-16 18:15",
+   "published_at": "2026-12-16T10:15:18+00:00",
+   "summary": "Meta正加快AI智能体Muse的全球扩张，将印度作为其拓展海外市场的重要一站。凭借庞大的WhatsApp用户基础，Meta希望进一步推动Muse进入用户日常生活，拓展AI智能体的使用场景。 12月16日，据路透报道， Meta正式在印度推出Muse。这款AI智能体能够代替用户完成购物、旅行预订和发送邮件等任务，并已整合至Gmail、Google日历和Instagram，可通过独立应用及Whats",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "财经深度",
@@ -261,17 +261,6 @@
    "score": 33
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
-   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
-   "time": "2026-12-15 23:47",
-   "published_at": "2026-12-15T15:47:52+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 33
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
@@ -312,6 +301,17 @@
    "time": "2026-12-14 21:00",
    "published_at": "2026-12-14T13:00:18+00:00",
    "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Hugging Face Memo Series",
+   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+   "time": "2026-12-16 20:20",
+   "published_at": "2026-12-16T12:20:44+00:00",
+   "summary": "",
    "comment": "",
    "score": 24
   },
