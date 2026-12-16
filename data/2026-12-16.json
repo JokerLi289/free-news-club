@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 09:15",
+ "generated_at": "2026-12-16 10:16",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -87,6 +87,17 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "从卖芯到租芯！英伟达商业模式转型的代价：营收降低，折旧攀升",
+   "link": "https://wallstreetcn.com/articles/3788211",
+   "time": "2026-12-16 09:39",
+   "published_at": "2026-12-16T01:39:50+00:00",
+   "summary": "英伟达正在将部分AI芯片的销售模式转向租赁，这一转变在财务层面的代价已逐渐浮现—— 近期现金流收窄、营收确认周期拉长、折旧成本上升 。 据科技媒体The Information 12月15日报道，会计专家指出， 现金流减少是此次模式转型最直接、最显著的财务冲击 。在营收层面，影响幅度取决于英伟达最终采用何种租赁会计处理方式，但在最不利的情景下，若该租赁模式在去年10月季度已全面实施，英伟达当季营收",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "美联储“三把手”威廉姆斯：需要继续加息来遏制通胀",
    "link": "https://wallstreetcn.com/articles/3788185",
    "time": "2026-12-16 02:45",
@@ -126,7 +137,7 @@
    "published_at": "2026-12-15T23:44:51+00:00",
    "summary": "通胀压力重新升温与AI投资回报的不确定性共同打击市场风险偏好。尽管甲骨文强劲的业绩和云业务增长一度提振科技股，但市场对高利率、融资成本和AI资本开支的担忧仍占据上风，美股指全线收跌。 周二美股三大指数集体走低。道指下跌1.62%，连续第五个交易日收跌， 并自2026年以来首次转为年度累计下跌 ；纳斯达克综合指数下跌0.87%，连续第二个交易日走低， 11月20日以来一度重新收复年内跌幅，但如今再度",
    "comment": "",
-   "score": 49
+   "score": 47
   },
   {
    "group": "快讯",
@@ -182,17 +193,6 @@
    "summary": "arXiv:2612.19087v1 Announce Type: new Abstract: We derive, from first principles, the framework that sets the cost and speed of serving large language models, then invert it to ask what API prices reveal about closed-weight models. A roofline decomposition of decoding into weight fetch, KV-cache fetch, and arithmetic yields the latency and cost-per-token curves of every serving regime; a critical batch size of about 300 S for a mixture-of-experts model of sparsity S; a context length beyond which decoding cannot be compute-bound at any batch size; and a memory-capacity limit that often binds first. We treat tensor, expert, and pipeline parallelism, showing that the training pipeline bubble vanishes in steady-state decode but reappears as latency and required concurrency. From the roofline we derive a ceiling on KV-cache bytes per token, 2N_act/(L R), about 3.3 kB at 100B active parameters and 200K context, and show that five released full- or latent-attention models exceed their own ceilings at 128K context by 24-170x, while a hybrid linear-attention design comes within about 5x. Inverting the framework, direct conversion of price to parameter count errs by 2.5-12x on models with disclosed sizes; calibration against an open-weight anchor is more robust but remains an order-of-magnitude bracket. At prices current in November 2026 it gives about 70B (Claude Sonnet 5.5, GPT-6.1 Sol) to 350B (GPT-6 Astra) active parameters. We read cache-hit discounts, long-context surcharges, and fast-mode premiums through the same framework, show that tokens per second depends on batch size and context length, and argue that reasoning-effort controls allocate inference tokens rather than change architecture.",
    "comment": "",
    "score": 43
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "不到50天，英伟达腰斩！华尔街：只能耐心，“捏着鼻子持有”",
-   "link": "https://wallstreetcn.com/articles/3788206",
-   "time": "2026-12-16 08:27",
-   "published_at": "2026-12-16T00:27:51+00:00",
-   "summary": "英伟达股价在不足50个交易日内跌去半壁江山，市值蒸发约2.9万亿美元，创下该公司本世纪最惨烈的相对表现纪录。围绕CEO黄仁勋的持续争议、国会调查、出口管制收紧以及AI需求前景的不确定性，多重压力叠加，令这家曾经的全球市值第一大公司深陷泥潭。 截至周二收盘，英伟达股价报119.18美元，较10月6日创下的历史高点239.24美元累计下跌50%，仅用49个交易日便完成了这一跌幅。 英伟达30日波动率已",
-   "comment": "",
-   "score": 42
   },
   {
    "group": "学术",
@@ -327,17 +327,6 @@
    "score": 25
   },
   {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "11月份经济运行总体平稳 向新向优态势明显",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
-   "time": "2026-12-15 10:00",
-   "published_at": "2026-12-15T10:00:05+08:00",
-   "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Questions to Ask Your Financial Advisor",
@@ -362,24 +351,13 @@
   {
    "group": "快讯",
    "source": "国家统计局",
-   "title": "2026年11月份规模以上工业增加值增长4.6%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+   "title": "11月份经济运行总体平稳 向新向优态势明显",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
    "time": "2026-12-15 10:00",
-   "published_at": "2026-12-15T10:00:04+08:00",
-   "summary": "11月份，规模以上工业增加值同比实际增长4.6%（增加值增速均为扣除价格因素的实际增长率）。从环比看，11月份，规模以上工业增加值比上月增长0.31%。1—11月份，规模以上工业增加值同比增长5.2%。 分三大门类看，11月份，采矿业增加值同比增长0.3%，制造业增长4.8%，电力、热力、燃气及水生产和供应业增长7.3...",
+   "published_at": "2026-12-15T10:00:05+08:00",
+   "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
    "comment": "",
-   "score": 23
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年1—11月份全国固定资产投资基本情况",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html",
-   "time": "2026-12-15 10:00",
-   "published_at": "2026-12-15T10:00:03+08:00",
-   "summary": "1—11月份，全国固定资产投资（不含农户）395107亿元，同比下降8.9%（按可比口径计算，详见附注7）。其中，知识产权产品投资同比增长9.4%。 分产业看，第一产业投资7575亿元，同比下降7.8%；第二产业投资155203亿元，下降4.4%；第三产业投资232329亿元，下降11.7%。 工业投资同比下降4.3%。其中，采矿业...",
-   "comment": "",
-   "score": 22
+   "score": 16
   },
   {
    "group": "快讯",
@@ -416,6 +394,17 @@
   },
   {
    "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年11月份规模以上工业增加值增长4.6%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+   "time": "2026-12-15 10:00",
+   "published_at": "2026-12-15T10:00:04+08:00",
+   "summary": "11月份，规模以上工业增加值同比实际增长4.6%（增加值增速均为扣除价格因素的实际增长率）。从环比看，11月份，规模以上工业增加值比上月增长0.31%。1—11月份，规模以上工业增加值同比增长5.2%。 分三大门类看，11月份，采矿业增加值同比增长0.3%，制造业增长4.8%，电力、热力、燃气及水生产和供应业增长7.3...",
+   "comment": "",
+   "score": 15
+  },
+  {
+   "group": "快讯",
    "source": "美联储货币政策",
    "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
@@ -446,6 +435,17 @@
    "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
    "comment": "",
    "score": 15
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年1—11月份全国固定资产投资基本情况",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966082.html",
+   "time": "2026-12-15 10:00",
+   "published_at": "2026-12-15T10:00:03+08:00",
+   "summary": "1—11月份，全国固定资产投资（不含农户）395107亿元，同比下降8.9%（按可比口径计算，详见附注7）。其中，知识产权产品投资同比增长9.4%。 分产业看，第一产业投资7575亿元，同比下降7.8%；第二产业投资155203亿元，下降4.4%；第三产业投资232329亿元，下降11.7%。 工业投资同比下降4.3%。其中，采矿业...",
+   "comment": "",
+   "score": 14
   },
   {
    "group": "AI与数据",
