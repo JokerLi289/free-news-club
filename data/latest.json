@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 21:14",
+ "generated_at": "2026-12-16 22:15",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -85,17 +85,6 @@
    "score": 62
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "豆包首次下沉车端，赛豆能跑出AI造车第三条路吗？",
-   "link": "https://wallstreetcn.com/articles/3788254",
-   "time": "2026-12-16 19:34",
-   "published_at": "2026-12-16T11:34:22+00:00",
-   "summary": "作者 | 周智宇 12月16日，在2026火山引擎FORCE原动力大会上，火山引擎发布豆包座舱助手双擎版，首次将豆包大模型本体部署至车载端侧，同日完成座舱首秀的赛豆科技首款量产车AIVA ME7成为首搭车型。 此前豆包大模型装车量已超700万辆，但从特斯拉中国的云端对话，到10月上市的荣威家越07采用的“云端为主、端侧为辅”，核心推理都留在云端。纯云端省了车端芯片成本，却受困于唤醒词、弱网延迟和有",
-   "comment": "",
-   "score": 56
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "CoRE: An Agentic Framework for Relational Schema Evolution",
@@ -105,6 +94,17 @@
    "summary": "arXiv:2612.23517v1 Announce Type: new Abstract: When a new table arrives at a relational database (RDB), the system must determine whether to insert its rows into an existing relation, extend that relation with new attributes, or create a new relation. Schema correspondences can suggest related columns, but do not determine the role of the incoming rows or the structural changes needed to accommodate them. We formulate this task as incoming-table-driven RDB evolution and present CoRE, a hybrid agentic framework combining semantic profiling and relational candidate selection with joint database-level evolution reasoning. CoRE compiles the inferred transformation into an explicit proposal and assesses a before-and-after preview through deterministic structural checks and large language model (LLM)-based semantic plausibility assessment. Across 1,100 controlled cases spanning four database benchmarks, CoRE achieves the highest decision macro-F1, target-table accuracy, and proposal F1 among the evaluated methods, exceeding a single-shot LLM baseline by up to 27.9 percentage points in decision macro-F1. The source code and accompanying artifacts are available at https://github.com/RazeenLI/CoRE.git.",
    "comment": "",
    "score": 56
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "豆包首次下沉车端，赛豆能跑出AI造车第三条路吗？",
+   "link": "https://wallstreetcn.com/articles/3788254",
+   "time": "2026-12-16 19:34",
+   "published_at": "2026-12-16T11:34:22+00:00",
+   "summary": "作者 | 周智宇 12月16日，在2026火山引擎FORCE原动力大会上，火山引擎发布豆包座舱助手双擎版，首次将豆包大模型本体部署至车载端侧，同日完成座舱首秀的赛豆科技首款量产车AIVA ME7成为首搭车型。 此前豆包大模型装车量已超700万辆，但从特斯拉中国的云端对话，到10月上市的荣威家越07采用的“云端为主、端侧为辅”，核心推理都留在云端。纯云端省了车端芯片成本，却受困于唤醒词、弱网延迟和有",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -131,24 +131,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "科技股反弹提振市场，纳指期货上涨1%，美光科技涨近5%，布油日内涨2%、金价下跌",
-   "link": "https://wallstreetcn.com/articles/3788231",
-   "time": "2026-12-16 20:45",
-   "published_at": "2026-12-16T12:45:37+00:00",
-   "summary": "科技股回暖推动美股期货和亚太股市企稳，但分析人士对这轮反弹能否持续持保留态度，AI估值隐忧与全球货币政策收紧趋势并未消散。 美股半导体股盘前走高，AMD涨超5%，美光科技涨近5%，阿斯麦涨近4%，英特尔涨近4%，高通涨近3%。Anthropic涨约4%，此前社交媒体热议一款名为Fable Next的潜在新模型，同时在IPO后的禁售期结束之后，投资者对于卖压的担忧似乎有所缓解。纳斯达克100指数期货",
+   "title": "大摩：美光HBM明年初涨价或近100%，下一财年增长靠涨价而非放量",
+   "link": "https://wallstreetcn.com/articles/3788266",
+   "time": "2026-12-16 21:14",
+   "published_at": "2026-12-16T13:14:40+00:00",
+   "summary": "摩根士丹利预计，美光科技的HBM芯片价格将在明年初长期合同重谈后接近翻倍，并将这一重定价视为美光下一财年业绩的核心驱动力。 据摩根士丹利分析， 美光此前在内存市场行情大涨前已与客户签订多年期长约，导致2026年其HBM报价相对平稳，而其他内存产品价格则大幅上涨。随着这批合同即将迎来重谈，摩根士丹利预计本轮定价调整将推动美光HBM价格上涨约100% 。 这一预判对美光的营收结构具有直接影响。摩根士丹",
    "comment": "",
-   "score": 53
+   "score": 52
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美银调查：三大恐慌指标全部未达标，基金经理反而越跌越买",
-   "link": "https://wallstreetcn.com/articles/3788155",
-   "time": "2026-12-16 14:20",
-   "published_at": "2026-12-16T06:20:57+00:00",
-   "summary": "在市场已进入调整、美联储再度加息、AI数据中心建设传出停工消息的背景下，全球基金经理非但没有减仓，反而在12月大幅加码股票。美国银行策略师Michael Hartnett此前设定的三项\"恐慌门槛\"无一达到，令其坚持维持避险立场。 美国银行12月基金经理月度调查显示，全球股票净超配比例从41%跃升至51%，现金持仓从3.6%降至3.5%，创8月以来新低，仅4%的受访者预计经济硬着陆。 这三项指标均与",
+   "title": "科技股反弹提振市场，纳指期货上涨1%，美光科技涨近5%，布油日内涨3%、金价下跌",
+   "link": "https://wallstreetcn.com/articles/3788231",
+   "time": "2026-12-16 21:14",
+   "published_at": "2026-12-16T13:14:16+00:00",
+   "summary": "科技股回暖推动美股期货和亚太股市企稳，但分析人士对这轮反弹能否持续持保留态度，AI估值隐忧与全球货币政策收紧趋势并未消散。 美股半导体股盘前走高，AMD涨超5%，美光科技涨近5%，阿斯麦涨近4%，英特尔涨近4%，高通涨近3%。Anthropic涨约4%，此前社交媒体热议一款名为Fable Next的潜在新模型，同时在IPO后的禁售期结束之后，投资者对于卖压的担忧似乎有所缓解。纳斯达克100指数期货",
    "comment": "",
-   "score": 44
+   "score": 51
   },
   {
    "group": "AI与数据",
@@ -193,6 +193,17 @@
    "summary": "arXiv:2612.23087v1 Announce Type: new Abstract: Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. However, we identify two barriers that limit naive weight autoencoders: (1) continuous dimensionality-reducing bottlenecks (2x latent reduction in FP16) hit an information-theoretic approx 3.01 dB Signal-to-Noise Ratio (SNR) ceiling because trained LLM weight tiles are locally near-white rather than low-pass like natural images; and (2) standard Conv2d/ConvTranspose2d codecs require hundreds of multiply-accumulate operations (MACs) per reconstructed weight, making dequantization far costlier than microscaling formats such as MXFP6. We propose 2D-TCAE (2D Transform-Coding Autoencoder), an asymmetric single-codec architecture shared across all target linear layers of an LLM. Offline, a depthwise-separable 2D Conv encoder (98.5 MACs/weight) predicts residual outlier-smoothing corrections around an orthogonal 4x4 Walsh--Hadamard backbone over 8x8 weight tiles (64 dimensions preserved), trained under Straight-Through Estimator (STE) quantization and variance-normalized NMSE loss. Online, a lightweight split-matrix nonlinear decoder combines grouped 1x1 convolutions, SiLU activation, a zero-MAC cross-group transpose shuffle, and the inverse 4x4 Hadamard transform in only 8.0 MACs/weight (of which 4.0 are multiply-free additions) using fewer than 5K codec parameters (4,784 trainable parameters) for the entire model. Across INT8 (8.25 BPW) and packed INT4 (4.25 BPW) regimes, 2D-TCAE bridges the gap between neural weight codecs and fast hardware-friendly quantization.",
    "comment": "",
    "score": 36
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
+   "time": "2026-12-16 21:00",
+   "published_at": "2026-12-16T13:00:24+00:00",
+   "summary": "Today’s Animal Spirits is brought to you by Nuveen and Fidelity Trader Plus: This episode is sponsored by Nuveen. Visit https://nuveeniq.com/ to explore advisor-focused education and CE opportunities.",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "AI与数据",
@@ -295,17 +306,6 @@
   },
   {
    "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: Investing Beyond the Agg",
-   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
-   "time": "2026-12-14 21:00",
-   "published_at": "2026-12-14T13:00:18+00:00",
-   "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "财经深度",
    "source": "Stratechery",
    "title": "Skydive, The Transition Period, Claude Widgets",
    "link": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
@@ -318,11 +318,11 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Questions to Ask Your Financial Advisor",
-   "link": "https://awealthofcommonsense.com/2026/12/questions-to-ask-your-financial-advisor/",
-   "time": "2026-12-16 05:40",
-   "published_at": "2026-12-15T21:40:23+00:00",
-   "summary": "A list of questions you should ask your wealth manager. The post Questions to Ask Your Financial Advisor appeared first on A Wealth of Common Sense. ...",
+   "title": "Talk Your Book: Investing Beyond the Agg",
+   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
+   "time": "2026-12-14 21:00",
+   "published_at": "2026-12-14T13:00:18+00:00",
+   "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
    "comment": "",
    "score": 24
   },
@@ -340,11 +340,11 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "5 Questions About The Economy & The Fed",
-   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-   "time": "2026-12-12 05:30",
-   "published_at": "2026-12-11T21:30:14+00:00",
-   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
+   "title": "Questions to Ask Your Financial Advisor",
+   "link": "https://awealthofcommonsense.com/2026/12/questions-to-ask-your-financial-advisor/",
+   "time": "2026-12-16 05:40",
+   "published_at": "2026-12-15T21:40:23+00:00",
+   "summary": "A list of questions you should ask your wealth manager. The post Questions to Ask Your Financial Advisor appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 23
   },
