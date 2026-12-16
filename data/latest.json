@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 11:15",
+ "generated_at": "2026-12-16 12:15",
  "raw_total": 295,
  "source_status": {
   "华尔街见闻": "ok",
@@ -32,13 +32,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美联储三把手“鸽转鹰”：AI推动通胀持续上行，明年仍需进一步加息",
-   "link": "https://wallstreetcn.com/articles/3788185",
-   "time": "2026-12-16 10:38",
-   "published_at": "2026-12-16T02:38:50+00:00",
-   "summary": "美联储内部政策立场正在悄然收紧。纽约联储行长John Williams最新表示，潜在通胀趋势尚未朝理想方向发展，而经济反而持续走强，明年进一步适度收紧货币政策\"可能是合适的\"。 周二，Williams在Global Interdependence Center央行行长学院研讨会上发表讲话，直言\"通胀远高于目标水平\"，并将人工智能热潮列为当前推动通胀的持续性新变量。他预计， 通胀将在2027年底降至",
+   "title": "OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片",
+   "link": "https://wallstreetcn.com/articles/3788219",
+   "time": "2026-12-16 11:50",
+   "published_at": "2026-12-16T03:50:13+00:00",
+   "summary": "OpenAI把第一颗自研AI芯片送上了公开考场并交出了一份亮眼的成绩单。 在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。 在造出这颗芯片之前，OpenAI还让自家GPT模型亲自下场帮工程师优化电路。 北京时间12月16日凌晨，半导体分析机构SemiAnalysis在旗下开源",
    "comment": "",
-   "score": 73
+   "score": 71
   },
   {
    "group": "学术",
@@ -61,6 +61,17 @@
    "summary": "arXiv:2612.20425v1 Announce Type: new Abstract: Graph-based approximate nearest neighbor search (ANNS) is widely used in recommendation and retrieval-augmented generation. CXL shared memory is a promising substrate for serving dynamic ANNS graph indexes across hosts: load/store access to a single graph copy avoids the storage and update costs of replication and the cross-shard search overhead of sharding. However, shared CXL memory typically lacks cross-host cache coherence and atomics. Coordinating graph edits through locks or synchronous messages incurs costly round trips, while explicit cache-line invalidations slow queries and skipping them degrades recall. Our key insight is that ANNS tolerates temporary inconsistency in traversal state, requiring exact validation only on returned results and timely visibility rather than serialized edits. We build Clearline, a dynamic ANNS system for non-coherent shared CXL memory. State separation isolates single-owner exact metadata and vectors from mutable neighbor hints on separate cache lines, validating only the final k results. Visibility coordination refreshes modified lists strictly on access via local changed bits and decouples fast local updates from background sweeping via substitute-neighbor forwarding. Selective change processing curbs cross-host notification overhead by passing compact metadata over single-writer log rings and keeping route-preserving sweeps silent. On SIFT, DEEP, and SPACEV at 100M scale with a real CXL 2.0 device and eight emulated hosts sharing one index, Clearline achieves 8.6x-18.6x higher update throughput and 4.1x-8.0x higher search throughput than prior Vamana-based CXL ports and sharded baselines at matched recall. It retains 91% of local DRAM search throughput, keeps P99 search latency within 1.14x, and achieves sub-60 ms P99 remote update visibility, showing that non-coherent shared CXL memory supports scalable concurrent graph search and updates.",
    "comment": "",
    "score": 69
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储三把手“鸽转鹰”：AI推动通胀持续上行，明年仍需进一步加息",
+   "link": "https://wallstreetcn.com/articles/3788185",
+   "time": "2026-12-16 10:38",
+   "published_at": "2026-12-16T02:38:50+00:00",
+   "summary": "美联储内部政策立场正在悄然收紧。纽约联储行长John Williams最新表示，潜在通胀趋势尚未朝理想方向发展，而经济反而持续走强，明年进一步适度收紧货币政策\"可能是合适的\"。 周二，Williams在Global Interdependence Center央行行长学院研讨会上发表讲话，直言\"通胀远高于目标水平\"，并将人工智能热潮列为当前推动通胀的持续性新变量。他预计， 通胀将在2027年底降至",
+   "comment": "",
+   "score": 67
   },
   {
    "group": "快讯",
@@ -96,6 +107,17 @@
    "score": 64
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股双创指数盘中持续拉升，均涨超1%，算力硬件反弹，国债期货再走强，恒科指跌1%，权重科网股多数下跌",
+   "link": "https://wallstreetcn.com/articles/3788214",
+   "time": "2026-12-16 12:02",
+   "published_at": "2026-12-16T04:02:43+00:00",
+   "summary": "12月16日，A股沪指、双创指数早盘均低开，创业板一度跌1%，盘初权重股率先登场稳住局面，临近午盘“易中天”等引领AI硬件侧连续发力，双创指数不断扩大升幅。物理AI、锂矿、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调整，电路板、覆铜板、光模块等算力硬件盘中拉升，源杰科技、联讯仪器、东山精密、中科飞测等表现突出。半导体产业链亦走强。 港股亦低开低走，恒",
+   "comment": "",
+   "score": 54
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Separating Batch Drift from User Awareness: Identification Limits and Interleaved Designs for LLM Audits",
@@ -105,17 +127,6 @@
    "summary": "arXiv:2612.19213v1 Announce Type: new Abstract: Auditing whether frontier language models alter behavior under user-identity metadata (\"user awareness\") via sequential API batches with a small per-batch anonymous control creates a statistical trap: a 100-item control is simultaneously too small to detect moderate batch drift and too noisy to subtract it cleanly. Re-analyzing all public artifacts from the 2026 Transluce benchmark, we reproduce all 52 headline aggregates and confirm that primary AI-researcher shifts hold -- a 1.34 percentage-point confidence drop across 70 researchers on Claude Sonnet 5 (persisting without chain-of-thought and under anonymous differencing) and nominally stricter grading on Claude Sonnet 4.6. Yet three identification limits bound finer claims. Within-cell residuals (single-rollout noise plus any persona-by-item interaction) comprise 41%--92% of baseline dispersion, while unfloored two-way clustering under per-term finite-cluster scaling loses 49.8% of item variance in expectation across 100 items at two paired identities. Meanwhile, 100-item controls lack 80% power below 1.5--15.4 percentage points yet inflate difference-in-differences errors by 2.3--8.3$\\times$, rendering an accidental two-person exact-match contrast indistinguishable from noise and leaving cross-batch reasoning and version shifts unresolved (though a linear refusal-reasoning surge persists for published versus constructed emails). Across 24 models, generic-name floors frequently rival sparse affiliation gaps. To eliminate additive cross-batch drift by design, we specify a randomized single-stream $2\\times 4$ interleaved block protocol with lag-signed drift diagnostics, explicit API failure-mode boundaries, and order-of-magnitude sample-size benchmarks, validated offline via deterministic dry-runs and Monte Carlo simulation.",
    "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指早盘下跌，物理AI再度活跃，算力硬件承压，国债期货再度拉升，恒科指跌超2%，权重科网股集体下挫",
-   "link": "https://wallstreetcn.com/articles/3788214",
-   "time": "2026-12-16 10:30",
-   "published_at": "2026-12-16T02:30:09+00:00",
-   "summary": "12月16日，A股早盘低开低走，三大股指盘初集体下跌，创业板一度跌1%，物理AI、锂矿、AI安全、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调整，电路板、覆铜板、光模块等算力硬件仍然承压。 港股亦低开低走，恒指、恒科指早盘双双下跌，恒科指跌超2%，蔚来、比亚迪股份、理想汽车、零跑汽车、小鹏集团集体跳水，拖累恒生科技指数。此外，互联网巨头同样承压，百度",
-   "comment": "",
-   "score": 52
   },
   {
    "group": "学术",
@@ -137,7 +148,7 @@
    "published_at": "2026-12-16T01:39:50+00:00",
    "summary": "英伟达正在将部分AI芯片的销售模式转向租赁，这一转变在财务层面的代价已逐渐浮现—— 近期现金流收窄、营收确认周期拉长、折旧成本上升 。 据科技媒体The Information 12月15日报道，会计专家指出， 现金流减少是此次模式转型最直接、最显著的财务冲击 。在营收层面，影响幅度取决于英伟达最终采用何种租赁会计处理方式，但在最不利的情景下，若该租赁模式在去年10月季度已全面实施，英伟达当季营收",
    "comment": "",
-   "score": 51
+   "score": 45
   },
   {
    "group": "快讯",
@@ -147,17 +158,6 @@
    "time": "2026-12-16 07:44",
    "published_at": "2026-12-15T23:44:51+00:00",
    "summary": "通胀压力重新升温与AI投资回报的不确定性共同打击市场风险偏好。尽管甲骨文强劲的业绩和云业务增长一度提振科技股，但市场对高利率、融资成本和AI资本开支的担忧仍占据上风，美股指全线收跌。 周二美股三大指数集体走低。道指下跌1.62%，连续第五个交易日收跌， 并自2026年以来首次转为年度累计下跌 ；纳斯达克综合指数下跌0.87%，连续第二个交易日走低， 11月20日以来一度重新收复年内跌幅，但如今再度",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "布局罕见肥胖症，阿斯利康签署最终协议，拟以最高112亿美元收购Rhythm",
-   "link": "https://wallstreetcn.com/articles/3788174",
-   "time": "2026-12-15 23:22",
-   "published_at": "2026-12-15T15:22:35+00:00",
-   "summary": "阿斯利康迈出其历史上第二大并购交易，以最高112亿美元收购罕见病生物技术公司Rhythm Pharmaceuticals，进一步押注罕见病赛道，同时在专利悬崖来临前为未来营收夯实基础。 根据协议， 阿斯利康将以每股128美元的价格现金收购Rhythm全部股份，对应股权价值约101亿美元。若Rhythm达成特定监管里程碑，其股东还将额外获得每股14美元现金，合计约11亿美元。 两家公司的董事会均已一",
    "comment": "",
    "score": 44
   },
