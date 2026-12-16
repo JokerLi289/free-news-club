@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 22:15",
+ "generated_at": "2026-12-16 23:12",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -137,18 +137,18 @@
    "published_at": "2026-12-16T13:14:40+00:00",
    "summary": "摩根士丹利预计，美光科技的HBM芯片价格将在明年初长期合同重谈后接近翻倍，并将这一重定价视为美光下一财年业绩的核心驱动力。 据摩根士丹利分析， 美光此前在内存市场行情大涨前已与客户签订多年期长约，导致2026年其HBM报价相对平稳，而其他内存产品价格则大幅上涨。随着这批合同即将迎来重谈，摩根士丹利预计本轮定价调整将推动美光HBM价格上涨约100% 。 这一预判对美光的营收结构具有直接影响。摩根士丹",
    "comment": "",
-   "score": 52
+   "score": 51
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "科技股反弹提振市场，纳指期货上涨1%，美光科技涨近5%，布油日内涨3%、金价下跌",
+   "title": "科技股反弹提振市场，纳指涨1%，美光涨超6%，布油涨3%、金价下跌",
    "link": "https://wallstreetcn.com/articles/3788231",
-   "time": "2026-12-16 21:14",
-   "published_at": "2026-12-16T13:14:16+00:00",
-   "summary": "科技股回暖推动美股期货和亚太股市企稳，但分析人士对这轮反弹能否持续持保留态度，AI估值隐忧与全球货币政策收紧趋势并未消散。 美股半导体股盘前走高，AMD涨超5%，美光科技涨近5%，阿斯麦涨近4%，英特尔涨近4%，高通涨近3%。Anthropic涨约4%，此前社交媒体热议一款名为Fable Next的潜在新模型，同时在IPO后的禁售期结束之后，投资者对于卖压的担忧似乎有所缓解。纳斯达克100指数期货",
+   "time": "2026-12-16 22:42",
+   "published_at": "2026-12-16T14:42:24+00:00",
+   "summary": "科技股回暖推动美股期货和亚太股市企稳，但分析人士对这轮反弹能否持续持保留态度，AI估值隐忧与全球货币政策收紧趋势并未消散。 美股盘初，标普500指数涨0.52%，道琼斯工业平均指数涨0.11%，纳斯达克综合指数涨1.05%，纳斯达克100指数涨1.5%，半导体指数涨5.3%。 个股方面，英伟达涨2.2%，美光涨6.5%，Cerebras系统、希捷科技、AMD、西部数据、SK海力士ADR、CoreW",
    "comment": "",
-   "score": 51
+   "score": 44
   },
   {
    "group": "AI与数据",
@@ -285,17 +285,6 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "How scientists really use AI, according to new data",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "time": "2026-12-15 23:00",
-   "published_at": "2026-12-15T15:00:00+00:00",
-   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-   "comment": "",
-   "score": 31
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
    "title": "Try your Google AI Ultra plan in eligible coding agents",
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
    "time": "2026-12-10 06:30",
@@ -345,6 +334,17 @@
    "time": "2026-12-16 05:40",
    "published_at": "2026-12-15T21:40:23+00:00",
    "summary": "A list of questions you should ask your wealth manager. The post Questions to Ask Your Financial Advisor appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Introducing Lyria 4 in Google Flow Music",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+   "time": "2026-12-16 02:00",
+   "published_at": "2026-12-15T18:00:00+00:00",
+   "summary": "Text \"Google Flow Music x Lyria 4\" next to a fast forward icon, all over a colorful blotted background",
    "comment": "",
    "score": 23
   },
