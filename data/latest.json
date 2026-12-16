@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-16 14:21",
+ "generated_at": "2026-12-16 15:15",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -41,17 +41,6 @@
    "score": 74
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片",
-   "link": "https://wallstreetcn.com/articles/3788219",
-   "time": "2026-12-16 11:50",
-   "published_at": "2026-12-16T03:50:13+00:00",
-   "summary": "OpenAI把第一颗自研AI芯片送上了公开考场并交出了一份亮眼的成绩单。 在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。 在造出这颗芯片之前，OpenAI还让自家GPT模型亲自下场帮工程师优化电路。 北京时间12月16日凌晨，半导体分析机构SemiAnalysis在旗下开源",
-   "comment": "",
-   "score": 66
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
@@ -61,6 +50,17 @@
    "summary": "arXiv:2612.23088v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures graph symmetries, self-attention is biased toward textual proximity instead of graph topology, and autoregressive decoding weakly constrains algorithmic traces. TRACER addresses these challenges at three coupled levels. At the input level, we introduce permutation-invariant graph encoding, which encourages the LLM to map different serialization variants of a graph to a shared internal graph representation, thereby preserving graph symmetries. At the representation level, we enhance self-attention with the Topology-aware Residual Attention mechanism to inject graph topological signals into the attention kernel. At the reasoning level, we employ process-reward RL to encourage faithful execution of graph algorithmic traces. Across linear-time, polynomial-time, and NP-complete graph tasks, TRACER delivers substantial gains over baselines. These results suggest that equipping LLMs with graph-aware internal computation offers a practical path toward reliable neural solvers for structured algorithmic reasoning.",
    "comment": "",
    "score": 65
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "OpenAI自研芯片能效达英伟达17倍，GPT开始帮自己造芯片",
+   "link": "https://wallstreetcn.com/articles/3788219",
+   "time": "2026-12-16 11:50",
+   "published_at": "2026-12-16T03:50:13+00:00",
+   "summary": "OpenAI把第一颗自研AI芯片送上了公开考场并交出了一份亮眼的成绩单。 在约4.4秒的低延迟水平下，这颗名为Jalapeño（墨西哥辣椒）的推理芯片，每瓦供电跑出的Token吞吐量达到英伟达最新旗舰Vera Rubin NVL72的17.1倍。 在造出这颗芯片之前，OpenAI还让自家GPT模型亲自下场帮工程师优化电路。 北京时间12月16日凌晨，半导体分析机构SemiAnalysis在旗下开源",
+   "comment": "",
+   "score": 64
   },
   {
    "group": "快讯",
@@ -109,13 +109,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美银调查：三大恐慌指标全部未达标，基金经理反而越跌越买",
+   "link": "https://wallstreetcn.com/articles/3788155",
+   "time": "2026-12-16 14:20",
+   "published_at": "2026-12-16T06:20:57+00:00",
+   "summary": "在市场已进入调整、美联储再度加息、AI数据中心建设传出停工消息的背景下，全球基金经理非但没有减仓，反而在12月大幅加码股票。美国银行策略师Michael Hartnett此前设定的三项\"恐慌门槛\"无一达到，令其坚持维持避险立场。 美国银行12月基金经理月度调查显示，全球股票净超配比例从41%跃升至51%，现金持仓从3.6%降至3.5%，创8月以来新低，仅4%的受访者预计经济硬着陆。 这三项指标均与",
+   "comment": "",
+   "score": 53
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "A股双创指数盘中持续拉升，均涨超1%，算力硬件反弹，国债期货再走强，恒科指跌1%，权重科网股多数下跌",
    "link": "https://wallstreetcn.com/articles/3788214",
    "time": "2026-12-16 12:02",
    "published_at": "2026-12-16T04:02:43+00:00",
    "summary": "12月16日，A股沪指、双创指数早盘均低开，创业板一度跌1%，盘初权重股率先登场稳住局面，临近午盘“易中天”等引领AI硬件侧连续发力，双创指数不断扩大升幅。物理AI、锂矿、人形机器人等概念股活跃，煤炭、银行、基本金属板块走强。餐饮旅游、零售、汽车等大消费板块陷入调整，电路板、覆铜板、光模块等算力硬件盘中拉升，源杰科技、联讯仪器、东山精密、中科飞测等表现突出。半导体产业链亦走强。 港股亦低开低走，恒",
    "comment": "",
-   "score": 48
+   "score": 46
   },
   {
    "group": "快讯",
@@ -149,17 +160,6 @@
    "summary": "",
    "comment": "",
    "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Anthropic美股夜盘领涨AI股票，社媒热议潜在新模型Fable Next",
-   "link": "https://wallstreetcn.com/articles/3788226",
-   "time": "2026-12-16 14:02",
-   "published_at": "2026-12-16T06:02:24+00:00",
-   "summary": "人工智能板块在美股夜盘普遍回升，Anthropic股价领涨，涨幅最高达3.7%。但分析人士警告，这轮反弹能否持续仍存疑问。 据彭博报道，推动此次反弹的核心催化剂来自社交媒体—— 有关Anthropic下一代AI模型\"Fable Next\"的讨论在X平台迅速发酵，市场对该模型能力的预期明显升温。 与此同时，投资者此前担忧的IPO后禁售期解锁带来的抛压似乎并未如预期般显现，进一步支撑了股价走势。 此次",
-   "comment": "",
-   "score": 43
   },
   {
    "group": "AI与数据",
