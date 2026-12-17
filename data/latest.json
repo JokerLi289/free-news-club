@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 12:16",
- "raw_total": 289,
+ "generated_at": "2026-12-17 13:13",
+ "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -14,43 +14,10 @@
   "Data Engineering Weekly": "ok",
   "Hugging Face": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "ok",
-  "arXiv cs.DB": "ok"
+  "arXiv cs.LG": "cached",
+  "arXiv cs.DB": "cached"
  },
  "items": [
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Studying and Benchmarking Automated Test Generation for SQL",
-   "link": "https://arxiv.org/abs/2612.23632",
-   "time": "2026-12-16 13:00",
-   "published_at": "2026-12-16T05:00:00+00:00",
-   "summary": "arXiv:2612.23632v1 Announce Type: cross Abstract: SQL routines implement data retrieval, business logic, and persistent state changes, but unit testing them is labor-intensive because tests must recreate schema context, database state, dependencies, side effects, and execution assumptions. While LLMs show promise for automated test generation, most evidence focuses on conventional programming languages like Java. SQL routines pose a distinct challenge because routines are query-oriented and tightly coupled to database state. This paper first presents an empirical study of LLM-based SQL test generation on four open-source SQL projects and an industrial project from Company A. On open-source subjects, one-shot generation succeeds on 1,236 of 2,470 test cases (50.0%), while an agent-based generation improves success to 1,762 of 2,450 cases (71.9%). Company A remains substantially harder: one-shot generation succeeds on 103 of 427 test cases (24.1%), and the agent-based generation succeeds on 222 of 430 cases (51.6%). To explore the challenges of testing industrial SQL routines, we analyze unsuccessful routines from Company A and derive six challenge families: Hidden Dependencies, Stateful Data and Side Effects, Runtime-Constructed Context, Transaction and Test-Isolation Interaction, Environment-Coupled Logic, and Non-Trivial Behavioral Oracle. These challenges indicate that industrial SQL test generation often requires reconstructing required database state, object dependencies, execution conditions, and complex behavioral contracts that are underrepresented in existing open-source projects. Based on these findings, we propose a taxonomy-guided benchmark that augments open-source SQL routines with industrial-style challenge characteristics. The resulting BenchWWI contains 90 validated variants derived from 46 WWI seeds, covers all six challenge families.",
-   "comment": "",
-   "score": 84
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "FinOps over Heterogeneous Systems: Enabling Agentic Workflows via GraphQL",
-   "link": "https://arxiv.org/abs/2612.22973",
-   "time": "2026-12-16 13:00",
-   "published_at": "2026-12-16T05:00:00+00:00",
-   "summary": "arXiv:2612.22973v1 Announce Type: new Abstract: FinOps (Finance + Operations) involves analyzing and optimizing cloud infrastructure costs using data that is distributed across multi- ple heterogeneous systems, including cloud providers, observability platforms, and financial tools. These sources differ in schema, access patterns, and semantics, making it challenging to perform unified analysis and derive actionable insights. In this paper, we present a FinOps agent designed to operate over such heterogeneous data environments. Our approach inte- grates a GraphQL-based abstraction layer to unify access across data sources, enabling structured and consistent data retrieval. On top of this unified interface, we leverage large language models to translate natural language queries into executable GraphQL queries and to orchestrate multi-step analysis workflows. We demonstrate how this combination allows users to perform complex cost analysis and optimization tasks through natural lan- guage interactions, while maintaining alignment with the underly- ing data schemas. We further evaluate the system across multiple models and scenarios, focusing on the correctness of query genera- tion, execution reliability, and the quality of derived insights. Our results highlight both the effectiveness and the limitations of agentic approaches in real-world FinOps settings, emphasizing the importance of schema grounding and structured data access in improving reliability.",
-   "comment": "",
-   "score": 74
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
-   "link": "https://arxiv.org/abs/2612.23088",
-   "time": "2026-12-16 13:00",
-   "published_at": "2026-12-16T05:00:00+00:00",
-   "summary": "arXiv:2612.23088v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures graph symmetries, self-attention is biased toward textual proximity instead of graph topology, and autoregressive decoding weakly constrains algorithmic traces. TRACER addresses these challenges at three coupled levels. At the input level, we introduce permutation-invariant graph encoding, which encourages the LLM to map different serialization variants of a graph to a shared internal graph representation, thereby preserving graph symmetries. At the representation level, we enhance self-attention with the Topology-aware Residual Attention mechanism to inject graph topological signals into the attention kernel. At the reasoning level, we employ process-reward RL to encourage faithful execution of graph algorithmic traces. Across linear-time, polynomial-time, and NP-complete graph tasks, TRACER delivers substantial gains over baselines. These results suggest that equipping LLMs with graph-aware internal computation offers a practical path toward reliable neural solvers for structured algorithmic reasoning.",
-   "comment": "",
-   "score": 65
-  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -61,39 +28,6 @@
    "summary": "Anthropic与芯片架构巨头Arm正联手推动一项让AI智能体直接操控实体设备的软件标准，参与方涵盖英飞凌、恩智浦、优傲机器人、AWS及甲骨文。 据彭博12月17日报道，两家公司周三（12月16日）宣布，已共同开发 模型硬件标准（Model Hardware Standard，MHS） 。该标准由Anthropic于今年早些时候推出，旨在通过统一接口让AI智能体远程操控制造设备、实验室仪器乃至工",
    "comment": "",
    "score": 64
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "SemPipes: Optimizable Semantic Data Operators for Tabular Machine Learning Pipelines",
-   "link": "https://arxiv.org/abs/2602.05134",
-   "time": "2026-12-16 13:00",
-   "published_at": "2026-12-16T05:00:00+00:00",
-   "summary": "arXiv:2602.05134v2 Announce Type: replace-cross Abstract: Developing tabular machine learning (ML) pipelines is difficult because real-world pipelines combine heterogeneous data sources, feature engineering, and predictive modeling across many libraries. Recent large language model (LLM)-based approaches promise to automate ML engineering, but often provide limited developer control, incur high costs, and produce brittle or low-performing pipelines. We present SemPipes, which offers a novel programming model that integrates declarative, LLM-powered semantic data operators into tabular ML pipelines. Developers retain control over the pipeline while delegating selected data-centric operations to semantic operators configured with natural language instructions. Executing such semantic operators in ML pipelines poses challenges beyond traditional semantic query processing: per-tuple LLM invocation is prohibitively expensive, and inference should not depend on external LLM services. SemPipes addresses these challenges through operator-specific code synthesis. At training time, it generates reusable Python code conditioned on intermediate data, user instructions, and pipeline context; at inference time, the pipeline executes the synthesized code without invoking an LLM. SemPipes can further optimize operator implementations for a given pipeline through LLM-based mutations and tree-structured evolutionary search guided by end-to-end validation performance. Our evaluation across diverse data-centric tasks shows that SemPipes improves expert-written pipelines in ten of eleven cases, achieves robust optimization with inexpensive LLMs such as Google's Gemini-2.5-Flash, and provides performance competitive with specialized approaches. Our results suggest that semantic data operators provide a controlled and cost-efficient foundation for integrating LLMs into tabular ML pipeline development. We release SemPipes as an extension of the skrub library.",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Understand Once, Retrieve Many Times: SAADI for Single-Pass Retrieval of Distributed Evidence in Long Documents",
-   "link": "https://arxiv.org/abs/2612.23014",
-   "time": "2026-12-16 13:00",
-   "published_at": "2026-12-16T05:00:00+00:00",
-   "summary": "arXiv:2612.23014v1 Announce Type: new Abstract: Long-document retrieval is challenging when relevant evidence is spread across distant passages or multiple hops especially under a limited retrieval budget. Single-pass top-k retrievers have predictable compute and latency at query time, whereas agentic systems pursue higher recall by reading a document over several steps. We move progressive document understanding to index time so that a single-pass top-k retriever can use it without query-time LLM calls or adaptive trajectories. SAADI(Stateful Accumulation of Document Information) builds a query-agnostic document state with one state-update call per chunk, using an active-entity memory and a hierarchical summary of the prefix. The original chunks remain the retrieval and evidence units. At query time, auxiliary memory and summary scores are fused with a sparse or dense base retriever in a single top-k pass. Index-time calls, including summary folds, are fixed before any query arrives and are at most 1.25 per chunk in the default configuration; per-call context grows only logarithmically with document length, and appended chunks extend the state without rebuilding it. Across four datasets and five retrievers, SAADI improves HR@10 over its base retriever by 0.3 to 12.4 points (1.1 to 4.0 under BM25), ranks first or second in 34 of 40 dataset-retriever-depth cells, and is ahead of agentic retrievers in 16 of 20 pairs at comparable average evidence exposure. Gains persist to 256K-token contexts and across evidence-hop counts. After a break-even number of queries per document, agentic query-time costs exceed SAADI's one-time construction cost. Ablations show that the entity-memory and summary signals each improve retrieval, and that fusing both is best in every setting. Thus document-level connections behind distributed and multi-hop evidence can be established once at index time, at a cost known before the first query.",
-   "comment": "",
-   "score": 62
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "CoRE: An Agentic Framework for Relational Schema Evolution",
-   "link": "https://arxiv.org/abs/2612.23517",
-   "time": "2026-12-16 13:00",
-   "published_at": "2026-12-16T05:00:00+00:00",
-   "summary": "arXiv:2612.23517v1 Announce Type: new Abstract: When a new table arrives at a relational database (RDB), the system must determine whether to insert its rows into an existing relation, extend that relation with new attributes, or create a new relation. Schema correspondences can suggest related columns, but do not determine the role of the incoming rows or the structural changes needed to accommodate them. We formulate this task as incoming-table-driven RDB evolution and present CoRE, a hybrid agentic framework combining semantic profiling and relational candidate selection with joint database-level evolution reasoning. CoRE compiles the inferred transformation into an explicit proposal and assesses a before-and-after preview through deterministic structural checks and large language model (LLM)-based semantic plausibility assessment. Across 1,100 controlled cases spanning four database benchmarks, CoRE achieves the highest decision macro-F1, target-table accuracy, and proposal F1 among the evaluated methods, exceeding a single-shot LLM baseline by up to 27.9 percentage points in decision macro-F1. The source code and accompanying artifacts are available at https://github.com/RazeenLI/CoRE.git.",
-   "comment": "",
-   "score": 56
   },
   {
    "group": "快讯",
@@ -162,28 +96,6 @@
    "score": 44
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Deep Latent State Propagation for Autoregressive Transformers",
-   "link": "https://arxiv.org/abs/2612.23076",
-   "time": "2026-12-16 13:00",
-   "published_at": "2026-12-16T05:00:00+00:00",
-   "summary": "arXiv:2612.23076v1 Announce Type: new Abstract: We introduce Deep Latent State Propagation (DLSP), a doubled-width Prelude-Core-Coda autoregressive Transformer that passes a continuous latent state directly from near the output of one token to near the input of the next alongside causal self-attention. To train DLSP without distorting its sequential forward trajectory, we compare a parallel W-term Neumann backward solver (Neumann-4) and a batched exact reverse-time BPTT baseline (Reverse-BPTT) against an identical stateless control (NoState) across 35M and 125M models trained on 20B tokens. Carrying a latent state lowers pretraining perplexity by 10.5%-12.4%, carries that gain through instruction tuning, and improves 125M zero-shot accuracy by up to +1.28 pp at no additional per-token decode compute, at the cost of slower prompt prefill and per-step training. During initial constant-LR pretraining, higher token efficiency offsets solver overhead, requiring 13% fewer total training FLOPs to match NoState's Stage-0 loss and reaching wall-clock parity at 125M on RTX 5090 runs (1.04x projected on RTX 4090). Compared to exact Reverse-BPTT, Neumann-4 matches validation loss while running over 2x faster per full-context step (1.7x-1.9x end-to-end on packed runs) with less than half the peak memory. At inference, zero-retraining parallel Picard iteration accelerates single-prompt prefill by up to 20x. Finally, we discuss the alignment-monitoring risk posed by carrying continuous latent states across tokens outside the discrete text stream.",
-   "comment": "",
-   "score": 42
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
-   "link": "https://arxiv.org/abs/2612.23087",
-   "time": "2026-12-16 13:00",
-   "published_at": "2026-12-16T05:00:00+00:00",
-   "summary": "arXiv:2612.23087v1 Announce Type: new Abstract: Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. However, we identify two barriers that limit naive weight autoencoders: (1) continuous dimensionality-reducing bottlenecks (2x latent reduction in FP16) hit an information-theoretic approx 3.01 dB Signal-to-Noise Ratio (SNR) ceiling because trained LLM weight tiles are locally near-white rather than low-pass like natural images; and (2) standard Conv2d/ConvTranspose2d codecs require hundreds of multiply-accumulate operations (MACs) per reconstructed weight, making dequantization far costlier than microscaling formats such as MXFP6. We propose 2D-TCAE (2D Transform-Coding Autoencoder), an asymmetric single-codec architecture shared across all target linear layers of an LLM. Offline, a depthwise-separable 2D Conv encoder (98.5 MACs/weight) predicts residual outlier-smoothing corrections around an orthogonal 4x4 Walsh--Hadamard backbone over 8x8 weight tiles (64 dimensions preserved), trained under Straight-Through Estimator (STE) quantization and variance-normalized NMSE loss. Online, a lightweight split-matrix nonlinear decoder combines grouped 1x1 convolutions, SiLU activation, a zero-MAC cross-group transpose shuffle, and the inverse 4x4 Hadamard transform in only 8.0 MACs/weight (of which 4.0 are multiply-free additions) using fewer than 5K codec parameters (4,784 trainable parameters) for the entire model. Across INT8 (8.25 BPW) and packed INT4 (4.25 BPW) regimes, 2D-TCAE bridges the gap between neural weight codecs and fast hardware-friendly quantization.",
-   "comment": "",
-   "score": 36
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
@@ -217,28 +129,6 @@
    "score": 34
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization",
-   "link": "https://arxiv.org/abs/2612.23217",
-   "time": "2026-12-16 13:00",
-   "published_at": "2026-12-16T05:00:00+00:00",
-   "summary": "arXiv:2612.23217v1 Announce Type: new Abstract: LLM agents can now write GPU kernels, but each of their optimization steps is judged only by a single measured speedup, and the decisions of the optimization have no clear owners. Free-scope agents mix several changes in one edit, so it is unclear which change helped, and the edit history of every kernel is hard to read. Staged agents follow a preset order and cannot track a bottleneck that moves as the kernel is optimized. We propose decision ownership, which gives each of these decisions a clear owner. We implement this principle in MEAKO, Mixture of Expert Agents for Kernel Optimization. Tuning decisions are divided into optimization directions, and each direction belongs to one expert, which bundles the related changes within its direction into one edit, using its own profile filter, playbook, and private memory. Search decisions belong to an LLM router: at each step it reads the profiles and lineages of the candidate kernels, selects one from the dynamic pool, and hands it off across directions to the experts that address its measured bottleneck. A rule-based progress monitor controls the exploration mode. On KernelBench with an NVIDIA A100 GPU, under an evaluation protocol that closes known loopholes, MEAKO reaches a geometric mean speedup of 3.23x over PyTorch across all three levels, 1.28x to 1.54x that of existing agent frameworks, and it also leads them at equal cost.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
-   "link": "https://arxiv.org/abs/2612.23219",
-   "time": "2026-12-16 13:00",
-   "published_at": "2026-12-16T05:00:00+00:00",
-   "summary": "arXiv:2612.23219v1 Announce Type: new Abstract: Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in which they are discovered. Existing LLM-based methods either orchestrate frozen, typically proprietary LLMs in multi-agent frameworks, accumulating experience in external memory rather than in model weights, or train a single agent with reinforcement learning driven solely by sparse trajectory-level rewards, which provide only coarse credit assignment over long-horizon interactions. We propose CoCo-Alpha, a continual co-evolving framework that formulates alpha mining as a long-horizon agentic task with partially observable Markov decision processes and trains a single LLM agent through interaction with the stock markets. CoCo-Alpha lets the agent analyze and summarize its own agent-market interaction histories into genuine structural alpha-skills and, conditioned on these alpha-skills, serve as its own teacher that provides token-level dense supervision through on-policy self-distillation (OPSD). Jointly optimized with group relative policy optimization (GRPO), the policy and the alpha-skill researcher share parameters and thus co-evolve, while the deployed agent requires no alpha-skill researcher, or external memory. On unseen test seeds in the CSI500 market, CoCo-Alpha-4B, trained from Qwen3-4B-Thinking, achieves an annualized excess return (AER) of 0.582 within the evolution window and retains an AER of 0.407 with an information ratio (IR) of 3.657 out of the window, where all single- and multi-agent baselines driven by frontier LLMs such as Kimi-K3 and DeepSeek-V4-Pro suffer negative AER and IR.",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.50: Apple, Apps, and AI",
@@ -250,17 +140,6 @@
    "score": 33
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-   "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-   "time": "2026-12-16 13:10",
-   "published_at": "2026-12-16T05:10:37+00:00",
-   "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
-   "comment": "",
-   "score": 33
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
@@ -268,6 +147,17 @@
    "time": "2026-12-11 19:00",
    "published_at": "2026-12-11T11:00:00+00:00",
    "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "comment": "",
+   "score": 32
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
+   "time": "2026-12-12 12:30",
+   "published_at": "2026-12-12T04:30:34+00:00",
+   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
    "comment": "",
    "score": 32
   },
@@ -490,6 +380,126 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -4
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Studying and Benchmarking Automated Test Generation for SQL",
+   "link": "https://arxiv.org/abs/2612.23632",
+   "time": "2026-12-16 13:00",
+   "published_at": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23632v1 Announce Type: cross Abstract: SQL routines implement data retrieval, business logic, and persistent state changes, but unit testing them is labor-intensive because tests must recreate schema context, database state, dependencies, side effects, and execution assumptions. While LLMs show promise for automated test generation, most evidence focuses on conventional programming languages like Java. SQL routines pose a distinct challenge because routines are query-oriented and tightly coupled to database state. This paper first presents an empirical study of LLM-based SQL test generation on four open-source SQL projects and an industrial project from Company A. On open-source subjects, one-shot generation succeeds on 1,236 of 2,470 test cases (50.0%), while an agent-based generation improves success to 1,762 of 2,450 cases (71.9%). Company A remains substantially harder: one-shot generation succeeds on 103 of 427 test cases (24.1%), and the agent-based generation succeeds on 222 of 430 cases (51.6%). To explore the challenges of testing industrial SQL routines, we analyze unsuccessful routines from Company A and derive six challenge families: Hidden Dependencies, Stateful Data and Side Effects, Runtime-Constructed Context, Transaction and Test-Isolation Interaction, Environment-Coupled Logic, and Non-Trivial Behavioral Oracle. These challenges indicate that industrial SQL test generation often requires reconstructing required database state, object dependencies, execution conditions, and complex behavioral contracts that are underrepresented in existing open-source projects. Based on these findings, we propose a taxonomy-guided benchmark that augments open-source SQL routines with industrial-style challenge characteristics. The resulting BenchWWI contains 90 validated variants derived from 46 WWI seeds, covers all six challenge families.",
+   "comment": "",
+   "score": 86,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Large Language Models as Graph Computational Solvers via Topology-aware Residual Attention",
+   "link": "https://arxiv.org/abs/2612.23088",
+   "time": "2026-12-16 13:00",
+   "published_at": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23088v1 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as general-purpose reasoning engines, yet they remain unreliable on graph computation tasks whose inputs are discrete, permutation-equivalent, and algorithmic. We propose TRACER, a post-training framework that turns LLMs into native graph computational solvers. Our central thesis is that graph computation failures arise from mismatches within the Transformer computation itself: token order obscures graph symmetries, self-attention is biased toward textual proximity instead of graph topology, and autoregressive decoding weakly constrains algorithmic traces. TRACER addresses these challenges at three coupled levels. At the input level, we introduce permutation-invariant graph encoding, which encourages the LLM to map different serialization variants of a graph to a shared internal graph representation, thereby preserving graph symmetries. At the representation level, we enhance self-attention with the Topology-aware Residual Attention mechanism to inject graph topological signals into the attention kernel. At the reasoning level, we employ process-reward RL to encourage faithful execution of graph algorithmic traces. Across linear-time, polynomial-time, and NP-complete graph tasks, TRACER delivers substantial gains over baselines. These results suggest that equipping LLMs with graph-aware internal computation offers a practical path toward reliable neural solvers for structured algorithmic reasoning.",
+   "comment": "",
+   "score": 66,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "FinOps over Heterogeneous Systems: Enabling Agentic Workflows via GraphQL",
+   "link": "https://arxiv.org/abs/2612.22973",
+   "time": "2026-12-16 13:00",
+   "published_at": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.22973v1 Announce Type: new Abstract: FinOps (Finance + Operations) involves analyzing and optimizing cloud infrastructure costs using data that is distributed across multi- ple heterogeneous systems, including cloud providers, observability platforms, and financial tools. These sources differ in schema, access patterns, and semantics, making it challenging to perform unified analysis and derive actionable insights. In this paper, we present a FinOps agent designed to operate over such heterogeneous data environments. Our approach inte- grates a GraphQL-based abstraction layer to unify access across data sources, enabling structured and consistent data retrieval. On top of this unified interface, we leverage large language models to translate natural language queries into executable GraphQL queries and to orchestrate multi-step analysis workflows. We demonstrate how this combination allows users to perform complex cost analysis and optimization tasks through natural lan- guage interactions, while maintaining alignment with the underly- ing data schemas. We further evaluate the system across multiple models and scenarios, focusing on the correctness of query genera- tion, execution reliability, and the quality of derived insights. Our results highlight both the effectiveness and the limitations of agentic approaches in real-world FinOps settings, emphasizing the importance of schema grounding and structured data access in improving reliability.",
+   "comment": "",
+   "score": 65,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "SemPipes: Optimizable Semantic Data Operators for Tabular Machine Learning Pipelines",
+   "link": "https://arxiv.org/abs/2602.05134",
+   "time": "2026-12-16 13:00",
+   "published_at": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2602.05134v2 Announce Type: replace-cross Abstract: Developing tabular machine learning (ML) pipelines is difficult because real-world pipelines combine heterogeneous data sources, feature engineering, and predictive modeling across many libraries. Recent large language model (LLM)-based approaches promise to automate ML engineering, but often provide limited developer control, incur high costs, and produce brittle or low-performing pipelines. We present SemPipes, which offers a novel programming model that integrates declarative, LLM-powered semantic data operators into tabular ML pipelines. Developers retain control over the pipeline while delegating selected data-centric operations to semantic operators configured with natural language instructions. Executing such semantic operators in ML pipelines poses challenges beyond traditional semantic query processing: per-tuple LLM invocation is prohibitively expensive, and inference should not depend on external LLM services. SemPipes addresses these challenges through operator-specific code synthesis. At training time, it generates reusable Python code conditioned on intermediate data, user instructions, and pipeline context; at inference time, the pipeline executes the synthesized code without invoking an LLM. SemPipes can further optimize operator implementations for a given pipeline through LLM-based mutations and tree-structured evolutionary search guided by end-to-end validation performance. Our evaluation across diverse data-centric tasks shows that SemPipes improves expert-written pipelines in ten of eleven cases, achieves robust optimization with inexpensive LLMs such as Google's Gemini-2.5-Flash, and provides performance competitive with specialized approaches. Our results suggest that semantic data operators provide a controlled and cost-efficient foundation for integrating LLMs into tabular ML pipeline development. We release SemPipes as an extension of the skrub library.",
+   "comment": "",
+   "score": 64,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Understand Once, Retrieve Many Times: SAADI for Single-Pass Retrieval of Distributed Evidence in Long Documents",
+   "link": "https://arxiv.org/abs/2612.23014",
+   "time": "2026-12-16 13:00",
+   "published_at": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23014v1 Announce Type: new Abstract: Long-document retrieval is challenging when relevant evidence is spread across distant passages or multiple hops especially under a limited retrieval budget. Single-pass top-k retrievers have predictable compute and latency at query time, whereas agentic systems pursue higher recall by reading a document over several steps. We move progressive document understanding to index time so that a single-pass top-k retriever can use it without query-time LLM calls or adaptive trajectories. SAADI(Stateful Accumulation of Document Information) builds a query-agnostic document state with one state-update call per chunk, using an active-entity memory and a hierarchical summary of the prefix. The original chunks remain the retrieval and evidence units. At query time, auxiliary memory and summary scores are fused with a sparse or dense base retriever in a single top-k pass. Index-time calls, including summary folds, are fixed before any query arrives and are at most 1.25 per chunk in the default configuration; per-call context grows only logarithmically with document length, and appended chunks extend the state without rebuilding it. Across four datasets and five retrievers, SAADI improves HR@10 over its base retriever by 0.3 to 12.4 points (1.1 to 4.0 under BM25), ranks first or second in 34 of 40 dataset-retriever-depth cells, and is ahead of agentic retrievers in 16 of 20 pairs at comparable average evidence exposure. Gains persist to 256K-token contexts and across evidence-hop counts. After a break-even number of queries per document, agentic query-time costs exceed SAADI's one-time construction cost. Ablations show that the entity-memory and summary signals each improve retrieval, and that fusing both is best in every setting. Thus document-level connections behind distributed and multi-hop evidence can be established once at index time, at a cost known before the first query.",
+   "comment": "",
+   "score": 53,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "CoRE: An Agentic Framework for Relational Schema Evolution",
+   "link": "https://arxiv.org/abs/2612.23517",
+   "time": "2026-12-16 13:00",
+   "published_at": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23517v1 Announce Type: new Abstract: When a new table arrives at a relational database (RDB), the system must determine whether to insert its rows into an existing relation, extend that relation with new attributes, or create a new relation. Schema correspondences can suggest related columns, but do not determine the role of the incoming rows or the structural changes needed to accommodate them. We formulate this task as incoming-table-driven RDB evolution and present CoRE, a hybrid agentic framework combining semantic profiling and relational candidate selection with joint database-level evolution reasoning. CoRE compiles the inferred transformation into an explicit proposal and assesses a before-and-after preview through deterministic structural checks and large language model (LLM)-based semantic plausibility assessment. Across 1,100 controlled cases spanning four database benchmarks, CoRE achieves the highest decision macro-F1, target-table accuracy, and proposal F1 among the evaluated methods, exceeding a single-shot LLM baseline by up to 27.9 percentage points in decision macro-F1. The source code and accompanying artifacts are available at https://github.com/RazeenLI/CoRE.git.",
+   "comment": "",
+   "score": 52,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Deep Latent State Propagation for Autoregressive Transformers",
+   "link": "https://arxiv.org/abs/2612.23076",
+   "time": "2026-12-16 13:00",
+   "published_at": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23076v1 Announce Type: new Abstract: We introduce Deep Latent State Propagation (DLSP), a doubled-width Prelude-Core-Coda autoregressive Transformer that passes a continuous latent state directly from near the output of one token to near the input of the next alongside causal self-attention. To train DLSP without distorting its sequential forward trajectory, we compare a parallel W-term Neumann backward solver (Neumann-4) and a batched exact reverse-time BPTT baseline (Reverse-BPTT) against an identical stateless control (NoState) across 35M and 125M models trained on 20B tokens. Carrying a latent state lowers pretraining perplexity by 10.5%-12.4%, carries that gain through instruction tuning, and improves 125M zero-shot accuracy by up to +1.28 pp at no additional per-token decode compute, at the cost of slower prompt prefill and per-step training. During initial constant-LR pretraining, higher token efficiency offsets solver overhead, requiring 13% fewer total training FLOPs to match NoState's Stage-0 loss and reaching wall-clock parity at 125M on RTX 5090 runs (1.04x projected on RTX 4090). Compared to exact Reverse-BPTT, Neumann-4 matches validation loss while running over 2x faster per full-context step (1.7x-1.9x end-to-end on packed runs) with less than half the peak memory. At inference, zero-retraining parallel Picard iteration accelerates single-prompt prefill by up to 20x. Finally, we discuss the alignment-monitoring risk posed by carrying continuous latent states across tokens outside the discrete text stream.",
+   "comment": "",
+   "score": 35,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
+   "link": "https://arxiv.org/abs/2612.23087",
+   "time": "2026-12-16 13:00",
+   "published_at": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23087v1 Announce Type: new Abstract: Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. However, we identify two barriers that limit naive weight autoencoders: (1) continuous dimensionality-reducing bottlenecks (2x latent reduction in FP16) hit an information-theoretic approx 3.01 dB Signal-to-Noise Ratio (SNR) ceiling because trained LLM weight tiles are locally near-white rather than low-pass like natural images; and (2) standard Conv2d/ConvTranspose2d codecs require hundreds of multiply-accumulate operations (MACs) per reconstructed weight, making dequantization far costlier than microscaling formats such as MXFP6. We propose 2D-TCAE (2D Transform-Coding Autoencoder), an asymmetric single-codec architecture shared across all target linear layers of an LLM. Offline, a depthwise-separable 2D Conv encoder (98.5 MACs/weight) predicts residual outlier-smoothing corrections around an orthogonal 4x4 Walsh--Hadamard backbone over 8x8 weight tiles (64 dimensions preserved), trained under Straight-Through Estimator (STE) quantization and variance-normalized NMSE loss. Online, a lightweight split-matrix nonlinear decoder combines grouped 1x1 convolutions, SiLU activation, a zero-MAC cross-group transpose shuffle, and the inverse 4x4 Hadamard transform in only 8.0 MACs/weight (of which 4.0 are multiply-free additions) using fewer than 5K codec parameters (4,784 trainable parameters) for the entire model. Across INT8 (8.25 BPW) and packed INT4 (4.25 BPW) regimes, 2D-TCAE bridges the gap between neural weight codecs and fast hardware-friendly quantization.",
+   "comment": "",
+   "score": 34,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Bundle Within, Hand Off Across: Decision Ownership for LLM Kernel Optimization",
+   "link": "https://arxiv.org/abs/2612.23217",
+   "time": "2026-12-16 13:00",
+   "published_at": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23217v1 Announce Type: new Abstract: LLM agents can now write GPU kernels, but each of their optimization steps is judged only by a single measured speedup, and the decisions of the optimization have no clear owners. Free-scope agents mix several changes in one edit, so it is unclear which change helped, and the edit history of every kernel is hard to read. Staged agents follow a preset order and cannot track a bottleneck that moves as the kernel is optimized. We propose decision ownership, which gives each of these decisions a clear owner. We implement this principle in MEAKO, Mixture of Expert Agents for Kernel Optimization. Tuning decisions are divided into optimization directions, and each direction belongs to one expert, which bundles the related changes within its direction into one edit, using its own profile filter, playbook, and private memory. Search decisions belong to an LLM router: at each step it reads the profiles and lineages of the candidate kernels, selects one from the dynamic pool, and hands it off across directions to the experts that address its measured bottleneck. A rule-based progress monitor controls the exploration mode. On KernelBench with an NVIDIA A100 GPU, under an evaluation protocol that closes known loopholes, MEAKO reaches a geometric mean speedup of 3.23x over PyTorch across all three levels, 1.28x to 1.54x that of existing agent frameworks, and it also leads them at equal cost.",
+   "comment": "",
+   "score": 33,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
+   "link": "https://arxiv.org/abs/2612.23219",
+   "time": "2026-12-16 13:00",
+   "published_at": "2026-12-16T05:00:00+00:00",
+   "summary": "arXiv:2612.23219v1 Announce Type: new Abstract: Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in which they are discovered. Existing LLM-based methods either orchestrate frozen, typically proprietary LLMs in multi-agent frameworks, accumulating experience in external memory rather than in model weights, or train a single agent with reinforcement learning driven solely by sparse trajectory-level rewards, which provide only coarse credit assignment over long-horizon interactions. We propose CoCo-Alpha, a continual co-evolving framework that formulates alpha mining as a long-horizon agentic task with partially observable Markov decision processes and trains a single LLM agent through interaction with the stock markets. CoCo-Alpha lets the agent analyze and summarize its own agent-market interaction histories into genuine structural alpha-skills and, conditioned on these alpha-skills, serve as its own teacher that provides token-level dense supervision through on-policy self-distillation (OPSD). Jointly optimized with group relative policy optimization (GRPO), the policy and the alpha-skill researcher share parameters and thus co-evolve, while the deployed agent requires no alpha-skill researcher, or external memory. On unseen test seeds in the CSI500 market, CoCo-Alpha-4B, trained from Qwen3-4B-Thinking, achieves an annualized excess return (AER) of 0.582 within the evolution window and retains an AER of 0.407 with an information ratio (IR) of 3.657 out of the window, where all single- and multi-agent baselines driven by frontier LLMs such as Kimi-K3 and DeepSeek-V4-Pro suffer negative AER and IR.",
+   "comment": "",
+   "score": 32,
+   "cached": true
   }
  ]
 }
