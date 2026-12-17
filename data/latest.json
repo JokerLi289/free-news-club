@@ -1,9 +1,9 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 07:11",
- "raw_total": 289,
+ "generated_at": "2026-12-17 08:30",
+ "raw_total": 259,
  "source_status": {
-  "华尔街见闻": "ok",
+  "华尔街见闻": "cached",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
@@ -83,72 +83,6 @@
    "summary": "arXiv:2612.23517v1 Announce Type: new Abstract: When a new table arrives at a relational database (RDB), the system must determine whether to insert its rows into an existing relation, extend that relation with new attributes, or create a new relation. Schema correspondences can suggest related columns, but do not determine the role of the incoming rows or the structural changes needed to accommodate them. We formulate this task as incoming-table-driven RDB evolution and present CoRE, a hybrid agentic framework combining semantic profiling and relational candidate selection with joint database-level evolution reasoning. CoRE compiles the inferred transformation into an explicit proposal and assesses a before-and-after preview through deterministic structural checks and large language model (LLM)-based semantic plausibility assessment. Across 1,100 controlled cases spanning four database benchmarks, CoRE achieves the highest decision macro-F1, target-table accuracy, and proposal F1 among the evaluated methods, exceeding a single-shot LLM baseline by up to 27.9 percentage points in decision macro-F1. The source code and accompanying artifacts are available at https://github.com/RazeenLI/CoRE.git.",
    "comment": "",
    "score": 56
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "芯片利好点燃美股，纳指涨近1.5%止住两连跌，美元大涨，黄金比特币双挫",
-   "link": "https://wallstreetcn.com/articles/3788231",
-   "time": "2026-12-17 06:24",
-   "published_at": "2026-12-16T22:24:02+00:00",
-   "summary": "半导体板块大幅走强，带动纳指和标普500指数创下近三周最大单日涨幅，结束此前连续两个交易日的下跌。 美股AI板块的股价都显著上涨，其中光网络板块领涨。 美光科技与苹果达成85亿美元合作协议，提振存储芯片板块；与此同时，据媒体报道，特朗普表示，愿意向中国出口更多芯片。两则消息推动费城半导体指数大涨6%，英伟达、AMD和博通等芯片股同步走高。 经济数据则呈现喜忧参半的局面。美国11月零售销售环比持平，",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "豆包首次下沉车端，赛豆能跑出AI造车第三条路吗？",
-   "link": "https://wallstreetcn.com/articles/3788254",
-   "time": "2026-12-16 19:34",
-   "published_at": "2026-12-16T11:34:22+00:00",
-   "summary": "作者 | 周智宇 12月16日，在2026火山引擎FORCE原动力大会上，火山引擎发布豆包座舱助手双擎版，首次将豆包大模型本体部署至车载端侧，同日完成座舱首秀的赛豆科技首款量产车AIVA ME7成为首搭车型。 此前豆包大模型装车量已超700万辆，但从特斯拉中国的云端对话，到10月上市的荣威家越07采用的“云端为主、端侧为辅”，核心推理都留在云端。纯云端省了车端芯片成本，却受困于唤醒词、弱网延迟和有",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "贝森特批评美联储缺乏前瞻性，暗示过度加息拖累美股",
-   "link": "https://wallstreetcn.com/articles/3788285",
-   "time": "2026-12-17 05:43",
-   "published_at": "2026-12-16T21:43:14+00:00",
-   "summary": "美国财政部长贝森特批评美联储在制定利率政策时缺乏前瞻性，并表示，市场对美联储过度加息的担忧，是近期美股遭遇抛售的原因之一。 当地时间周三，贝森特在迈阿密出席一场活动时表示， 汽车、住房等利率敏感型行业已开始显现放缓迹象，他希望美联储不要过度收紧货币政策，金融市场已经对此作出反应。 贝森特认为，近期美股下跌主要受到两大因素影响： 一是民主党在中期选举中获胜，引发投资者对未来加税和监管趋严的担忧；二是",
-   "comment": "",
-   "score": 51
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "报道：SpaceX联手博通研发AI芯片，目标2028年完成设计，台积电或负责代工",
-   "link": "https://wallstreetcn.com/articles/3788287",
-   "time": "2026-12-17 05:33",
-   "published_at": "2026-12-16T21:33:41+00:00",
-   "summary": "SpaceX正加快AI算力布局。 12月16日，据路透社报道， SpaceX正在与博通合作开发自研AI芯片，目标是在2028年完成设计，并计划交由台积电负责制造。 如果消息属实，这将标志着SpaceX在AI硬件领域进一步向上游延伸。 这一消息也为博通近期留下的一个市场悬念提供了线索。 华尔街见闻提及 ，12月9日博通财报电话会上， CEO陈福阳（Hock Tan）曾透露公司正在与美国五家领先的前沿",
-   "comment": "",
-   "score": 50
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率",
-   "link": "https://wallstreetcn.com/articles/3788276",
-   "time": "2026-12-16 23:50",
-   "published_at": "2026-12-16T15:50:39+00:00",
-   "summary": "美国杠杆贷款市场的议价权正在向债权人倾斜，融资环境收紧正加剧不同借款方之间的分化。 12月16日，据彭博报道，布鲁克菲尔德为收购澳大利亚管道配件供应商Reliance Worldwide筹集的13.5亿美元贷款，因投资者担忧其面临美国房地产市场疲软和盈利下滑，最终不得不下调发行价格，并增加多项债权人保护条款。类似情况也出现在ADT、Utz Brands等公司的融资交易中， 部分借款方正被迫接受更严",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "大摩：美光HBM明年初涨价或近100%，下一财年增长靠涨价而非放量",
-   "link": "https://wallstreetcn.com/articles/3788266",
-   "time": "2026-12-16 21:14",
-   "published_at": "2026-12-16T13:14:40+00:00",
-   "summary": "摩根士丹利预计，美光科技的HBM芯片价格将在明年初长期合同重谈后接近翻倍，并将这一重定价视为美光下一财年业绩的核心驱动力。 据摩根士丹利分析， 美光此前在内存市场行情大涨前已与客户签订多年期长约，导致2026年其HBM报价相对平稳，而其他内存产品价格则大幅上涨。随着这批合同即将迎来重谈，摩根士丹利预计本轮定价调整将推动美光HBM价格上涨约100% 。 这一预判对美光的营收结构具有直接影响。摩根士丹",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "学术",
@@ -490,6 +424,78 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -4
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "豆包首次下沉车端，赛豆能跑出AI造车第三条路吗？",
+   "link": "https://wallstreetcn.com/articles/3788254",
+   "time": "2026-12-16 19:34",
+   "published_at": "2026-12-16T11:34:22+00:00",
+   "summary": "作者 | 周智宇 12月16日，在2026火山引擎FORCE原动力大会上，火山引擎发布豆包座舱助手双擎版，首次将豆包大模型本体部署至车载端侧，同日完成座舱首秀的赛豆科技首款量产车AIVA ME7成为首搭车型。 此前豆包大模型装车量已超700万辆，但从特斯拉中国的云端对话，到10月上市的荣威家越07采用的“云端为主、端侧为辅”，核心推理都留在云端。纯云端省了车端芯片成本，却受困于唤醒词、弱网延迟和有",
+   "comment": "",
+   "score": 63,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "芯片利好点燃美股，纳指涨近1.5%止住两连跌，美元大涨，黄金比特币双挫",
+   "link": "https://wallstreetcn.com/articles/3788231",
+   "time": "2026-12-17 06:24",
+   "published_at": "2026-12-16T22:24:02+00:00",
+   "summary": "半导体板块大幅走强，带动纳指和标普500指数创下近三周最大单日涨幅，结束此前连续两个交易日的下跌。 美股AI板块的股价都显著上涨，其中光网络板块领涨。 美光科技与苹果达成85亿美元合作协议，提振存储芯片板块；与此同时，据媒体报道，特朗普表示，愿意向中国出口更多芯片。两则消息推动费城半导体指数大涨6%，英伟达、AMD和博通等芯片股同步走高。 经济数据则呈现喜忧参半的局面。美国11月零售销售环比持平，",
+   "comment": "",
+   "score": 54,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "贝森特批评美联储缺乏前瞻性，暗示过度加息拖累美股",
+   "link": "https://wallstreetcn.com/articles/3788285",
+   "time": "2026-12-17 05:43",
+   "published_at": "2026-12-16T21:43:14+00:00",
+   "summary": "美国财政部长贝森特批评美联储在制定利率政策时缺乏前瞻性，并表示，市场对美联储过度加息的担忧，是近期美股遭遇抛售的原因之一。 当地时间周三，贝森特在迈阿密出席一场活动时表示， 汽车、住房等利率敏感型行业已开始显现放缓迹象，他希望美联储不要过度收紧货币政策，金融市场已经对此作出反应。 贝森特认为，近期美股下跌主要受到两大因素影响： 一是民主党在中期选举中获胜，引发投资者对未来加税和监管趋严的担忧；二是",
+   "comment": "",
+   "score": 52,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "报道：SpaceX联手博通研发AI芯片，目标2028年完成设计，台积电或负责代工",
+   "link": "https://wallstreetcn.com/articles/3788287",
+   "time": "2026-12-17 05:33",
+   "published_at": "2026-12-16T21:33:41+00:00",
+   "summary": "SpaceX正加快AI算力布局。 12月16日，据路透社报道， SpaceX正在与博通合作开发自研AI芯片，目标是在2028年完成设计，并计划交由台积电负责制造。 如果消息属实，这将标志着SpaceX在AI硬件领域进一步向上游延伸。 这一消息也为博通近期留下的一个市场悬念提供了线索。 华尔街见闻提及 ，12月9日博通财报电话会上， CEO陈福阳（Hock Tan）曾透露公司正在与美国五家领先的前沿",
+   "comment": "",
+   "score": 51,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率",
+   "link": "https://wallstreetcn.com/articles/3788276",
+   "time": "2026-12-16 23:50",
+   "published_at": "2026-12-16T15:50:39+00:00",
+   "summary": "美国杠杆贷款市场的议价权正在向债权人倾斜，融资环境收紧正加剧不同借款方之间的分化。 12月16日，据彭博报道，布鲁克菲尔德为收购澳大利亚管道配件供应商Reliance Worldwide筹集的13.5亿美元贷款，因投资者担忧其面临美国房地产市场疲软和盈利下滑，最终不得不下调发行价格，并增加多项债权人保护条款。类似情况也出现在ADT、Utz Brands等公司的融资交易中， 部分借款方正被迫接受更严",
+   "comment": "",
+   "score": 50,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "大摩：美光HBM明年初涨价或近100%，下一财年增长靠涨价而非放量",
+   "link": "https://wallstreetcn.com/articles/3788266",
+   "time": "2026-12-16 21:14",
+   "published_at": "2026-12-16T13:14:40+00:00",
+   "summary": "摩根士丹利预计，美光科技的HBM芯片价格将在明年初长期合同重谈后接近翻倍，并将这一重定价视为美光下一财年业绩的核心驱动力。 据摩根士丹利分析， 美光此前在内存市场行情大涨前已与客户签订多年期长约，导致2026年其HBM报价相对平稳，而其他内存产品价格则大幅上涨。随着这批合同即将迎来重谈，摩根士丹利预计本轮定价调整将推动美光HBM价格上涨约100% 。 这一预判对美光的营收结构具有直接影响。摩根士丹",
+   "comment": "",
+   "score": 49,
+   "cached": true
   }
  ]
 }
