@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 03:12",
+ "generated_at": "2026-12-18 04:14",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -65,28 +65,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "无问芯穹发起 EvoInf 开源社区，四大国产芯片平台首日接入",
-   "link": "https://wallstreetcn.com/articles/3788339",
-   "time": "2026-12-17 18:43",
-   "published_at": "2026-12-17T10:43:36+00:00",
-   "summary": "12 月 17 日，无问芯穹发起开源社区 EvoInf，首批开源三个面向 AI 基础设施优化的 Agent 项目，并同步完成华为昇腾、沐曦、海光信息、摩尔线程四大国产芯片平台的 Day0 适配，即社区上线首日完成接入。 三个项目分别对应算力软件栈的不同层级。EvoKernel 面向底层算子优化，EvoInfer 面向完整推理链路的端到端优化，EvoEngine 面向特定模型与硬件定制专属推理引擎。",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美股强势逼空！纳指盘中暴涨近4%，英伟达领衔芯片股反攻，AI交易重新升温",
-   "link": "https://wallstreetcn.com/articles/3788375",
-   "time": "2026-12-18 03:03",
-   "published_at": "2026-12-17T19:03:58+00:00",
-   "summary": "美股科技股强势反攻，正在演变为一轮逼空行情。 继前一日芯片股带动市场反弹后，12月17日周四，美股涨势进一步扩大，盘中纳指涨近4%、标普500一度涨约3%、道指曾涨超1000点、涨逾2%。英伟达盘中涨幅超过10%，半导体板块成为领涨核心，科技巨头普遍走强。 这轮上涨并非单纯的超跌反弹。一方面，前期AI交易遭遇集中抛售，科技股仓位和市场情绪已经明显降温，芯片股重新走强触发空头回补；另一方面，市场重新",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%",
    "link": "https://wallstreetcn.com/articles/3788356",
    "time": "2026-12-17 21:36",
@@ -129,6 +107,17 @@
    "score": 54
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美股强势逼空！纳指盘中暴涨4%，英伟达领衔芯片股反攻，AI交易重新升温",
+   "link": "https://wallstreetcn.com/articles/3788375",
+   "time": "2026-12-18 03:03",
+   "published_at": "2026-12-17T19:03:58+00:00",
+   "summary": "美股科技股强势反攻，正在演变为一轮逼空行情。 继前一日芯片股带动市场反弹后，12月17日周四，美股涨势进一步扩大，盘中纳指涨幅曾达到4%，标普500一度涨约3%，道指曾涨超1000点、涨逾2%。英伟达盘中涨幅超过10%，半导体板块成为领涨核心，科技巨头普遍走强。 这轮上涨并非单纯的超跌反弹。一方面，前期AI交易遭遇集中抛售，科技股仓位和市场情绪已经明显降温，芯片股重新走强触发空头回补；另一方面，市",
+   "comment": "",
+   "score": 51
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -138,6 +127,17 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
    "score": 51
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
+   "link": "https://wallstreetcn.com/articles/3788373",
+   "time": "2026-12-18 02:13",
+   "published_at": "2026-12-17T18:13:08+00:00",
+   "summary": "欧洲央行内部对货币政策前景存在分歧——部分官员为进一步收紧政策保留空间，另一些人则倾向于暂停加息。这一分歧折射出中东冲突引发的能源价格冲击对通胀路径的持续影响，以及决策层在数据不确定性下的审慎立场。 据彭博援引知情人士透露， 尽管欧洲央行周四完成年内第三次加息，部分政策制定者认为2027年仍有可能采取进一步行动——理由是通胀回落至2%目标的进程慢于预期，而欧元区经济整体表现依然稳健。 知情人士表示",
+   "comment": "",
+   "score": 49
   },
   {
    "group": "学术",
@@ -250,17 +250,6 @@
    "score": 33
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "time": "2026-12-17 08:00",
-   "published_at": "2026-12-17T00:00:00+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 33
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.50: Apple, Apps, and AI",
@@ -274,8 +263,8 @@
   {
    "group": "AI与数据",
    "source": "Hugging Face",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "link": "https://huggingface.co/blog/smolswarm",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "time": "2026-12-17 08:00",
    "published_at": "2026-12-17T00:00:00+00:00",
    "summary": "",
@@ -294,6 +283,17 @@
    "score": 31
   },
   {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "link": "https://huggingface.co/blog/smolswarm",
+   "time": "2026-12-17 08:00",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 31
+  },
+  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
@@ -302,7 +302,18 @@
    "published_at": "2026-12-16T13:00:24+00:00",
    "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
    "comment": "",
-   "score": 26
+   "score": 25
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "My S&P 500 Price Target For 2027",
+   "link": "https://awealthofcommonsense.com/2026/12/my-sp-500-price-target-for-2027/",
+   "time": "2026-12-18 02:56",
+   "published_at": "2026-12-17T18:56:18+00:00",
+   "summary": "Will the stock market rise or fall in 2027? The post My S&P 500 Price Target For 2027 appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 24
   },
   {
    "group": "财经深度",
@@ -313,7 +324,7 @@
    "published_at": "2026-12-14T13:00:18+00:00",
    "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
    "comment": "",
-   "score": 24
+   "score": 23
   },
   {
    "group": "AI与数据",
@@ -325,17 +336,6 @@
    "summary": "EmbeddingGemma for Biomedicine",
    "comment": "",
    "score": 23
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "5 Questions About The Economy & The Fed",
-   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-   "time": "2026-12-12 05:30",
-   "published_at": "2026-12-11T21:30:14+00:00",
-   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 22
   },
   {
    "group": "AI与数据",
