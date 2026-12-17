@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 19:13",
+ "generated_at": "2026-12-17 20:17",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,17 +18,6 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "无问芯穹发起 EvoInf 开源社区，四大国产芯片平台首日接入",
-   "link": "https://wallstreetcn.com/articles/3788339",
-   "time": "2026-12-17 18:43",
-   "published_at": "2026-12-17T10:43:36+00:00",
-   "summary": "12 月 17 日，无问芯穹发起开源社区 EvoInf，首批开源三个面向 AI 基础设施优化的 Agent 项目，并同步完成华为昇腾、沐曦、海光信息、摩尔线程四大国产芯片平台的 Day0 适配，即社区上线首日完成接入。 三个项目分别对应算力软件栈的不同层级。EvoKernel 面向底层算子优化，EvoInfer 面向完整推理链路的端到端优化，EvoEngine 面向特定模型与硬件定制专属推理引擎。",
-   "comment": "",
-   "score": 74
-  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -63,6 +52,17 @@
    "score": 69
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "无问芯穹发起 EvoInf 开源社区，四大国产芯片平台首日接入",
+   "link": "https://wallstreetcn.com/articles/3788339",
+   "time": "2026-12-17 18:43",
+   "published_at": "2026-12-17T10:43:36+00:00",
+   "summary": "12 月 17 日，无问芯穹发起开源社区 EvoInf，首批开源三个面向 AI 基础设施优化的 Agent 项目，并同步完成华为昇腾、沐曦、海光信息、摩尔线程四大国产芯片平台的 Day0 适配，即社区上线首日完成接入。 三个项目分别对应算力软件栈的不同层级。EvoKernel 面向底层算子优化，EvoInfer 面向完整推理链路的端到端优化，EvoEngine 面向特定模型与硬件定制专属推理引擎。",
+   "comment": "",
+   "score": 67
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "A Composable Graph Index for Hybrid Vector Search",
@@ -76,13 +76,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "Anthropic携手Arm推进物理AI标准，AWS、甲骨文等参与",
-   "link": "https://wallstreetcn.com/articles/3788298",
-   "time": "2026-12-17 08:18",
-   "published_at": "2026-12-17T00:18:29+00:00",
-   "summary": "Anthropic与芯片架构巨头Arm正联手推动一项让AI智能体直接操控实体设备的软件标准，参与方涵盖英飞凌、恩智浦、优傲机器人、AWS及甲骨文。 据彭博12月17日报道，两家公司周三（12月16日）宣布，已共同开发 模型硬件标准（Model Hardware Standard，MHS） 。该标准由Anthropic于今年早些时候推出，旨在通过统一接口让AI智能体远程操控制造设备、实验室仪器乃至工",
+   "title": "美光财报今夜揭晓：利润预计增长逾700%，350亿美元回购授权受关注",
+   "link": "https://wallstreetcn.com/articles/3788341",
+   "time": "2026-12-17 19:32",
+   "published_at": "2026-12-17T11:32:28+00:00",
+   "summary": "美光科技将于今日美股收盘后（北京时间周五凌晨）公布第一财季业绩，市场预计其利润增幅将超过700%，但投资者对AI需求前景的分歧令股价承压，回购计划能否提振信心成为本次财报的关键看点。 据彭博汇总的分析师预期， 美光本财季营收预计同比增长356%，利润增幅更超过700%， 近期增长势头依然强劲。然而，华尔街对其后续增速的预期已大幅下调—— 分析师预计2027财年营收增速将降至109%，2028财年进",
    "comment": "",
-   "score": 64
+   "score": 61
   },
   {
    "group": "快讯",
@@ -93,7 +93,7 @@
    "published_at": "2026-12-17T09:43:12+00:00",
    "summary": "美股延续反弹势头，但债券市场承压、油价走高令市场情绪趋于复杂，投资者正等待美光科技财报及芯片出口审查动态，以判断人工智能交易能否真正企稳。 周四 ，美股盘前，纳指期货持续走高，现涨约2%，标普500指数期货涨1.24%，英伟达盘前涨幅扩大至逾5%。 美光科技涨近4%，公司盘后将发布业绩报告。 此前三星电子、苹果等科技巨头相继释放AI硬件需求强劲的积极信号，推动美股基准指数罕见实现连续两日上涨。 然",
    "comment": "",
-   "score": 61
+   "score": 54
   },
   {
    "group": "快讯",
@@ -104,7 +104,7 @@
    "published_at": "2026-12-17T08:30:12+00:00",
    "summary": "12月17日，A股全天冲高回落，主要指数涨跌互现，沪指窄幅震荡，创业板冲高回落，此前一度涨超1%，科创50整体承压。 消费电子、AI安全、量子技术、机器人等活跃，光电路交换机、光芯片、电路板等算力硬件盘中走强，核心标的方面，东山精密、沪电股份、生益电子、中际旭创、工业富联表现不俗。银行、地产、电力等陷入调整。值得注意的是，沪深300ETF华泰柏瑞（510300）尾盘爆量成交，今日成交额近67亿元。",
    "comment": "",
-   "score": 58
+   "score": 54
   },
   {
    "group": "学术",
@@ -129,17 +129,6 @@
    "score": 53
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "英伟达还能当多久的“AI央行”？",
-   "link": "https://wallstreetcn.com/articles/3788328",
-   "time": "2026-12-17 16:15",
-   "published_at": "2026-12-17T08:15:22+00:00",
-   "summary": "英伟达正在成为AI繁荣背后的另一种关键角色：不仅供应芯片，还通过股权投资、融资担保和资本支持，为整个AI生态系统提供资金。 但这套依靠资本持续输血的增长模式，正面临考验。随着市场情绪转向谨慎，新兴云计算公司（neoclouds）的融资压力不断加大，数据中心建设延期、融资渠道收紧等问题开始浮现。对于这家市值3万亿美元的芯片巨头而言，一个越来越现实的问题是：它还能在多大程度上充当AI产业的“最后贷款人",
-   "comment": "",
-   "score": 47
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks",
@@ -149,6 +138,17 @@
    "summary": "arXiv:2612.26405v1 Announce Type: new Abstract: Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems. Systems for in-database prescriptive analytics compile declarative optimization queries into Mixed-Integer Linear Programs (MILPs), whose solving often dominates query cost. Yet MILP solvers and recent Machine Learning (ML) heuristics struggle with large-scale problems and low-latency optimization requests. We introduce OPAQUE-Nets as a general framework for learned parametric query optimization of Prescriptive Analytics Queries (PAQs). A PAQ is an optimization query template whose instantiations generate a recurring workload of similar MILPs across data inputs and parameters. Our framework encodes MILPs as bipartite graphs and trains a constrained neural network: a graph neural network with a self-supervised loss and a novel polytope projection layer, scaled via incremental, distributed computation. At inference, each prediction yields a plan for an iterative search algorithm that finds close-to-optimal solutions early, with an eventual optimality guarantee. Compared to state-of-the-art ML heuristics, OPAQUE-Nets models are easier to train and handle over an order of magnitude more variables and constraints than previously shown, while achieving a ~2.4x to ~51x smaller optimality gap over time than the Gurobi solver.",
    "comment": "",
    "score": 46
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达还能当多久的“AI央行”？",
+   "link": "https://wallstreetcn.com/articles/3788328",
+   "time": "2026-12-17 16:15",
+   "published_at": "2026-12-17T08:15:22+00:00",
+   "summary": "英伟达正在成为AI繁荣背后的另一种关键角色：不仅供应芯片，还通过股权投资、融资担保和资本支持，为整个AI生态系统提供资金。 但这套依靠资本持续输血的增长模式，正面临考验。随着市场情绪转向谨慎，新兴云计算公司（neoclouds）的融资压力不断加大，数据中心建设延期、融资渠道收紧等问题开始浮现。对于这家市值3万亿美元的芯片巨头而言，一个越来越现实的问题是：它还能在多大程度上充当AI产业的“最后贷款人",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "学术",
