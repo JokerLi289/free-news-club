@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 21:15",
+ "generated_at": "2026-12-17 22:14",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -65,13 +65,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%",
+   "link": "https://wallstreetcn.com/articles/3788356",
+   "time": "2026-12-17 21:36",
+   "published_at": "2026-12-17T13:36:23+00:00",
+   "summary": "欧洲央行继续收紧货币政策，中东冲突引发的能源价格上涨，正使欧元区通胀回归目标的进程变得更加漫长。 周四，欧洲央行宣布加息25个基点，这是年内第三次加息。中东战争持续推高能源价格，成为推动本轮紧缩的核心因素。尽管通胀前景较此前有所改善，但欧洲央行预计，通胀回归2%的政策目标仍需数年时间，市场则已开始押注2027年进一步加息。 此次决议完全符合市场预期。存款便利利率升至2.75%，主要再融资利率升至2",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "无问芯穹发起 EvoInf 开源社区，四大国产芯片平台首日接入",
    "link": "https://wallstreetcn.com/articles/3788339",
    "time": "2026-12-17 18:43",
    "published_at": "2026-12-17T10:43:36+00:00",
    "summary": "12 月 17 日，无问芯穹发起开源社区 EvoInf，首批开源三个面向 AI 基础设施优化的 Agent 项目，并同步完成华为昇腾、沐曦、海光信息、摩尔线程四大国产芯片平台的 Day0 适配，即社区上线首日完成接入。 三个项目分别对应算力软件栈的不同层级。EvoKernel 面向底层算子优化，EvoInfer 面向完整推理链路的端到端优化，EvoEngine 面向特定模型与硬件定制专属推理引擎。",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "快讯",
@@ -82,7 +93,7 @@
    "published_at": "2026-12-17T12:35:23+00:00",
    "summary": "市场押注落空，英国央行却没有真正关上加息大门。 当地时间周四， 英国央行意外决定维持基准利率在4%不变，以5比4的微弱多数否决了加息25个基点至4.25%的提议 。此前， 市场定价显示本次会议加息的概率约为80%，多数经济学家也预计英国央行将再次加息。 更值得关注的是，英国央行在维持利率不变的同时调整了政策指引，删除了此前有关货币政策“不遵循预设路径”的表述， 并新增“最早在明年2月进一步加息是可",
    "comment": "",
-   "score": 64
+   "score": 62
   },
   {
    "group": "快讯",
@@ -93,7 +104,7 @@
    "published_at": "2026-12-17T11:32:28+00:00",
    "summary": "美光科技将于今日美股收盘后（北京时间周五凌晨）公布第一财季业绩，市场预计其利润增幅将超过700%，但投资者对AI需求前景的分歧令股价承压，回购计划能否提振信心成为本次财报的关键看点。 据彭博汇总的分析师预期， 美光本财季营收预计同比增长356%，利润增幅更超过700%， 近期增长势头依然强劲。然而，华尔街对其后续增速的预期已大幅下调—— 分析师预计2027财年营收增速将降至109%，2028财年进",
    "comment": "",
-   "score": 59
+   "score": 57
   },
   {
    "group": "快讯",
@@ -103,17 +114,6 @@
    "time": "2026-12-17 17:43",
    "published_at": "2026-12-17T09:43:12+00:00",
    "summary": "美股延续反弹势头，但债券市场承压、油价走高令市场情绪趋于复杂，投资者正等待美光科技财报及芯片出口审查动态，以判断人工智能交易能否真正企稳。 周四 ，美股盘前，纳指期货持续走高，现涨约2%，标普500指数期货涨1.24%，英伟达盘前涨幅扩大至逾5%。 美光科技涨近4%，公司盘后将发布业绩报告。 此前三星电子、苹果等科技巨头相继释放AI硬件需求强劲的积极信号，推动美股基准指数罕见实现连续两日上涨。 然",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板冲高回落，消费电子、网络安全走强，恒指、恒科指齐跌，AI大模型反弹、MINIMAX涨超5%",
-   "link": "https://wallstreetcn.com/articles/3788306",
-   "time": "2026-12-17 16:30",
-   "published_at": "2026-12-17T08:30:12+00:00",
-   "summary": "12月17日，A股全天冲高回落，主要指数涨跌互现，沪指窄幅震荡，创业板冲高回落，此前一度涨超1%，科创50整体承压。 消费电子、AI安全、量子技术、机器人等活跃，光电路交换机、光芯片、电路板等算力硬件盘中走强，核心标的方面，东山精密、沪电股份、生益电子、中际旭创、工业富联表现不俗。银行、地产、电力等陷入调整。值得注意的是，沪深300ETF华泰柏瑞（510300）尾盘爆量成交，今日成交额近67亿元。",
    "comment": "",
    "score": 54
   },
@@ -137,7 +137,7 @@
    "published_at": "2026-12-17T02:22:56+00:00",
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
-   "score": 53
+   "score": 52
   },
   {
    "group": "学术",
@@ -149,6 +149,17 @@
    "summary": "arXiv:2612.26405v1 Announce Type: new Abstract: Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems. Systems for in-database prescriptive analytics compile declarative optimization queries into Mixed-Integer Linear Programs (MILPs), whose solving often dominates query cost. Yet MILP solvers and recent Machine Learning (ML) heuristics struggle with large-scale problems and low-latency optimization requests. We introduce OPAQUE-Nets as a general framework for learned parametric query optimization of Prescriptive Analytics Queries (PAQs). A PAQ is an optimization query template whose instantiations generate a recurring workload of similar MILPs across data inputs and parameters. Our framework encodes MILPs as bipartite graphs and trains a constrained neural network: a graph neural network with a self-supervised loss and a novel polytope projection layer, scaled via incremental, distributed computation. At inference, each prediction yields a plan for an iterative search algorithm that finds close-to-optimal solutions early, with an eventual optimality guarantee. Compared to state-of-the-art ML heuristics, OPAQUE-Nets models are easier to train and handle over an order of magnitude more variables and constraints than previously shown, while achieving a ~2.4x to ~51x smaller optimality gap over time than the Gurobi solver.",
    "comment": "",
    "score": 46
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "How LangChain Runs Its Own AI Agents — Harrison Chase & Julia Schottenstein",
+   "link": "https://latent.space/p/langchain-agents/",
+   "time": "2026-12-17 22:07",
+   "published_at": "2026-12-17T14:07:52+00:00",
+   "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "学术",
@@ -228,17 +239,6 @@
    "score": 34
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-   "link": "https://latent.space/p/harbor/",
-   "time": "2026-12-16 05:51",
-   "published_at": "2026-12-15T21:51:03+00:00",
-   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-   "comment": "",
-   "score": 33
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.50: Apple, Apps, and AI",
@@ -250,6 +250,17 @@
    "score": 32
   },
   {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "link": "https://latent.space/p/harbor/",
+   "time": "2026-12-16 05:51",
+   "published_at": "2026-12-15T21:51:03+00:00",
+   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+   "comment": "",
+   "score": 32
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
@@ -257,17 +268,6 @@
    "time": "2026-12-11 19:00",
    "published_at": "2026-12-11T11:00:00+00:00",
    "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
-   "comment": "",
-   "score": 31
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-   "time": "2026-12-12 12:30",
-   "published_at": "2026-12-12T04:30:34+00:00",
-   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
    "comment": "",
    "score": 31
   },
