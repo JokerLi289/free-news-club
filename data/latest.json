@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 18:13",
+ "generated_at": "2026-12-17 19:13",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -21,13 +21,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "无问芯穹发起 EvoInf 开源社区，四大国产芯片平台首日接入",
+   "link": "https://wallstreetcn.com/articles/3788339",
+   "time": "2026-12-17 18:43",
+   "published_at": "2026-12-17T10:43:36+00:00",
+   "summary": "12 月 17 日，无问芯穹发起开源社区 EvoInf，首批开源三个面向 AI 基础设施优化的 Agent 项目，并同步完成华为昇腾、沐曦、海光信息、摩尔线程四大国产芯片平台的 Day0 适配，即社区上线首日完成接入。 三个项目分别对应算力软件栈的不同层级。EvoKernel 面向底层算子优化，EvoInfer 面向完整推理链路的端到端优化，EvoEngine 面向特定模型与硬件定制专属推理引擎。",
+   "comment": "",
+   "score": 74
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "12月加息后表态汇总！美联储高官“鹰气逼人”，鸽派表态只剩副主席鲍曼",
    "link": "https://wallstreetcn.com/articles/3788320",
    "time": "2026-12-17 14:30",
    "published_at": "2026-12-17T06:30:39+00:00",
    "summary": "12月FOMC会议落幕后，美联储官员的公开表态整体延续鹰派基调，多数人明确支持明年继续加息，与会后新闻发布会上主席沃什释放的信号一脉相承。 市场对1月加息的定价概率已升至80%以上，终端利率预期锚定在明年夏季约4.6%的水平。 据追风交易台消息，德意志银行研究团队在12月16日研报中称，在此轮表态潮中， 鹰派阵营的核心论点高度集中 ：通胀距2%目标仍远，AI相关需求持续推升价格压力，关税风险构成新",
    "comment": "",
-   "score": 75
+   "score": 74
   },
   {
    "group": "学术",
@@ -65,17 +76,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美光财报前夕，纳指期货涨2%，英伟达盘前涨幅扩大至5%，油价上涨令美债承压",
-   "link": "https://wallstreetcn.com/articles/3788332",
-   "time": "2026-12-17 17:43",
-   "published_at": "2026-12-17T09:43:12+00:00",
-   "summary": "美股延续反弹势头，但债券市场承压、油价走高令市场情绪趋于复杂，投资者正等待美光科技财报及芯片出口审查动态，以判断人工智能交易能否真正企稳。 周四 ，美股盘前，纳指期货持续走高，现涨约2%，标普500指数期货涨1.24%，英伟达盘前涨幅扩大至逾5%。 美光科技涨近4%，公司盘后将发布业绩报告。 此前三星电子、苹果等科技巨头相继释放AI硬件需求强劲的积极信号，推动美股基准指数罕见实现连续两日上涨。 然",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "Anthropic携手Arm推进物理AI标准，AWS、甲骨文等参与",
    "link": "https://wallstreetcn.com/articles/3788298",
    "time": "2026-12-17 08:18",
@@ -87,13 +87,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美光财报前夕，纳指期货涨2%，英伟达盘前涨幅扩大至5%，油价上涨令美债承压",
+   "link": "https://wallstreetcn.com/articles/3788332",
+   "time": "2026-12-17 17:43",
+   "published_at": "2026-12-17T09:43:12+00:00",
+   "summary": "美股延续反弹势头，但债券市场承压、油价走高令市场情绪趋于复杂，投资者正等待美光科技财报及芯片出口审查动态，以判断人工智能交易能否真正企稳。 周四 ，美股盘前，纳指期货持续走高，现涨约2%，标普500指数期货涨1.24%，英伟达盘前涨幅扩大至逾5%。 美光科技涨近4%，公司盘后将发布业绩报告。 此前三星电子、苹果等科技巨头相继释放AI硬件需求强劲的积极信号，推动美股基准指数罕见实现连续两日上涨。 然",
+   "comment": "",
+   "score": 61
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "创业板冲高回落，消费电子、网络安全走强，恒指、恒科指齐跌，AI大模型反弹、MINIMAX涨超5%",
    "link": "https://wallstreetcn.com/articles/3788306",
    "time": "2026-12-17 16:30",
    "published_at": "2026-12-17T08:30:12+00:00",
    "summary": "12月17日，A股全天冲高回落，主要指数涨跌互现，沪指窄幅震荡，创业板冲高回落，此前一度涨超1%，科创50整体承压。 消费电子、AI安全、量子技术、机器人等活跃，光电路交换机、光芯片、电路板等算力硬件盘中走强，核心标的方面，东山精密、沪电股份、生益电子、中际旭创、工业富联表现不俗。银行、地产、电力等陷入调整。值得注意的是，沪深300ETF华泰柏瑞（510300）尾盘爆量成交，今日成交额近67亿元。",
    "comment": "",
-   "score": 61
+   "score": 58
   },
   {
    "group": "学术",
@@ -125,17 +136,6 @@
    "time": "2026-12-17 16:15",
    "published_at": "2026-12-17T08:15:22+00:00",
    "summary": "英伟达正在成为AI繁荣背后的另一种关键角色：不仅供应芯片，还通过股权投资、融资担保和资本支持，为整个AI生态系统提供资金。 但这套依靠资本持续输血的增长模式，正面临考验。随着市场情绪转向谨慎，新兴云计算公司（neoclouds）的融资压力不断加大，数据中心建设延期、融资渠道收紧等问题开始浮现。对于这家市值3万亿美元的芯片巨头而言，一个越来越现实的问题是：它还能在多大程度上充当AI产业的“最后贷款人",
-   "comment": "",
-   "score": 50
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "SpaceX联手博通研发AI芯片？马斯克否认",
-   "link": "https://wallstreetcn.com/articles/3788287",
-   "time": "2026-12-17 15:21",
-   "published_at": "2026-12-17T07:21:48+00:00",
-   "summary": "SpaceX正加快AI算力布局，但一项潜在芯片合作遭到马斯克否认。 12月16日，据路透社报道， SpaceX正在与博通合作开发自研AI芯片，目标是在2028年完成设计，并计划交由台积电负责制造。 不过，这一消息随后遭到马斯克否认。12月17日， 马斯克在社交平台X上直接回应路透社的报道，称“Not true”（不属实）。 华尔街见闻提及 ，12月9日博通财报电话会上， CEO陈福阳（Hock T",
    "comment": "",
    "score": 47
   },
@@ -171,6 +171,17 @@
    "summary": "arXiv:2612.25446v1 Announce Type: new Abstract: Reliable connectivity for connected vehicles and autonomous robots depends on understanding how surrounding geometry and motion affect wireless propagation. Radar and LiDAR provide complementary observations of these conditions, yet incorporating their information into wireless inference remains challenging: independently pretrained communication and sensing encoders produce representations with different physical meanings, spatial structures, and feature statistics. We propose ISACMoE, a multimodal architecture that integrates these heterogeneous pretrained models through a compact trainable interface while keeping their backbones frozen. The central contribution is to separate modality-specific adaptation from communication- directed fusion. Dedicated residual experts adapt each modality before interaction, while channel state information (CSI) serves as the reference for selectively retrieving and incorporating sensing evidence. This design preserves modality-specific processing and produces a common communication representation for channel estimation, direction-sector prediction, and angular inference. We evaluate ISACMoE on Multimodal-Wireless, which couples synchronized sensing observations with ray-traced wireless channels in simulated vehicular environments. Using CSI, temporal Radar observations, and LiDAR point clouds, the proposed interface improves in-distribution channel and direction-sector inference over shared adaptation, with the clearest benefits in LiDAR- containing configurations. Frozen-representation probes further demonstrate its utility for angular estimation. Our experimental results establish a practical foundation for reusing pretrained sensing and wireless models in communication-aware perception, opening a path toward environment-assisted beam management and channel inference for connected vehicles, autonomous robots, and industrial wireless networks.",
    "comment": "",
    "score": 37
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+   "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+   "time": "2026-12-17 19:00",
+   "published_at": "2026-12-17T11:00:00+00:00",
+   "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "财经深度",
@@ -228,17 +239,6 @@
    "score": 34
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.50: Apple, Apps, and AI",
-   "link": "https://stratechery.com/2026/apple-apps-and-ai/",
-   "time": "2026-12-12 02:00",
-   "published_at": "2026-12-11T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
-   "comment": "",
-   "score": 33
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
@@ -252,13 +252,24 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
+   "title": "2026.50: Apple, Apps, and AI",
+   "link": "https://stratechery.com/2026/apple-apps-and-ai/",
+   "time": "2026-12-12 02:00",
+   "published_at": "2026-12-11T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+   "comment": "",
+   "score": 32
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
    "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
    "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
    "time": "2026-12-11 19:00",
    "published_at": "2026-12-11T11:00:00+00:00",
    "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
    "comment": "",
-   "score": 32
+   "score": 31
   },
   {
    "group": "AI与数据",
@@ -270,17 +281,6 @@
    "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
    "comment": "",
    "score": 31
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "Skydive, The Transition Period, Claude Widgets",
-   "link": "https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/",
-   "time": "2026-12-16 19:00",
-   "published_at": "2026-12-16T11:00:00+00:00",
-   "summary": "Skydive is impressive, but less important than it seems; Claude Widgets is more impressive strategically, and an embarrassment for Apple.",
-   "comment": "",
-   "score": 24
   },
   {
    "group": "财经深度",
