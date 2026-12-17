@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 10:18",
+ "generated_at": "2026-12-17 11:15",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -49,7 +49,7 @@
    "published_at": "2026-12-17T00:18:29+00:00",
    "summary": "Anthropic与芯片架构巨头Arm正联手推动一项让AI智能体直接操控实体设备的软件标准，参与方涵盖英飞凌、恩智浦、优傲机器人、AWS及甲骨文。 据彭博12月17日报道，两家公司周三（12月16日）宣布，已共同开发 模型硬件标准（Model Hardware Standard，MHS） 。该标准由Anthropic于今年早些时候推出，旨在通过统一接口让AI智能体远程操控制造设备、实验室仪器乃至工",
    "comment": "",
-   "score": 67
+   "score": 65
   },
   {
    "group": "学术",
@@ -98,6 +98,17 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美国楼市告警！第二大开发商财报暴雷、利润暴跌，CEO预警“四季度正在恶化”",
+   "link": "https://wallstreetcn.com/articles/3788304",
+   "time": "2026-12-17 10:37",
+   "published_at": "2026-12-17T02:37:02+00:00",
+   "summary": "美国住宅市场正发出自金融危机以来最强烈的警报信号。 全美第二大住宅开发商Lennar周四公布的第四季度财报大幅逊于预期，季度净利润较去年同期暴跌97%，公司股价盘后随即重挫8.3%。与此同时，美国全国住宅建筑商协会（NAHB）信心指数跌至15年低点，行业整体陷入停滞。CEO Stuart Miller在财报声明中直言， \"四季度市场持续出现实质性恶化\"，并警告2027年前景高度不确定。 这一系列数",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变",
    "link": "https://wallstreetcn.com/articles/3788292",
    "time": "2026-12-17 07:09",
@@ -105,6 +116,28 @@
    "summary": "美联储理事、金融监管副主席鲍曼表示，控制由能源冲击与AI热潮引发的持续性通胀仍是她的首要任务。 12月16日周三，美国纽约举行的耶鲁CEO峰会上，美联储理事鲍曼（Michelle Bowman）指出， 若近期能源价格的跌势得以延续，且AI基础设施建设的狂热势头出现放缓，将可能改变她对明年利率路径的评估。 不过鲍曼警告称， AI数据中心复杂的循环融资模式及潜在的信用紧缩，不仅可能抑制经济增长与通胀，",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+   "link": "https://latent.space/p/dyno/",
+   "time": "2026-12-17 10:22",
+   "published_at": "2026-12-17T02:22:56+00:00",
+   "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "创业板涨超1%，算力硬件活跃，AI可穿戴设备爆发，恒科指低开高走盘中翻红，AI大模型反弹",
+   "link": "https://wallstreetcn.com/articles/3788306",
+   "time": "2026-12-17 10:07",
+   "published_at": "2026-12-17T02:07:53+00:00",
+   "summary": "12月17日，A股早盘集体高开，三大股指盘初上涨，创业板一度涨超1%，AI可穿戴设备、AI安全、量子技术等概念股拉升，光电路交换机、光芯片、电路板等算力硬件普遍活跃，生物科技、消费电子、海运等板块走强，银行、地产、电力等陷入调整。 港股低开低走，恒指、恒科指早盘维持跌势，权重科网股普遍下跌，联想集团逆势涨4%。光纤、芯片半导体等科技股反弹，中际旭创涨超4%。AI大模型股拉升，MINIMAX涨7%。",
+   "comment": "",
+   "score": 53
   },
   {
    "group": "快讯",
@@ -115,7 +148,7 @@
    "published_at": "2026-12-17T00:58:15+00:00",
    "summary": "受AI交易受挫及经济增长担忧冲击，全球股市正处于抹去2026年全年涨幅的边缘。从美国到亚洲和欧洲，金融市场均出现剧烈波动，几个月前因AI盈利前景乐观而逼近历史新高的涨势已急转直下。 12月16日，据彭博报道， MSCI全球指数目前年内仅微涨0.5%，而在今年8月触及高点时，该指数一度飙升14% 。 截至周三美股收盘，尽管美国标普500指数涨超1%、止住两连跌，但 年内涨幅已收窄至不足2%，正走向2",
    "comment": "",
-   "score": 49
+   "score": 47
   },
   {
    "group": "快讯",
@@ -125,28 +158,6 @@
    "time": "2026-12-17 05:43",
    "published_at": "2026-12-16T21:43:14+00:00",
    "summary": "美国财政部长贝森特批评美联储在制定利率政策时缺乏前瞻性，并表示，市场对美联储过度加息的担忧，是近期美股遭遇抛售的原因之一。 当地时间周三，贝森特在迈阿密出席一场活动时表示， 汽车、住房等利率敏感型行业已开始显现放缓迹象，他希望美联储不要过度收紧货币政策，金融市场已经对此作出反应。 贝森特认为，近期美股下跌主要受到两大因素影响： 一是民主党在中期选举中获胜，引发投资者对未来加税和监管趋严的担忧；二是",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "报道：SpaceX联手博通研发AI芯片，目标2028年完成设计，台积电或负责代工",
-   "link": "https://wallstreetcn.com/articles/3788287",
-   "time": "2026-12-17 05:33",
-   "published_at": "2026-12-16T21:33:41+00:00",
-   "summary": "SpaceX正加快AI算力布局。 12月16日，据路透社报道， SpaceX正在与博通合作开发自研AI芯片，目标是在2028年完成设计，并计划交由台积电负责制造。 如果消息属实，这将标志着SpaceX在AI硬件领域进一步向上游延伸。 这一消息也为博通近期留下的一个市场悬念提供了线索。 华尔街见闻提及 ，12月9日博通财报电话会上， CEO陈福阳（Hock Tan）曾透露公司正在与美国五家领先的前沿",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国杠杆贷款市场分化：弱资质企业折价融资，热门并购贷却能压低利率",
-   "link": "https://wallstreetcn.com/articles/3788276",
-   "time": "2026-12-16 23:50",
-   "published_at": "2026-12-16T15:50:39+00:00",
-   "summary": "美国杠杆贷款市场的议价权正在向债权人倾斜，融资环境收紧正加剧不同借款方之间的分化。 12月16日，据彭博报道，布鲁克菲尔德为收购澳大利亚管道配件供应商Reliance Worldwide筹集的13.5亿美元贷款，因投资者担忧其面临美国房地产市场疲软和盈利下滑，最终不得不下调发行价格，并增加多项债权人保护条款。类似情况也出现在ADT、Utz Brands等公司的融资交易中， 部分借款方正被迫接受更严",
    "comment": "",
    "score": 44
   },
@@ -173,17 +184,6 @@
    "score": 36
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-   "link": "https://latent.space/p/harbor/",
-   "time": "2026-12-16 05:51",
-   "published_at": "2026-12-15T21:51:03+00:00",
-   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-   "comment": "",
-   "score": 35
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
@@ -197,11 +197,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
-   "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
-   "time": "2026-12-16 13:10",
-   "published_at": "2026-12-16T05:10:37+00:00",
-   "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "link": "https://latent.space/p/harbor/",
+   "time": "2026-12-16 05:51",
+   "published_at": "2026-12-15T21:51:03+00:00",
+   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
    "comment": "",
    "score": 34
   },
@@ -252,11 +252,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
-   "link": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/",
-   "time": "2026-12-12 12:30",
-   "published_at": "2026-12-12T04:30:34+00:00",
-   "summary": "December 11, 2026 — When is it worth giving Codex the whole day? OpenAI’s kernel benchmark makes a good case.",
+   "title": "[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+   "link": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/",
+   "time": "2026-12-16 13:10",
+   "published_at": "2026-12-16T05:10:37+00:00",
+   "summary": "December 15, 2026 — Four documents in 20 minutes. What happens if you leave a few pieces out?",
    "comment": "",
    "score": 33
   },
