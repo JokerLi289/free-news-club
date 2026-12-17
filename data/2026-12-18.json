@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 01:11",
+ "generated_at": "2026-12-18 02:14",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -76,6 +76,17 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
+   "link": "https://wallstreetcn.com/articles/3788373",
+   "time": "2026-12-18 02:13",
+   "published_at": "2026-12-17T18:13:08+00:00",
+   "summary": "欧洲央行内部对货币政策前景存在分歧——部分官员为进一步收紧政策保留空间，另一些人则倾向于暂停加息。这一分歧折射出中东冲突引发的能源价格冲击对通胀路径的持续影响，以及决策层在数据不确定性下的审慎立场。 据彭博援引知情人士透露， 尽管欧洲央行周四完成年内第三次加息，部分政策制定者认为2027年仍有可能采取进一步行动——理由是通胀回落至2%目标的进程慢于预期，而欧元区经济整体表现依然稳健。 知情人士表示",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%",
    "link": "https://wallstreetcn.com/articles/3788356",
    "time": "2026-12-17 21:36",
@@ -140,17 +151,6 @@
    "score": 46
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美光溢价20%入股！Wolfspeed获6亿美元战略合作，携手布局HBM先进封装，盘前暴涨37%",
-   "link": "https://wallstreetcn.com/articles/3788359",
-   "time": "2026-12-17 23:10",
-   "published_at": "2026-12-17T15:10:08+00:00",
-   "summary": "全球碳化硅（SiC）巨头Wolfspeed迎来美光战略入股，在加速切入AI芯片先进封装市场的同时，有望大幅减轻债务负担。 当地时间12月17日， Wolfspeed与美光科技联合宣布达成总价值6亿美元的战略合作协议，其中包括美光以20%的溢价对Wolfspeed进行2亿美元股权投资，剩余4亿美元来自联合开发协议及厂房租赁安排。 双方将共同推进下一代半导体技术研发，加速AI数据中心技术创新，并强化美",
-   "comment": "",
-   "score": 45
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position",
@@ -191,17 +191,6 @@
    "time": "2026-12-17 23:00",
    "published_at": "2026-12-17T15:00:00+00:00",
    "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "time": "2026-12-17 08:00",
-   "published_at": "2026-12-17T00:00:00+00:00",
-   "summary": "",
    "comment": "",
    "score": 34
   },
@@ -263,8 +252,8 @@
   {
    "group": "AI与数据",
    "source": "Hugging Face",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "link": "https://huggingface.co/blog/smolswarm",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "time": "2026-12-17 08:00",
    "published_at": "2026-12-17T00:00:00+00:00",
    "summary": "",
@@ -279,6 +268,17 @@
    "time": "2026-12-12 02:00",
    "published_at": "2026-12-11T18:00:00+00:00",
    "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+   "comment": "",
+   "score": 32
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "SmolSwarm: learning to collaborate through self-distillation",
+   "link": "https://huggingface.co/blog/smolswarm",
+   "time": "2026-12-17 08:00",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "summary": "",
    "comment": "",
    "score": 32
   },
@@ -318,11 +318,11 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "What artists taught us about creative tools in 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "time": "2026-12-17 22:00",
-   "published_at": "2026-12-17T14:00:00+00:00",
-   "summary": "Scrolling collage of various artistic works",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "time": "2026-12-18 01:00",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "summary": "EmbeddingGemma for Biomedicine",
    "comment": "",
    "score": 23
   },
@@ -340,13 +340,13 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "How scientists really use AI, according to new data",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "time": "2026-12-15 23:00",
-   "published_at": "2026-12-15T15:00:00+00:00",
-   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
+   "title": "What artists taught us about creative tools in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "time": "2026-12-17 22:00",
+   "published_at": "2026-12-17T14:00:00+00:00",
+   "summary": "Scrolling collage of various artistic works",
    "comment": "",
-   "score": 20
+   "score": 22
   },
   {
    "group": "快讯",
