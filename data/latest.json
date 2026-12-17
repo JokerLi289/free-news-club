@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 09:14",
+ "generated_at": "2026-12-17 10:18",
  "raw_total": 289,
  "source_status": {
   "华尔街见闻": "ok",
@@ -49,7 +49,7 @@
    "published_at": "2026-12-17T00:18:29+00:00",
    "summary": "Anthropic与芯片架构巨头Arm正联手推动一项让AI智能体直接操控实体设备的软件标准，参与方涵盖英飞凌、恩智浦、优傲机器人、AWS及甲骨文。 据彭博12月17日报道，两家公司周三（12月16日）宣布，已共同开发 模型硬件标准（Model Hardware Standard，MHS） 。该标准由Anthropic于今年早些时候推出，旨在通过统一接口让AI智能体远程操控制造设备、实验室仪器乃至工",
    "comment": "",
-   "score": 72
+   "score": 67
   },
   {
    "group": "学术",
@@ -85,17 +85,6 @@
    "score": 62
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变",
-   "link": "https://wallstreetcn.com/articles/3788292",
-   "time": "2026-12-17 07:09",
-   "published_at": "2026-12-16T23:09:55+00:00",
-   "summary": "美联储理事、金融监管副主席鲍曼表示，控制由能源冲击与AI热潮引发的持续性通胀仍是她的首要任务。 12月16日周三，美国纽约举行的耶鲁CEO峰会上，美联储理事鲍曼（Michelle Bowman）指出， 若近期能源价格的跌势得以延续，且AI基础设施建设的狂热势头出现放缓，将可能改变她对明年利率路径的评估。 不过鲍曼警告称， AI数据中心复杂的循环融资模式及潜在的信用紧缩，不仅可能抑制经济增长与通胀，",
-   "comment": "",
-   "score": 57
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "CoRE: An Agentic Framework for Relational Schema Evolution",
@@ -109,13 +98,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "鸽派来了！美联储副主席：紧盯能源跌势与AI基建放缓，明年利率路径或生变",
+   "link": "https://wallstreetcn.com/articles/3788292",
+   "time": "2026-12-17 07:09",
+   "published_at": "2026-12-16T23:09:55+00:00",
+   "summary": "美联储理事、金融监管副主席鲍曼表示，控制由能源冲击与AI热潮引发的持续性通胀仍是她的首要任务。 12月16日周三，美国纽约举行的耶鲁CEO峰会上，美联储理事鲍曼（Michelle Bowman）指出， 若近期能源价格的跌势得以延续，且AI基础设施建设的狂热势头出现放缓，将可能改变她对明年利率路径的评估。 不过鲍曼警告称， AI数据中心复杂的循环融资模式及潜在的信用紧缩，不仅可能抑制经济增长与通胀，",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "全球股市全年涨幅接近“归零”，投行点评：市场已开始担忧增长，而美联储仍在谈论通胀",
    "link": "https://wallstreetcn.com/articles/3788300",
    "time": "2026-12-17 08:58",
    "published_at": "2026-12-17T00:58:15+00:00",
    "summary": "受AI交易受挫及经济增长担忧冲击，全球股市正处于抹去2026年全年涨幅的边缘。从美国到亚洲和欧洲，金融市场均出现剧烈波动，几个月前因AI盈利前景乐观而逼近历史新高的涨势已急转直下。 12月16日，据彭博报道， MSCI全球指数目前年内仅微涨0.5%，而在今年8月触及高点时，该指数一度飙升14% 。 截至周三美股收盘，尽管美国标普500指数涨超1%、止住两连跌，但 年内涨幅已收窄至不足2%，正走向2",
    "comment": "",
-   "score": 54
+   "score": 49
   },
   {
    "group": "快讯",
@@ -327,17 +327,6 @@
    "score": 22
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "These organizations are applying AI to climate and nature solutions",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026/",
-   "time": "2026-12-10 10:00",
-   "published_at": "2026-12-10T02:00:00+00:00",
-   "summary": "A crowd of people sitting on several steps and smiling for the camera. Near the top is a sign \"Google Singapore\"",
-   "comment": "",
-   "score": 22
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "11月份经济运行总体平稳 向新向优态势明显",
@@ -405,12 +394,12 @@
   },
   {
    "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
-   "link": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
-   "time": "2026-12-10 10:03",
-   "published_at": "2026-12-10T02:03:46+00:00",
-   "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
+   "source": "Google DeepMind",
+   "title": "Introducing Lyria 4 in Google Flow Music",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+   "time": "2026-12-16 02:00",
+   "published_at": "2026-12-15T18:00:00+00:00",
+   "summary": "Text \"Google Flow Music x Lyria 4\" next to a fast forward icon, all over a colorful blotted background",
    "comment": "",
    "score": 15
   },
@@ -477,6 +466,17 @@
    "time": "2026-12-10 03:00",
    "published_at": "2026-12-09T19:00:00+00:00",
    "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+   "comment": "",
+   "score": -3
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
+   "link": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
+   "time": "2026-12-10 10:03",
+   "published_at": "2026-12-10T02:03:46+00:00",
+   "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
    "comment": "",
    "score": -3
   },
