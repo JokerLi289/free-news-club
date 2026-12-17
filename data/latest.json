@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 06:11",
+ "generated_at": "2026-12-18 07:12",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,6 +18,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美光Q1财季营收飙升366%，CEO警告未来两年存储芯片需求面临压力，盘后转跌｜财报见闻",
+   "link": "https://wallstreetcn.com/articles/3788384",
+   "time": "2026-12-18 05:36",
+   "published_at": "2026-12-17T21:36:12+00:00",
+   "summary": "AI需求推动美光科技业绩再创新高，但这家美国最大存储芯片制造商警告，出口管制、数据中心监管及融资问题，以及消费市场疲软，将对未来两年的存储芯片需求构成压力。 美东时间12月17日周四， 美光公布2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回购约190亿美元",
+   "comment": "",
+   "score": 73
+  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -54,24 +65,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美光Q1财季营收飙升366%，业绩指引超预期仍难令市场满意，盘后转跌｜财报见闻",
-   "link": "https://wallstreetcn.com/articles/3788384",
-   "time": "2026-12-18 05:36",
-   "published_at": "2026-12-17T21:36:12+00:00",
-   "summary": "AI需求推动美光科技业绩再创新高，但在年内股价涨至年初三倍的背景下，超出华尔街平均预期的业绩指引仍未能打动投资者，市场愈发关注存储芯片行业高景气周期的持续性。 美东时间12月17日周四，美光公布2027财年第一季度财报， 营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过分析师预期。公司同时宣布，将股票回购授权额度增加360亿美元。 美光预计， 第二财季营",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美光财报前夕，AI交易回暖，纳指100涨2%，英伟达大涨6%，美债下跌，原油大涨",
+   "title": "空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨",
    "link": "https://wallstreetcn.com/articles/3788332",
-   "time": "2026-12-17 22:52",
-   "published_at": "2026-12-17T14:52:04+00:00",
-   "summary": "AI交易回暖推动全球股市反弹，科技股领涨美股，欧美国债集体下跌，美元走弱，中东石油供应担忧推动国际油价显著上涨。 周四，Anthropic、苹果等科技巨头释放的AI硬件需求强劲信号，推动美股连续第二日反弹。投资者聚焦美光科技盘后财报及美国商务部长Lutnick出席的国会听证会，以判断AI交易能否迎来转机。 美股盘初，标普500指数涨1.17%，道琼斯工业平均指数涨0.65%，纳斯达克综合指数涨1.",
+   "time": "2026-12-18 06:24",
+   "published_at": "2026-12-17T22:24:19+00:00",
+   "summary": "此前遭到大幅抛售的科技股出现空头回补，叠加年末期权集中到期前的市场仓位调整，美股周四迎来强劲反弹。 科技股领涨推动纳指大涨超4%，标普500指数上涨3.2%，创下11月23日以来最大单日涨幅、当天黄仁勋重新出任英伟达CEO。 周四美股三大指数集体收涨，标普500涨3.19%报7196.60点，纳指涨4.14%报24420.18点，道琼斯涨2.21%。科技与金融板块领涨，英伟达暴涨11.75%，芯片",
    "comment": "",
-   "score": 64
+   "score": 54
   },
   {
    "group": "快讯",
@@ -115,7 +115,7 @@
    "published_at": "2026-12-17T21:00:58+00:00",
    "summary": "美股科技股强势反攻，正在演变为一轮逼空行情。 继前一日芯片股带动市场反弹后，12月17日周四，美股涨势进一步扩大，到收盘，纳指涨超4%、标普500涨超3%，道指涨超1000点、涨逾2%。英伟达收涨超10%，半导体板块成为领涨核心，科技巨头普遍走强。 这轮上涨并非单纯的超跌反弹。一方面，前期AI交易遭遇集中抛售，科技股仓位和市场情绪已经明显降温，芯片股重新走强触发空头回补；另一方面，市场重新押注AI",
    "comment": "",
-   "score": 53
+   "score": 52
   },
   {
    "group": "AI与数据",
@@ -129,17 +129,6 @@
    "score": 51
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
-   "link": "https://wallstreetcn.com/articles/3788373",
-   "time": "2026-12-18 02:13",
-   "published_at": "2026-12-17T18:13:08+00:00",
-   "summary": "欧洲央行内部对货币政策前景存在分歧——部分官员为进一步收紧政策保留空间，另一些人则倾向于暂停加息。这一分歧折射出中东冲突引发的能源价格冲击对通胀路径的持续影响，以及决策层在数据不确定性下的审慎立场。 据彭博援引知情人士透露， 尽管欧洲央行周四完成年内第三次加息，部分政策制定者认为2027年仍有可能采取进一步行动——理由是通胀回落至2%目标的进程慢于预期，而欧元区经济整体表现依然稳健。 知情人士表示",
-   "comment": "",
-   "score": 46
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks",
@@ -149,6 +138,17 @@
    "summary": "arXiv:2612.26405v1 Announce Type: new Abstract: Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems. Systems for in-database prescriptive analytics compile declarative optimization queries into Mixed-Integer Linear Programs (MILPs), whose solving often dominates query cost. Yet MILP solvers and recent Machine Learning (ML) heuristics struggle with large-scale problems and low-latency optimization requests. We introduce OPAQUE-Nets as a general framework for learned parametric query optimization of Prescriptive Analytics Queries (PAQs). A PAQ is an optimization query template whose instantiations generate a recurring workload of similar MILPs across data inputs and parameters. Our framework encodes MILPs as bipartite graphs and trains a constrained neural network: a graph neural network with a self-supervised loss and a novel polytope projection layer, scaled via incremental, distributed computation. At inference, each prediction yields a plan for an iterative search algorithm that finds close-to-optimal solutions early, with an eventual optimality guarantee. Compared to state-of-the-art ML heuristics, OPAQUE-Nets models are easier to train and handle over an order of magnitude more variables and constraints than previously shown, while achieving a ~2.4x to ~51x smaller optimality gap over time than the Gurobi solver.",
    "comment": "",
    "score": 46
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
+   "link": "https://wallstreetcn.com/articles/3788373",
+   "time": "2026-12-18 02:13",
+   "published_at": "2026-12-17T18:13:08+00:00",
+   "summary": "欧洲央行内部对货币政策前景存在分歧——部分官员为进一步收紧政策保留空间，另一些人则倾向于暂停加息。这一分歧折射出中东冲突引发的能源价格冲击对通胀路径的持续影响，以及决策层在数据不确定性下的审慎立场。 据彭博援引知情人士透露， 尽管欧洲央行周四完成年内第三次加息，部分政策制定者认为2027年仍有可能采取进一步行动——理由是通胀回落至2%目标的进程慢于预期，而欧元区经济整体表现依然稳健。 知情人士表示",
+   "comment": "",
+   "score": 45
   },
   {
    "group": "学术",
@@ -191,6 +191,17 @@
    "time": "2026-12-17 23:00",
    "published_at": "2026-12-17T15:00:00+00:00",
    "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+   "link": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+   "time": "2026-12-18 06:51",
+   "published_at": "2026-12-17T22:51:03+00:00",
+   "summary": "",
    "comment": "",
    "score": 34
   },
@@ -261,17 +272,6 @@
    "score": 32
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "time": "2026-12-17 08:00",
-   "published_at": "2026-12-17T00:00:00+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 32
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
@@ -285,8 +285,8 @@
   {
    "group": "AI与数据",
    "source": "Hugging Face",
-   "title": "SmolSwarm: learning to collaborate through self-distillation",
-   "link": "https://huggingface.co/blog/smolswarm",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
    "time": "2026-12-17 08:00",
    "published_at": "2026-12-17T00:00:00+00:00",
    "summary": "",
