@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 22:14",
+ "generated_at": "2026-12-17 23:13",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -28,6 +28,17 @@
    "summary": "12月FOMC会议落幕后，美联储官员的公开表态整体延续鹰派基调，多数人明确支持明年继续加息，与会后新闻发布会上主席沃什释放的信号一脉相承。 市场对1月加息的定价概率已升至80%以上，终端利率预期锚定在明年夏季约4.6%的水平。 据追风交易台消息，德意志银行研究团队在12月16日研报中称，在此轮表态潮中， 鹰派阵营的核心论点高度集中 ：通胀距2%目标仍远，AI相关需求持续推升价格压力，关税风险构成新",
    "comment": "",
    "score": 74
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美光财报前夕，AI交易回暖，纳指100涨2%，英伟达大涨6%，美债下跌，原油大涨",
+   "link": "https://wallstreetcn.com/articles/3788332",
+   "time": "2026-12-17 22:52",
+   "published_at": "2026-12-17T14:52:04+00:00",
+   "summary": "AI交易回暖推动全球股市反弹，科技股领涨美股，欧美国债集体下跌，美元走弱，中东石油供应担忧推动国际油价显著上涨。 周四，Anthropic、苹果等科技巨头释放的AI硬件需求强劲信号，推动美股连续第二日反弹。投资者聚焦美光科技盘后财报及美国商务部长Lutnick出席的国会听证会，以判断AI交易能否迎来转机。 美股盘初，标普500指数涨1.17%，道琼斯工业平均指数涨0.65%，纳斯达克综合指数涨1.",
+   "comment": "",
+   "score": 73
   },
   {
    "group": "学术",
@@ -65,17 +76,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%",
-   "link": "https://wallstreetcn.com/articles/3788356",
-   "time": "2026-12-17 21:36",
-   "published_at": "2026-12-17T13:36:23+00:00",
-   "summary": "欧洲央行继续收紧货币政策，中东冲突引发的能源价格上涨，正使欧元区通胀回归目标的进程变得更加漫长。 周四，欧洲央行宣布加息25个基点，这是年内第三次加息。中东战争持续推高能源价格，成为推动本轮紧缩的核心因素。尽管通胀前景较此前有所改善，但欧洲央行预计，通胀回归2%的政策目标仍需数年时间，市场则已开始押注2027年进一步加息。 此次决议完全符合市场预期。存款便利利率升至2.75%，主要再融资利率升至2",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "无问芯穹发起 EvoInf 开源社区，四大国产芯片平台首日接入",
    "link": "https://wallstreetcn.com/articles/3788339",
    "time": "2026-12-17 18:43",
@@ -87,13 +87,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "能源冲击持续，欧洲央行如期加息25个基点，2027年通胀预期上调至3.1%",
+   "link": "https://wallstreetcn.com/articles/3788356",
+   "time": "2026-12-17 21:36",
+   "published_at": "2026-12-17T13:36:23+00:00",
+   "summary": "欧洲央行继续收紧货币政策，中东冲突引发的能源价格上涨，正使欧元区通胀回归目标的进程变得更加漫长。 周四，欧洲央行宣布加息25个基点，这是年内第三次加息。中东战争持续推高能源价格，成为推动本轮紧缩的核心因素。尽管通胀前景较此前有所改善，但欧洲央行预计，通胀回归2%的政策目标仍需数年时间，市场则已开始押注2027年进一步加息。 此次决议完全符合市场预期。存款便利利率升至2.75%，主要再融资利率升至2",
+   "comment": "",
+   "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "不加息！英国央行意外按兵不动，下调明年通胀预测，暗示2月仍可能加息",
    "link": "https://wallstreetcn.com/articles/3788351",
    "time": "2026-12-17 20:35",
    "published_at": "2026-12-17T12:35:23+00:00",
    "summary": "市场押注落空，英国央行却没有真正关上加息大门。 当地时间周四， 英国央行意外决定维持基准利率在4%不变，以5比4的微弱多数否决了加息25个基点至4.25%的提议 。此前， 市场定价显示本次会议加息的概率约为80%，多数经济学家也预计英国央行将再次加息。 更值得关注的是，英国央行在维持利率不变的同时调整了政策指引，删除了此前有关货币政策“不遵循预设路径”的表述， 并新增“最早在明年2月进一步加息是可",
    "comment": "",
-   "score": 62
+   "score": 58
   },
   {
    "group": "快讯",
@@ -103,17 +114,6 @@
    "time": "2026-12-17 19:32",
    "published_at": "2026-12-17T11:32:28+00:00",
    "summary": "美光科技将于今日美股收盘后（北京时间周五凌晨）公布第一财季业绩，市场预计其利润增幅将超过700%，但投资者对AI需求前景的分歧令股价承压，回购计划能否提振信心成为本次财报的关键看点。 据彭博汇总的分析师预期， 美光本财季营收预计同比增长356%，利润增幅更超过700%， 近期增长势头依然强劲。然而，华尔街对其后续增速的预期已大幅下调—— 分析师预计2027财年营收增速将降至109%，2028财年进",
-   "comment": "",
-   "score": 57
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美光财报前夕，纳指期货涨2%，英伟达盘前涨幅扩大至5%，油价上涨令美债承压",
-   "link": "https://wallstreetcn.com/articles/3788332",
-   "time": "2026-12-17 17:43",
-   "published_at": "2026-12-17T09:43:12+00:00",
-   "summary": "美股延续反弹势头，但债券市场承压、油价走高令市场情绪趋于复杂，投资者正等待美光科技财报及芯片出口审查动态，以判断人工智能交易能否真正企稳。 周四 ，美股盘前，纳指期货持续走高，现涨约2%，标普500指数期货涨1.24%，英伟达盘前涨幅扩大至逾5%。 美光科技涨近4%，公司盘后将发布业绩报告。 此前三星电子、苹果等科技巨头相继释放AI硬件需求强劲的积极信号，推动美股基准指数罕见实现连续两日上涨。 然",
    "comment": "",
    "score": 54
   },
@@ -137,7 +137,7 @@
    "published_at": "2026-12-17T02:22:56+00:00",
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
-   "score": 52
+   "score": 51
   },
   {
    "group": "学术",
@@ -149,17 +149,6 @@
    "summary": "arXiv:2612.26405v1 Announce Type: new Abstract: Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems. Systems for in-database prescriptive analytics compile declarative optimization queries into Mixed-Integer Linear Programs (MILPs), whose solving often dominates query cost. Yet MILP solvers and recent Machine Learning (ML) heuristics struggle with large-scale problems and low-latency optimization requests. We introduce OPAQUE-Nets as a general framework for learned parametric query optimization of Prescriptive Analytics Queries (PAQs). A PAQ is an optimization query template whose instantiations generate a recurring workload of similar MILPs across data inputs and parameters. Our framework encodes MILPs as bipartite graphs and trains a constrained neural network: a graph neural network with a self-supervised loss and a novel polytope projection layer, scaled via incremental, distributed computation. At inference, each prediction yields a plan for an iterative search algorithm that finds close-to-optimal solutions early, with an eventual optimality guarantee. Compared to state-of-the-art ML heuristics, OPAQUE-Nets models are easier to train and handle over an order of magnitude more variables and constraints than previously shown, while achieving a ~2.4x to ~51x smaller optimality gap over time than the Gurobi solver.",
    "comment": "",
    "score": 46
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "How LangChain Runs Its Own AI Agents — Harrison Chase & Julia Schottenstein",
-   "link": "https://latent.space/p/langchain-agents/",
-   "time": "2026-12-17 22:07",
-   "published_at": "2026-12-17T14:07:52+00:00",
-   "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "学术",
@@ -191,6 +180,17 @@
    "time": "2026-12-17 19:00",
    "published_at": "2026-12-17T11:00:00+00:00",
    "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "Top 5 AI Software Development Trends of 2026",
+   "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+   "time": "2026-12-17 23:00",
+   "published_at": "2026-12-17T15:00:00+00:00",
+   "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
    "comment": "",
    "score": 34
   },
@@ -239,6 +239,17 @@
    "score": 34
   },
   {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+   "link": "https://latent.space/p/langchain-agents/",
+   "time": "2026-12-17 22:07",
+   "published_at": "2026-12-17T14:07:52+00:00",
+   "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is",
+   "comment": "",
+   "score": 33
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.50: Apple, Apps, and AI",
@@ -246,17 +257,6 @@
    "time": "2026-12-12 02:00",
    "published_at": "2026-12-11T18:00:00+00:00",
    "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
-   "comment": "",
-   "score": 32
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-   "link": "https://latent.space/p/harbor/",
-   "time": "2026-12-16 05:51",
-   "published_at": "2026-12-15T21:51:03+00:00",
-   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
    "comment": "",
    "score": 32
   },
@@ -278,7 +278,7 @@
    "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
    "time": "2026-12-16 21:00",
    "published_at": "2026-12-16T13:00:24+00:00",
-   "summary": "Today’s Animal Spirits is brought to you by Nuveen and Fidelity Trader Plus: This episode is sponsored by Nuveen. Visit https://nuveeniq.com/ to explore advisor-focused education and CE opportunities.",
+   "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
    "comment": "",
    "score": 26
   },
@@ -295,23 +295,23 @@
   },
   {
    "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "What artists taught us about creative tools in 2026",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+   "time": "2026-12-17 22:00",
+   "published_at": "2026-12-17T14:00:00+00:00",
+   "summary": "Scrolling collage of various artistic works",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
    "source": "Hugging Face",
    "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
    "time": "2026-12-15 23:47",
    "published_at": "2026-12-15T15:47:52+00:00",
    "summary": "",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "How scientists really use AI, according to new data",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "time": "2026-12-15 23:00",
-   "published_at": "2026-12-15T15:00:00+00:00",
-   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
    "comment": "",
    "score": 23
   },
@@ -323,6 +323,17 @@
    "time": "2026-12-12 05:30",
    "published_at": "2026-12-11T21:30:14+00:00",
    "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 22
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "time": "2026-12-15 23:00",
+   "published_at": "2026-12-15T15:00:00+00:00",
+   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
    "comment": "",
    "score": 22
   },
@@ -360,17 +371,6 @@
    "score": 16
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Lyria 4: Evolving music generation into co-production",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-   "time": "2026-12-16 02:00",
-   "published_at": "2026-12-15T18:00:00+00:00",
-   "summary": "Animated Lyria 4 blog header featuring the \"Lyria 4\" wordmark over colorful, layered musical note waveforms pulsing across a dotted staff grid.",
-   "comment": "",
-   "score": 16
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年11月份规模以上工业增加值增长4.6%",
@@ -395,11 +395,11 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "Introducing Lyria 4 in Google Flow Music",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
    "time": "2026-12-16 02:00",
    "published_at": "2026-12-15T18:00:00+00:00",
-   "summary": "Text \"Google Flow Music x Lyria 4\" next to a fast forward icon, all over a colorful blotted background",
+   "summary": "Animated Lyria 4 blog header featuring the \"Lyria 4\" wordmark over colorful, layered musical note waveforms pulsing across a dotted staff grid.",
    "comment": "",
    "score": 15
   },
