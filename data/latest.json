@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-17 20:17",
+ "generated_at": "2026-12-17 21:15",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -52,17 +52,6 @@
    "score": 69
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "无问芯穹发起 EvoInf 开源社区，四大国产芯片平台首日接入",
-   "link": "https://wallstreetcn.com/articles/3788339",
-   "time": "2026-12-17 18:43",
-   "published_at": "2026-12-17T10:43:36+00:00",
-   "summary": "12 月 17 日，无问芯穹发起开源社区 EvoInf，首批开源三个面向 AI 基础设施优化的 Agent 项目，并同步完成华为昇腾、沐曦、海光信息、摩尔线程四大国产芯片平台的 Day0 适配，即社区上线首日完成接入。 三个项目分别对应算力软件栈的不同层级。EvoKernel 面向底层算子优化，EvoInfer 面向完整推理链路的端到端优化，EvoEngine 面向特定模型与硬件定制专属推理引擎。",
-   "comment": "",
-   "score": 67
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "A Composable Graph Index for Hybrid Vector Search",
@@ -76,13 +65,35 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "无问芯穹发起 EvoInf 开源社区，四大国产芯片平台首日接入",
+   "link": "https://wallstreetcn.com/articles/3788339",
+   "time": "2026-12-17 18:43",
+   "published_at": "2026-12-17T10:43:36+00:00",
+   "summary": "12 月 17 日，无问芯穹发起开源社区 EvoInf，首批开源三个面向 AI 基础设施优化的 Agent 项目，并同步完成华为昇腾、沐曦、海光信息、摩尔线程四大国产芯片平台的 Day0 适配，即社区上线首日完成接入。 三个项目分别对应算力软件栈的不同层级。EvoKernel 面向底层算子优化，EvoInfer 面向完整推理链路的端到端优化，EvoEngine 面向特定模型与硬件定制专属推理引擎。",
+   "comment": "",
+   "score": 65
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "不加息！英国央行意外按兵不动，下调明年通胀预测，暗示2月仍可能加息",
+   "link": "https://wallstreetcn.com/articles/3788351",
+   "time": "2026-12-17 20:35",
+   "published_at": "2026-12-17T12:35:23+00:00",
+   "summary": "市场押注落空，英国央行却没有真正关上加息大门。 当地时间周四， 英国央行意外决定维持基准利率在4%不变，以5比4的微弱多数否决了加息25个基点至4.25%的提议 。此前， 市场定价显示本次会议加息的概率约为80%，多数经济学家也预计英国央行将再次加息。 更值得关注的是，英国央行在维持利率不变的同时调整了政策指引，删除了此前有关货币政策“不遵循预设路径”的表述， 并新增“最早在明年2月进一步加息是可",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "美光财报今夜揭晓：利润预计增长逾700%，350亿美元回购授权受关注",
    "link": "https://wallstreetcn.com/articles/3788341",
    "time": "2026-12-17 19:32",
    "published_at": "2026-12-17T11:32:28+00:00",
    "summary": "美光科技将于今日美股收盘后（北京时间周五凌晨）公布第一财季业绩，市场预计其利润增幅将超过700%，但投资者对AI需求前景的分歧令股价承压，回购计划能否提振信心成为本次财报的关键看点。 据彭博汇总的分析师预期， 美光本财季营收预计同比增长356%，利润增幅更超过700%， 近期增长势头依然强劲。然而，华尔街对其后续增速的预期已大幅下调—— 分析师预计2027财年营收增速将降至109%，2028财年进",
    "comment": "",
-   "score": 61
+   "score": 59
   },
   {
    "group": "快讯",
@@ -140,17 +151,6 @@
    "score": 46
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "英伟达还能当多久的“AI央行”？",
-   "link": "https://wallstreetcn.com/articles/3788328",
-   "time": "2026-12-17 16:15",
-   "published_at": "2026-12-17T08:15:22+00:00",
-   "summary": "英伟达正在成为AI繁荣背后的另一种关键角色：不仅供应芯片，还通过股权投资、融资担保和资本支持，为整个AI生态系统提供资金。 但这套依靠资本持续输血的增长模式，正面临考验。随着市场情绪转向谨慎，新兴云计算公司（neoclouds）的融资压力不断加大，数据中心建设延期、融资渠道收紧等问题开始浮现。对于这家市值3万亿美元的芯片巨头而言，一个越来越现实的问题是：它还能在多大程度上充当AI产业的“最后贷款人",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position",
@@ -180,17 +180,6 @@
    "time": "2026-12-17 19:00",
    "published_at": "2026-12-17T11:00:00+00:00",
    "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
-   "time": "2026-12-16 21:00",
-   "published_at": "2026-12-16T13:00:24+00:00",
-   "summary": "Today’s Animal Spirits is brought to you by Nuveen and Fidelity Trader Plus: This episode is sponsored by Nuveen. Visit https://nuveeniq.com/ to explore advisor-focused education and CE opportunities.",
    "comment": "",
    "score": 34
   },
@@ -285,6 +274,17 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
+   "time": "2026-12-16 21:00",
+   "published_at": "2026-12-16T13:00:24+00:00",
+   "summary": "Today’s Animal Spirits is brought to you by Nuveen and Fidelity Trader Plus: This episode is sponsored by Nuveen. Visit https://nuveeniq.com/ to explore advisor-focused education and CE opportunities.",
+   "comment": "",
+   "score": 26
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
    "title": "Talk Your Book: Investing Beyond the Agg",
    "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
    "time": "2026-12-14 21:00",
@@ -296,13 +296,13 @@
   {
    "group": "AI与数据",
    "source": "Hugging Face",
-   "title": "Hugging Face Memo Series",
-   "link": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-   "time": "2026-12-16 20:20",
-   "published_at": "2026-12-16T12:20:44+00:00",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "time": "2026-12-15 23:47",
+   "published_at": "2026-12-15T15:47:52+00:00",
    "summary": "",
    "comment": "",
-   "score": 24
+   "score": 23
   },
   {
    "group": "AI与数据",
