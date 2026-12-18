@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 14:21",
+ "generated_at": "2026-12-18 15:15",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -30,17 +30,6 @@
    "score": 74
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储还会救市吗？高盛称最早也要等到2027年春季，AI逆转时的降息缓冲短期指望不上",
-   "link": "https://wallstreetcn.com/articles/3788402",
-   "time": "2026-12-18 11:17",
-   "published_at": "2026-12-18T03:17:35+00:00",
-   "summary": "美联储的\"隐性看跌期权\"正在休假。在AI热潮减退与美联储持续加息的双重压力下，市场原本寄望于货币政策转向充当缓冲垫，但高盛最新分析显示，这一指望在相当长时间内难以兑现。 据高盛首席宏观策略师Kamakshya Trivedi与Dominic Wilson在最新报告《Growing Pains, Pain Growing》中的判断， 美联储的降息窗口最早也要等到2027年春季才可能打开——彼时，通胀",
-   "comment": "",
-   "score": 68
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
@@ -50,6 +39,17 @@
    "summary": "arXiv:2612.27335v1 Announce Type: new Abstract: As large language models (LLMs) scale, multimodal contexts and reasoning chains grow longer. Shared weights dominate static costs, while sequential decoding and growing key-value (KV) caches drive per-request costs. To lower these costs, model compression reduces weight storage or computation offline, while inference acceleration cuts computation and memory traffic at runtime. Most surveys treat the two paradigms separately. Even those covering both offer limited guidance on three questions. When should practitioners choose model compression or inference acceleration? How can they preserve key capabilities? How can they combine methods to improve end-to-end efficiency? To answer these questions, we survey both paradigms from a unified deployment perspective. First, we develop a request-level latency and memory framework linking serving systems to nine method families: quantization, pruning, distillation, low-rank decomposition, efficient architectures, prompt and visual-token compression, KV-cache optimization, speculative decoding, and adaptive computation. Drawing on text and multimodal benchmarks, we show how architecture, batch size, context length, and modality shift bottlenecks and affect end-to-end gains. Second, we explain why stable averages can mask sharp declines in multi-step reasoning, long-range recall, and visual perception. We review safeguards including sensitive-unit protection, nonuniform budget allocation at six levels, error repair, exact verification, and fine-grained testing. Third, we synthesize reported results and mechanism-based assessments in an interaction matrix showing when combinations may amplify speedups, restore accuracy, yield diminishing returns, compound errors, or cause system conflicts. Finally, we derive a four-step deployment workflow for five serving scenarios and outline four open research directions.",
    "comment": "",
    "score": 68
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储还会救市吗？高盛称最早也要等到2027年春季，AI逆转时的降息缓冲短期指望不上",
+   "link": "https://wallstreetcn.com/articles/3788402",
+   "time": "2026-12-18 11:17",
+   "published_at": "2026-12-18T03:17:35+00:00",
+   "summary": "美联储的\"隐性看跌期权\"正在休假。在AI热潮减退与美联储持续加息的双重压力下，市场原本寄望于货币政策转向充当缓冲垫，但高盛最新分析显示，这一指望在相当长时间内难以兑现。 据高盛首席宏观策略师Kamakshya Trivedi与Dominic Wilson在最新报告《Growing Pains, Pain Growing》中的判断， 美联储的降息窗口最早也要等到2027年春季才可能打开——彼时，通胀",
+   "comment": "",
+   "score": 65
   },
   {
    "group": "快讯",
@@ -96,6 +96,17 @@
    "score": 64
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美光指引不及预期+日本加息！纳指100期货跌近1%，美光夜盘跌超7%，日元走强，黄金跌至3670美元",
+   "link": "https://wallstreetcn.com/articles/3788416",
+   "time": "2026-12-18 14:27",
+   "published_at": "2026-12-18T06:27:39+00:00",
+   "summary": "全球金融市场正处于剧烈波动的交汇点， 华尔街科技股的报复性反弹因美光科技（Micron Technology）令人失望的业绩指引而失去动能，同时日本央行历史性的加息举措为全球宏观经济注入了新的变量 。 周五（12月18日）亚洲交易时段， 美国三大股指期货全线走低，纳斯达克100指数期货下跌0.92% 。这一回撤主要受美光科技盘后大跌近7%的拖累。此前一个交易日，美股在芯片板块的带领下强劲上扬，但市",
+   "comment": "",
+   "score": 63
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Fuzzy Join of Data with Shared Features",
@@ -115,7 +126,7 @@
    "published_at": "2026-12-18T03:55:25+00:00",
    "summary": "黄金回调尚未改变摩根大通对贵金属上行周期的判断。该行认为， 能源、通胀与美联储今年压制了黄金牛市节奏，明年利率路径仍将主导金价能否重启升势。 据追风交易台，摩根大通在12月17日发布的《Metals Weekly》报告中表示，金价11月跌破3800美元/盎司，并一度考验3500美元关口后，12月以来在宽幅区间震荡。即便美元本月继续走强，全球黄金ETF在12月前两周仍流入约24吨，显示需求端出现恢复",
    "comment": "",
-   "score": 62
+   "score": 59
   },
   {
    "group": "快讯",
@@ -126,18 +137,7 @@
    "published_at": "2026-12-18T03:23:13+00:00",
    "summary": "日本央行将政策利率上调25个基点至1.5%，短期利率目标升至1995年以来最高。本次决议以7比2通过，审议委员Toichiro Asada与Ayano Sato投下反对票。此前公布的数据显示，日本11月核心通胀升至2.6%，为一年来最高。这是该行自1989年以来首次在一年内三次加息，也创下1989年以来最密集的加息节奏为这一年收官。 市场反应相对温和。决议公布后， 日元回吐部分涨幅 ，日经225指",
    "comment": "",
-   "score": 59
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "德银：黄金定价逻辑已变！无惧高利率的背后，是四大资金在对冲“货币贬值”",
-   "link": "https://wallstreetcn.com/articles/3788398",
-   "time": "2026-12-18 10:26",
-   "published_at": "2026-12-18T02:26:03+00:00",
-   "summary": "黄金与实际利率之间的传统定价关系正在瓦解。 据追风交易台消息，德意志银行大宗商品研究主管Daniel Ghali在最新报告中指出，黄金本轮牛市中最大涨幅恰恰发生在实际收益率持续攀升期间，这一现象颠覆了市场长期以来的定价范式—— 黄金不再只是实际利率的镜像，而是演变为对冲\"货币价值侵蚀\"的核心工具。 德银报告识别出驱动这一转变的四大资金来源： 美国国债熊市催生机构配置需求、地缘政治碎片化推动央行储备",
-   "comment": "",
-   "score": 54
+   "score": 56
   },
   {
    "group": "学术",
