@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 04:13",
+ "generated_at": "2026-12-19 05:12",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -21,13 +21,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美联储“三把手”威廉姆斯放话：AI烧钱推高通胀，还得继续加息！",
+   "link": "https://wallstreetcn.com/articles/3788473",
+   "time": "2026-12-19 04:50",
+   "published_at": "2026-12-18T20:50:17+00:00",
+   "summary": "美联储威廉姆斯表示， 为维持美国经济供需平衡，美联储可能不得不进一步提高利率。 12月18日纽约联储行长兼FOMC副主席、永久票委威廉姆斯（John Williams）在接受CNBC采访时明确表示， 鉴于需求表现更为强劲，货币政策需要适度收紧，以确保需求与供给保持平衡。 他强调， 尽管能源和关税因素的缓和有望在未来帮助通胀降温，但目前强劲的需求正在持续推高通胀，其中人工智能（AI）领域的投资热潮是",
+   "comment": "",
+   "score": 83
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "鹰派美联储遇上四十年低点日元：日本央行的难题才刚开始",
    "link": "https://wallstreetcn.com/articles/3788460",
    "time": "2026-12-18 22:10",
    "published_at": "2026-12-18T14:10:48+00:00",
    "summary": "日本央行正面临日益棘手的政策困局：日元徘徊在四十年低点附近，国内通胀居高不下，而立场偏鹰的美联储可能进一步扩大日美利差。即使政策利率已升至近三十年来最高水平，植田和男仍难以摆脱汇率、通胀与经济增长之间的多重压力。 周五，日本央行年内第三次加息，将政策利率上调至1.5%，创近三十年来新高。这是植田自2023年4月上任以来第七次加息，也意味着日本货币政策正常化进入更关键的阶段。然而，随着利率逐渐接近中",
    "comment": "",
-   "score": 76
+   "score": 74
   },
   {
    "group": "学术",
@@ -63,17 +74,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "连续加息信号？日央行行长：“包括下次”的每次会议都将评估是否调整利率，汇率是重要考量",
-   "link": "https://wallstreetcn.com/articles/3788419",
-   "time": "2026-12-18 15:56",
-   "published_at": "2026-12-18T07:56:46+00:00",
-   "summary": "日本央行在退出超宽松货币政策的道路上继续前进，但后续加息节奏仍存在不确定性，汇率、海外经济和通胀走势将成为影响政策决策的重要因素。 12月18日，日本央行行长植田和男表示， 央行将根据经济和物价情况，在每次货币政策会议上评估是否调整利率，“下次会议也包括在内”。 他强调，目前没有预设的加息步伐，政策调整将取决于每次会议时的经济和物价形势。 汇率也是制定货币政策的重要考量因素， 日本尚未实现稳定、可",
-   "comment": "",
-   "score": 64
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "User-Intent Alignment in Text-to-SQL: Comparing Business-Intent and SQL-Realisation Clarification",
@@ -105,6 +105,17 @@
    "summary": "arXiv:2612.27291v1 Announce Type: new Abstract: With the emergence of big data and distributed computing, it is increasingly often that the dataset of interest has features shared by some auxiliary data. Inspired by the join operation in relational database, we propose an efficient algorithm--fuzzy join--that could leverage the auxiliary data via the shared features for enhanced learning in the context of classification. Fuzzy join achieves this by extracting information along features in the auxiliary but not the original data. It extends the scope of dataset joins to non-index key columns and also allows non-exact match between rows from different datasets. Experiments on synthesized and benchmark data with varying levels of difficulty demonstrate that fuzzy join is feasible and can potentially help improve classification performance. We also derive theoretical insights behind the empirical success of fuzzy join.",
    "comment": "",
    "score": 63
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "芯片两日暴涨15%BTIG警告：别急着抄底，酷似互联网泡沫熊市反弹",
+   "link": "https://wallstreetcn.com/articles/3788472",
+   "time": "2026-12-19 05:00",
+   "published_at": "2026-12-18T21:00:45+00:00",
+   "summary": "费城半导体指数周三周四两个交易日内累计飙升15%，创下2002年以来最大两日涨幅。然而，BTIG首席技术策略师Jonathan Krinsky警告称， 这种剧烈的脉冲式上涨更符合熊市反弹的特征。 周四，费城半导体指数单日暴涨8.65%，带动标普500指数上涨3.19%，收于7196.60点，创下2026年第二大单日涨幅；纳斯达克综合指数大涨4.14%。英伟达成为主要推手，单日股价跃升近12%，市值",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -169,17 +180,6 @@
    "time": "2026-12-18 22:43",
    "published_at": "2026-12-18T14:43:54+00:00",
    "summary": "软件行业正面临AI颠覆风险与债务压力的双重夹击，一场再融资考验正在逼近。 据彭博汇编数据，软件与服务行业借款人需要在2030年前偿还约2700亿美元的杠杆贷款、私募信贷和垃圾债，其中超过1000亿美元将在2028年底前到期。与此同时，高利率推高融资成本，软件企业收入增长放缓，部分公司的利润已不足以覆盖利息支出。债务集中到期与高利率叠加，令行业再融资压力持续上升。 Apollo Global Man",
-   "comment": "",
-   "score": 47
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署",
-   "link": "https://wallstreetcn.com/articles/3788468",
-   "time": "2026-12-19 03:23",
-   "published_at": "2026-12-18T19:23:33+00:00",
-   "summary": "AI在数学推理领域的快速突破，正迫使科技巨头重新评估传统加密技术的安全期限，原本为量子计算时代准备的防御措施被大幅提前。 当地时间12月18日周五， 微软宣布，计划到2027年底前为旗下关键产品和服务部署后量子密码技术（PQC），较此前设定的2029年目标提前两年。这已是微软今年第二次提前部署时间表，其最初的目标是2033年。 微软Azure云业务首席技术官兼副首席信息安全官Mark Russin",
    "comment": "",
    "score": 44
   },
