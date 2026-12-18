@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 07:12",
+ "generated_at": "2026-12-18 08:31",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -19,17 +19,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美光Q1财季营收飙升366%，CEO警告未来两年存储芯片需求面临压力，盘后转跌｜财报见闻",
-   "link": "https://wallstreetcn.com/articles/3788384",
-   "time": "2026-12-18 05:36",
-   "published_at": "2026-12-17T21:36:12+00:00",
-   "summary": "AI需求推动美光科技业绩再创新高，但这家美国最大存储芯片制造商警告，出口管制、数据中心监管及融资问题，以及消费市场疲软，将对未来两年的存储芯片需求构成压力。 美东时间12月17日周四， 美光公布2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回购约190亿美元",
-   "comment": "",
-   "score": 73
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG",
@@ -39,6 +28,17 @@
    "summary": "arXiv:2612.25238v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) over dynamically growing long-text corpora demands indexing mechanisms that are both efficient and update-friendly. Prior graph- and hierarchy-augmented RAG systems often rely on LLM-based summarization or entity-relation extraction during indexing and maintenance, incurring high construction latency and substantial token cost. We propose MCHRAG, a hierarchical semantic routing framework based on a Multi-Centroid Routing Tree designed for streaming updates. MCHRAG first partitions embeddings into coarse hash buckets via hyperplane locality-sensitive hashing, then builds a coarse-to-fine routing hierarchy in the embedding space, where each tree node (including leaf buckets) is represented by a small set of vector prototypes with radius constraints. Both retrieval and incremental insertion follow the same top-down routing to select a small set of leaf buckets, followed by exact similarity reranking within routed candidates, enabling bounded candidate size with high recall. By eliminating LLM-dependent indexing and maintenance, MCHRAG achieves zero indexing and update token consumption while substantially reducing construction and update latency. Extensive experiments on long-context and multi-document QA benchmarks show that MCHRAG matches or improves retrieval quality, especially recall under distractor-heavy settings, with significantly lower build and update costs.",
    "comment": "",
    "score": 72
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美光Q1财季营收飙升366%，再加码360亿美元回购，股价却盘后跳水：CEO警告未来两年需求承压",
+   "link": "https://wallstreetcn.com/articles/3788384",
+   "time": "2026-12-18 08:02",
+   "published_at": "2026-12-18T00:02:00+00:00",
+   "summary": "AI需求推动美光科技业绩再创新高，但这家美国最大存储芯片制造商警告，出口管制、数据中心监管及融资问题，以及消费市场疲软，将对未来两年的存储芯片需求构成压力。 美东时间12月17日周四， 美光公布截至12月3日的2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回",
+   "comment": "",
+   "score": 70
   },
   {
    "group": "学术",
@@ -65,13 +65,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨",
-   "link": "https://wallstreetcn.com/articles/3788332",
-   "time": "2026-12-18 06:24",
-   "published_at": "2026-12-17T22:24:19+00:00",
-   "summary": "此前遭到大幅抛售的科技股出现空头回补，叠加年末期权集中到期前的市场仓位调整，美股周四迎来强劲反弹。 科技股领涨推动纳指大涨超4%，标普500指数上涨3.2%，创下11月23日以来最大单日涨幅、当天黄仁勋重新出任英伟达CEO。 周四美股三大指数集体收涨，标普500涨3.19%报7196.60点，纳指涨4.14%报24420.18点，道琼斯涨2.21%。科技与金融板块领涨，英伟达暴涨11.75%，芯片",
+   "title": "英伟达变身“AI算力房东”：自持服务器、按时收租，新模式解了融资困局却压了财报",
+   "link": "https://wallstreetcn.com/articles/3788377",
+   "time": "2026-12-18 08:21",
+   "published_at": "2026-12-18T00:21:15+00:00",
+   "summary": "英伟达正加速推进商业模式转型， 计划跳过传统的硬件销售环节， 转向持有算力基础设施并与云服务商分享收入。 据彭博援引知情人士透露，英伟达已开始向云计算服务商推介新的合作模式：由英伟达自持数据中心服务器，以租赁方式提供给云厂商使用，并根据后者向终端客户收取的GPU每小时费率进行收入分成。英伟达寻求云厂商就使用其最新Vera Rubin 200芯片作出多年期承诺。 这并非英伟达第一次向客户伸出援手。就",
    "comment": "",
-   "score": 54
+   "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美光电话会：预计营收将超市场预期，数据中心需求抵消部分客户订单放缓",
+   "link": "https://wallstreetcn.com/articles/3788386",
+   "time": "2026-12-18 08:12",
+   "published_at": "2026-12-18T00:12:40+00:00",
+   "summary": "美光给出了高于市场预期的第二财季营收指引，但AI数据中心需求并非全面增长，出口管制、融资环境和消费电子疲软正在影响部分客户订单。 华尔街见闻提及 ，美东时间12月17日周四，美光公布2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回购约190亿美元股票。 随后",
+   "comment": "",
+   "score": 63
   },
   {
    "group": "快讯",
@@ -81,17 +92,6 @@
    "time": "2026-12-17 21:36",
    "published_at": "2026-12-17T13:36:23+00:00",
    "summary": "欧洲央行继续收紧货币政策，中东冲突引发的能源价格上涨，正使欧元区通胀回归目标的进程变得更加漫长。 周四，欧洲央行宣布加息25个基点，这是年内第三次加息。中东战争持续推高能源价格，成为推动本轮紧缩的核心因素。尽管通胀前景较此前有所改善，但欧洲央行预计，通胀回归2%的政策目标仍需数年时间，市场则已开始押注2027年进一步加息。 此次决议完全符合市场预期。存款便利利率升至2.75%，主要再融资利率升至2",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "不加息！英国央行意外按兵不动，下调明年通胀预测，暗示2月仍可能加息",
-   "link": "https://wallstreetcn.com/articles/3788351",
-   "time": "2026-12-17 20:35",
-   "published_at": "2026-12-17T12:35:23+00:00",
-   "summary": "市场押注落空，英国央行却没有真正关上加息大门。 当地时间周四， 英国央行意外决定维持基准利率在4%不变，以5比4的微弱多数否决了加息25个基点至4.25%的提议 。此前， 市场定价显示本次会议加息的概率约为80%，多数经济学家也预计英国央行将再次加息。 更值得关注的是，英国央行在维持利率不变的同时调整了政策指引，删除了此前有关货币政策“不遵循预设路径”的表述， 并新增“最早在明年2月进一步加息是可",
    "comment": "",
    "score": 54
   },
@@ -107,17 +107,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美股强势逼空！纳指暴涨超4%，英伟达领衔芯片股反攻，AI交易重新升温",
-   "link": "https://wallstreetcn.com/articles/3788375",
-   "time": "2026-12-18 05:00",
-   "published_at": "2026-12-17T21:00:58+00:00",
-   "summary": "美股科技股强势反攻，正在演变为一轮逼空行情。 继前一日芯片股带动市场反弹后，12月17日周四，美股涨势进一步扩大，到收盘，纳指涨超4%、标普500涨超3%，道指涨超1000点、涨逾2%。英伟达收涨超10%，半导体板块成为领涨核心，科技巨头普遍走强。 这轮上涨并非单纯的超跌反弹。一方面，前期AI交易遭遇集中抛售，科技股仓位和市场情绪已经明显降温，芯片股重新走强触发空头回补；另一方面，市场重新押注AI",
-   "comment": "",
-   "score": 52
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -129,6 +118,28 @@
    "score": 51
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月18日",
+   "link": "https://wallstreetcn.com/articles/3788385",
+   "time": "2026-12-18 07:22",
+   "published_at": "2026-12-17T23:22:07+00:00",
+   "summary": "华见早安之声 要闻精选 中国 十三部门 联合发文 部署加快培育“核技术+”产业 ，提出到2035年建成高水平现代化产业体系。 商务部 回应中美关税休战协议延长问题 ，称双方经贸团队将落实吉隆坡经贸磋商联合安排进一步延期，为企业提供稳定预期。 美参议院通过法案将禁止中国汽车输美直至2042年， 外交部 称中方密切关注事态发展。 阿里、腾讯、字节 据称 寻求缩减韩国存储芯片订单 ，AI算力需求变化冲击",
+   "comment": "",
+   "score": 49
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨",
+   "link": "https://wallstreetcn.com/articles/3788332",
+   "time": "2026-12-18 06:24",
+   "published_at": "2026-12-17T22:24:19+00:00",
+   "summary": "此前遭到大幅抛售的科技股出现空头回补，叠加年末期权集中到期前的市场仓位调整，美股周四迎来强劲反弹。 科技股领涨推动纳指大涨超4%，标普500指数上涨3.2%，创下11月23日以来最大单日涨幅、当天黄仁勋重新出任英伟达CEO。 周四美股三大指数集体收涨，标普500涨3.19%报7196.60点，纳指涨4.14%报24420.18点，道琼斯涨2.21%。科技与金融板块领涨，英伟达暴涨11.75%，芯片",
+   "comment": "",
+   "score": 48
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks",
@@ -138,17 +149,6 @@
    "summary": "arXiv:2612.26405v1 Announce Type: new Abstract: Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems. Systems for in-database prescriptive analytics compile declarative optimization queries into Mixed-Integer Linear Programs (MILPs), whose solving often dominates query cost. Yet MILP solvers and recent Machine Learning (ML) heuristics struggle with large-scale problems and low-latency optimization requests. We introduce OPAQUE-Nets as a general framework for learned parametric query optimization of Prescriptive Analytics Queries (PAQs). A PAQ is an optimization query template whose instantiations generate a recurring workload of similar MILPs across data inputs and parameters. Our framework encodes MILPs as bipartite graphs and trains a constrained neural network: a graph neural network with a self-supervised loss and a novel polytope projection layer, scaled via incremental, distributed computation. At inference, each prediction yields a plan for an iterative search algorithm that finds close-to-optimal solutions early, with an eventual optimality guarantee. Compared to state-of-the-art ML heuristics, OPAQUE-Nets models are easier to train and handle over an order of magnitude more variables and constraints than previously shown, while achieving a ~2.4x to ~51x smaller optimality gap over time than the Gurobi solver.",
    "comment": "",
    "score": 46
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "欧洲央行官员考虑进一步加息，通胀回落慢于预期",
-   "link": "https://wallstreetcn.com/articles/3788373",
-   "time": "2026-12-18 02:13",
-   "published_at": "2026-12-17T18:13:08+00:00",
-   "summary": "欧洲央行内部对货币政策前景存在分歧——部分官员为进一步收紧政策保留空间，另一些人则倾向于暂停加息。这一分歧折射出中东冲突引发的能源价格冲击对通胀路径的持续影响，以及决策层在数据不确定性下的审慎立场。 据彭博援引知情人士透露， 尽管欧洲央行周四完成年内第三次加息，部分政策制定者认为2027年仍有可能采取进一步行动——理由是通胀回落至2%目标的进程慢于预期，而欧元区经济整体表现依然稳健。 知情人士表示",
-   "comment": "",
-   "score": 45
   },
   {
    "group": "学术",
@@ -283,17 +283,6 @@
    "score": 31
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "time": "2026-12-17 08:00",
-   "published_at": "2026-12-17T00:00:00+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 31
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
@@ -323,6 +312,17 @@
    "time": "2026-12-14 21:00",
    "published_at": "2026-12-14T13:00:18+00:00",
    "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+   "time": "2026-12-18 03:24",
+   "published_at": "2026-12-17T19:24:18+00:00",
+   "summary": "",
    "comment": "",
    "score": 23
   },
