@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 23:13",
+ "generated_at": "2026-12-19 00:14",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-18T14:10:48+00:00",
    "summary": "日本央行正面临日益棘手的政策困局：日元徘徊在四十年低点附近，国内通胀居高不下，而立场偏鹰的美联储可能进一步扩大日美利差。即使政策利率已升至近三十年来最高水平，植田和男仍难以摆脱汇率、通胀与经济增长之间的多重压力。 周五，日本央行年内第三次加息，将政策利率上调至1.5%，创近三十年来新高。这是植田自2023年4月上任以来第七次加息，也意味着日本货币政策正常化进入更关键的阶段。然而，随着利率逐渐接近中",
    "comment": "",
-   "score": 81
+   "score": 80
   },
   {
    "group": "学术",
@@ -181,7 +181,7 @@
    "published_at": "2026-12-18T14:43:54+00:00",
    "summary": "软件行业正面临AI颠覆风险与债务压力的双重夹击，一场再融资考验正在逼近。 据彭博汇编数据，软件与服务行业借款人需要在2030年前偿还约2700亿美元的杠杆贷款、私募信贷和垃圾债，其中超过1000亿美元将在2028年底前到期。与此同时，高利率推高融资成本，软件企业收入增长放缓，部分公司的利润已不足以覆盖利息支出。债务集中到期与高利率叠加，令行业再融资压力持续上升。 Apollo Global Man",
    "comment": "",
-   "score": 52
+   "score": 51
   },
   {
    "group": "学术",
@@ -215,17 +215,6 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
    "score": 41
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-   "link": "https://latent.space/p/atlassian/",
-   "time": "2026-12-18 23:00",
-   "published_at": "2026-12-18T15:00:00+00:00",
-   "summary": "Would you bring an agent to a meeting or send it in your place? Atlassian co-founder and CEO Mike Cannon-Brookes (@mcannonbrookes) uses that distinction to explain the difference between pairing and d",
-   "comment": "",
-   "score": 34
   },
   {
    "group": "AI与数据",
@@ -270,6 +259,17 @@
    "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
    "comment": "",
    "score": 31
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "link": "https://latent.space/p/harbor/",
+   "time": "2026-12-16 05:51",
+   "published_at": "2026-12-15T21:51:03+00:00",
+   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+   "comment": "",
+   "score": 29
   },
   {
    "group": "财经深度",
