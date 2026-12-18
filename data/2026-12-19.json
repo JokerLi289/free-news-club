@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 03:12",
+ "generated_at": "2026-12-19 04:13",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-18T14:10:48+00:00",
    "summary": "日本央行正面临日益棘手的政策困局：日元徘徊在四十年低点附近，国内通胀居高不下，而立场偏鹰的美联储可能进一步扩大日美利差。即使政策利率已升至近三十年来最高水平，植田和男仍难以摆脱汇率、通胀与经济增长之间的多重压力。 周五，日本央行年内第三次加息，将政策利率上调至1.5%，创近三十年来新高。这是植田自2023年4月上任以来第七次加息，也意味着日本货币政策正常化进入更关键的阶段。然而，随着利率逐渐接近中",
    "comment": "",
-   "score": 77
+   "score": 76
   },
   {
    "group": "学术",
@@ -170,16 +170,16 @@
    "published_at": "2026-12-18T14:43:54+00:00",
    "summary": "软件行业正面临AI颠覆风险与债务压力的双重夹击，一场再融资考验正在逼近。 据彭博汇编数据，软件与服务行业借款人需要在2030年前偿还约2700亿美元的杠杆贷款、私募信贷和垃圾债，其中超过1000亿美元将在2028年底前到期。与此同时，高利率推高融资成本，软件企业收入增长放缓，部分公司的利润已不足以覆盖利息支出。债务集中到期与高利率叠加，令行业再融资压力持续上升。 Apollo Global Man",
    "comment": "",
-   "score": 48
+   "score": 47
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "“点阵图”迷局，为什么美联储自己都难以解释下一步行动",
-   "link": "https://wallstreetcn.com/articles/3788454",
-   "time": "2026-12-18 20:06",
-   "published_at": "2026-12-18T12:06:12+00:00",
-   "summary": "美联储最新利率决议暴露出一个政策沟通难题：决策者释放了更鹰派的加息信号，却没有清楚解释未来将依据什么作出利率决策。 据彭博观点文章，最新经济预测摘要显示，除一位参与者外，其余所有人都预计明年至少再加息50个基点，不少人预计还会额外加息25个基点。这一利率路径明显陡于此前预测，市场对点阵图释放的鹰派信号反应，甚至超过了对本次加息25个基点的关注。 矛盾在于，主席沃什一直质疑点阵图所代表的前瞻指引，认",
+   "title": "AI威胁传统加密体系，微软高管称“关乎存亡”！年内两度提前“后量子加密”部署",
+   "link": "https://wallstreetcn.com/articles/3788468",
+   "time": "2026-12-19 03:23",
+   "published_at": "2026-12-18T19:23:33+00:00",
+   "summary": "AI在数学推理领域的快速突破，正迫使科技巨头重新评估传统加密技术的安全期限，原本为量子计算时代准备的防御措施被大幅提前。 当地时间12月18日周五， 微软宣布，计划到2027年底前为旗下关键产品和服务部署后量子密码技术（PQC），较此前设定的2029年目标提前两年。这已是微软今年第二次提前部署时间表，其最初的目标是2033年。 微软Azure云业务首席技术官兼副首席信息安全官Mark Russin",
    "comment": "",
    "score": 44
   },
@@ -251,6 +251,17 @@
   },
   {
    "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "time": "2026-12-19 00:00",
+   "published_at": "2026-12-18T16:00:00+00:00",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
    "source": "Hugging Face",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -261,17 +272,6 @@
    "score": 33
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "A new fund to help scientists validate AI-generated ideas",
-   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-   "time": "2026-12-18 01:00",
-   "published_at": "2026-12-17T17:00:00+00:00",
-   "summary": "Two people in lab coats standing at a lab bench holding lab equipment",
-   "comment": "",
-   "score": 26
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
@@ -279,6 +279,17 @@
    "time": "2026-12-16 21:00",
    "published_at": "2026-12-16T13:00:24+00:00",
    "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "A new fund to help scientists validate AI-generated ideas",
+   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+   "time": "2026-12-18 01:00",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "summary": "Two people in lab coats standing at a lab bench holding lab equipment",
    "comment": "",
    "score": 25
   },
@@ -357,7 +368,7 @@
    "published_at": "2026-12-15T15:00:00+00:00",
    "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
    "comment": "",
-   "score": 20
+   "score": 19
   },
   {
    "group": "快讯",
@@ -400,17 +411,6 @@
    "time": "2026-12-14 13:48",
    "published_at": "2026-12-14T05:48:43+00:00",
    "summary": "The Weekly Data Engineering Newsletter",
-   "comment": "",
-   "score": 15
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "time": "2026-12-18 01:00",
-   "published_at": "2026-12-17T17:00:00+00:00",
-   "summary": "EmbeddingGemma for Biomedicine",
    "comment": "",
    "score": 15
   },
