@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 01:13",
+ "generated_at": "2026-12-19 02:17",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-18T14:10:48+00:00",
    "summary": "日本央行正面临日益棘手的政策困局：日元徘徊在四十年低点附近，国内通胀居高不下，而立场偏鹰的美联储可能进一步扩大日美利差。即使政策利率已升至近三十年来最高水平，植田和男仍难以摆脱汇率、通胀与经济增长之间的多重压力。 周五，日本央行年内第三次加息，将政策利率上调至1.5%，创近三十年来新高。这是植田自2023年4月上任以来第七次加息，也意味着日本货币政策正常化进入更关键的阶段。然而，随着利率逐渐接近中",
    "comment": "",
-   "score": 80
+   "score": 79
   },
   {
    "group": "学术",
@@ -181,7 +181,7 @@
    "published_at": "2026-12-18T14:43:54+00:00",
    "summary": "软件行业正面临AI颠覆风险与债务压力的双重夹击，一场再融资考验正在逼近。 据彭博汇编数据，软件与服务行业借款人需要在2030年前偿还约2700亿美元的杠杆贷款、私募信贷和垃圾债，其中超过1000亿美元将在2028年底前到期。与此同时，高利率推高融资成本，软件企业收入增长放缓，部分公司的利润已不足以覆盖利息支出。债务集中到期与高利率叠加，令行业再融资压力持续上升。 Apollo Global Man",
    "comment": "",
-   "score": 51
+   "score": 50
   },
   {
    "group": "学术",
@@ -203,7 +203,7 @@
    "published_at": "2026-12-18T03:39:31+00:00",
    "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
    "comment": "",
-   "score": 43
+   "score": 42
   },
   {
    "group": "AI与数据",
@@ -214,7 +214,29 @@
    "published_at": "2026-12-17T02:22:56+00:00",
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
-   "score": 41
+   "score": 40
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.51: Widgets and Workbenches",
+   "link": "https://stratechery.com/2026/widgets-and-workbenches/",
+   "time": "2026-12-19 02:00",
+   "published_at": "2026-12-18T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "link": "https://latent.space/p/databricks-unity-ontology/",
+   "time": "2026-12-19 01:59",
+   "published_at": "2026-12-18T17:59:00+00:00",
+   "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "AI与数据",
@@ -239,28 +261,6 @@
    "score": 33
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.50: Apple, Apps, and AI",
-   "link": "https://stratechery.com/2026/apple-apps-and-ai/",
-   "time": "2026-12-12 02:00",
-   "published_at": "2026-12-11T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
-   "comment": "",
-   "score": 31
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-   "link": "https://latent.space/p/harbor/",
-   "time": "2026-12-16 05:51",
-   "published_at": "2026-12-15T21:51:03+00:00",
-   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-   "comment": "",
-   "score": 29
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "A new fund to help scientists validate AI-generated ideas",
@@ -270,17 +270,6 @@
    "summary": "Two people in lab coats standing at a lab bench holding lab equipment",
    "comment": "",
    "score": 26
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-   "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-   "time": "2026-12-17 19:00",
-   "published_at": "2026-12-17T11:00:00+00:00",
-   "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
-   "comment": "",
-   "score": 25
   },
   {
    "group": "财经深度",
@@ -296,11 +285,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
-   "link": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
-   "time": "2026-12-18 19:00",
-   "published_at": "2026-12-18T11:00:00+00:00",
-   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+   "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+   "time": "2026-12-17 19:00",
+   "published_at": "2026-12-17T11:00:00+00:00",
+   "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
    "comment": "",
    "score": 24
   },
@@ -336,6 +325,17 @@
    "summary": "",
    "comment": "",
    "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+   "link": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+   "time": "2026-12-18 19:00",
+   "published_at": "2026-12-18T11:00:00+00:00",
+   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "comment": "",
+   "score": 23
   },
   {
    "group": "财经深度",
