@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 02:17",
+ "generated_at": "2026-12-19 03:12",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-18T14:10:48+00:00",
    "summary": "日本央行正面临日益棘手的政策困局：日元徘徊在四十年低点附近，国内通胀居高不下，而立场偏鹰的美联储可能进一步扩大日美利差。即使政策利率已升至近三十年来最高水平，植田和男仍难以摆脱汇率、通胀与经济增长之间的多重压力。 周五，日本央行年内第三次加息，将政策利率上调至1.5%，创近三十年来新高。这是植田自2023年4月上任以来第七次加息，也意味着日本货币政策正常化进入更关键的阶段。然而，随着利率逐渐接近中",
    "comment": "",
-   "score": 79
+   "score": 77
   },
   {
    "group": "学术",
@@ -118,17 +118,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "黄金牛市并未终结！摩根大通：盯紧这一“发令枪”信号，明年剑指4500美元",
-   "link": "https://wallstreetcn.com/articles/3788409",
-   "time": "2026-12-18 11:55",
-   "published_at": "2026-12-18T03:55:25+00:00",
-   "summary": "黄金回调尚未改变摩根大通对贵金属上行周期的判断。该行认为， 能源、通胀与美联储今年压制了黄金牛市节奏，明年利率路径仍将主导金价能否重启升势。 据追风交易台，摩根大通在12月17日发布的《Metals Weekly》报告中表示，金价11月跌破3800美元/盎司，并一度考验3500美元关口后，12月以来在宽幅区间震荡。即便美元本月继续走强，全球黄金ETF在12月前两周仍流入约24吨，显示需求端出现恢复",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval",
@@ -181,7 +170,18 @@
    "published_at": "2026-12-18T14:43:54+00:00",
    "summary": "软件行业正面临AI颠覆风险与债务压力的双重夹击，一场再融资考验正在逼近。 据彭博汇编数据，软件与服务行业借款人需要在2030年前偿还约2700亿美元的杠杆贷款、私募信贷和垃圾债，其中超过1000亿美元将在2028年底前到期。与此同时，高利率推高融资成本，软件企业收入增长放缓，部分公司的利润已不足以覆盖利息支出。债务集中到期与高利率叠加，令行业再融资压力持续上升。 Apollo Global Man",
    "comment": "",
-   "score": 50
+   "score": 48
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "“点阵图”迷局，为什么美联储自己都难以解释下一步行动",
+   "link": "https://wallstreetcn.com/articles/3788454",
+   "time": "2026-12-18 20:06",
+   "published_at": "2026-12-18T12:06:12+00:00",
+   "summary": "美联储最新利率决议暴露出一个政策沟通难题：决策者释放了更鹰派的加息信号，却没有清楚解释未来将依据什么作出利率决策。 据彭博观点文章，最新经济预测摘要显示，除一位参与者外，其余所有人都预计明年至少再加息50个基点，不少人预计还会额外加息25个基点。这一利率路径明显陡于此前预测，市场对点阵图释放的鹰派信号反应，甚至超过了对本次加息25个基点的关注。 矛盾在于，主席沃什一直质疑点阵图所代表的前瞻指引，认",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "学术",
@@ -305,17 +305,6 @@
    "score": 24
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "My S&P 500 Price Target For 2027",
-   "link": "https://awealthofcommonsense.com/2026/12/my-sp-500-price-target-for-2027/",
-   "time": "2026-12-18 02:56",
-   "published_at": "2026-12-17T18:56:18+00:00",
-   "summary": "Will the stock market rise or fall in 2027? The post My S&P 500 Price Target For 2027 appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "AI与数据",
    "source": "Hugging Face",
    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
@@ -347,6 +336,17 @@
    "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
    "comment": "",
    "score": 23
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "5 Questions About The Economy & The Fed",
+   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
+   "time": "2026-12-12 05:30",
+   "published_at": "2026-12-11T21:30:14+00:00",
+   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 21
   },
   {
    "group": "AI与数据",
