@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 18:14",
+ "generated_at": "2026-12-18 19:13",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -32,24 +32,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美光财报冲击市场情绪，美股盘前，存储芯片、光通信股普跌，美光跌6%，白银跌2%",
-   "link": "https://wallstreetcn.com/articles/3788416",
-   "time": "2026-12-18 17:12",
-   "published_at": "2026-12-18T09:12:51+00:00",
-   "summary": "全球金融市场正处于剧烈波动的交汇点， 华尔街科技股的报复性反弹因美光科技（Micron Technology）令人失望的业绩指引而失去动能，同时日本央行历史性的加息举措为全球宏观经济注入了新的变量 。 周五（12月18日），美股盘前，存储芯片股普跌，美光科技跌约6%，公司Q1财季营收飙升366%，再加码360亿美元回购，CEO警告未来两年需求可能受影响；SK海力士跌约6%，闪迪跌约6%，希捷科技跌",
+   "title": "被誉为华尔街最准分析师Yardeni：AI泡沫正在“漏气”而非破裂，美联储明年或仅加息一次，5%的美债收益率将是常态 | Alpha峰会",
+   "link": "https://wallstreetcn.com/articles/3788329",
+   "time": "2026-12-18 18:17",
+   "published_at": "2026-12-18T10:17:24+00:00",
+   "summary": "精彩观点： 我认为，AI是一门真实的生意，它会长期存在，并且会为某些企业带来利润……归根结底，AI的消费者、算力的使用者，才是当下最大的受益者。 我认为，AI泡沫目前正在慢慢泄气。但我不认为它真的在破裂……我不认为这次会重演互联网泡沫破裂、演变成2000至2001年科技股崩盘的历史，我也不认为这是另一场大型金融危机。 在这条AI高速公路上，出现了一些减速带（芯片产能、债券市场调节、政治阻力）。但这",
    "comment": "",
    "score": 72
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "连续加息信号？日央行行长：“包括下次”的每次会议都将评估是否调整利率，汇率是重要考量",
-   "link": "https://wallstreetcn.com/articles/3788419",
-   "time": "2026-12-18 15:56",
-   "published_at": "2026-12-18T07:56:46+00:00",
-   "summary": "日本央行在退出超宽松货币政策的道路上继续前进，但后续加息节奏仍存在不确定性，汇率、海外经济和通胀走势将成为影响政策决策的重要因素。 12月18日，日本央行行长植田和男表示， 央行将根据经济和物价情况，在每次货币政策会议上评估是否调整利率，“下次会议也包括在内”。 他强调，目前没有预设的加息步伐，政策调整将取决于每次会议时的经济和物价形势。 汇率也是制定货币政策的重要考量因素， 日本尚未实现稳定、可",
-   "comment": "",
-   "score": 69
   },
   {
    "group": "学术",
@@ -65,11 +54,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "沪指尾盘翻红，海南自贸概念逆势拉升，创业板指高开低走跌超1%，AI硬件午后下跌，国债普跌",
-   "link": "https://wallstreetcn.com/articles/3788395",
-   "time": "2026-12-18 17:30",
-   "published_at": "2026-12-18T09:30:20+00:00",
-   "summary": "12月18日，A股全天高开低走，午后三大股指先后翻绿，创业板跌超1%，沪指尾盘在上证50的推动下翻红，科创50收盘微涨0.3%，盘初曾涨超1%，午后AI硬件回落，电路板、光通信、光模块纷纷走低，天孚通信、新易盛、中际旭创等纷纷下跌。海南自贸港、大消费、电力等板块走强，机器人活跃。 港股全天震荡回落，恒指、恒科指双双高开，盘中持续回落，恒科指一度下跌，权重科网股多数下跌，光模块、芯片半导体等科技股亦",
+   "title": "美光财报冲击市场情绪，美股盘前，存储芯片、光通信股普跌，美光跌6%，白银跌2%",
+   "link": "https://wallstreetcn.com/articles/3788416",
+   "time": "2026-12-18 17:12",
+   "published_at": "2026-12-18T09:12:51+00:00",
+   "summary": "全球金融市场正处于剧烈波动的交汇点， 华尔街科技股的报复性反弹因美光科技（Micron Technology）令人失望的业绩指引而失去动能，同时日本央行历史性的加息举措为全球宏观经济注入了新的变量 。 周五（12月18日），美股盘前，存储芯片股普跌，美光科技跌约6%，公司Q1财季营收飙升366%，再加码360亿美元回购，CEO警告未来两年需求可能受影响；SK海力士跌约6%，闪迪跌约6%，希捷科技跌",
+   "comment": "",
+   "score": 67
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "连续加息信号？日央行行长：“包括下次”的每次会议都将评估是否调整利率，汇率是重要考量",
+   "link": "https://wallstreetcn.com/articles/3788419",
+   "time": "2026-12-18 15:56",
+   "published_at": "2026-12-18T07:56:46+00:00",
+   "summary": "日本央行在退出超宽松货币政策的道路上继续前进，但后续加息节奏仍存在不确定性，汇率、海外经济和通胀走势将成为影响政策决策的重要因素。 12月18日，日本央行行长植田和男表示， 央行将根据经济和物价情况，在每次货币政策会议上评估是否调整利率，“下次会议也包括在内”。 他强调，目前没有预设的加息步伐，政策调整将取决于每次会议时的经济和物价形势。 汇率也是制定货币政策的重要考量因素， 日本尚未实现稳定、可",
    "comment": "",
    "score": 64
   },
@@ -81,28 +81,6 @@
    "time": "2026-12-18 11:17",
    "published_at": "2026-12-18T03:17:35+00:00",
    "summary": "美联储的\"隐性看跌期权\"正在休假。在AI热潮减退与美联储持续加息的双重压力下，市场原本寄望于货币政策转向充当缓冲垫，但高盛最新分析显示，这一指望在相当长时间内难以兑现。 据高盛首席宏观策略师Kamakshya Trivedi与Dominic Wilson在最新报告《Growing Pains, Pain Growing》中的判断， 美联储的降息窗口最早也要等到2027年春季才可能打开——彼时，通胀",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Agent不需要椅子！美国知名办公椅品牌MillerKnoll业绩暴雷，股价创历史最大跌幅",
-   "link": "https://wallstreetcn.com/articles/3788389",
-   "time": "2026-12-18 08:39",
-   "published_at": "2026-12-18T00:39:25+00:00",
-   "summary": "美国高端办公家具巨头MillerKnoll遭遇业绩重创，股价单日盘中一度暴跌近25%，创下这家公司36年历史上最大单日跌幅。 周四，MillerKnoll公布第二季度财报，营收和盈利均低于华尔街预期，并同步下调全年业绩展望。消息一出，股价盘中一度跌至2009年以来最低水平。公司CEO Jeff Stutz在财报声明中表示，\"宏观经济的不确定性拖累了我们多个市场的需求，第二季度销售额低于预期。\" 此",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美光Q1财季营收飙升366%，再加码360亿美元回购，股价却盘后跳水，CEO警告未来两年需求可能受影响",
-   "link": "https://wallstreetcn.com/articles/3788384",
-   "time": "2026-12-18 08:36",
-   "published_at": "2026-12-18T00:36:34+00:00",
-   "summary": "AI需求推动美光科技业绩再创新高，但这家美国最大存储芯片制造商警告，出口管制、数据中心监管及融资问题，以及消费市场疲软，将对未来两年的存储芯片需求构成压力。 美东时间12月17日周四， 美光公布截至12月3日的2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回",
    "comment": "",
    "score": 64
   },
@@ -138,6 +116,28 @@
    "summary": "arXiv:2612.27291v1 Announce Type: new Abstract: With the emergence of big data and distributed computing, it is increasingly often that the dataset of interest has features shared by some auxiliary data. Inspired by the join operation in relational database, we propose an efficient algorithm--fuzzy join--that could leverage the auxiliary data via the shared features for enhanced learning in the context of classification. Fuzzy join achieves this by extracting information along features in the auxiliary but not the original data. It extends the scope of dataset joins to non-index key columns and also allows non-exact match between rows from different datasets. Experiments on synthesized and benchmark data with varying levels of difficulty demonstrate that fuzzy join is feasible and can potentially help improve classification performance. We also derive theoretical insights behind the empirical success of fuzzy join.",
    "comment": "",
    "score": 63
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "沪指尾盘翻红，海南自贸概念逆势拉升，创业板指高开低走跌超1%，AI硬件午后下跌，国债普跌",
+   "link": "https://wallstreetcn.com/articles/3788395",
+   "time": "2026-12-18 17:30",
+   "published_at": "2026-12-18T09:30:20+00:00",
+   "summary": "12月18日，A股全天高开低走，午后三大股指先后翻绿，创业板跌超1%，沪指尾盘在上证50的推动下翻红，科创50收盘微涨0.3%，盘初曾涨超1%，午后AI硬件回落，电路板、光通信、光模块纷纷走低，天孚通信、新易盛、中际旭创等纷纷下跌。海南自贸港、大消费、电力等板块走强，机器人活跃。 港股全天震荡回落，恒指、恒科指双双高开，盘中持续回落，恒科指一度下跌，权重科网股多数下跌，光模块、芯片半导体等科技股亦",
+   "comment": "",
+   "score": 59
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "黄金牛市并未终结！摩根大通：盯紧这一“发令枪”信号，明年剑指4500美元",
+   "link": "https://wallstreetcn.com/articles/3788409",
+   "time": "2026-12-18 11:55",
+   "published_at": "2026-12-18T03:55:25+00:00",
+   "summary": "黄金回调尚未改变摩根大通对贵金属上行周期的判断。该行认为， 能源、通胀与美联储今年压制了黄金牛市节奏，明年利率路径仍将主导金价能否重启升势。 据追风交易台，摩根大通在12月17日发布的《Metals Weekly》报告中表示，金价11月跌破3800美元/盎司，并一度考验3500美元关口后，12月以来在宽幅区间震荡。即便美元本月继续走强，全球黄金ETF在12月前两周仍流入约24吨，显示需求端出现恢复",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "学术",
@@ -217,17 +217,6 @@
    "score": 42
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-   "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-   "time": "2026-12-17 19:00",
-   "published_at": "2026-12-17T11:00:00+00:00",
-   "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
@@ -269,18 +258,18 @@
    "published_at": "2026-12-11T18:00:00+00:00",
    "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
    "comment": "",
-   "score": 32
+   "score": 31
   },
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
-   "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
-   "time": "2026-12-11 19:00",
-   "published_at": "2026-12-11T11:00:00+00:00",
-   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+   "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+   "time": "2026-12-17 19:00",
+   "published_at": "2026-12-17T11:00:00+00:00",
+   "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
    "comment": "",
-   "score": 31
+   "score": 25
   },
   {
    "group": "财经深度",
@@ -292,6 +281,17 @@
    "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
    "comment": "",
    "score": 25
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
+   "link": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
+   "time": "2026-12-18 19:00",
+   "published_at": "2026-12-18T11:00:00+00:00",
+   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "comment": "",
+   "score": 24
   },
   {
    "group": "财经深度",
