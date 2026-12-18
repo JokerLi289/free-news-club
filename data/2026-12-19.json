@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 00:14",
+ "generated_at": "2026-12-19 01:13",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -229,17 +229,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "A new fund to help scientists validate AI-generated ideas",
-   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-   "time": "2026-12-18 01:00",
-   "published_at": "2026-12-17T17:00:00+00:00",
-   "summary": "Two people in lab coats standing at a lab bench holding lab equipment",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
    "source": "Hugging Face",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
@@ -270,6 +259,17 @@
    "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
    "comment": "",
    "score": 29
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "A new fund to help scientists validate AI-generated ideas",
+   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+   "time": "2026-12-18 01:00",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "summary": "Two people in lab coats standing at a lab bench holding lab equipment",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "财经深度",
@@ -351,17 +351,6 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "Introducing EmbeddingGemma for Biomedicine",
-   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-   "time": "2026-12-18 01:00",
-   "published_at": "2026-12-17T17:00:00+00:00",
-   "summary": "EmbeddingGemma for Biomedicine",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
    "title": "How scientists really use AI, according to new data",
    "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
    "time": "2026-12-15 23:00",
@@ -411,6 +400,17 @@
    "time": "2026-12-14 13:48",
    "published_at": "2026-12-14T05:48:43+00:00",
    "summary": "The Weekly Data Engineering Newsletter",
+   "comment": "",
+   "score": 15
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Introducing EmbeddingGemma for Biomedicine",
+   "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+   "time": "2026-12-18 01:00",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "summary": "EmbeddingGemma for Biomedicine",
    "comment": "",
    "score": 15
   },
