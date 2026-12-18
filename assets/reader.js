@@ -53,6 +53,7 @@
     }
   }
 
+  const delta = wrap.querySelector(".edition-delta[data-prior-day]");
   const form = document.createElement("form");
   form.className = "reader-controls";
   form.setAttribute("role", "search");
@@ -70,8 +71,18 @@
     </div>
     <p class="reader-status" role="status" aria-atomic="true"></p>
   `;
+  if (delta) {
+    const filter = document.createElement("label");
+    filter.className = "reader-delta-toggle";
+    filter.innerHTML = '<input name="newLinks" type="checkbox"> 较上个存档新增链接';
+    form.querySelector(".reader-fields").append(filter);
+    const checkbox = filter.querySelector("input");
+    delta.id = "edition-delta";
+    checkbox.setAttribute("aria-describedby", delta.id);
+  }
   wrap.insertBefore(form, top);
 
+  const newLinks = form.elements.namedItem("newLinks");
   const query = form.elements.namedItem("query");
   const group = form.elements.namedItem("group");
   const source = form.elements.namedItem("source");
@@ -95,7 +106,8 @@
     const selectedGroup = group.value;
     const selectedSource = source.value;
     const matches = (item) => terms.every((term) => item.search.includes(term));
-    const active = Boolean(terms.length || selectedGroup || selectedSource);
+    const onlyNew = Boolean(newLinks?.checked);
+    const active = Boolean(terms.length || selectedGroup || selectedSource || onlyNew);
     let visible = 0;
 
     for (const section of sections) {
@@ -105,7 +117,8 @@
         let count = 0;
         for (const card of mod.cards) {
           const show = (!selectedGroup || selectedGroup === section.el.id)
-            && (!selectedSource || selectedSource === mod.source) && matches(card);
+            && (!selectedSource || selectedSource === mod.source) && matches(card)
+            && (!onlyNew || card.el.dataset.newLink === "true");
           card.el.hidden = !show;
           if (show) count += 1;
         }
@@ -122,7 +135,7 @@
     let highlighted = 0;
     for (const item of highlights) {
       const card = canonicalCards.get(item.el.getAttribute("href"));
-      const show = card ? !card.el.hidden : ((!selectedGroup || selectedGroup === item.group)
+      const show = card ? !card.el.hidden : (!onlyNew && (!selectedGroup || selectedGroup === item.group)
         && (!selectedSource || selectedSource === item.source) && matches(item));
       item.el.hidden = !show;
       if (show) highlighted += 1;
@@ -142,11 +155,13 @@
   query.addEventListener("compositionend", update);
   group.addEventListener("change", () => { refreshSources(); update(); });
   source.addEventListener("change", update);
+  newLinks?.addEventListener("change", update);
   form.addEventListener("reset", (event) => {
     event.preventDefault();
     query.value = "";
     group.value = "";
     source.value = "";
+    if (newLinks) newLinks.checked = false;
     refreshSources();
     update();
     query.focus();

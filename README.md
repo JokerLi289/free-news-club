@@ -5,6 +5,7 @@
 - 🌐 站点：https://jokerli289.github.io/free-news-club/
 - 🗂 分组：快讯 / 财经深度 / AI 与数据 / 学术
 - 🔍 输入标题或摘要关键词，并按栏目和信源筛选本期内容。不启用 JavaScript 时仍可浏览完整页面。
+- 🔗 部分报道附「核对原文」，标明可核对的具体事实。新增链接筛选与上一个有效日期存档比较，默认仍展示全量；不把同一链接的修订或缓存条目算作新增。
 - ⭐ 每期最多 5 条重点，优先展示近期抓取内容；arXiv 摘要可展开。
 - 🏛 除原有媒体、作者与论文源外，收录[国家统计局最新发布](https://www.stats.gov.cn/sj/zxfb/)、
   [美联储货币政策公告](https://www.federalreserve.gov/newsevents/pressreleases.htm)及

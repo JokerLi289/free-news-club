@@ -57,3 +57,10 @@ footer a{color:#28535a}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
 .masthead .masthead-kicker{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:#ffbb7b;margin:0 0 11px}
 @media(max-width:545px){.masthead .masthead-kicker{margin-bottom:8px}}
+
+.edition-delta {margin: 1rem 0; padding: .65rem .85rem; color: #26464c; background: #e9f3f2; border-radius: .5rem; font-size: .9rem;}
+.primary-reference {margin: .65rem 0; padding: .5rem .7rem; border-inline-start: 3px solid #3c827a; background: #eef7f5; border-radius: .25rem; font-size: .88rem;}
+.primary-reference summary {cursor: pointer; color: #174e47; font-weight: 650;}
+.primary-reference p {margin: .5rem 0 0; overflow-wrap: anywhere;}
+.reader-controls .reader-fields label.reader-delta-toggle {display: flex; grid-column: 1 / -1; flex-direction: row; align-items: center; min-height: 2rem; gap: .35rem;}
+.reader-controls input[type=checkbox] {width: auto; min-height: 0; accent-color: #176a5c;}

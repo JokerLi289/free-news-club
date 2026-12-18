@@ -21,8 +21,10 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 
 if __package__:
+    from .provenance import REFERENCES
     from .dashboard import build as build_dashboard
 else:
+    from provenance import REFERENCES
     from dashboard import build as build_dashboard
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -337,19 +339,49 @@ def highlights_of(items, now=None):
     return highlights
 
 
-def card(it):
-    s = f'<div class="card"><a href="{h.escape(it["link"])}" target="_blank" rel="noopener">{h.escape(it["title"])}</a>'
+def prior_selection(root, day):
+    data = os.path.join(root, "data")
+    try:
+        dates = sorted((f[:-5] for f in os.listdir(data)
+                        if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", f) and f[:-5] < day), reverse=True)
+    except OSError:
+        return None, set()
+    for date in dates:
+        try:
+            with open(os.path.join(data, date + ".json"), encoding="utf-8") as file:
+                rows = json.load(file)["items"]
+            keys = {link_key(row["link"]) for row in rows if valid_link(row["link"])}
+            if keys:
+                return date, keys
+        except (OSError, ValueError, TypeError, KeyError, AttributeError):
+            continue
+    return None, set()
+
+
+def card(it, new_link=False):
+    marker = ' data-new-link="true"' if new_link else ""
+    s = f'<div class="card"{marker}><a href="{h.escape(it["link"])}" target="_blank" rel="noopener">{h.escape(it["title"])}</a>'
     summ = (it.get("summary") or "").strip()
     if summ:
         if it["source"].startswith("arXiv"):
             s += f'<details class="abs"><summary>展开摘要</summary><p>{h.escape(summ)}</p></details>'
         else:
             s += f'<p class="sum">{h.escape(summ)}</p>'
+    try:
+        parsed = urlsplit(it["link"])
+        ref = REFERENCES.get(parsed.path.rstrip("/")) if parsed.hostname == "wallstreetcn.com" else None
+    except ValueError:
+        ref = None
+    if ref:
+        label, url, note = ref
+        s += (f'<details class="primary-reference"><summary>核对原文</summary>'
+              f'<p><a href="{h.escape(url)}" target="_blank" rel="noopener">{h.escape(label)}</a> · '
+              f'{h.escape(note)}</p></details>')
     cached = " · 沿用上期" if it.get("cached") else ""
     return s + f'<div class="meta"><span class="time">{h.escape(it["time"])}{cached}</span></div></div>'
 
 
-def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href="archive.html", source_status=None):
+def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href="archive.html", source_status=None, comparison=None):
     source_status = source_status or {}
     labels = {"ok": "已抓取", "cached": "暂不可用 · 沿用上期", "error": "暂不可用"}
     health = ""
@@ -367,6 +399,13 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href=
         if bs:
             groups[g] = bs
     total = len(items)
+    prior_day, prior_keys = comparison or (None, set())
+    new_keys = {link_key(it["link"]) for it in items if prior_day and not it.get("cached")
+                and link_key(it["link"]) not in prior_keys}
+    delta = (f'<p class="edition-delta" data-prior-day="{h.escape(prior_day)}">'
+             f'较 {h.escape(prior_day)} 存档新增链接：<strong>{len(new_keys)} 条</strong>。'
+             '按入选链接比较，不等同于新发布；原链接内容也可能更新，不计沿用缓存的条目。</p>'
+             if prior_day else "")
     o = ["<!DOCTYPE html>\n<html lang=\"zh-CN\">\n<head>\n<meta charset=\"utf-8\">",
          "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
          f'<title>Free News Club · {gen_time}</title><style>{CSS}</style><script>{JS}</script>'
@@ -385,7 +424,7 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href=
     btns += "".join(
         f'<button onclick="goNav(\'{THEMES[n]["anchor"]}\')" style="background:linear-gradient(120deg,{THEMES[n]["c1"]},{THEMES[n]["c2"]})">{THEMES[n]["icon"]} {n}</button>'
         for n in groups)
-    o.append(f'<div class="nav">{btns}</div><div class="wrap">{health}')
+    o.append(f'<div class="nav">{btns}</div><div class="wrap">{health}{delta}')
     o.append('<section id="top" style="margin-top:22px"><div class="hl"><h2>⭐ 本期重点</h2>'
              '<div class="hsub">兼顾发布时间与重要性，优先展示本期抓取的内容</div>')
     for it in highlights_of(items):
@@ -411,7 +450,7 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href=
                      f'<span class="sname">{h.escape(source)}</span>'
                      f'<span class="sdesc">{h.escape(SOURCE_DESC.get(source, ""))}</span>'
                      f'<span class="scnt">精选 {len(its)} 条</span></div>')
-            o.append('<div class="grid">' + "".join(card(it) for it in its) + "</div></div>")
+            o.append('<div class="grid">' + "".join(card(it, not it.get("cached") and link_key(it["link"]) in new_keys) for it in its) + "</div></div>")
         o.append("</section>")
     o.append(f'</div><footer>Free News Club · 按时效与重要性精选并跨源去重，摘要来自各源 RSS，'
              f'标题链接指向原文 · <a href="{archive_href}">历史存档</a></footer>')
@@ -471,12 +510,13 @@ def main():
         json.dump(payload, f, ensure_ascii=False, indent=1)
     with open(latest_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
-    page = build_html(items, raw_total, gen_time, source_status=source_status)
+    comparison = prior_selection(ROOT, day)
+    page = build_html(items, raw_total, gen_time, source_status=source_status, comparison=comparison)
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
     with open(os.path.join(ROOT, "archive", f"{day}.html"), "w", encoding="utf-8") as f:
         f.write(build_html(items, raw_total, gen_time, asset_prefix="../assets/",
-                           archive_href="../archive.html", source_status=source_status))
+                           archive_href="../archive.html", source_status=source_status, comparison=comparison))
     dates = [fn[:-5] for fn in os.listdir(os.path.join(ROOT, "data"))
              if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", fn)]
     with open(os.path.join(ROOT, "archive.html"), "w", encoding="utf-8") as f:
