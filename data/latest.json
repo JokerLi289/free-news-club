@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 13:14",
- "raw_total": 235,
+ "generated_at": "2026-12-18 14:21",
+ "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -14,10 +14,21 @@
   "Data Engineering Weekly": "ok",
   "Hugging Face": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "cached",
-  "arXiv cs.DB": "cached"
+  "arXiv cs.LG": "ok",
+  "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations",
+   "link": "https://arxiv.org/abs/2612.27628",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2612.27628v1 Announce Type: new Abstract: Recent successes of large language models (LLMs) and reasoning models have inspired LLM-native generative retrieval, leveraging their language and reasoning capabilities. Such a model first tokenizes items and users as semantic IDs (SIDs), grounds them in language, then learns the recommendation system itself: what items and users are, and why they interact. As the backbone remains a LLM, it can also emit a rationale before the SIDs it recommends. Reasoning recommendation models have therefore attracted attention. We report on this approach for large-scale In-Feed Recommendations (IFR), describing three challenges and solutions. First, inference-time reasoning narrows exploration: a single rationale conditions the entire beam and collapses retrieval diversity, costly on IFR where user interests are highly diffuse. We show reasoning data retains its meaning when used as recommendation foundation rather than emitted at inference. Second, because the model is trained on logged sequences, serving reproduces the training data's temporal distribution, biasing toward old items for returning users with older histories. We solve this by conditioning SID generation on a recency token, guiding the model toward current items. Third, the SID corpus is not fixed. New items arrive continuously, leaving a trained model biased toward SIDs seen in training and weak on new items; we address this with incremental training via rolling-window masked sequence updates.",
+   "comment": "",
+   "score": 74
+  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -27,7 +38,18 @@
    "published_at": "2026-12-18T03:17:35+00:00",
    "summary": "美联储的\"隐性看跌期权\"正在休假。在AI热潮减退与美联储持续加息的双重压力下，市场原本寄望于货币政策转向充当缓冲垫，但高盛最新分析显示，这一指望在相当长时间内难以兑现。 据高盛首席宏观策略师Kamakshya Trivedi与Dominic Wilson在最新报告《Growing Pains, Pain Growing》中的判断， 美联储的降息窗口最早也要等到2027年春季才可能打开——彼时，通胀",
    "comment": "",
-   "score": 69
+   "score": 68
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
+   "link": "https://arxiv.org/abs/2612.27335",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2612.27335v1 Announce Type: new Abstract: As large language models (LLMs) scale, multimodal contexts and reasoning chains grow longer. Shared weights dominate static costs, while sequential decoding and growing key-value (KV) caches drive per-request costs. To lower these costs, model compression reduces weight storage or computation offline, while inference acceleration cuts computation and memory traffic at runtime. Most surveys treat the two paradigms separately. Even those covering both offer limited guidance on three questions. When should practitioners choose model compression or inference acceleration? How can they preserve key capabilities? How can they combine methods to improve end-to-end efficiency? To answer these questions, we survey both paradigms from a unified deployment perspective. First, we develop a request-level latency and memory framework linking serving systems to nine method families: quantization, pruning, distillation, low-rank decomposition, efficient architectures, prompt and visual-token compression, KV-cache optimization, speculative decoding, and adaptive computation. Drawing on text and multimodal benchmarks, we show how architecture, batch size, context length, and modality shift bottlenecks and affect end-to-end gains. Second, we explain why stable averages can mask sharp declines in multi-step reasoning, long-range recall, and visual perception. We review safeguards including sensitive-unit protection, nonuniform budget allocation at six levels, error repair, exact verification, and fine-grained testing. Third, we synthesize reported results and mechanism-based assessments in an interaction matrix showing when combinations may amplify speedups, restore accuracy, yield diminishing returns, compound errors, or cause system conflicts. Finally, we derive a four-step deployment workflow for five serving scenarios and outline four open research directions.",
+   "comment": "",
+   "score": 68
   },
   {
    "group": "快讯",
@@ -52,6 +74,39 @@
    "score": 64
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "User-Intent Alignment in Text-to-SQL: Comparing Business-Intent and SQL-Realisation Clarification",
+   "link": "https://arxiv.org/abs/2612.27249",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2612.27249v1 Announce Type: new Abstract: Text-to-SQL systems may generate executable queries that do not reflect users' intended information needs. We compare business-intent clarification before database grounding (BIF) and SQL-realisation clarification during grounding (SIF), individually and together. We evaluate BIF-only, SIF-only, and BIF-SIF on 1,534 BIRD development queries using GPT-5-mini in a zero-shot setting. A simulated user answers clarification questions with access to the benchmark question, evidence, and gold SQL, but gold SQL is not passed to the final SQL generator. Analysis of 807 retained clarification questions shows that BIF mainly addresses target meaning and result selection, while SIF focuses on table relationships, joins, identifiers, and output form. Official BIRD execution accuracy is 59.71% for BIF-only, 56.13% for SIF-only, and 65.71% for BIF-SIF, with statistically significant paired differences. Across 486 queries with differing outcomes, BIF-SIF succeeds on 150 where both single-stage approaches fail, but 57 show the opposite pattern. Among 168 executable regressions, output representation, over-projection, predicate or scope, and source or join distortions account for 79.76% of primary failure mechanisms. Direct clarification-to-SQL linkage occurs at similar rates in correct and incorrect differing-outcome cases (71.52% versus 71.18%), indicating that incorporating a clarified choice does not ensure correctness. Combining BIF and SIF improves aggregate accuracy while retaining query-level regressions under oracle-assisted interaction.",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes",
+   "link": "https://arxiv.org/abs/2612.25811",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2612.25811v2 Announce Type: replace Abstract: The rapid growth of heterogeneous data lakes has made identifying a task-relevant set of datasets for downstream analytical tasks an important data management challenge. Existing dataset search methods primarily rely on keyword matching or embedding similarity, treating datasets as independent objects and overlooking their logical dependencies. Recent structure-aware approaches exploit dataset hierarchies or graph-based connections, but their generic, static structures neither capture data-lake-specific operational and contextual relations nor adapt graph traversal to query intent. Consequently, they may miss complementary datasets or drift into irrelevant neighborhoods during multi-hop retrieval. To address these limitations, we present TIDAL (Task-Intent-Driven Adaptive Linking), a query-adaptive framework for multi-dataset retrieval in heterogeneous data lakes. TIDAL constructs a data-discovery-oriented graph index that represents datasets using hierarchy-enriched metadata and connects them through typed operational and contextual relations. It further introduces Query-Adaptive Edge Reweighting (QAER) to assign query-dependent relevance weights to individual typed edges using their relation types and edge-specific rationales. Starting from initially relevant datasets, TIDAL performs query-guided graph expansion to discover complementary datasets and uses both dataset semantics and retrieval provenance to produce a task-relevant final result. Across five data lake benchmarks, TIDAL achieves the best F1 and Exact Match results, with relative F1 gains of 8.6% to 47.7% over the strongest competing baseline on each benchmark.",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Fuzzy Join of Data with Shared Features",
+   "link": "https://arxiv.org/abs/2612.27291",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2612.27291v1 Announce Type: new Abstract: With the emergence of big data and distributed computing, it is increasingly often that the dataset of interest has features shared by some auxiliary data. Inspired by the join operation in relational database, we propose an efficient algorithm--fuzzy join--that could leverage the auxiliary data via the shared features for enhanced learning in the context of classification. Fuzzy join achieves this by extracting information along features in the auxiliary but not the original data. It extends the scope of dataset joins to non-index key columns and also allows non-exact match between rows from different datasets. Experiments on synthesized and benchmark data with varying levels of difficulty demonstrate that fuzzy join is feasible and can potentially help improve classification performance. We also derive theoretical insights behind the empirical success of fuzzy join.",
+   "comment": "",
+   "score": 63
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "黄金牛市并未终结！摩根大通：盯紧这一“发令枪”信号，明年剑指4500美元",
@@ -60,7 +115,7 @@
    "published_at": "2026-12-18T03:55:25+00:00",
    "summary": "黄金回调尚未改变摩根大通对贵金属上行周期的判断。该行认为， 能源、通胀与美联储今年压制了黄金牛市节奏，明年利率路径仍将主导金价能否重启升势。 据追风交易台，摩根大通在12月17日发布的《Metals Weekly》报告中表示，金价11月跌破3800美元/盎司，并一度考验3500美元关口后，12月以来在宽幅区间震荡。即便美元本月继续走强，全球黄金ETF在12月前两周仍流入约24吨，显示需求端出现恢复",
    "comment": "",
-   "score": 63
+   "score": 62
   },
   {
    "group": "快讯",
@@ -71,7 +126,7 @@
    "published_at": "2026-12-18T03:23:13+00:00",
    "summary": "日本央行将政策利率上调25个基点至1.5%，短期利率目标升至1995年以来最高。本次决议以7比2通过，审议委员Toichiro Asada与Ayano Sato投下反对票。此前公布的数据显示，日本11月核心通胀升至2.6%，为一年来最高。这是该行自1989年以来首次在一年内三次加息，也创下1989年以来最密集的加息节奏为这一年收官。 市场反应相对温和。决议公布后， 日元回吐部分涨幅 ，日经225指",
    "comment": "",
-   "score": 60
+   "score": 59
   },
   {
    "group": "快讯",
@@ -82,7 +137,51 @@
    "published_at": "2026-12-18T02:26:03+00:00",
    "summary": "黄金与实际利率之间的传统定价关系正在瓦解。 据追风交易台消息，德意志银行大宗商品研究主管Daniel Ghali在最新报告中指出，黄金本轮牛市中最大涨幅恰恰发生在实际收益率持续攀升期间，这一现象颠覆了市场长期以来的定价范式—— 黄金不再只是实际利率的镜像，而是演变为对冲\"货币价值侵蚀\"的核心工具。 德银报告识别出驱动这一转变的四大资金来源： 美国国债熊市催生机构配置需求、地缘政治碎片化推动央行储备",
    "comment": "",
-   "score": 55
+   "score": 54
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Structure Before Scale? Exploratory Evidence on Formatting User Interaction Histories for LLM-based Generative Retrieval",
+   "link": "https://arxiv.org/abs/2612.27648",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2612.27648v1 Announce Type: new Abstract: Large language models (LLMs) can be adapted to recommendation by fine-tuning directly on user interaction histories (UIHs), yet UIH serialization is usually treated as incidental. On Feed Recommendations, keeping the model, semantic IDs (SIDs), and training recipe fixed and changing only the UIH format lifts exact Recall@400 by up to 69.6% on photo and 32.7% on video posts. Five takeaways emerge: recency tokens help; media type is the largest single improvement; tagging every action gives the best semantic recall at slightly lower exact video recall; removing apparently weak events hurts; and longer or broader histories add little. In a matched comparison, supervising only new interactions further improves exact Recall@400 by 34.3%. These results motivate a structure-before-scale hypothesis: fix what the model sees before scaling what it sees.",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+   "link": "https://arxiv.org/abs/2612.27680",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2612.27680v1 Announce Type: new Abstract: Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent request, causing redundant prefill of the shared context, and accelerating redundant decoding under KV cache quantization incurs deployment-dependent verification time over this context that can cancel its gains. We propose TurboReflect, a training-free, model-agnostic system that accelerates each reflection program as one unit. For the first challenge, program-level context reuse resumes each later stage from its predecessor's KV cache in place, KV cache quantization fits more resident contexts, and locality-aware prefill-decode (P/D) disaggregation favors the instance that holds each stage's context, within a relative decode-latency budget {\\delta}. For the second, adaptive draft length sets draft lengths from verification times measured on the deployment. Evaluated on offline batches over an internal agentic benchmark, LongBench-Internal, across four models spanning latent, grouped-query, and hybrid attention, TurboReflect reduces cost by up to 3.1x and decode latency by up to 5.2x relative to vLLM, and reduces cost by up to 2.7x even when vLLM enables its native speculative decoding, KV cache quantization, and P/D disaggregation, while preserving overall task performance.",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "CubeGraph: A Multi-Resolution Graph Index for Approximate k-Nearest Neighbor Search with Geometric Filters",
+   "link": "https://arxiv.org/abs/2604.06616",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2604.06616v3 Announce Type: replace Abstract: In real-world vector databases, objects are often associated with numerical attributes. This motivates filtered approximate k-nearest neighbor (AkNN) search to retrieve nearest neighbors among objects satisfying specified attribute constraints. Existing methods either adapt indexes designed for unfiltered AkNN search or incorporate attribute information into index construction. However, these methods typically assume regular filter regions, such as axis-aligned hyperrectangles, whereas real-world applications often involve arbitrary geometric regions, such as geographic boundaries for points of interest (POIs). Supporting such geometric filters introduces a fundamental trade-off between selectivity and navigability. Specifically, existing methods either retain excessive filter-mismatched objects to preserve navigation paths, reducing selectivity, or exclude non-matching objects that provide essential navigation paths, compromising search accuracy. To address this challenge, we propose CubeGraph, a multi-resolution graph index for AkNN search with geometric filters. The key idea of CubeGraph is to partition the attribute space into multiple layers, each covering the entire space with hyperrectangular cells. Upper layers contain fewer but larger cells, while lower layers contain more but smaller cells, enabling query-adaptive layer selection to balance selectivity and navigability.Experiments on four real-world datasets containing up to 10 million vectors demonstrate that CubeGraph supports diverse geometric filters and achieves competitive or superior recall-throughput trade-offs compared with existing methods.",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Getting a GRIP on Graph-Based Search for Learned Sparse Retrieval",
+   "link": "https://arxiv.org/abs/2610.30425",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2610.30425v2 Announce Type: replace-cross Abstract: Learned sparse retrieval (LSR) has recently gained traction in the information retrieval community for the ability to combine the generalization of neural representations with the interpretability of keyword-based search. A number of recent works have demonstrated that inverted indexes achieve state-of-the-art accuracy-latency trade-offs for LSR, often outperforming graph-based indexes by substantial margins in latency at a fixed accuracy target. As a result, the community has generally concluded that graph-based approximate nearest neighbor (ANN) search is inferior to inverted indexes for LSR. This paper challenges this conventional wisdom. Our key insight is that, while applying standard graph-based ANN indexes out-of-the-box to sparse vectors leads to uncompetitive performance, we can overcome these shortcomings by infusing the strengths of inverted indexes into graph-based search. We present GRIP, a new graph-based retrieval engine for LSR built on this insight. GRIP relies on three techniques: (i) term-based entry points, which start the search from the documents with the largest weights on the most important query terms; (ii) online reranking, which judges each visited document on its heaviest components; and (iii) Sparse PiPNN, which builds the graph by partitioning the collection, computing similarities with inverted indexes instead of searching the graph. On MS MARCO v1 across three encoders, GRIP is up to $13\\times$ faster than HNSW and up to $2.4\\times$ faster than Seismic + $\\kappa$-NN (up to $6.8\\times$ over plain Seismic), with a smaller index than every Seismic configuration and $7$--$12\\times$ faster construction than HNSW. On MS MARCO v2 (138M passages), GRIP is up to $5.6\\times$ faster than HNSW, up to $2.5\\times$ faster than Seismic + $\\kappa$-NN, and up to $3.6\\times$ faster than plain Seismic.",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "AI与数据",
@@ -92,6 +191,17 @@
    "time": "2026-12-18 11:39",
    "published_at": "2026-12-18T03:39:31+00:00",
    "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "IsoExec: Eliminating Training-Inference Mismatch in LLM Reinforcement Learning Systems",
+   "link": "https://arxiv.org/abs/2612.27534",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2612.27534v1 Announce Type: new Abstract: In reinforcement learning (RL) systems for large language models, the trainer and inference engine can compute different token log-probabilities despite identical weights, prefixes, and scoring settings. Prior work shows that eliminating this training-inference mismatch can improve training stability and model quality. We present IsoExec, a deterministic execution system that produces bitwise-identical model outputs across training and inference runtimes, even with different execution configurations. The key idea is to explicitly express a model's numerical requirements as scheduling constraints. IsoExec partitions the model into regions. Each region contains contracts that specify its data types and require its outputs to be bitwise invariant to execution choices such as batching and sharding. Any compute schedule that meets these contracts preserves every output bit across executions. IsoExec selects an efficient schedule for the target hardware and workload, leaving numerics-neutral choices such as placement and pipelining free to each runtime. We implement IsoExec as a model library that enforces each region's contracts through a verified schedule shared by training and inference. We integrate IsoExec into the RL frameworks SkyRL, veRL, and Slime. On Qwen3.5, Qwen3.8, DeepSeek-V4.1-Flash, and GLM-5.3-Flash, IsoExec achieves zero mismatch with end-to-end throughput comparable to that of native implementations. With a shared numerical schedule, IsoExec also produces bitwise-identical log-probabilities for BF16 models across NVIDIA Hopper and Blackwell GPUs.",
    "comment": "",
    "score": 44
   },
@@ -380,126 +490,6 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -4
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG",
-   "link": "https://arxiv.org/abs/2612.25238",
-   "time": "2026-12-17 13:00",
-   "published_at": "2026-12-17T05:00:00+00:00",
-   "summary": "arXiv:2612.25238v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) over dynamically growing long-text corpora demands indexing mechanisms that are both efficient and update-friendly. Prior graph- and hierarchy-augmented RAG systems often rely on LLM-based summarization or entity-relation extraction during indexing and maintenance, incurring high construction latency and substantial token cost. We propose MCHRAG, a hierarchical semantic routing framework based on a Multi-Centroid Routing Tree designed for streaming updates. MCHRAG first partitions embeddings into coarse hash buckets via hyperplane locality-sensitive hashing, then builds a coarse-to-fine routing hierarchy in the embedding space, where each tree node (including leaf buckets) is represented by a small set of vector prototypes with radius constraints. Both retrieval and incremental insertion follow the same top-down routing to select a small set of leaf buckets, followed by exact similarity reranking within routed candidates, enabling bounded candidate size with high recall. By eliminating LLM-dependent indexing and maintenance, MCHRAG achieves zero indexing and update token consumption while substantially reducing construction and update latency. Extensive experiments on long-context and multi-document QA benchmarks show that MCHRAG matches or improves retrieval quality, especially recall under distractor-heavy settings, with significantly lower build and update costs.",
-   "comment": "",
-   "score": 66,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes",
-   "link": "https://arxiv.org/abs/2612.25811",
-   "time": "2026-12-17 13:00",
-   "published_at": "2026-12-17T05:00:00+00:00",
-   "summary": "arXiv:2612.25811v1 Announce Type: new Abstract: The rapid growth of heterogeneous data lakes has made identifying a task-relevant set of datasets for downstream analytical tasks an important data management challenge. Existing dataset search methods primarily rely on keyword matching or embedding similarity, treating datasets as independent objects and overlooking their logical dependencies. Recent structure-aware approaches exploit dataset hierarchies or graph-based connections, but their generic, static structures neither capture data-lake-specific operational and contextual relations nor adapt graph traversal to query intent. Consequently, they may miss complementary datasets or drift into irrelevant neighborhoods during multi-hop retrieval. To address these limitations, we present TIDAL (Task-Intent-Driven Adaptive Linking), a query-adaptive framework for multi-dataset retrieval in heterogeneous data lakes. TIDAL constructs a data-discovery-oriented graph index that represents datasets using hierarchy-enriched metadata and connects them through typed operational and contextual relations. It further introduces Query-Adaptive Edge Reweighting (QAER) to assign query-dependent relevance weights to individual typed edges using their relation types and edge-specific rationales. Starting from initially relevant datasets, TIDAL performs query-guided graph expansion to discover complementary datasets and uses both dataset semantics and retrieval provenance to produce a task-relevant final result. Across five data lake benchmarks, TIDAL achieves the best F1 and Exact Match results, with relative F1 gains of 8.6% to 47.7% over the strongest competing baseline on each benchmark.",
-   "comment": "",
-   "score": 65,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "A Composable Graph Index for Hybrid Vector Search",
-   "link": "https://arxiv.org/abs/2612.25910",
-   "time": "2026-12-17 13:00",
-   "published_at": "2026-12-17T05:00:00+00:00",
-   "summary": "arXiv:2612.25910v1 Announce Type: new Abstract: Hybrid search combines approximate nearest neighbor search with predicates over structured attributes, such as category or price conditions. For graph-based methods, a graph built over the full dataset typically reflects vector proximity and may lack useful edges among objects satisfying a predicate. When only a small fraction of objects satisfy it, restricting traversal to them may break search paths, while traversing other objects adds overhead. Building separate graphs for the potentially exponential number of subsets would require prohibitive space. The challenge is to provide effective navigation for different predicates while controlling search and storage costs. We present iPreGraph, a composable graph indexing framework for general Boolean predicates over multiple structured attributes. It organizes objects into attribute-based groups of different sizes and builds reusable base graphs for them. For each query, iPreGraph selects and combines edges from the base graphs to construct a predicate-dedicated graph over the objects satisfying the predicate. Search proceeds on this graph, with its edges composed on demand during traversal. This composition allows iPreGraph to reuse pre-built edges from attribute groups relevant to the current predicate, select more suitable neighbors, and reduce exploration of objects that fail the predicate without constructing a separate index for each predicate. Experiments on five real-world vector datasets cover numeric, categorical, and hybrid predicates. At Recall@10 >= 0.90, iPreGraph outperforms all evaluated baselines on most workloads, delivering up to 41.7 times the throughput of the fastest baseline on the same workload.",
-   "comment": "",
-   "score": 64,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Agent-Driven Optimization for Semantic Query Plans",
-   "link": "https://arxiv.org/abs/2612.26961",
-   "time": "2026-12-17 13:00",
-   "published_at": "2026-12-17T05:00:00+00:00",
-   "summary": "arXiv:2612.26961v1 Announce Type: new Abstract: Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engines execute trees of LLM-powered and relational operators called semantic query plans. Optimizing these plans is difficult due to the combinatorial nature of the plan search space and the complex performance trade-offs between optimizations. Current optimizers for these plans are ineffective and inefficient: they often fail to find the best-performing plans and have large optimization overheads. To address these limitations, we present RAPTOR: an agent-driven query optimizer that efficiently finds high-performing plans by iteratively exploring the dataset and plan performance, writing semantic query plans, and learning optimization trade-offs. Unlike existing optimizers that use predefined algorithms to apply one optimization at a time, our agent-driven framework fully leverages frontier LLMs' strong reasoning capabilities to make several high-potential query rewrites and accelerate the search process. Furthermore, RAPTOR supports a broader space of operator- and plan-level optimizations and is equipped with finer-grained metrics to better understand complex interactions between operators. We evaluated RAPTOR on workloads with varying domains, query tasks, and query complexity against baselines and MOAR, a state-of-the-art optimizer. RAPTOR's plans achieved higher quality than any plan on MOAR's frontier in 28% of queries with an average $1.12\\times$ quality improvement, and, averaged over the remaining queries, $3.79\\times$ lower cost than a MOAR plan with similar quality. RAPTOR achieved these gains while also searching very efficiently. Averaged across searches, 58% of RAPTOR's explored plans improved the cost-quality Pareto frontier (only 23% of MOAR's did) and RAPTOR incurred $6.05\\times$ and $2.89\\times$ lower optimization cost and latency.",
-   "comment": "",
-   "score": 53,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks",
-   "link": "https://arxiv.org/abs/2612.26405",
-   "time": "2026-12-17 13:00",
-   "published_at": "2026-12-17T05:00:00+00:00",
-   "summary": "arXiv:2612.26405v1 Announce Type: new Abstract: Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems. Systems for in-database prescriptive analytics compile declarative optimization queries into Mixed-Integer Linear Programs (MILPs), whose solving often dominates query cost. Yet MILP solvers and recent Machine Learning (ML) heuristics struggle with large-scale problems and low-latency optimization requests. We introduce OPAQUE-Nets as a general framework for learned parametric query optimization of Prescriptive Analytics Queries (PAQs). A PAQ is an optimization query template whose instantiations generate a recurring workload of similar MILPs across data inputs and parameters. Our framework encodes MILPs as bipartite graphs and trains a constrained neural network: a graph neural network with a self-supervised loss and a novel polytope projection layer, scaled via incremental, distributed computation. At inference, each prediction yields a plan for an iterative search algorithm that finds close-to-optimal solutions early, with an eventual optimality guarantee. Compared to state-of-the-art ML heuristics, OPAQUE-Nets models are easier to train and handle over an order of magnitude more variables and constraints than previously shown, while achieving a ~2.4x to ~51x smaller optimality gap over time than the Gurobi solver.",
-   "comment": "",
-   "score": 42,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Entity J-Space Is an Output Interface, Not the Consumer-Independent Code at the Memory Position",
-   "link": "https://arxiv.org/abs/2612.25419",
-   "time": "2026-12-17 13:00",
-   "published_at": "2026-12-17T05:00:00+00:00",
-   "summary": "arXiv:2612.25419v1 Announce Type: new Abstract: Recent work proposes that the directions found by the Jacobian lens, called J-space, form a global workspace in language models: a shared representation that many downstream computations read. Because J-space is defined by its effect on future token logits, it may instead be a vocabulary-specific readout of a deeper shared representation. We test this with a held-out consumer: a shared representation should causally control a reader whose output space played no part in defining it. In LateBind, a transformer stores an entity before it is told whether it must name it or act on it through a separate, non-vocabulary head whose mapping is re-randomized every episode, and an attention mask makes the stored state the only path to either output. In models trained with both outputs, patching the fitted J component changes 0/1,024 counterfactual actions while patching its complement matches a full-state patch. A compact subspace fitted from natural variation in the stored state, with no output gradients, redirects both outputs, so a consumer-independent code does exist; it is specific to its concept set. Two preregistered replications on 53 further checkpoints of OLMo-3-7B and OLMo-3.1-32B cross vocabulary and non-vocabulary outputs with direct and table-lookup reads: for all four consumers the J component is equivalent to an equal-rank random subspace within 5 points. In ordinary prose on frozen Qwen2.5-72B, J is readable but inert at the token where the item is stored and sufficient only at the token where the name is produced. The tested J-space therefore redirects behavior only near its own output and, at the memory position, transfers no more than an equal-rank random subspace. All main tests are single-step retrievals; a preregistered four-step extension agrees, but only one of eight models passed its gate, so longer reasoning chains are outside our claims.",
-   "comment": "",
-   "score": 36,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference",
-   "link": "https://arxiv.org/abs/2612.25446",
-   "time": "2026-12-17 13:00",
-   "published_at": "2026-12-17T05:00:00+00:00",
-   "summary": "arXiv:2612.25446v1 Announce Type: new Abstract: Reliable connectivity for connected vehicles and autonomous robots depends on understanding how surrounding geometry and motion affect wireless propagation. Radar and LiDAR provide complementary observations of these conditions, yet incorporating their information into wireless inference remains challenging: independently pretrained communication and sensing encoders produce representations with different physical meanings, spatial structures, and feature statistics. We propose ISACMoE, a multimodal architecture that integrates these heterogeneous pretrained models through a compact trainable interface while keeping their backbones frozen. The central contribution is to separate modality-specific adaptation from communication- directed fusion. Dedicated residual experts adapt each modality before interaction, while channel state information (CSI) serves as the reference for selectively retrieving and incorporating sensing evidence. This design preserves modality-specific processing and produces a common communication representation for channel estimation, direction-sector prediction, and angular inference. We evaluate ISACMoE on Multimodal-Wireless, which couples synchronized sensing observations with ray-traced wireless channels in simulated vehicular environments. Using CSI, temporal Radar observations, and LiDAR point clouds, the proposed interface improves in-distribution channel and direction-sector inference over shared adaptation, with the clearest benefits in LiDAR- containing configurations. Frozen-representation probes further demonstrate its utility for angular estimation. Our experimental results establish a practical foundation for reusing pretrained sensing and wireless models in communication-aware perception, opening a path toward environment-assisted beam management and channel inference for connected vehicles, autonomous robots, and industrial wireless networks.",
-   "comment": "",
-   "score": 35,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Count the Books, Not the Words: Scaling Laws for Neural PDE Surrogates in Physics",
-   "link": "https://arxiv.org/abs/2612.25545",
-   "time": "2026-12-17 13:00",
-   "published_at": "2026-12-17T05:00:00+00:00",
-   "summary": "arXiv:2612.25545v1 Announce Type: new Abstract: Language models have well-known scaling laws, popularized as \"Chinchilla-optimal scaling\": grow the model with the data, at about 20 tokens per parameter. We test the rule on ISLA, a transformer for boundary-driven PDEs, trained at 1.3M to 1.05B parameters on 7 to 2,011 simulation cases, AeroZoo's 3D flow problems. Counting each case's millions of volume mesh points (interior points) as tokens, the rule predicts a 640M-parameter model that grows with the data. Instead, we find that parameters added by width stop helping early: at 12 layers and fixed steps, the error stops improving beyond noise near 38M parameters at every training-set size. This plateau holds with three seeds, retuned learning rates, stronger weight decay, a second architecture, and a second dataset, DrivAerML (surface pressure). Parameters added by depth help modestly: at width 384, 48 layers instead of 12 lower the error 7 to 9% at fixed steps at 489 and 2,011 cases, and 7% at fixed compute at full data. Ensembling is another scaling axis: an ensemble of three seeds lowers the error a further 7% at fixed steps. Counting points overstates the data, because the unit of data is the case. If a dataset is a library, its cases are the books and their points the words. With every boundary face kept, cutting each case to 20,000 interior points costs nothing measurable, while removing the same number of points by dropping cases multiplies the error about 10 times. A fitted scaling law extrapolates to four times the data, but not to twice the steps or to new points in its range. We also build an exploratory model of the best use of a fixed budget for an accurate neural PDE surrogate: at 12 layers, solving cases should take most of it until a dataset serves about 115 to 290 training runs; at 20 runs, USD 10M buys 84,400 to 182,000 cases.",
-   "comment": "",
-   "score": 33,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
-   "link": "https://arxiv.org/abs/2612.25563",
-   "time": "2026-12-17 13:00",
-   "published_at": "2026-12-17T05:00:00+00:00",
-   "summary": "arXiv:2612.25563v1 Announce Type: new Abstract: The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data. We use recent developments in the theory of deep learning training dynamics to understand this phenomenon and derive a mitigation for the special case of LoRA fine-tuning. In a first-order approximation of fine-tuning dynamics, gradient steps on potentially harmful training examples change the probability of obtaining an aligned response to any other prompt. This change is mediated by the empirical neural tangent kernel (eNTK), which couples each training example to each observed prompt. We introduce dual-null LoRA, a standard LoRA adapter built to eliminate this coupling: Our adapter is initialized in approximate null spaces of both model activations and gradients, and every update during training is projected back into these null spaces. Evaluated on two base models and three fine-tuning datasets (SST-2, AG News, GSM8K), dual-null LoRA effectively keeps harmfulness (HS) and attack-success (ASR) at the levels of the pre-fine-tuning baselines without negatively impacting task learning or general capability, even at 20% harmful training examples.",
-   "comment": "",
-   "score": 32,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Zero Entropy Speculative Decoding",
-   "link": "https://arxiv.org/abs/2612.25280",
-   "time": "2026-12-17 13:00",
-   "published_at": "2026-12-17T05:00:00+00:00",
-   "summary": "arXiv:2612.25280v1 Announce Type: new Abstract: In speculative decoding, a lightweight draft model proposes a sequence of tokens that a target language model then verifies in parallel across the sequence dimension. A key challenge of speculative decoding is the entropy of the target model can be large, the distribution is unpredictable, and therefore speculation is statistically challenging. However, by fixing the random bits used for stochastic sampling, the target rollout becomes deterministic. In this work we investigate Zero Entropy Speculative Decoding, a natural class of inference algorithms that exploits this fixed randomness to accelerate speculation. Our first algorithm, Zero Entropy Speculation (ZE), is an exact decoding algorithm that conditions on the fixed randomness to construct its draft tree. On the ten benchmarks of the DFlash-2 model release for Muse Glimmer 30B on a single H100 GPU, ZE achieves $1.15\\times$ the decoding throughput of DFlash-2. Our second algorithm, Monotone Zero Entropy Speculation (MZE), relaxes exactness while providing a certifiable counterfactual guarantee: at every prefix of the returned sequence, the next committed token is at least as likely under the target model as the token the target would draw at that prefix using the fixed randomness. Across 2,111 prompts from ten modern benchmarks, MZE achieves a $1.32\\times$ end-to-end decoding speedup over DFlash-2, whilst remaining within 1% of exact decoding in aggregate benchmark accuracy.",
-   "comment": "",
-   "score": 24,
-   "cached": true
   }
  ]
 }
