@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 11:16",
+ "generated_at": "2026-12-18 12:15",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -30,6 +30,17 @@
    "score": 72
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储还会救市吗？高盛称最早也要等到2027年春季，AI逆转时的降息缓冲短期指望不上",
+   "link": "https://wallstreetcn.com/articles/3788402",
+   "time": "2026-12-18 11:17",
+   "published_at": "2026-12-18T03:17:35+00:00",
+   "summary": "美联储的\"隐性看跌期权\"正在休假。在AI热潮减退与美联储持续加息的双重压力下，市场原本寄望于货币政策转向充当缓冲垫，但高盛最新分析显示，这一指望在相当长时间内难以兑现。 据高盛首席宏观策略师Kamakshya Trivedi与Dominic Wilson在最新报告《Growing Pains, Pain Growing》中的判断， 美联储的降息窗口最早也要等到2027年春季才可能打开——彼时，通胀",
+   "comment": "",
+   "score": 70
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes",
@@ -54,13 +65,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "黄金牛市并未终结！摩根大通：盯紧这一“发令枪”信号，明年剑指4500美元",
+   "link": "https://wallstreetcn.com/articles/3788409",
+   "time": "2026-12-18 11:55",
+   "published_at": "2026-12-18T03:55:25+00:00",
+   "summary": "黄金回调尚未改变摩根大通对贵金属上行周期的判断。该行认为， 能源、通胀与美联储今年压制了黄金牛市节奏，明年利率路径仍将主导金价能否重启升势。 据追风交易台，摩根大通在12月17日发布的《Metals Weekly》报告中表示，金价11月跌破3800美元/盎司，并一度考验3500美元关口后，12月以来在宽幅区间震荡。即便美元本月继续走强，全球黄金ETF在12月前两周仍流入约24吨，显示需求端出现恢复",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "Agent不需要椅子！美国知名办公椅品牌MillerKnoll业绩暴雷，股价创历史最大跌幅",
    "link": "https://wallstreetcn.com/articles/3788389",
    "time": "2026-12-18 08:39",
    "published_at": "2026-12-18T00:39:25+00:00",
    "summary": "美国高端办公家具巨头MillerKnoll遭遇业绩重创，股价单日盘中一度暴跌近25%，创下这家公司36年历史上最大单日跌幅。 周四，MillerKnoll公布第二季度财报，营收和盈利均低于华尔街预期，并同步下调全年业绩展望。消息一出，股价盘中一度跌至2009年以来最低水平。公司CEO Jeff Stutz在财报声明中表示，\"宏观经济的不确定性拖累了我们多个市场的需求，第二季度销售额低于预期。\" 此",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "快讯",
@@ -76,46 +98,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "投票比例为7-2！日本央行加息25个基点至1.5%，创1989年泡沫经济时期以来最快的货币收紧步伐",
+   "link": "https://wallstreetcn.com/articles/3788405",
+   "time": "2026-12-18 11:23",
+   "published_at": "2026-12-18T03:23:13+00:00",
+   "summary": "日本央行将政策利率上调25个基点至1.5%，短期利率目标升至1995年以来最高。本次决议以7比2通过，审议委员Toichiro Asada与Ayano Sato投下反对票。此前公布的数据显示，日本11月核心通胀升至2.6%，为一年来最高。这是该行自1989年以来首次在一年内三次加息，也创下1989年以来最密集的加息节奏为这一年收官。 市场反应相对温和。决议公布后， 日元回吐部分涨幅 ，日经225指",
+   "comment": "",
+   "score": 61
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "德银：黄金定价逻辑已变！无惧高利率的背后，是四大资金在对冲“货币贬值”",
    "link": "https://wallstreetcn.com/articles/3788398",
    "time": "2026-12-18 10:26",
    "published_at": "2026-12-18T02:26:03+00:00",
    "summary": "黄金与实际利率之间的传统定价关系正在瓦解。 据追风交易台消息，德意志银行大宗商品研究主管Daniel Ghali在最新报告中指出，黄金本轮牛市中最大涨幅恰恰发生在实际收益率持续攀升期间，这一现象颠覆了市场长期以来的定价范式—— 黄金不再只是实际利率的镜像，而是演变为对冲\"货币价值侵蚀\"的核心工具。 德银报告识别出驱动这一转变的四大资金来源： 美国国债熊市催生机构配置需求、地缘政治碎片化推动央行储备",
    "comment": "",
-   "score": 62
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "资深央行记者：特朗普政府多路施压美联储降息，美联储反而可能越加越猛、来彰显独立性",
-   "link": "https://wallstreetcn.com/articles/3788394",
-   "time": "2026-12-18 09:33",
-   "published_at": "2026-12-18T01:33:53+00:00",
-   "summary": "周四，美国总统特朗普公开表达对美联储主席沃什“到目前为止感到失望”，财政部长贝森特、贸易顾问Peter Navarro本周也相继炮轰美联储、批评加息，白宫对货币政策的干预又一次在升级。 据《华尔街日报》首席经济评论员、资深央行记者Greg Ip于12月17日发布的最新专栏，特朗普及其政府多名官员近期密集向美联储施压，要求降息。Greg Ip长期追踪美联储政策，此前曾多次就美联储独立性问题发出警示。",
-   "comment": "",
-   "score": 58
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美光电话会：部分客户需求退潮，数据中心巨头接力“扫货”，2027财年八成产能已锁定",
-   "link": "https://wallstreetcn.com/articles/3788386",
-   "time": "2026-12-18 08:37",
-   "published_at": "2026-12-18T00:37:10+00:00",
-   "summary": "美光给出了高于市场预期的第二财季营收指引，但AI数据中心需求并非全面增长，出口管制、融资环境和消费电子疲软正在影响部分客户订单。 华尔街见闻提及 ，美东时间12月17日周四，美光公布2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回购约190亿美元股票。 随后",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "股价大涨近12%！英伟达变身“AI算力房东”：自持服务器、按时收租，新模式破解客户融资困局",
-   "link": "https://wallstreetcn.com/articles/3788377",
-   "time": "2026-12-18 08:31",
-   "published_at": "2026-12-18T00:31:11+00:00",
-   "summary": "英伟达正加速推进商业模式转型， 计划跳过传统的硬件销售环节， 转向持有算力基础设施并与云服务商分享收入。 据彭博援引知情人士透露，英伟达已开始向云计算服务商推介新的合作模式：由英伟达自持数据中心服务器，以租赁方式提供给云厂商使用，并根据后者向终端客户收取的GPU每小时费率进行收入分成。英伟达寻求云厂商就使用其最新Vera Rubin 200芯片作出多年期承诺。 这并非英伟达第一次向客户伸出援手。就",
-   "comment": "",
-   "score": 54
+   "score": 55
   },
   {
    "group": "学术",
@@ -142,13 +142,24 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "link": "https://latent.space/p/ainews-claude-conjectures/",
+   "time": "2026-12-18 11:39",
+   "published_at": "2026-12-18T03:39:31+00:00",
+   "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
    "link": "https://latent.space/p/dyno/",
    "time": "2026-12-17 10:22",
    "published_at": "2026-12-17T02:22:56+00:00",
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
-   "score": 43
+   "score": 42
   },
   {
    "group": "学术",
@@ -180,17 +191,6 @@
    "time": "2026-12-17 19:00",
    "published_at": "2026-12-17T11:00:00+00:00",
    "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "Top 5 AI Software Development Trends of 2026",
-   "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
-   "time": "2026-12-17 23:00",
-   "published_at": "2026-12-17T15:00:00+00:00",
-   "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
    "comment": "",
    "score": 34
   },
@@ -263,11 +263,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
-   "link": "https://latent.space/p/langchain-agents/",
-   "time": "2026-12-17 22:07",
-   "published_at": "2026-12-17T14:07:52+00:00",
-   "summary": "Give an agent a goal. Eliminate every bug in the codebase. It deletes the repo. Zero bugs. How did it do? That’s Harrison Chase’s thought experiment. The version we kept coming back to at LangChain is",
+   "title": "Top 5 AI Software Development Trends of 2026",
+   "link": "https://latent.space/p/top-5-ai-dev-trends-2026/",
+   "time": "2026-12-17 23:00",
+   "published_at": "2026-12-17T15:00:00+00:00",
+   "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
    "comment": "",
    "score": 33
   },
