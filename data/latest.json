@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 05:12",
+ "generated_at": "2026-12-19 06:11",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-18T20:50:17+00:00",
    "summary": "美联储威廉姆斯表示， 为维持美国经济供需平衡，美联储可能不得不进一步提高利率。 12月18日纽约联储行长兼FOMC副主席、永久票委威廉姆斯（John Williams）在接受CNBC采访时明确表示， 鉴于需求表现更为强劲，货币政策需要适度收紧，以确保需求与供给保持平衡。 他强调， 尽管能源和关税因素的缓和有望在未来帮助通胀降温，但目前强劲的需求正在持续推高通胀，其中人工智能（AI）领域的投资热潮是",
    "comment": "",
-   "score": 83
+   "score": 82
   },
   {
    "group": "快讯",
@@ -109,17 +109,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "芯片两日暴涨15%BTIG警告：别急着抄底，酷似互联网泡沫熊市反弹",
-   "link": "https://wallstreetcn.com/articles/3788472",
-   "time": "2026-12-19 05:00",
-   "published_at": "2026-12-18T21:00:45+00:00",
-   "summary": "费城半导体指数周三周四两个交易日内累计飙升15%，创下2002年以来最大两日涨幅。然而，BTIG首席技术策略师Jonathan Krinsky警告称， 这种剧烈的脉冲式上涨更符合熊市反弹的特征。 周四，费城半导体指数单日暴涨8.65%，带动标普500指数上涨3.19%，收于7196.60点，创下2026年第二大单日涨幅；纳斯达克综合指数大涨4.14%。英伟达成为主要推手，单日股价跃升近12%，市值",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "沪指尾盘翻红，海南自贸概念逆势拉升，创业板指高开低走跌超1%，AI硬件午后下跌，国债普跌",
    "link": "https://wallstreetcn.com/articles/3788395",
    "time": "2026-12-18 17:30",
@@ -175,11 +164,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "债务集中到期叠加利率居高不下， “SaaS浩劫”卷土重来？",
-   "link": "https://wallstreetcn.com/articles/3788461",
-   "time": "2026-12-18 22:43",
-   "published_at": "2026-12-18T14:43:54+00:00",
-   "summary": "软件行业正面临AI颠覆风险与债务压力的双重夹击，一场再融资考验正在逼近。 据彭博汇编数据，软件与服务行业借款人需要在2030年前偿还约2700亿美元的杠杆贷款、私募信贷和垃圾债，其中超过1000亿美元将在2028年底前到期。与此同时，高利率推高融资成本，软件企业收入增长放缓，部分公司的利润已不足以覆盖利息支出。债务集中到期与高利率叠加，令行业再融资压力持续上升。 Apollo Global Man",
+   "title": "芯片两日暴涨15%BTIG警告：别急着抄底，酷似互联网泡沫熊市反弹",
+   "link": "https://wallstreetcn.com/articles/3788472",
+   "time": "2026-12-19 05:00",
+   "published_at": "2026-12-18T21:00:45+00:00",
+   "summary": "费城半导体指数周三周四两个交易日内累计飙升15%，创下2002年以来最大两日涨幅。然而，BTIG首席技术策略师Jonathan Krinsky警告称， 这种剧烈的脉冲式上涨更符合熊市反弹的特征。 周四，费城半导体指数单日暴涨8.65%，带动标普500指数上涨3.19%，收于7196.60点，创下2026年第二大单日涨幅；纳斯达克综合指数大涨4.14%。英伟达成为主要推手，单日股价跃升近12%，市值",
+   "comment": "",
+   "score": 53
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美债期权市场现创纪录看涨交易：押注10年期美债收益率一个多月内跌破4%！",
+   "link": "https://wallstreetcn.com/articles/3788477",
+   "time": "2026-12-19 05:43",
+   "published_at": "2026-12-18T21:43:15+00:00",
+   "summary": "就在10年期美债收益率再度逼近5%关口之际，一笔押注其在明年1月美联储议息会议前跌破4%的看涨交易，一跃成为本周美债期权市场最热门的押注之一。 芝商所（CME）数据显示，本周， 投资者对三份将于2027年1月22日到期的10年期美债期货看涨期权需求激增，距离美联储公布明年首次利率决议仅有五天。 截至周四，这三份期权的未平仓合约数量位居同类合约前三，其行权价所对应的10年期美债收益率较当前接近5%的",
    "comment": "",
    "score": 44
   },
@@ -272,17 +272,6 @@
    "score": 33
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
-   "time": "2026-12-16 21:00",
-   "published_at": "2026-12-16T13:00:24+00:00",
-   "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
-   "comment": "",
-   "score": 25
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "A new fund to help scientists validate AI-generated ideas",
@@ -312,6 +301,28 @@
    "time": "2026-12-18 21:55",
    "published_at": "2026-12-18T13:55:05+00:00",
    "summary": "Skydive, Conjectures, Westmag, Neion, Ramp, and Antares Raise, Radiant Goes Critical, Base 1 GWh, π₁, Science Takes on Parkinsons, The Merge Part II, Receiver Theory of Genius + Extra Doses",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Is Sports Gambling Ruining the Financial Lives of the Younger Generation?",
+   "link": "https://awealthofcommonsense.com/2026/12/is-sports-gambling-ruining-the-financial-lives-of-the-younger-generation/",
+   "time": "2026-12-19 05:30",
+   "published_at": "2026-12-18T21:30:18+00:00",
+   "summary": "One of my all-time favorite data points I found while researching one of my books is that each year Americans spend more on the lottery than movie tickets, professional sporting events, video games, a",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
+   "time": "2026-12-16 21:00",
+   "published_at": "2026-12-16T13:00:24+00:00",
+   "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
    "comment": "",
    "score": 24
   },
@@ -346,18 +357,7 @@
    "published_at": "2026-12-14T13:00:18+00:00",
    "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
    "comment": "",
-   "score": 23
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "5 Questions About The Economy & The Fed",
-   "link": "https://awealthofcommonsense.com/2026/12/5-questions-about-the-economy-the-fed/",
-   "time": "2026-12-12 05:30",
-   "published_at": "2026-12-11T21:30:14+00:00",
-   "summary": "Is the Fed going to cause and economic slowdown? The post 5 Questions About The Economy & The Fed appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 21
+   "score": 22
   },
   {
    "group": "AI与数据",
@@ -438,17 +438,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "Thoughts on Verification Engineering in the Agentic SDLC",
-   "link": "https://www.dataengineeringweekly.com/p/thoughts-on-verification-engineering",
-   "time": "2026-11-19 05:59",
-   "published_at": "2026-11-18T21:59:55+00:00",
-   "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
-   "comment": "",
-   "score": 2
-  },
-  {
-   "group": "AI与数据",
    "source": "Lil'Log",
    "title": "Large Transformer Model Inference Optimization",
    "link": "https://lilianweng.github.io/posts/2023-01-10-inference-optimization/",
@@ -479,6 +468,17 @@
    "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
    "comment": "",
    "score": -3
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
+   "link": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
+   "time": "2026-12-10 10:03",
+   "published_at": "2026-12-10T02:03:46+00:00",
+   "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
+   "comment": "",
+   "score": -4
   },
   {
    "group": "财经深度",
