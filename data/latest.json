@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 21:13",
+ "generated_at": "2026-12-18 22:14",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,6 +18,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "鹰派美联储遇上四十年低点日元：日本央行的难题才刚开始",
+   "link": "https://wallstreetcn.com/articles/3788460",
+   "time": "2026-12-18 22:10",
+   "published_at": "2026-12-18T14:10:48+00:00",
+   "summary": "日本央行正面临日益棘手的政策困局：日元徘徊在四十年低点附近，国内通胀居高不下，而立场偏鹰的美联储可能进一步扩大日美利差。即使政策利率已升至近三十年来最高水平，植田和男仍难以摆脱汇率、通胀与经济增长之间的多重压力。 周五，日本央行年内第三次加息，将政策利率上调至1.5%，创近三十年来新高。这是植田自2023年4月上任以来第七次加息，也意味着日本货币政策正常化进入更关键的阶段。然而，随着利率逐渐接近中",
+   "comment": "",
+   "score": 84
+  },
   {
    "group": "学术",
    "source": "arXiv cs.LG",
@@ -49,7 +60,7 @@
    "published_at": "2026-12-18T10:17:24+00:00",
    "summary": "精彩观点： 我认为，AI是一门真实的生意，它会长期存在，并且会为某些企业带来利润……归根结底，AI的消费者、算力的使用者，才是当下最大的受益者。 我认为，AI泡沫目前正在慢慢泄气。但我不认为它真的在破裂……我不认为这次会重演互联网泡沫破裂、演变成2000至2001年科技股崩盘的历史，我也不认为这是另一场大型金融危机。 在这条AI高速公路上，出现了一些减速带（芯片产能、债券市场调节、政治阻力）。但这",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "快讯",
@@ -125,17 +136,6 @@
    "time": "2026-12-18 17:30",
    "published_at": "2026-12-18T09:30:20+00:00",
    "summary": "12月18日，A股全天高开低走，午后三大股指先后翻绿，创业板跌超1%，沪指尾盘在上证50的推动下翻红，科创50收盘微涨0.3%，盘初曾涨超1%，午后AI硬件回落，电路板、光通信、光模块纷纷走低，天孚通信、新易盛、中际旭创等纷纷下跌。海南自贸港、大消费、电力等板块走强，机器人活跃。 港股全天震荡回落，恒指、恒科指双双高开，盘中持续回落，恒科指一度下跌，权重科网股多数下跌，光模块、芯片半导体等科技股亦",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "黄金牛市并未终结！摩根大通：盯紧这一“发令枪”信号，明年剑指4500美元",
-   "link": "https://wallstreetcn.com/articles/3788409",
-   "time": "2026-12-18 11:55",
-   "published_at": "2026-12-18T03:55:25+00:00",
-   "summary": "黄金回调尚未改变摩根大通对贵金属上行周期的判断。该行认为， 能源、通胀与美联储今年压制了黄金牛市节奏，明年利率路径仍将主导金价能否重启升势。 据追风交易台，摩根大通在12月17日发布的《Metals Weekly》报告中表示，金价11月跌破3800美元/盎司，并一度考验3500美元关口后，12月以来在宽幅区间震荡。即便美元本月继续走强，全球黄金ETF在12月前两周仍流入约24吨，显示需求端出现恢复",
    "comment": "",
    "score": 54
   },
@@ -250,6 +250,17 @@
    "score": 33
   },
   {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "time": "2026-12-18 08:00",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 33
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.50: Apple, Apps, and AI",
@@ -295,6 +306,17 @@
   },
   {
    "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Weekly Dose of Optimism #224",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+   "time": "2026-12-18 21:55",
+   "published_at": "2026-12-18T13:55:05+00:00",
+   "summary": "Skydive, Conjectures, Westmag, Neion, Ramp, and Antares Raise, Radiant Goes Critical, Base 1 GWh, π₁, Science Takes on Parkinsons, The Merge Part II, Receiver Theory of Genius + Extra Doses",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "My S&P 500 Price Target For 2027",
    "link": "https://awealthofcommonsense.com/2026/12/my-sp-500-price-target-for-2027/",
@@ -328,17 +350,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-   "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
-   "time": "2026-12-18 03:24",
-   "published_at": "2026-12-17T19:24:18+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Introducing EmbeddingGemma for Biomedicine",
    "link": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
@@ -351,13 +362,13 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "What artists taught us about creative tools in 2026",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-   "time": "2026-12-17 22:00",
-   "published_at": "2026-12-17T14:00:00+00:00",
-   "summary": "Scrolling collage of various artistic works",
+   "title": "How scientists really use AI, according to new data",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+   "time": "2026-12-15 23:00",
+   "published_at": "2026-12-15T15:00:00+00:00",
+   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
    "comment": "",
-   "score": 22
+   "score": 20
   },
   {
    "group": "快讯",
@@ -367,17 +378,6 @@
    "time": "2026-12-15 10:00",
    "published_at": "2026-12-15T10:00:05+08:00",
    "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
-   "comment": "",
-   "score": 16
-  },
-  {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Ridicule is a Feature",
-   "link": "https://www.notboring.co/p/ridicule-is-a-feature",
-   "time": "2026-12-13 22:03",
-   "published_at": "2026-12-13T14:03:18+00:00",
-   "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
    "comment": "",
    "score": 16
   },
@@ -395,11 +395,11 @@
   {
    "group": "财经深度",
    "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #223",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-223",
-   "time": "2026-12-11 21:21",
-   "published_at": "2026-12-11T13:21:41+00:00",
-   "summary": "The Merge Doc, NASA Images, Reta Phase III, Amca, absolute shtuki + Extra Doses",
+   "title": "Ridicule is a Feature",
+   "link": "https://www.notboring.co/p/ridicule-is-a-feature",
+   "time": "2026-12-13 22:03",
+   "published_at": "2026-12-13T14:03:18+00:00",
+   "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
    "comment": "",
    "score": 15
   },
@@ -489,7 +489,7 @@
    "published_at": "2026-12-08T13:57:07+00:00",
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
-   "score": -4
+   "score": -5
   }
  ]
 }
