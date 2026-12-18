@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 17:15",
+ "generated_at": "2026-12-18 18:14",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -19,17 +19,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美光财报冲击市场情绪，美股盘前，存储芯片、光通信股普跌，美光跌6%，白银跌2%",
-   "link": "https://wallstreetcn.com/articles/3788416",
-   "time": "2026-12-18 17:08",
-   "published_at": "2026-12-18T09:08:41+00:00",
-   "summary": "全球金融市场正处于剧烈波动的交汇点， 华尔街科技股的报复性反弹因美光科技（Micron Technology）令人失望的业绩指引而失去动能，同时日本央行历史性的加息举措为全球宏观经济注入了新的变量 。 周五（12月18日），美股盘前，存储芯片股普跌，美光科技跌约6%，公司Q1财季营收飙升366%，再加码360亿美元回购，CEO警告未来两年需求可能受影响；SK海力士跌约6%，闪迪跌约6%，希捷科技跌",
-   "comment": "",
-   "score": 74
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Challenges and Solutions: Scaling LLM-Native Generative Retrieval to Large-scale In-Feed Recommendations",
@@ -43,13 +32,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美光财报冲击市场情绪，美股盘前，存储芯片、光通信股普跌，美光跌6%，白银跌2%",
+   "link": "https://wallstreetcn.com/articles/3788416",
+   "time": "2026-12-18 17:12",
+   "published_at": "2026-12-18T09:12:51+00:00",
+   "summary": "全球金融市场正处于剧烈波动的交汇点， 华尔街科技股的报复性反弹因美光科技（Micron Technology）令人失望的业绩指引而失去动能，同时日本央行历史性的加息举措为全球宏观经济注入了新的变量 。 周五（12月18日），美股盘前，存储芯片股普跌，美光科技跌约6%，公司Q1财季营收飙升366%，再加码360亿美元回购，CEO警告未来两年需求可能受影响；SK海力士跌约6%，闪迪跌约6%，希捷科技跌",
+   "comment": "",
+   "score": 72
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "连续加息信号？日央行行长：“包括下次”的每次会议都将评估是否调整利率，汇率是重要考量",
    "link": "https://wallstreetcn.com/articles/3788419",
    "time": "2026-12-18 15:56",
    "published_at": "2026-12-18T07:56:46+00:00",
    "summary": "日本央行在退出超宽松货币政策的道路上继续前进，但后续加息节奏仍存在不确定性，汇率、海外经济和通胀走势将成为影响政策决策的重要因素。 12月18日，日本央行行长植田和男表示， 央行将根据经济和物价情况，在每次货币政策会议上评估是否调整利率，“下次会议也包括在内”。 他强调，目前没有预设的加息步伐，政策调整将取决于每次会议时的经济和物价形势。 汇率也是制定货币政策的重要考量因素， 日本尚未实现稳定、可",
    "comment": "",
-   "score": 72
+   "score": 69
   },
   {
    "group": "学术",
@@ -61,6 +61,17 @@
    "summary": "arXiv:2612.27335v1 Announce Type: new Abstract: As large language models (LLMs) scale, multimodal contexts and reasoning chains grow longer. Shared weights dominate static costs, while sequential decoding and growing key-value (KV) caches drive per-request costs. To lower these costs, model compression reduces weight storage or computation offline, while inference acceleration cuts computation and memory traffic at runtime. Most surveys treat the two paradigms separately. Even those covering both offer limited guidance on three questions. When should practitioners choose model compression or inference acceleration? How can they preserve key capabilities? How can they combine methods to improve end-to-end efficiency? To answer these questions, we survey both paradigms from a unified deployment perspective. First, we develop a request-level latency and memory framework linking serving systems to nine method families: quantization, pruning, distillation, low-rank decomposition, efficient architectures, prompt and visual-token compression, KV-cache optimization, speculative decoding, and adaptive computation. Drawing on text and multimodal benchmarks, we show how architecture, batch size, context length, and modality shift bottlenecks and affect end-to-end gains. Second, we explain why stable averages can mask sharp declines in multi-step reasoning, long-range recall, and visual perception. We review safeguards including sensitive-unit protection, nonuniform budget allocation at six levels, error repair, exact verification, and fine-grained testing. Third, we synthesize reported results and mechanism-based assessments in an interaction matrix showing when combinations may amplify speedups, restore accuracy, yield diminishing returns, compound errors, or cause system conflicts. Finally, we derive a four-step deployment workflow for five serving scenarios and outline four open research directions.",
    "comment": "",
    "score": 68
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "沪指尾盘翻红，海南自贸概念逆势拉升，创业板指高开低走跌超1%，AI硬件午后下跌，国债普跌",
+   "link": "https://wallstreetcn.com/articles/3788395",
+   "time": "2026-12-18 17:30",
+   "published_at": "2026-12-18T09:30:20+00:00",
+   "summary": "12月18日，A股全天高开低走，午后三大股指先后翻绿，创业板跌超1%，沪指尾盘在上证50的推动下翻红，科创50收盘微涨0.3%，盘初曾涨超1%，午后AI硬件回落，电路板、光通信、光模块纷纷走低，天孚通信、新易盛、中际旭创等纷纷下跌。海南自贸港、大消费、电力等板块走强，机器人活跃。 港股全天震荡回落，恒指、恒科指双双高开，盘中持续回落，恒科指一度下跌，权重科网股多数下跌，光模块、芯片半导体等科技股亦",
+   "comment": "",
+   "score": 64
   },
   {
    "group": "快讯",
@@ -127,17 +138,6 @@
    "summary": "arXiv:2612.27291v1 Announce Type: new Abstract: With the emergence of big data and distributed computing, it is increasingly often that the dataset of interest has features shared by some auxiliary data. Inspired by the join operation in relational database, we propose an efficient algorithm--fuzzy join--that could leverage the auxiliary data via the shared features for enhanced learning in the context of classification. Fuzzy join achieves this by extracting information along features in the auxiliary but not the original data. It extends the scope of dataset joins to non-index key columns and also allows non-exact match between rows from different datasets. Experiments on synthesized and benchmark data with varying levels of difficulty demonstrate that fuzzy join is feasible and can potentially help improve classification performance. We also derive theoretical insights behind the empirical success of fuzzy join.",
    "comment": "",
    "score": 63
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "黄金牛市并未终结！摩根大通：盯紧这一“发令枪”信号，明年剑指4500美元",
-   "link": "https://wallstreetcn.com/articles/3788409",
-   "time": "2026-12-18 11:55",
-   "published_at": "2026-12-18T03:55:25+00:00",
-   "summary": "黄金回调尚未改变摩根大通对贵金属上行周期的判断。该行认为， 能源、通胀与美联储今年压制了黄金牛市节奏，明年利率路径仍将主导金价能否重启升势。 据追风交易台，摩根大通在12月17日发布的《Metals Weekly》报告中表示，金价11月跌破3800美元/盎司，并一度考验3500美元关口后，12月以来在宽幅区间震荡。即便美元本月继续走强，全球黄金ETF在12月前两周仍流入约24吨，显示需求端出现恢复",
-   "comment": "",
-   "score": 56
   },
   {
    "group": "学术",
