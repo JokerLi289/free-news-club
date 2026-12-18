@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-18 09:15",
+ "generated_at": "2026-12-18 10:18",
  "raw_total": 286,
  "source_status": {
   "华尔街见闻": "ok",
@@ -19,17 +19,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Agent不需要椅子！美国知名办公椅品牌MillerKnoll业绩暴雷，股价创历史最大跌幅",
-   "link": "https://wallstreetcn.com/articles/3788389",
-   "time": "2026-12-18 08:39",
-   "published_at": "2026-12-18T00:39:25+00:00",
-   "summary": "美国高端办公家具巨头MillerKnoll遭遇业绩重创，股价单日盘中一度暴跌近25%，创下这家公司36年历史上最大单日跌幅。 周四，MillerKnoll公布第二季度财报，营收和盈利均低于华尔街预期，并同步下调全年业绩展望。消息一出，股价盘中一度跌至2009年以来最低水平。公司CEO Jeff Stutz在财报声明中表示，\"宏观经济的不确定性拖累了我们多个市场的需求，第二季度销售额低于预期。\" 此",
-   "comment": "",
-   "score": 72
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "MCHRAG: Multi-Centroid Hierarchical Indexing for Efficient Incremental RAG",
@@ -41,17 +30,6 @@
    "score": 72
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美光Q1财季营收飙升366%，再加码360亿美元回购，股价却盘后跳水，CEO警告未来两年需求可能受影响",
-   "link": "https://wallstreetcn.com/articles/3788384",
-   "time": "2026-12-18 08:36",
-   "published_at": "2026-12-18T00:36:34+00:00",
-   "summary": "AI需求推动美光科技业绩再创新高，但这家美国最大存储芯片制造商警告，出口管制、数据中心监管及融资问题，以及消费市场疲软，将对未来两年的存储芯片需求构成压力。 美东时间12月17日周四， 美光公布截至12月3日的2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回",
-   "comment": "",
-   "score": 70
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes",
@@ -61,6 +39,17 @@
    "summary": "arXiv:2612.25811v1 Announce Type: new Abstract: The rapid growth of heterogeneous data lakes has made identifying a task-relevant set of datasets for downstream analytical tasks an important data management challenge. Existing dataset search methods primarily rely on keyword matching or embedding similarity, treating datasets as independent objects and overlooking their logical dependencies. Recent structure-aware approaches exploit dataset hierarchies or graph-based connections, but their generic, static structures neither capture data-lake-specific operational and contextual relations nor adapt graph traversal to query intent. Consequently, they may miss complementary datasets or drift into irrelevant neighborhoods during multi-hop retrieval. To address these limitations, we present TIDAL (Task-Intent-Driven Adaptive Linking), a query-adaptive framework for multi-dataset retrieval in heterogeneous data lakes. TIDAL constructs a data-discovery-oriented graph index that represents datasets using hierarchy-enriched metadata and connects them through typed operational and contextual relations. It further introduces Query-Adaptive Edge Reweighting (QAER) to assign query-dependent relevance weights to individual typed edges using their relation types and edge-specific rationales. Starting from initially relevant datasets, TIDAL performs query-guided graph expansion to discover complementary datasets and uses both dataset semantics and retrieval provenance to produce a task-relevant final result. Across five data lake benchmarks, TIDAL achieves the best F1 and Exact Match results, with relative F1 gains of 8.6% to 47.7% over the strongest competing baseline on each benchmark.",
    "comment": "",
    "score": 69
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Agent不需要椅子！美国知名办公椅品牌MillerKnoll业绩暴雷，股价创历史最大跌幅",
+   "link": "https://wallstreetcn.com/articles/3788389",
+   "time": "2026-12-18 08:39",
+   "published_at": "2026-12-18T00:39:25+00:00",
+   "summary": "美国高端办公家具巨头MillerKnoll遭遇业绩重创，股价单日盘中一度暴跌近25%，创下这家公司36年历史上最大单日跌幅。 周四，MillerKnoll公布第二季度财报，营收和盈利均低于华尔街预期，并同步下调全年业绩展望。消息一出，股价盘中一度跌至2009年以来最低水平。公司CEO Jeff Stutz在财报声明中表示，\"宏观经济的不确定性拖累了我们多个市场的需求，第二季度销售额低于预期。\" 此",
+   "comment": "",
+   "score": 68
   },
   {
    "group": "学术",
@@ -76,13 +65,35 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美光Q1财季营收飙升366%，再加码360亿美元回购，股价却盘后跳水，CEO警告未来两年需求可能受影响",
+   "link": "https://wallstreetcn.com/articles/3788384",
+   "time": "2026-12-18 08:36",
+   "published_at": "2026-12-18T00:36:34+00:00",
+   "summary": "AI需求推动美光科技业绩再创新高，但这家美国最大存储芯片制造商警告，出口管制、数据中心监管及融资问题，以及消费市场疲软，将对未来两年的存储芯片需求构成压力。 美东时间12月17日周四， 美光公布截至12月3日的2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回",
+   "comment": "",
+   "score": 66
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "资深央行记者：特朗普政府多路施压美联储降息，美联储反而可能越加越猛、来彰显独立性",
+   "link": "https://wallstreetcn.com/articles/3788394",
+   "time": "2026-12-18 09:33",
+   "published_at": "2026-12-18T01:33:53+00:00",
+   "summary": "周四，美国总统特朗普公开表达对美联储主席沃什“到目前为止感到失望”，财政部长贝森特、贸易顾问Peter Navarro本周也相继炮轰美联储、批评加息，白宫对货币政策的干预又一次在升级。 据《华尔街日报》首席经济评论员、资深央行记者Greg Ip于12月17日发布的最新专栏，特朗普及其政府多名官员近期密集向美联储施压，要求降息。Greg Ip长期追踪美联储政策，此前曾多次就美联储独立性问题发出警示。",
+   "comment": "",
+   "score": 61
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "美光电话会：部分客户需求退潮，数据中心巨头接力“扫货”，2027财年八成产能已锁定",
    "link": "https://wallstreetcn.com/articles/3788386",
    "time": "2026-12-18 08:37",
    "published_at": "2026-12-18T00:37:10+00:00",
    "summary": "美光给出了高于市场预期的第二财季营收指引，但AI数据中心需求并非全面增长，出口管制、融资环境和消费电子疲软正在影响部分客户订单。 华尔街见闻提及 ，美东时间12月17日周四，美光公布2027财年第一季度财报，营收同比增长366%至636.1亿美元，调整后每股收益达39.93美元，双双创历史新高并超过市场预期。公司同时宣布新增360亿美元股票回购授权，并披露本财季迄今已回购约190亿美元股票。 随后",
    "comment": "",
-   "score": 61
+   "score": 57
   },
   {
    "group": "快讯",
@@ -93,7 +104,18 @@
    "published_at": "2026-12-18T00:31:11+00:00",
    "summary": "英伟达正加速推进商业模式转型， 计划跳过传统的硬件销售环节， 转向持有算力基础设施并与云服务商分享收入。 据彭博援引知情人士透露，英伟达已开始向云计算服务商推介新的合作模式：由英伟达自持数据中心服务器，以租赁方式提供给云厂商使用，并根据后者向终端客户收取的GPU每小时费率进行收入分成。英伟达寻求云厂商就使用其最新Vera Rubin 200芯片作出多年期承诺。 这并非英伟达第一次向客户伸出援手。就",
    "comment": "",
-   "score": 59
+   "score": 55
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "创业板指高开逾1%，半导体拉升，大消费活跃，恒指、恒科指均涨超1%，科网股多反弹",
+   "link": "https://wallstreetcn.com/articles/3788395",
+   "time": "2026-12-18 09:57",
+   "published_at": "2026-12-18T01:57:56+00:00",
+   "summary": "12月18日，A股集体高开，三大股指盘初全线上涨，科创50、科创综指均涨超1%，半导体板块拉升，光刻工厂、半导体设备等概念股大涨，碳化硅、核聚变、光伏玻璃等概念股活跃，餐饮旅游、零售等大消费板块、基本金属、化工等走强。AI硬件局部活跃，光模块分化，天孚通信、新易盛早盘转跌。长飞光纤、东山精密亦走低。 港股早盘高开高走，恒指、恒科指双双涨超1%，权重科网股多数反弹，光模块、芯片半导体等科技股拉升，华",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "学术",
@@ -118,17 +140,6 @@
    "score": 51
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月18日",
-   "link": "https://wallstreetcn.com/articles/3788385",
-   "time": "2026-12-18 07:22",
-   "published_at": "2026-12-17T23:22:07+00:00",
-   "summary": "华见早安之声 要闻精选 中国 十三部门 联合发文 部署加快培育“核技术+”产业 ，提出到2035年建成高水平现代化产业体系。 商务部 回应中美关税休战协议延长问题 ，称双方经贸团队将落实吉隆坡经贸磋商联合安排进一步延期，为企业提供稳定预期。 美参议院通过法案将禁止中国汽车输美直至2042年， 外交部 称中方密切关注事态发展。 阿里、腾讯、字节 据称 寻求缩减韩国存储芯片订单 ，AI算力需求变化冲击",
-   "comment": "",
-   "score": 46
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "OPAQUE-Nets: Optimizing Prescriptive Analytics Queries with Constrained Neural Networks",
@@ -138,17 +149,6 @@
    "summary": "arXiv:2612.26405v1 Announce Type: new Abstract: Prescriptive analytics turns data into decisions by solving large and complex constrained optimization problems. Systems for in-database prescriptive analytics compile declarative optimization queries into Mixed-Integer Linear Programs (MILPs), whose solving often dominates query cost. Yet MILP solvers and recent Machine Learning (ML) heuristics struggle with large-scale problems and low-latency optimization requests. We introduce OPAQUE-Nets as a general framework for learned parametric query optimization of Prescriptive Analytics Queries (PAQs). A PAQ is an optimization query template whose instantiations generate a recurring workload of similar MILPs across data inputs and parameters. Our framework encodes MILPs as bipartite graphs and trains a constrained neural network: a graph neural network with a self-supervised loss and a novel polytope projection layer, scaled via incremental, distributed computation. At inference, each prediction yields a plan for an iterative search algorithm that finds close-to-optimal solutions early, with an eventual optimality guarantee. Compared to state-of-the-art ML heuristics, OPAQUE-Nets models are easier to train and handle over an order of magnitude more variables and constraints than previously shown, while achieving a ~2.4x to ~51x smaller optimality gap over time than the Gurobi solver.",
    "comment": "",
    "score": 46
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "空头回补引爆美股反弹，纳指飙升4%，英伟达暴涨12%，滞胀阴云下美债遭抛售，金属普涨",
-   "link": "https://wallstreetcn.com/articles/3788332",
-   "time": "2026-12-18 06:24",
-   "published_at": "2026-12-17T22:24:19+00:00",
-   "summary": "此前遭到大幅抛售的科技股出现空头回补，叠加年末期权集中到期前的市场仓位调整，美股周四迎来强劲反弹。 科技股领涨推动纳指大涨超4%，标普500指数上涨3.2%，创下11月23日以来最大单日涨幅、当天黄仁勋重新出任英伟达CEO。 周四美股三大指数集体收涨，标普500涨3.19%报7196.60点，纳指涨4.14%报24420.18点，道琼斯涨2.21%。科技与金融板块领涨，英伟达暴涨11.75%，芯片",
-   "comment": "",
-   "score": 45
   },
   {
    "group": "学术",
@@ -191,6 +191,17 @@
    "time": "2026-12-17 23:00",
    "published_at": "2026-12-17T15:00:00+00:00",
    "summary": "Our picks for the defining AI engineering trends of 2026, including dim factories, token-maxxing, rogue agents, and the SaaSpocalypse!",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
+   "link": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
+   "time": "2026-12-18 09:38",
+   "published_at": "2026-12-18T01:38:26+00:00",
+   "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
    "comment": "",
    "score": 34
   },
@@ -371,17 +382,6 @@
    "score": 16
   },
   {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "Data Engineering Weekly #300",
-   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
-   "time": "2026-12-14 13:48",
-   "published_at": "2026-12-14T05:48:43+00:00",
-   "summary": "The Weekly Data Engineering Newsletter",
-   "comment": "",
-   "score": 16
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年11月份规模以上工业增加值增长4.6%",
@@ -404,6 +404,17 @@
    "score": 15
   },
   {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "Data Engineering Weekly #300",
+   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
+   "time": "2026-12-14 13:48",
+   "published_at": "2026-12-14T05:48:43+00:00",
+   "summary": "The Weekly Data Engineering Newsletter",
+   "comment": "",
+   "score": 15
+  },
+  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年1—11月份全国固定资产投资基本情况",
@@ -416,23 +427,23 @@
   },
   {
    "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "Thoughts on Verification Engineering in the Agentic SDLC",
-   "link": "https://www.dataengineeringweekly.com/p/thoughts-on-verification-engineering",
-   "time": "2026-11-19 05:59",
-   "published_at": "2026-11-18T21:59:55+00:00",
-   "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
-   "comment": "",
-   "score": 3
-  },
-  {
-   "group": "AI与数据",
    "source": "Lil'Log",
    "title": "LLM Powered Autonomous Agents",
    "link": "https://lilianweng.github.io/posts/2023-06-23-agent/",
    "time": "2023-06-23 08:00",
    "published_at": "2023-06-23T00:00:00+00:00",
    "summary": "Building agents with LLM (large language model) as its core controller is a cool concept. Several proof-of-concepts demos, such as AutoGPT , GPT-Engineer and BabyAGI , serve as inspiring examples. The",
+   "comment": "",
+   "score": 2
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "Thoughts on Verification Engineering in the Agentic SDLC",
+   "link": "https://www.dataengineeringweekly.com/p/thoughts-on-verification-engineering",
+   "time": "2026-11-19 05:59",
+   "published_at": "2026-11-18T21:59:55+00:00",
+   "summary": "When AI accelerates code manufacturing, the software supply chain bottleneck shifts from writing code to building the feedback loop that proves it works.",
    "comment": "",
    "score": 2
   },
@@ -466,17 +477,6 @@
    "time": "2026-12-10 03:00",
    "published_at": "2026-12-09T19:00:00+00:00",
    "summary": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
-   "comment": "",
-   "score": -3
-  },
-  {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
-   "link": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
-   "time": "2026-12-10 10:03",
-   "published_at": "2026-12-10T02:03:46+00:00",
-   "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
    "comment": "",
    "score": -3
   },
