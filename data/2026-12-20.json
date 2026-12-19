@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-20 05:11",
+ "generated_at": "2026-12-20 06:12",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -186,17 +186,6 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Is Sports Gambling Ruining the Financial Lives of the Younger Generation?",
-   "link": "https://awealthofcommonsense.com/2026/12/is-sports-gambling-ruining-the-financial-lives-of-the-younger-generation/",
-   "time": "2026-12-19 05:30",
-   "published_at": "2026-12-18T21:30:18+00:00",
-   "summary": "One of my all-time favorite data points I found while researching one of my books is that each year Americans spend more on the lottery than movie tickets, professional sporting events, video games, a",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
    "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
    "time": "2026-12-16 21:00",
@@ -268,6 +257,17 @@
    "time": "2026-12-18 21:55",
    "published_at": "2026-12-18T13:55:05+00:00",
    "summary": "Skydive, Conjectures, Westmag, Neion, Ramp, and Antares Raise, Radiant Goes Critical, Base 1 GWh, π₁, Science Takes on Parkinsons, The Merge Part II, Receiver Theory of Genius + Extra Doses",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Is Sports Gambling Ruining the Financial Lives of the Younger Generation?",
+   "link": "https://awealthofcommonsense.com/2026/12/is-sports-gambling-ruining-the-financial-lives-of-the-younger-generation/",
+   "time": "2026-12-19 05:30",
+   "published_at": "2026-12-18T21:30:18+00:00",
+   "summary": "One of my all-time favorite data points I found while researching one of my books is that each year Americans spend more on the lottery than movie tickets, professional sporting events, video games, a",
    "comment": "",
    "score": 16
   },
