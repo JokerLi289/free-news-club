@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 22:12",
+ "generated_at": "2026-12-20 00:14",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -119,17 +119,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "time": "2026-12-19 00:00",
-   "published_at": "2026-12-18T16:00:00+00:00",
-   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
    "source": "Latent Space",
    "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
    "link": "https://latent.space/p/databricks-unity-ontology/",
@@ -147,6 +136,17 @@
    "time": "2026-12-18 09:38",
    "published_at": "2026-12-18T01:38:26+00:00",
    "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
+   "comment": "",
+   "score": 26
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "time": "2026-12-19 00:00",
+   "published_at": "2026-12-18T16:00:00+00:00",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
    "comment": "",
    "score": 26
   },
