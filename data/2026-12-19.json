@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 11:14",
+ "generated_at": "2026-12-19 12:15",
  "raw_total": 284,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-18T23:03:06+00:00",
    "summary": "AI投资热潮支撑美国经济增长，挥之不去的通胀压力则意味着，美联储的紧缩周期可能远未结束。 美东时间12月18日周五，美国国会预算办公室（CBO）发布最新经济预测，全面上调未来几年的经济增长、通胀及利率预期，同时下调失业率预期。按第四季度同比口径计算，CBO预计2026年美国实际GDP增长2.6%，高于今年2月预测的2.2%。 CBO预计，美联储将继续加息，有效联邦基金利率将从今年四季度的3.9%升",
    "comment": "",
-   "score": 76
+   "score": 74
   },
   {
    "group": "快讯",
@@ -159,18 +159,7 @@
    "published_at": "2026-12-19T02:19:15+00:00",
    "summary": "Anthropic将对Claude的AI研究用途扩大限制： 从下一代Opus模型开始，封锁大模型预训练相关研究；同时在训练环节作出调整，压低公开发布的模型在AI研发上的进步速度。 这两项措施的共同目标，是让公开模型的这项能力不明显超出Claude Opus 5.5的水平。公司也承认，部分被客户看重的研究类用例将被主动放弃。 根据Anthropic最新官方文章， 封锁将覆盖LLM预训练数据、分词器、",
    "comment": "",
-   "score": 51
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "谷歌Gemini重磅上新：评分追平Claude Opus 5，任务成本少七成！",
-   "link": "https://wallstreetcn.com/articles/3788483",
-   "time": "2026-12-19 10:27",
-   "published_at": "2026-12-19T02:27:12+00:00",
-   "summary": "随着模型竞争焦点从智能上限移向单位任务成本，谷歌在智能体（Agent）时代的调用经济性上重新发力。谷歌DeepMind发布新一代模型Gemini Helium， 在综合智能评分追平Claude Opus 5.5的同时，把单次任务的平均成本压到后者的约三分之一。 当地时间12月18日，谷歌发布Gemini Helium，接替一个月前推出的Gemini 4 Hydrogen。据第三方评测机构Artif",
-   "comment": "",
-   "score": 44
+   "score": 49
   },
   {
    "group": "快讯",
@@ -184,6 +173,17 @@
    "score": 44
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "债务集中到期叠加利率居高不下， “SaaS浩劫”卷土重来？",
+   "link": "https://wallstreetcn.com/articles/3788461",
+   "time": "2026-12-18 22:43",
+   "published_at": "2026-12-18T14:43:54+00:00",
+   "summary": "软件行业正面临AI颠覆风险与债务压力的双重夹击，一场再融资考验正在逼近。 据彭博汇编数据，软件与服务行业借款人需要在2030年前偿还约2700亿美元的杠杆贷款、私募信贷和垃圾债，其中超过1000亿美元将在2028年底前到期。与此同时，高利率推高融资成本，软件企业收入增长放缓，部分公司的利润已不足以覆盖利息支出。债务集中到期与高利率叠加，令行业再融资压力持续上升。 Apollo Global Man",
+   "comment": "",
+   "score": 44
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "IsoExec: Eliminating Training-Inference Mismatch in LLM Reinforcement Learning Systems",
@@ -193,17 +193,6 @@
    "summary": "arXiv:2612.27534v1 Announce Type: new Abstract: In reinforcement learning (RL) systems for large language models, the trainer and inference engine can compute different token log-probabilities despite identical weights, prefixes, and scoring settings. Prior work shows that eliminating this training-inference mismatch can improve training stability and model quality. We present IsoExec, a deterministic execution system that produces bitwise-identical model outputs across training and inference runtimes, even with different execution configurations. The key idea is to explicitly express a model's numerical requirements as scheduling constraints. IsoExec partitions the model into regions. Each region contains contracts that specify its data types and require its outputs to be bitwise invariant to execution choices such as batching and sharding. Any compute schedule that meets these contracts preserves every output bit across executions. IsoExec selects an efficient schedule for the target hardware and workload, leaving numerics-neutral choices such as placement and pipelining free to each runtime. We implement IsoExec as a model library that enforces each region's contracts through a verified schedule shared by training and inference. We integrate IsoExec into the RL frameworks SkyRL, veRL, and Slime. On Qwen3.5, Qwen3.8, DeepSeek-V4.1-Flash, and GLM-5.3-Flash, IsoExec achieves zero mismatch with end-to-end throughput comparable to that of native implementations. With a shared numerical schedule, IsoExec also produces bitwise-identical log-probabilities for BF16 models across NVIDIA Hopper and Blackwell GPUs.",
    "comment": "",
    "score": 44
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-   "link": "https://latent.space/p/ainews-claude-conjectures/",
-   "time": "2026-12-18 11:39",
-   "published_at": "2026-12-18T03:39:31+00:00",
-   "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-   "comment": "",
-   "score": 42
   },
   {
    "group": "AI与数据",
@@ -235,6 +224,17 @@
    "time": "2026-12-19 01:59",
    "published_at": "2026-12-18T17:59:00+00:00",
    "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "link": "https://latent.space/p/ainews-claude-conjectures/",
+   "time": "2026-12-18 11:39",
+   "published_at": "2026-12-18T03:39:31+00:00",
+   "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
    "comment": "",
    "score": 34
   },
