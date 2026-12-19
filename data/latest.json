@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 20:16",
+ "generated_at": "2026-12-19 22:12",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -185,17 +185,6 @@
   },
   {
    "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #224",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
-   "time": "2026-12-18 21:55",
-   "published_at": "2026-12-18T13:55:05+00:00",
-   "summary": "Skydive, Conjectures, Westmag, Neion, Ramp, and Antares Raise, Radiant Goes Critical, Base 1 GWh, π₁, Science Takes on Parkinsons, The Merge Part II, Receiver Theory of Genius + Extra Doses",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Is Sports Gambling Ruining the Financial Lives of the Younger Generation?",
    "link": "https://awealthofcommonsense.com/2026/12/is-sports-gambling-ruining-the-financial-lives-of-the-younger-generation/",
@@ -268,6 +257,17 @@
    "time": "2026-12-15 10:00",
    "published_at": "2026-12-15T10:00:05+08:00",
    "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Weekly Dose of Optimism #224",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
+   "time": "2026-12-18 21:55",
+   "published_at": "2026-12-18T13:55:05+00:00",
+   "summary": "Skydive, Conjectures, Westmag, Neion, Ramp, and Antares Raise, Radiant Goes Critical, Base 1 GWh, π₁, Science Takes on Parkinsons, The Merge Part II, Receiver Theory of Genius + Extra Doses",
    "comment": "",
    "score": 16
   },
