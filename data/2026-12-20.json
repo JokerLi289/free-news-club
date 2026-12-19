@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-20 00:14",
+ "generated_at": "2026-12-20 02:14",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -96,17 +96,6 @@
    "score": 39
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.51: Widgets and Workbenches",
-   "link": "https://stratechery.com/2026/widgets-and-workbenches/",
-   "time": "2026-12-19 02:00",
-   "published_at": "2026-12-18T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
@@ -120,13 +109,24 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-   "link": "https://latent.space/p/databricks-unity-ontology/",
-   "time": "2026-12-19 01:59",
-   "published_at": "2026-12-18T17:59:00+00:00",
-   "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "link": "https://latent.space/p/ainews-claude-conjectures/",
+   "time": "2026-12-18 11:39",
+   "published_at": "2026-12-18T03:39:31+00:00",
+   "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
    "comment": "",
    "score": 33
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.51: Widgets and Workbenches",
+   "link": "https://stratechery.com/2026/widgets-and-workbenches/",
+   "time": "2026-12-19 02:00",
+   "published_at": "2026-12-18T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "AI与数据",
