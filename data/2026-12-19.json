@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 13:12",
+ "generated_at": "2026-12-19 14:19",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -93,7 +93,7 @@
    "published_at": "2026-12-17T02:22:56+00:00",
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
-   "score": 40
+   "score": 39
   },
   {
    "group": "财经深度",
@@ -109,22 +109,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
-   "link": "https://latent.space/p/databricks-unity-ontology/",
-   "time": "2026-12-19 01:59",
-   "published_at": "2026-12-18T17:59:00+00:00",
-   "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-   "link": "https://latent.space/p/ainews-claude-conjectures/",
-   "time": "2026-12-18 11:39",
-   "published_at": "2026-12-18T03:39:31+00:00",
-   "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+   "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+   "link": "https://latent.space/p/ainews-gpt-live-1-2/",
+   "time": "2026-12-19 14:17",
+   "published_at": "2026-12-19T06:17:33+00:00",
+   "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
    "comment": "",
    "score": 34
   },
@@ -138,6 +127,17 @@
    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
    "comment": "",
    "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+   "link": "https://latent.space/p/databricks-unity-ontology/",
+   "time": "2026-12-19 01:59",
+   "published_at": "2026-12-18T17:59:00+00:00",
+   "summary": "Databricks continues to evolve its ‘Data + AI’ platform by open-sourcing Unity Ontology, the context layer for its Genie enterprise agents.",
+   "comment": "",
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -395,6 +395,18 @@
   },
   {
    "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes",
+   "link": "https://arxiv.org/abs/2612.25811",
+   "time": "2026-12-18 13:00",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "arXiv:2612.25811v2 Announce Type: replace Abstract: The rapid growth of heterogeneous data lakes has made identifying a task-relevant set of datasets for downstream analytical tasks an important data management challenge. Existing dataset search methods primarily rely on keyword matching or embedding similarity, treating datasets as independent objects and overlooking their logical dependencies. Recent structure-aware approaches exploit dataset hierarchies or graph-based connections, but their generic, static structures neither capture data-lake-specific operational and contextual relations nor adapt graph traversal to query intent. Consequently, they may miss complementary datasets or drift into irrelevant neighborhoods during multi-hop retrieval. To address these limitations, we present TIDAL (Task-Intent-Driven Adaptive Linking), a query-adaptive framework for multi-dataset retrieval in heterogeneous data lakes. TIDAL constructs a data-discovery-oriented graph index that represents datasets using hierarchy-enriched metadata and connects them through typed operational and contextual relations. It further introduces Query-Adaptive Edge Reweighting (QAER) to assign query-dependent relevance weights to individual typed edges using their relation types and edge-specific rationales. Starting from initially relevant datasets, TIDAL performs query-guided graph expansion to discover complementary datasets and uses both dataset semantics and retrieval provenance to produce a task-relevant final result. Across five data lake benchmarks, TIDAL achieves the best F1 and Exact Match results, with relative F1 gains of 8.6% to 47.7% over the strongest competing baseline on each benchmark.",
+   "comment": "",
+   "score": 66,
+   "cached": true
+  },
+  {
+   "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Model Compression and Inference Acceleration for Large Language Models: A Survey",
    "link": "https://arxiv.org/abs/2612.27335",
@@ -408,25 +420,13 @@
   {
    "group": "学术",
    "source": "arXiv cs.DB",
-   "title": "TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes",
-   "link": "https://arxiv.org/abs/2612.25811",
-   "time": "2026-12-18 13:00",
-   "published_at": "2026-12-18T05:00:00+00:00",
-   "summary": "arXiv:2612.25811v2 Announce Type: replace Abstract: The rapid growth of heterogeneous data lakes has made identifying a task-relevant set of datasets for downstream analytical tasks an important data management challenge. Existing dataset search methods primarily rely on keyword matching or embedding similarity, treating datasets as independent objects and overlooking their logical dependencies. Recent structure-aware approaches exploit dataset hierarchies or graph-based connections, but their generic, static structures neither capture data-lake-specific operational and contextual relations nor adapt graph traversal to query intent. Consequently, they may miss complementary datasets or drift into irrelevant neighborhoods during multi-hop retrieval. To address these limitations, we present TIDAL (Task-Intent-Driven Adaptive Linking), a query-adaptive framework for multi-dataset retrieval in heterogeneous data lakes. TIDAL constructs a data-discovery-oriented graph index that represents datasets using hierarchy-enriched metadata and connects them through typed operational and contextual relations. It further introduces Query-Adaptive Edge Reweighting (QAER) to assign query-dependent relevance weights to individual typed edges using their relation types and edge-specific rationales. Starting from initially relevant datasets, TIDAL performs query-guided graph expansion to discover complementary datasets and uses both dataset semantics and retrieval provenance to produce a task-relevant final result. Across five data lake benchmarks, TIDAL achieves the best F1 and Exact Match results, with relative F1 gains of 8.6% to 47.7% over the strongest competing baseline on each benchmark.",
-   "comment": "",
-   "score": 65,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
    "title": "User-Intent Alignment in Text-to-SQL: Comparing Business-Intent and SQL-Realisation Clarification",
    "link": "https://arxiv.org/abs/2612.27249",
    "time": "2026-12-18 13:00",
    "published_at": "2026-12-18T05:00:00+00:00",
    "summary": "arXiv:2612.27249v1 Announce Type: new Abstract: Text-to-SQL systems may generate executable queries that do not reflect users' intended information needs. We compare business-intent clarification before database grounding (BIF) and SQL-realisation clarification during grounding (SIF), individually and together. We evaluate BIF-only, SIF-only, and BIF-SIF on 1,534 BIRD development queries using GPT-5-mini in a zero-shot setting. A simulated user answers clarification questions with access to the benchmark question, evidence, and gold SQL, but gold SQL is not passed to the final SQL generator. Analysis of 807 retained clarification questions shows that BIF mainly addresses target meaning and result selection, while SIF focuses on table relationships, joins, identifiers, and output form. Official BIRD execution accuracy is 59.71% for BIF-only, 56.13% for SIF-only, and 65.71% for BIF-SIF, with statistically significant paired differences. Across 486 queries with differing outcomes, BIF-SIF succeeds on 150 where both single-stage approaches fail, but 57 show the opposite pattern. Among 168 executable regressions, output representation, over-projection, predicate or scope, and source or join distortions account for 79.76% of primary failure mechanisms. Direct clarification-to-SQL linkage occurs at similar rates in correct and incorrect differing-outcome cases (71.52% versus 71.18%), indicating that incorporating a clarified choice does not ensure correctness. Combining BIF and SIF improves aggregate accuracy while retaining query-level regressions under oracle-assisted interaction.",
    "comment": "",
-   "score": 56,
+   "score": 55,
    "cached": true
   },
   {
