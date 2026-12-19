@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-19 17:13",
+ "generated_at": "2026-12-19 19:11",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -43,13 +43,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "鹰派美联储遇上四十年低点日元：日本央行的难题才刚开始",
-   "link": "https://wallstreetcn.com/articles/3788460",
-   "time": "2026-12-18 22:10",
-   "published_at": "2026-12-18T14:10:48+00:00",
-   "summary": "日本央行正面临日益棘手的政策困局：日元徘徊在四十年低点附近，国内通胀居高不下，而立场偏鹰的美联储可能进一步扩大日美利差。即使政策利率已升至近三十年来最高水平，植田和男仍难以摆脱汇率、通胀与经济增长之间的多重压力。 周五，日本央行年内第三次加息，将政策利率上调至1.5%，创近三十年来新高。这是植田自2023年4月上任以来第七次加息，也意味着日本货币政策正常化进入更关键的阶段。然而，随着利率逐渐接近中",
+   "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
+   "link": "https://wallstreetcn.com/articles/3788509",
+   "time": "2026-12-19 18:03",
+   "published_at": "2026-12-19T10:03:12+00:00",
+   "summary": "华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普500指数上涨近7%，为四年来最弱的年度涨幅",
    "comment": "",
-   "score": 74
+   "score": 72
   },
   {
    "group": "快讯",
@@ -60,7 +60,7 @@
    "published_at": "2026-12-19T08:20:23+00:00",
    "summary": "德意志银行最新年度调查中，网络攻击以55.2%的得票率成为2027年市场头号风险，科技股估值大跌以55.0%紧随其后。但更值得琢磨的是占比在个位数的选项：仅9%的受访者担心私募信贷危机，油价风险同样被冷落。 德意志银行Jim Reid与Camilla Siazon主持的调查在12月9日至15日收集全球410份回复，回复显示 网络攻击得票率从一年前的7%升至55.2%。过去两周，AI驱动的攻击冲击美",
    "comment": "",
-   "score": 53
+   "score": 49
   },
   {
    "group": "快讯",
@@ -71,7 +71,7 @@
    "published_at": "2026-12-19T07:45:22+00:00",
    "summary": "一笔押注10年期美国国债收益率在1月美联储议息会议前跌破4%的看涨交易，本周迅速成为美债市场最热门的押注之一。 由此带动的10年期美债期权未平仓量单日增幅创下芝商所自2007年有记录以来的最高水平，其规模远超常规，引发市场对这笔头寸性质的各种解读。 据彭博报道，芝商所数据显示，市场对2月2027年到期的10年期美债期货三档看涨期权的需求激增。这三档合约的到期日在1月27日美联储利率决议前一周，其行",
    "comment": "",
-   "score": 52
+   "score": 48
   },
   {
    "group": "快讯",
@@ -218,17 +218,6 @@
   },
   {
    "group": "财经深度",
-   "source": "Stratechery",
-   "title": "Sharp Tech on Video: Building New Computers, OpenAI’s Skydive and Claude Widgets, Physical World Moats",
-   "link": "https://stratechery.com/2026/sharp-tech-on-video-building-new-computers-openais-skydive-and-claude-widgets-physical-world-moats/",
-   "time": "2026-12-18 19:00",
-   "published_at": "2026-12-18T11:00:00+00:00",
-   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Talk Your Book: Investing Beyond the Agg",
    "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
@@ -248,6 +237,17 @@
    "summary": "",
    "comment": "",
    "score": 22
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "AI Computers",
+   "link": "https://stratechery.com/2026/ai-computers/",
+   "time": "2026-12-14 19:45",
+   "published_at": "2026-12-14T11:45:43+00:00",
+   "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+   "comment": "",
+   "score": 21
   },
   {
    "group": "AI与数据",
