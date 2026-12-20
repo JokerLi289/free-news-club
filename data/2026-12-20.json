@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-20 12:15",
+ "generated_at": "2026-12-20 14:20",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -47,9 +47,9 @@
    "link": "https://wallstreetcn.com/articles/3788523",
    "time": "2026-12-20 11:11",
    "published_at": "2026-12-20T03:11:45+00:00",
-   "summary": "12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间： 美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。下周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大，定价",
+   "summary": "12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间： 美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。下周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大。 见",
    "comment": "",
-   "score": 63
+   "score": 62
   },
   {
    "group": "快讯",
@@ -98,17 +98,6 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
-   "link": "https://latent.space/p/ainews-gpt-live-1-2/",
-   "time": "2026-12-19 14:17",
-   "published_at": "2026-12-19T06:17:33+00:00",
-   "summary": "December 18, 2026 — OpenAI, Google and Thinking Machines released three live interaction models in three days.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
    "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
    "link": "https://latent.space/p/ainews-claude-conjectures/",
    "time": "2026-12-18 11:39",
@@ -116,6 +105,17 @@
    "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
    "comment": "",
    "score": 33
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
+   "link": "https://latent.space/p/harbor/",
+   "time": "2026-12-16 05:51",
+   "published_at": "2026-12-15T21:51:03+00:00",
+   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
+   "comment": "",
+   "score": 27
   },
   {
    "group": "财经深度",
