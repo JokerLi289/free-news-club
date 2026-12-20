@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-20 10:17",
+ "generated_at": "2026-12-20 11:16",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -21,17 +21,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
-   "link": "https://wallstreetcn.com/articles/3788509",
-   "time": "2026-12-19 18:03",
-   "published_at": "2026-12-19T10:03:12+00:00",
-   "summary": "华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普500指数上涨近7%，为四年来最弱的年度涨幅",
-   "comment": "",
-   "score": 66
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "美国CBO上调GDP和通胀预期，料明年Q2加息至4.5%，三年后利率仍高于4%",
    "link": "https://wallstreetcn.com/articles/3788471",
    "time": "2026-12-19 07:03",
@@ -43,13 +32,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美联储“三把手”威廉姆斯放话：AI烧钱推高通胀，还得继续加息！",
-   "link": "https://wallstreetcn.com/articles/3788473",
-   "time": "2026-12-19 04:50",
-   "published_at": "2026-12-18T20:50:17+00:00",
-   "summary": "美联储威廉姆斯表示， 为维持美国经济供需平衡，美联储可能不得不进一步提高利率。 12月18日纽约联储行长兼FOMC副主席、永久票委威廉姆斯（John Williams）在接受CNBC采访时明确表示， 鉴于需求表现更为强劲，货币政策需要适度收紧，以确保需求与供给保持平衡。 他强调， 尽管能源和关税因素的缓和有望在未来帮助通胀降温，但目前强劲的需求正在持续推高通胀，其中人工智能（AI）领域的投资热潮是",
+   "title": "下周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
+   "link": "https://wallstreetcn.com/articles/3788523",
+   "time": "2026-12-20 11:11",
+   "published_at": "2026-12-20T03:11:45+00:00",
+   "summary": "12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间： 美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。下周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大，定价",
    "comment": "",
-   "score": 66
+   "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
+   "link": "https://wallstreetcn.com/articles/3788509",
+   "time": "2026-12-19 18:03",
+   "published_at": "2026-12-19T10:03:12+00:00",
+   "summary": "华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普500指数上涨近7%，为四年来最弱的年度涨幅",
+   "comment": "",
+   "score": 64
   },
   {
    "group": "快讯",
@@ -74,17 +74,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "严控RSI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始",
-   "link": "https://wallstreetcn.com/articles/3788487",
-   "time": "2026-12-19 10:19",
-   "published_at": "2026-12-19T02:19:15+00:00",
-   "summary": "Anthropic将对Claude的AI研究用途扩大限制： 从下一代Opus模型开始，封锁大模型预训练相关研究；同时在训练环节作出调整，压低公开发布的模型在AI研发上的进步速度。 这两项措施的共同目标，是让公开模型的这项能力不明显超出Claude Opus 5.5的水平。公司也承认，部分被客户看重的研究类用例将被主动放弃。 根据Anthropic最新官方文章， 封锁将覆盖LLM预训练数据、分词器、",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -94,6 +83,17 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
    "score": 39
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "严控RSI！Anthropic宣布：封锁大模型预训练研究 ，从下一代Opus开始",
+   "link": "https://wallstreetcn.com/articles/3788487",
+   "time": "2026-12-19 10:19",
+   "published_at": "2026-12-19T02:19:15+00:00",
+   "summary": "Anthropic将对Claude的AI研究用途扩大限制： 从下一代Opus模型开始，封锁大模型预训练相关研究；同时在训练环节作出调整，压低公开发布的模型在AI研发上的进步速度。 这两项措施的共同目标，是让公开模型的这项能力不明显超出Claude Opus 5.5的水平。公司也承认，部分被客户看重的研究类用例将被主动放弃。 根据Anthropic最新官方文章， 封锁将覆盖LLM预训练数据、分词器、",
+   "comment": "",
+   "score": 36
   },
   {
    "group": "AI与数据",
