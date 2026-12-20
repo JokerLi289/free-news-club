@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-20 15:14",
+ "generated_at": "2026-12-20 16:15",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -54,17 +54,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美债市场惊现巨额押注：10年期收益率1月跌破4%？",
-   "link": "https://wallstreetcn.com/articles/3788500",
-   "time": "2026-12-19 15:45",
-   "published_at": "2026-12-19T07:45:22+00:00",
-   "summary": "一笔押注10年期美国国债收益率在1月美联储议息会议前跌破4%的看涨交易，本周迅速成为美债市场最热门的押注之一。 由此带动的10年期美债期权未平仓量单日增幅创下芝商所自2007年有记录以来的最高水平，其规模远超常规，引发市场对这笔头寸性质的各种解读。 据彭博报道，芝商所数据显示，市场对2月2027年到期的10年期美债期货三档看涨期权的需求激增。这三档合约的到期日在1月27日美联储利率决议前一周，其行",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "油价为何大跌？高盛：市场定价已从“地缘风险升级”转向“大规模预期过剩”",
    "link": "https://wallstreetcn.com/articles/3788528",
    "time": "2026-12-20 14:50",
@@ -83,6 +72,17 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
    "score": 39
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美债市场惊现巨额押注：10年期收益率1月跌破4%？",
+   "link": "https://wallstreetcn.com/articles/3788500",
+   "time": "2026-12-19 15:45",
+   "published_at": "2026-12-19T07:45:22+00:00",
+   "summary": "一笔押注10年期美国国债收益率在1月美联储议息会议前跌破4%的看涨交易，本周迅速成为美债市场最热门的押注之一。 由此带动的10年期美债期权未平仓量单日增幅创下芝商所自2007年有记录以来的最高水平，其规模远超常规，引发市场对这笔头寸性质的各种解读。 据彭博报道，芝商所数据显示，市场对2月2027年到期的10年期美债期货三档看涨期权的需求激增。这三档合约的到期日在1月27日美联储利率决议前一周，其行",
+   "comment": "",
+   "score": 36
   },
   {
    "group": "快讯",
