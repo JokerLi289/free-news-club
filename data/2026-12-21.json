@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-21 22:15",
+ "generated_at": "2026-12-21 23:13",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -85,6 +85,17 @@
    "score": 50
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，联手Anthropic开启AI“守门人”时代",
+   "link": "https://wallstreetcn.com/articles/3788606",
+   "time": "2026-12-21 22:12",
+   "published_at": "2026-12-21T14:12:14+00:00",
+   "summary": "AI安全担忧推动科技巨头呼吁放缓前沿模型公开发布，但在公开发布踩下刹车的同时，OpenAI和Anthropic却通过定向授权，向少数企业开放尚未面世的尖端模型，将前沿AI能力变成一门有门槛的生意。 12月21日，据彭博报道， OpenAI正推出名为Voyager的计划，向经过筛选的企业和研究机构开放尚未公开发布的AI模型，其中包括新一代模型GPT-Ada，已被用于芯片设计、汽车工程和游戏开发等任务",
+   "comment": "",
+   "score": 49
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "PG-SB: Benchmarking Schema Discovery for Property Graphs",
@@ -104,7 +115,7 @@
    "published_at": "2026-12-21T10:24:19+00:00",
    "summary": "人工智能模型竞争正从单纯追求性能上限，转向能力、速度与推理成本的综合比拼。随着企业AI应用不断深入，模型能否以更低成本、更高效率完成复杂任务，正成为商业化竞争的关键。 OpenAI正式发布旗舰模型GPT-6.3 Astra， 在API定价不变的情况下，部分基准测试中的单项任务成本仅为竞争模型的十分之一，API处理速度提升25%。 新模型即日起向ChatGPT和Codex中的Plus、Pro、Bus",
    "comment": "",
-   "score": 45
+   "score": 44
   },
   {
    "group": "快讯",
@@ -175,13 +186,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "AI巨头又开始抢人了，这次是能源专家，年薪最高近50万美元！",
-   "link": "https://wallstreetcn.com/articles/3788603",
-   "time": "2026-12-21 21:23",
-   "published_at": "2026-12-21T13:23:15+00:00",
-   "summary": "AI数据中心争夺战正从芯片和算力延伸至电力供应，能源专家成为科技巨头争相招募的新目标。 12月21日，据彭博社报道， Nvidia、Oracle、Anthropic、OpenAI、Alphabet、Amazon和Microsoft近期均发布能源相关招聘信息，岗位涵盖能源交易员、合同谈判代表和电力工程师，部分职位直接负责为AI数据中心开发专用发电设施。 这场抢人战的薪酬颇具竞争力。Anthropic",
+   "title": "叫价25万起，赛豆与豆包豪赌“情绪溢价”",
+   "link": "https://wallstreetcn.com/articles/3788608",
+   "time": "2026-12-21 22:16",
+   "published_at": "2026-12-21T14:16:21+00:00",
+   "summary": "作者 | 周智宇 把大模型装进车里、讲一个“情绪价值”的故事不难，难的是让年轻人为此掏出25万元以上。 12月21日，赛豆科技旗下AIVA品牌首款量产车ME7开启预订，预售价25万至35万元。火山引擎从产品定义阶段就参与了这台车的座舱设计，负责造车的则是赛力斯。 “我们的底气就来自车尾上的三个字：赛力斯。”AIVA总裁、产品经理李博在发布会上说。 围绕豆包大模型，AIVA推出了MEEVO AI原生",
    "comment": "",
-   "score": 43
+   "score": 40
   },
   {
    "group": "AI与数据",
@@ -193,17 +204,6 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
    "score": 39
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "成也AI，败也AI！高盛复盘对冲基金的2026年",
-   "link": "https://wallstreetcn.com/articles/3788601",
-   "time": "2026-12-21 21:31",
-   "published_at": "2026-12-21T13:31:17+00:00",
-   "summary": "高盛对2026年对冲基金行业的年度复盘，最终可以浓缩为一句话： AI既是这一年超额收益的最大来源，也是下半年连锁平仓与风险失控的核心变量。 高盛主经纪业务团队在致客户的年终信中 ，把这一年概括为\"上下两半\"——上半年AI行情为选股对冲基金贡献了创纪录的超额收益，下半年一连串剧烈的板块轮动又将其中的相当部分回吐，10月的平仓潮被该行列为近十年来最严重的对冲基金去杠杆事件之一。 高盛Prime Ins",
-   "comment": "",
-   "score": 34
   },
   {
    "group": "AI与数据",
