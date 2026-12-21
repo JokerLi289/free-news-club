@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-21 12:17",
+ "generated_at": "2026-12-21 13:16",
  "raw_total": 205,
  "source_status": {
   "华尔街见闻": "cached",
@@ -131,24 +131,24 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
-   "time": "2026-12-16 21:00",
-   "published_at": "2026-12-16T13:00:24+00:00",
-   "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
+   "title": "How Long Does it Take to Double Your Money in the Stock Market?",
+   "link": "https://awealthofcommonsense.com/2026/12/how-long-does-it-take-to-double-your-money-in-the-stock-market/",
+   "time": "2026-12-21 11:36",
+   "published_at": "2026-12-21T03:36:06+00:00",
+   "summary": "The rule of 72 versus the stock market. The post How Long Does it Take to Double Your Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 24
   },
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: Investing Beyond the Agg",
-   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
-   "time": "2026-12-14 21:00",
-   "published_at": "2026-12-14T13:00:18+00:00",
-   "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
+   "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
+   "time": "2026-12-16 21:00",
+   "published_at": "2026-12-16T13:00:24+00:00",
+   "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
    "comment": "",
-   "score": 22
+   "score": 23
   },
   {
    "group": "AI与数据",
@@ -169,6 +169,17 @@
    "time": "2026-12-14 19:45",
    "published_at": "2026-12-14T11:45:43+00:00",
    "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
+   "comment": "",
+   "score": 21
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Talk Your Book: Investing Beyond the Agg",
+   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-investing-beyond-the-agg/",
+   "time": "2026-12-14 21:00",
+   "published_at": "2026-12-14T13:00:18+00:00",
+   "summary": "On today’s Talk Your Book we speak with Andrew Szczurowski from Eaton Vance about the opportunity set in bonds, how bond indexes work, mortgage-backed securities, debt in the AI trade and more. The po",
    "comment": "",
    "score": 21
   },
@@ -202,17 +213,6 @@
    "time": "2026-12-18 21:55",
    "published_at": "2026-12-18T13:55:05+00:00",
    "summary": "Skydive, Conjectures, Westmag, Neion, Ramp, and Antares Raise, Radiant Goes Critical, Base 1 GWh, π₁, Science Takes on Parkinsons, The Merge Part II, Receiver Theory of Genius + Extra Doses",
-   "comment": "",
-   "score": 16
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Is Sports Gambling Ruining the Financial Lives of the Younger Generation?",
-   "link": "https://awealthofcommonsense.com/2026/12/is-sports-gambling-ruining-the-financial-lives-of-the-younger-generation/",
-   "time": "2026-12-19 05:30",
-   "published_at": "2026-12-18T21:30:18+00:00",
-   "summary": "One of my all-time favorite data points I found while researching one of my books is that each year Americans spend more on the lottery than movie tickets, professional sporting events, video games, a",
    "comment": "",
    "score": 16
   },
@@ -328,6 +328,18 @@
    "cached": true
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
+   "link": "https://wallstreetcn.com/articles/3788509",
+   "time": "2026-12-19 18:03",
+   "published_at": "2026-12-19T10:03:12+00:00",
+   "summary": "华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普500指数上涨近7%，为四年来最弱的年度涨幅",
+   "comment": "",
+   "score": 66,
+   "cached": true
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "TIDAL: Query-Adaptive Edge Reweighting for Multi-Dataset Retrieval in Data Lakes",
@@ -337,18 +349,6 @@
    "summary": "arXiv:2612.25811v2 Announce Type: replace Abstract: The rapid growth of heterogeneous data lakes has made identifying a task-relevant set of datasets for downstream analytical tasks an important data management challenge. Existing dataset search methods primarily rely on keyword matching or embedding similarity, treating datasets as independent objects and overlooking their logical dependencies. Recent structure-aware approaches exploit dataset hierarchies or graph-based connections, but their generic, static structures neither capture data-lake-specific operational and contextual relations nor adapt graph traversal to query intent. Consequently, they may miss complementary datasets or drift into irrelevant neighborhoods during multi-hop retrieval. To address these limitations, we present TIDAL (Task-Intent-Driven Adaptive Linking), a query-adaptive framework for multi-dataset retrieval in heterogeneous data lakes. TIDAL constructs a data-discovery-oriented graph index that represents datasets using hierarchy-enriched metadata and connects them through typed operational and contextual relations. It further introduces Query-Adaptive Edge Reweighting (QAER) to assign query-dependent relevance weights to individual typed edges using their relation types and edge-specific rationales. Starting from initially relevant datasets, TIDAL performs query-guided graph expansion to discover complementary datasets and uses both dataset semantics and retrieval provenance to produce a task-relevant final result. Across five data lake benchmarks, TIDAL achieves the best F1 and Exact Match results, with relative F1 gains of 8.6% to 47.7% over the strongest competing baseline on each benchmark.",
    "comment": "",
    "score": 66,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
-   "link": "https://wallstreetcn.com/articles/3788509",
-   "time": "2026-12-19 18:03",
-   "published_at": "2026-12-19T10:03:12+00:00",
-   "summary": "华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普500指数上涨近7%，为四年来最弱的年度涨幅",
-   "comment": "",
-   "score": 65,
    "cached": true
   },
   {
@@ -372,7 +372,7 @@
    "published_at": "2026-12-20T12:11:45+00:00",
    "summary": "12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间： 美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。本周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大。 见",
    "comment": "",
-   "score": 64,
+   "score": 63,
    "cached": true
   },
   {
