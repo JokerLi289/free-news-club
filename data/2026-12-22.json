@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-22 04:14",
+ "generated_at": "2026-12-22 05:13",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -63,6 +63,17 @@
    "score": 59
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "民主党未掌权先发力！舒默、沃伦联名致信司法部：严审英伟达收购Hugging Face",
+   "link": "https://wallstreetcn.com/articles/3788620",
+   "time": "2026-12-22 05:04",
+   "published_at": "2026-12-21T21:04:16+00:00",
+   "summary": "包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并 要求在发现违反反垄断法的情况下阻止该交易。 12月21日，据参议员办公室发布的新闻稿， 联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。 他们在信中警告称， 英伟达若收购这一开源人工智能核心平台，将掌",
+   "comment": "",
+   "score": 54
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
@@ -76,13 +87,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧",
-   "link": "https://wallstreetcn.com/articles/3788614",
-   "time": "2026-12-22 00:03",
-   "published_at": "2026-12-21T16:03:24+00:00",
-   "summary": "在连续六个交易日大涨逾30%后，Anthropic股价突然急转直下，纳入纳斯达克100指数首日便遭遇猛烈抛售。 周一Anthropic盘中一度大跌11%，至138.35美元，创11月24日以来最大盘中跌幅。若这一跌势维持至收盘，将创下该公司自11月上市以来最糟糕的单日表现。同期，纳斯达克100指数下跌0.5%。 此前，受投资者对下一代AI模型的乐观预期推动，Anthropic股价录得六连涨。即便经",
+   "title": "Anthropic发布Claude 5.6系列模型：编程能力超越GPT-6.3，价格不变，曾因安全顾虑推迟发布",
+   "link": "https://wallstreetcn.com/articles/3788619",
+   "time": "2026-12-22 04:24",
+   "published_at": "2026-12-21T20:24:52+00:00",
+   "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程、专业知识工作和视觉推理能力，多项基准测试成绩超越OpenAI和谷歌的最新模型。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 A",
    "comment": "",
-   "score": 51
+   "score": 50
   },
   {
    "group": "学术",
@@ -105,6 +116,17 @@
    "summary": "arXiv:2612.31027v1 Announce Type: new Abstract: Property Graphs (PGs) enable flexible and evolving data modeling, but the absence of explicit schemas hinders data management. Despite recent advances, the field lacks a shared evaluation target and a standardized benchmark for reproducible evaluation. Primarily targeting GQL graph types with key-label-set typing, we introduce PG-SB, a benchmark-oriented specification of the discovery task: a fixed target language, input-relative validity conditions, and an explicit convention that selects one reference among the many valid schemas of a graph. PG-SB unifies ten heterogeneous real and synthetic datasets with systematically constructed reference schemas, a configurable perturbation framework, and a multi-metric evaluation suite, enabling controlled stress-testing across nine structural and semantic choke points. Our study reveals that no method is universally best: label-driven approaches excel on clean, fully labeled graphs but degrade sharply under missing labels and synonymy, whereas structure-aware methods remain more robust yet underperform on edge-type inference. Moreover, high F1 scores can coexist with inaccurate schemas, underlining the need for schema-level metrics. By relating failures to the conditions that cause them, PG-SB helps explain why methods fail and establishes a reproducible foundation for systematic progress in PG schema discovery.",
    "comment": "",
    "score": 49
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧",
+   "link": "https://wallstreetcn.com/articles/3788614",
+   "time": "2026-12-22 00:03",
+   "published_at": "2026-12-21T16:03:24+00:00",
+   "summary": "在连续六个交易日大涨逾30%后，Anthropic股价突然急转直下，纳入纳斯达克100指数首日便遭遇猛烈抛售。 周一Anthropic盘中一度大跌11%，至138.35美元，创11月24日以来最大盘中跌幅。若这一跌势维持至收盘，将创下该公司自11月上市以来最糟糕的单日表现。同期，纳斯达克100指数下跌0.5%。 此前，受投资者对下一代AI模型的乐观预期推动，Anthropic股价录得六连涨。即便经",
+   "comment": "",
+   "score": 47
   },
   {
    "group": "快讯",
@@ -136,17 +158,6 @@
    "time": "2026-12-21 16:39",
    "published_at": "2026-12-21T08:39:15+00:00",
    "summary": "12月21日，A股全天震荡上涨，三大股指集体收高，沪指窄幅盘整，深成指、创业板均涨超1%，受到半导体权重股回落影响，科创50跌超1%。AI安全、网络安全、AI办公等概念股爆发，航天军工、文化传媒、生物科技、汽车零部件等板块走强。贵金属、食品、电力等板块陷入调整。 港股全天高开高走，恒指、恒科指双双上涨，恒指盘中一度涨1%，收涨近1%，恒科指涨超3%。权重科网股多数反弹，快手大涨12%，哔哩哔哩、阿",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI金融投研圆桌会：当“硅基方法论”平起平坐，人靠什么跑赢？｜Alpha峰会",
-   "link": "https://wallstreetcn.com/articles/3788534",
-   "time": "2026-12-21 15:23",
-   "published_at": "2026-12-21T07:23:33+00:00",
-   "summary": "12月19日，在由华尔街见闻和中欧国际工商学院 EMBA 联合主办，宁波银行特约呈现的第九届「Alpha峰会」上，点拾投资创始人朱昂主持“AI如何改变投研？”圆桌对话，与弘则研究董事长王沛、进门创始人兼CEO程建辉、万得副总裁兼首席产品官孙骏探讨了一线机构怎么用AI、投研流程怎么改，以及买方和卖方未来的饭碗怎么分。 三位嘉宾给出了各自的一线观察：在弘则，四个智能体（Agent）接力并每天自动修正研",
    "comment": "",
    "score": 44
   },
@@ -193,17 +204,6 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
    "score": 37
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "叫价25万起，赛豆与豆包豪赌“情绪溢价”",
-   "link": "https://wallstreetcn.com/articles/3788608",
-   "time": "2026-12-21 22:16",
-   "published_at": "2026-12-21T14:16:21+00:00",
-   "summary": "作者 | 周智宇 把大模型装进车里、讲一个“情绪价值”的故事不难，难的是让年轻人为此掏出25万元以上。 12月21日，赛豆科技旗下AIVA品牌首款量产车ME7开启预订，预售价25万至35万元。火山引擎从产品定义阶段就参与了这台车的座舱设计，负责造车的则是赛力斯。 “我们的底气就来自车尾上的三个字：赛力斯。”AIVA总裁、产品经理李博在发布会上说。 围绕豆包大模型，AIVA推出了MEEVO AI原生",
-   "comment": "",
-   "score": 35
   },
   {
    "group": "AI与数据",
