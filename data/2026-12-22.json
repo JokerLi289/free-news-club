@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-22 06:14",
+ "generated_at": "2026-12-22 07:12",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,6 +18,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月22日",
+   "link": "https://wallstreetcn.com/articles/3788624",
+   "time": "2026-12-22 07:12",
+   "published_at": "2026-12-21T23:12:23+00:00",
+   "summary": "华见早安之声 市场概述 周一全球股市在年末缩短交易周开局普遍走强，AI交易回暖叠加以往年末季节性预期共同提振风险偏好，美股三大指数连续第四个交易日收高 ，欧洲与亚太市场同步上扬；但美联储加息预期与美国国债收益率升至5%上方，继续压制金银等无息资产，美元指数在连涨八周后小幅回落，国际油价则在中东局势升温推动下一路走高。市场目光转向本周稍晚公布的美国PCE通胀与三季度GDP数据，以判断后续加息路径。 ",
+   "comment": "",
+   "score": 94
+  },
   {
    "group": "学术",
    "source": "arXiv cs.LG",
@@ -39,17 +50,6 @@
    "summary": "arXiv:2606.11946v3 Announce Type: replace Abstract: The conventional approach to deep learning over relational databases applies neural models, such as Graph Neural Networks (GNNs), to a graph representation of the database. Recent approaches instead operate on databases directly, associating tuples with embeddings and extending query mechanisms to jointly process embeddings and relational content. Inspired by these developments, we introduce Neuro-Relational Programs (NRPs), a declarative query language for relational databases whose facts carry numeric vector embeddings. NRPs extend Datalog-style rules with operations that combine, aggregate, and transform embeddings, thereby interleaving relational reasoning and learnable neural components within a single formalism. This yields a general approach to neural computation over relational data: an NRP can be read both as a query plan with trainable components and as a neural architecture with relational structure built in. Natural syntactic fragments of NRPs recover existing architectures and query formalisms. Zero-ary NRPs correspond to non-adaptive query algorithms; monadic NRPs generalize GNN-style message passing and precisely capture Deep Homomorphism Networks, a connection that we extend to frontier-guarded NRPs over databases with row-ids. We characterize the expressive power of unrestricted NRPs with ReLU-FFN transformations by FOCQ, an extension of first-order logic with counting interpreted over real-weighted structures, yielding a precise connection with uniform TC$^0$ over ordered databases. Together, these results establish NRPs as a broad declarative framework for querying and neural computation over relational data.",
    "comment": "",
    "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face",
-   "link": "https://wallstreetcn.com/articles/3788620",
-   "time": "2026-12-22 05:38",
-   "published_at": "2026-12-21T21:38:59+00:00",
-   "summary": "包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并 要求在发现违反反垄断法的情况下阻止该交易。 12月21日，据参议员办公室发布的新闻稿， 联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。 他们在信中警告称， 英伟达若收购这一开源人工智能核心平台，将掌",
-   "comment": "",
-   "score": 63
   },
   {
    "group": "学术",
@@ -76,13 +76,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
-   "link": "https://wallstreetcn.com/articles/3788619",
-   "time": "2026-12-22 06:00",
-   "published_at": "2026-12-21T22:00:55+00:00",
-   "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌",
+   "title": "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face",
+   "link": "https://wallstreetcn.com/articles/3788620",
+   "time": "2026-12-22 05:38",
+   "published_at": "2026-12-21T21:38:59+00:00",
+   "summary": "包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并 要求在发现违反反垄断法的情况下阻止该交易。 12月21日，据参议员办公室发布的新闻稿， 联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。 他们在信中警告称， 英伟达若收购这一开源人工智能核心平台，将掌",
    "comment": "",
-   "score": 54
+   "score": 58
   },
   {
    "group": "学术",
@@ -107,6 +107,17 @@
    "score": 50
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
+   "link": "https://wallstreetcn.com/articles/3788619",
+   "time": "2026-12-22 06:00",
+   "published_at": "2026-12-21T22:00:55+00:00",
+   "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌",
+   "comment": "",
+   "score": 49
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "PG-SB: Benchmarking Schema Discovery for Property Graphs",
@@ -116,28 +127,6 @@
    "summary": "arXiv:2612.31027v1 Announce Type: new Abstract: Property Graphs (PGs) enable flexible and evolving data modeling, but the absence of explicit schemas hinders data management. Despite recent advances, the field lacks a shared evaluation target and a standardized benchmark for reproducible evaluation. Primarily targeting GQL graph types with key-label-set typing, we introduce PG-SB, a benchmark-oriented specification of the discovery task: a fixed target language, input-relative validity conditions, and an explicit convention that selects one reference among the many valid schemas of a graph. PG-SB unifies ten heterogeneous real and synthetic datasets with systematically constructed reference schemas, a configurable perturbation framework, and a multi-metric evaluation suite, enabling controlled stress-testing across nine structural and semantic choke points. Our study reveals that no method is universally best: label-driven approaches excel on clean, fully labeled graphs but degrade sharply under missing labels and synonymy, whereas structure-aware methods remain more robust yet underperform on edge-type inference. Moreover, high F1 scores can coexist with inaccurate schemas, underlining the need for schema-level metrics. By relating failures to the conditions that cause them, PG-SB helps explain why methods fail and establishes a reproducible foundation for systematic progress in PG schema discovery.",
    "comment": "",
    "score": 49
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧",
-   "link": "https://wallstreetcn.com/articles/3788614",
-   "time": "2026-12-22 00:03",
-   "published_at": "2026-12-21T16:03:24+00:00",
-   "summary": "在连续六个交易日大涨逾30%后，Anthropic股价突然急转直下，纳入纳斯达克100指数首日便遭遇猛烈抛售。 周一Anthropic盘中一度大跌11%，至138.35美元，创11月24日以来最大盘中跌幅。若这一跌势维持至收盘，将创下该公司自11月上市以来最糟糕的单日表现。同期，纳斯达克100指数下跌0.5%。 此前，受投资者对下一代AI模型的乐观预期推动，Anthropic股价录得六连涨。即便经",
-   "comment": "",
-   "score": 45
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，联手Anthropic开启AI“守门人”时代",
-   "link": "https://wallstreetcn.com/articles/3788606",
-   "time": "2026-12-21 22:12",
-   "published_at": "2026-12-21T14:12:14+00:00",
-   "summary": "AI安全担忧推动科技巨头呼吁放缓前沿模型公开发布，但在公开发布踩下刹车的同时，OpenAI和Anthropic却通过定向授权，向少数企业开放尚未面世的尖端模型，将前沿AI能力变成一门有门槛的生意。 12月21日，据彭博报道， OpenAI正推出名为Voyager的计划，向经过筛选的企业和研究机构开放尚未公开发布的AI模型，其中包括新一代模型GPT-Ada，已被用于芯片设计、汽车工程和游戏开发等任务",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "快讯",
@@ -186,13 +175,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "封堵第三方AI购物助手数月后，亚马逊终于松口：向Instinct开放，ChatGPT仍被拒",
-   "link": "https://wallstreetcn.com/articles/3788617",
-   "time": "2026-12-22 04:43",
-   "published_at": "2026-12-21T20:43:27+00:00",
-   "summary": "在对第三方AI购物助手严防死守数月后，亚马逊终于向外部AI公司敞开了一道门。 据彭博报道， 亚马逊将允许AI初创公司Instinct旗下的个人智能助手帮助用户在其电商平台上购物。这标志着亚马逊在对待第三方AI智能体的立场上出现重大转变。 不过，亚马逊仍牢牢掌握着交易环节。Instinct将接入亚马逊自家的AI购物助手Alexa for Shopping， 用户可以通过Instinct挑选商品，但最",
+   "title": "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债重回5%，金银下挫",
+   "link": "https://wallstreetcn.com/articles/3788567",
+   "time": "2026-12-22 07:00",
+   "published_at": "2026-12-21T23:00:02+00:00",
+   "summary": "市场风险偏好在圣诞假期前继续修复，大型科技股成为主要推动力。美股周一延续反弹，标普500指数连续第四个交易日收涨，录得自2025年4月以来最佳四日表现。 标普500指数上涨0.7%，纳斯达克综合指数上涨0.5%，道琼斯工业平均指数上涨0.5%。 随着连续上涨，标普500指数抹去12月以来的跌幅，距离10月创下的历史高点收窄至约6%。 参议院周日通过法案收紧AI芯片出口，压制美股半导体板块。 Ant",
    "comment": "",
-   "score": 39
+   "score": 43
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，AI进入“守门人”时代",
+   "link": "https://wallstreetcn.com/articles/3788606",
+   "time": "2026-12-22 06:34",
+   "published_at": "2026-12-21T22:34:32+00:00",
+   "summary": "前沿AI的商业化游戏，正在发生一次底层规则的改写。 一边，是以安全担忧为由呼吁放缓尖端模型公开发布、甚至在官宣前一天紧急关停“失控”实验模型的行业警报 ； 另一边 ，却是AI巨头将尚未面世的顶级模型放入“白名单”， 只向少数精选企业和研究机构开放，甚至探讨按收益分成、按项目里程碑收“赏金”。 当地时间12月21日，OpenAI正式推出名为Voyager的计划，向经审查批准的企业和研究机构， 提供其",
+   "comment": "",
+   "score": 41
   },
   {
    "group": "AI与数据",
