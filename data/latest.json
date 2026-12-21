@@ -1,9 +1,9 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-21 10:19",
- "raw_total": 235,
+ "generated_at": "2026-12-21 11:18",
+ "raw_total": 205,
  "source_status": {
-  "华尔街见闻": "ok",
+  "华尔街见闻": "cached",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
@@ -19,72 +19,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "本周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
-   "link": "https://wallstreetcn.com/articles/3788523",
-   "time": "2026-12-20 20:11",
-   "published_at": "2026-12-20T12:11:45+00:00",
-   "summary": "12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间： 美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。本周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大。 见",
-   "comment": "",
-   "score": 57
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI模型Token迎“量价齐升”：闭源均价不到一月大涨35%，复杂AI任务拉升付费意愿",
-   "link": "https://wallstreetcn.com/articles/3788541",
-   "time": "2026-12-20 19:54",
-   "published_at": "2026-12-20T11:54:59+00:00",
-   "summary": "AI模型调用的单价和用量同时回升。中信建投的跟踪数据显示，模型调用正更多流向价格更高的模型；实时视频交互与多智能体协作把单次任务拉长、变复杂，Token消耗量随之放大。该机构认为，模型厂商的收入增长有望重新提速。与这轮调用扩张同时出现的，还有网安支出的预期扩容。 12月18日，OpenAI发布支持实时视频和手机屏幕共享的GPT-Live-1.2。两天前，Google发布Gemini Live 1与",
-   "comment": "",
-   "score": 56
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
-   "link": "https://wallstreetcn.com/articles/3788509",
-   "time": "2026-12-19 18:03",
-   "published_at": "2026-12-19T10:03:12+00:00",
-   "summary": "华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普500指数上涨近7%，为四年来最弱的年度涨幅",
-   "comment": "",
-   "score": 56
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "黄金牛市建立在“货币价值怀疑论”之上，只有“AI大幅提升生产力”和“美国整顿财政”才会击溃黄金",
-   "link": "https://wallstreetcn.com/articles/3788542",
-   "time": "2026-12-20 20:43",
-   "published_at": "2026-12-20T12:43:03+00:00",
-   "summary": "据追风交易台消息，德意志银行金属研究主管Daniel Ghali在12月18日发布的研报中认为，当前黄金牛市的底层逻辑是 货币价值正系统性遭受侵蚀 ，驱动力来自四个相互强化的结构性力量。 第一 ，疫情后美国国债熊市持续，机构投资者对黄金的配置需求因此上升。 第二 ，地缘政治分裂加剧，推动各国央行持续买入黄金作为储备资产。 第三 ，财富效应过度积累，零售投资者和家族办公室——尤其是亚洲地区——将黄金",
-   "comment": "",
-   "score": 48
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
-   "link": "https://wallstreetcn.com/articles/3788548",
-   "time": "2026-12-21 08:45",
-   "published_at": "2026-12-21T00:45:37+00:00",
-   "summary": "Anthropic 宣布限制旗下 Claude 模型协助外部 AI 研究的计划，在一个周末内演变为科技行业的集体声讨。这场风波已从社区论坛蔓延至英伟达、科技投资人与前白宫政策官员层面，直接威胁该公司的商业客户关系与行业公信力。 英伟达官方账号周六深夜发布帖子，援引 CEO 黄仁勋此前的开源言论，含蓄却清晰地表达对 Anthropic 政策的异议——该帖子截至周日下午浏览量已超过 290 万次。英伟",
-   "comment": "",
-   "score": 42
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月21日",
-   "link": "https://wallstreetcn.com/articles/3788493",
-   "time": "2026-12-21 07:00",
-   "published_at": "2026-12-20T23:00:23+00:00",
-   "summary": "华见早安之声 要闻精选 中国 部署 明年“三农”工作 ， 中共中央总书记 作出重要指示 ，要求抓好粮食等重要农产品稳产保供，强调持续筑牢基础，扎实推进乡村全面振兴。 中央财办韩文秀 ： 慎重出台有收缩效应的增量政策 ，明年将实施 更加积极有效 的 财政政策 ， 加强对AI就业影响的监测和应对 。 国常会 ：深化公立医院改革，健全预算管理制度，部署防灾减灾救灾和安全生产工作。 人形机器人国家标准体系",
-   "comment": "",
-   "score": 40
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -94,6 +28,17 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
    "score": 39
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "[From the Archives] Data Engineering After AI",
+   "link": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
+   "time": "2026-12-21 11:11",
+   "published_at": "2026-12-21T03:11:15+00:00",
+   "summary": "Moving Data Was Never the Point. Meaning It Is.",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "AI与数据",
@@ -130,17 +75,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
-   "link": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
-   "time": "2026-12-18 09:38",
-   "published_at": "2026-12-18T01:38:26+00:00",
-   "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
-   "comment": "",
-   "score": 26
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -149,6 +83,17 @@
    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
    "comment": "",
    "score": 26
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
+   "link": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
+   "time": "2026-12-18 09:38",
+   "published_at": "2026-12-18T01:38:26+00:00",
+   "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
+   "comment": "",
+   "score": 25
   },
   {
    "group": "AI与数据",
@@ -283,17 +228,6 @@
    "score": 15
   },
   {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "Data Engineering Weekly #300",
-   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
-   "time": "2026-12-14 13:48",
-   "published_at": "2026-12-14T05:48:43+00:00",
-   "summary": "The Weekly Data Engineering Newsletter",
-   "comment": "",
-   "score": 15
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年1—11月份全国固定资产投资基本情况",
@@ -301,6 +235,17 @@
    "time": "2026-12-15 10:00",
    "published_at": "2026-12-15T10:00:03+08:00",
    "summary": "1—11月份，全国固定资产投资（不含农户）395107亿元，同比下降8.9%（按可比口径计算，详见附注7）。其中，知识产权产品投资同比增长9.4%。 分产业看，第一产业投资7575亿元，同比下降7.8%；第二产业投资155203亿元，下降4.4%；第三产业投资232329亿元，下降11.7%。 工业投资同比下降4.3%。其中，采矿业...",
+   "comment": "",
+   "score": 14
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "Data Engineering Weekly #300",
+   "link": "https://www.dataengineeringweekly.com/p/data-engineering-weekly-300",
+   "time": "2026-12-14 13:48",
+   "published_at": "2026-12-14T05:48:43+00:00",
+   "summary": "The Weekly Data Engineering Newsletter",
    "comment": "",
    "score": 14
   },
@@ -360,17 +305,6 @@
    "score": -3
   },
   {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026",
-   "link": "https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually",
-   "time": "2026-12-10 10:03",
-   "published_at": "2026-12-10T02:03:46+00:00",
-   "summary": "How autonomous agents stress-tested every layer of the data stack—and what production teams actually built to survive it.",
-   "comment": "",
-   "score": -4
-  },
-  {
    "group": "财经深度",
    "source": "Not Boring",
    "title": "The Shape of Cars to Come",
@@ -415,6 +349,42 @@
    "summary": "arXiv:2612.27335v1 Announce Type: new Abstract: As large language models (LLMs) scale, multimodal contexts and reasoning chains grow longer. Shared weights dominate static costs, while sequential decoding and growing key-value (KV) caches drive per-request costs. To lower these costs, model compression reduces weight storage or computation offline, while inference acceleration cuts computation and memory traffic at runtime. Most surveys treat the two paradigms separately. Even those covering both offer limited guidance on three questions. When should practitioners choose model compression or inference acceleration? How can they preserve key capabilities? How can they combine methods to improve end-to-end efficiency? To answer these questions, we survey both paradigms from a unified deployment perspective. First, we develop a request-level latency and memory framework linking serving systems to nine method families: quantization, pruning, distillation, low-rank decomposition, efficient architectures, prompt and visual-token compression, KV-cache optimization, speculative decoding, and adaptive computation. Drawing on text and multimodal benchmarks, we show how architecture, batch size, context length, and modality shift bottlenecks and affect end-to-end gains. Second, we explain why stable averages can mask sharp declines in multi-step reasoning, long-range recall, and visual perception. We review safeguards including sensitive-unit protection, nonuniform budget allocation at six levels, error repair, exact verification, and fine-grained testing. Third, we synthesize reported results and mechanism-based assessments in an interaction matrix showing when combinations may amplify speedups, restore accuracy, yield diminishing returns, compound errors, or cause system conflicts. Finally, we derive a four-step deployment workflow for five serving scenarios and outline four open research directions.",
    "comment": "",
    "score": 65,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "本周重磅日程：美联储最爱通胀指标来袭、Anthropic入纳指，圣诞行情会如约而至吗？",
+   "link": "https://wallstreetcn.com/articles/3788523",
+   "time": "2026-12-20 20:11",
+   "published_at": "2026-12-20T12:11:45+00:00",
+   "summary": "12月21日 - 12月27日当周重磅财经事件一览，以下均为北京时间： 美联储12月议息落地后，市场在年末流动性中加速定价。日本央行12月18日加息至1.5%、创1995年以来最高，全球紧缩节奏再进一步。美股在期权到期与逼空行情中震荡，英伟达全周涨约12%、标普半导体指数涨10.92%；高盛衍生品团队称本轮逼空“像熊市反弹”。本周，随着圣诞周交易日缩短、流动性趋薄，通胀读数与政策变量将被放大。 见",
+   "comment": "",
+   "score": 64,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了",
+   "link": "https://wallstreetcn.com/articles/3788509",
+   "time": "2026-12-19 18:03",
+   "published_at": "2026-12-19T10:03:12+00:00",
+   "summary": "华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普500指数上涨近7%，为四年来最弱的年度涨幅",
+   "comment": "",
+   "score": 64,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI模型Token迎“量价齐升”：闭源均价不到一月大涨35%，复杂AI任务拉升付费意愿",
+   "link": "https://wallstreetcn.com/articles/3788541",
+   "time": "2026-12-20 19:54",
+   "published_at": "2026-12-20T11:54:59+00:00",
+   "summary": "AI模型调用的单价和用量同时回升。中信建投的跟踪数据显示，模型调用正更多流向价格更高的模型；实时视频交互与多智能体协作把单次任务拉长、变复杂，Token消耗量随之放大。该机构认为，模型厂商的收入增长有望重新提速。与这轮调用扩张同时出现的，还有网安支出的预期扩容。 12月18日，OpenAI发布支持实时视频和手机屏幕共享的GPT-Live-1.2。两天前，Google发布Gemini Live 1与",
+   "comment": "",
+   "score": 63,
    "cached": true
   },
   {
@@ -490,6 +460,18 @@
    "cached": true
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "黄金牛市建立在“货币价值怀疑论”之上，只有“AI大幅提升生产力”和“美国整顿财政”才会击溃黄金",
+   "link": "https://wallstreetcn.com/articles/3788542",
+   "time": "2026-12-20 20:43",
+   "published_at": "2026-12-20T12:43:03+00:00",
+   "summary": "据追风交易台消息，德意志银行金属研究主管Daniel Ghali在12月18日发布的研报中认为，当前黄金牛市的底层逻辑是 货币价值正系统性遭受侵蚀 ，驱动力来自四个相互强化的结构性力量。 第一 ，疫情后美国国债熊市持续，机构投资者对黄金的配置需求因此上升。 第二 ，地缘政治分裂加剧，推动各国央行持续买入黄金作为储备资产。 第三 ，财富效应过度积累，零售投资者和家族办公室——尤其是亚洲地区——将黄金",
+   "comment": "",
+   "score": 51,
+   "cached": true
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "IsoExec: Eliminating Training-Inference Mismatch in LLM Reinforcement Learning Systems",
@@ -499,6 +481,30 @@
    "summary": "arXiv:2612.27534v1 Announce Type: new Abstract: In reinforcement learning (RL) systems for large language models, the trainer and inference engine can compute different token log-probabilities despite identical weights, prefixes, and scoring settings. Prior work shows that eliminating this training-inference mismatch can improve training stability and model quality. We present IsoExec, a deterministic execution system that produces bitwise-identical model outputs across training and inference runtimes, even with different execution configurations. The key idea is to explicitly express a model's numerical requirements as scheduling constraints. IsoExec partitions the model into regions. Each region contains contracts that specify its data types and require its outputs to be bitwise invariant to execution choices such as batching and sharding. Any compute schedule that meets these contracts preserves every output bit across executions. IsoExec selects an efficient schedule for the target hardware and workload, leaving numerics-neutral choices such as placement and pipelining free to each runtime. We implement IsoExec as a model library that enforces each region's contracts through a verified schedule shared by training and inference. We integrate IsoExec into the RL frameworks SkyRL, veRL, and Slime. On Qwen3.5, Qwen3.8, DeepSeek-V4.1-Flash, and GLM-5.3-Flash, IsoExec achieves zero mismatch with end-to-end throughput comparable to that of native implementations. With a shared numerical schedule, IsoExec also produces bitwise-identical log-probabilities for BF16 models across NVIDIA Hopper and Blackwell GPUs.",
    "comment": "",
    "score": 42,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
+   "link": "https://wallstreetcn.com/articles/3788548",
+   "time": "2026-12-21 08:45",
+   "published_at": "2026-12-21T00:45:37+00:00",
+   "summary": "Anthropic 宣布限制旗下 Claude 模型协助外部 AI 研究的计划，在一个周末内演变为科技行业的集体声讨。这场风波已从社区论坛蔓延至英伟达、科技投资人与前白宫政策官员层面，直接威胁该公司的商业客户关系与行业公信力。 英伟达官方账号周六深夜发布帖子，援引 CEO 黄仁勋此前的开源言论，含蓄却清晰地表达对 Anthropic 政策的异议——该帖子截至周日下午浏览量已超过 290 万次。英伟",
+   "comment": "",
+   "score": 40,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月21日",
+   "link": "https://wallstreetcn.com/articles/3788493",
+   "time": "2026-12-21 07:00",
+   "published_at": "2026-12-20T23:00:23+00:00",
+   "summary": "华见早安之声 要闻精选 中国 部署 明年“三农”工作 ， 中共中央总书记 作出重要指示 ，要求抓好粮食等重要农产品稳产保供，强调持续筑牢基础，扎实推进乡村全面振兴。 中央财办韩文秀 ： 慎重出台有收缩效应的增量政策 ，明年将实施 更加积极有效 的 财政政策 ， 加强对AI就业影响的监测和应对 。 国常会 ：深化公立医院改革，健全预算管理制度，部署防灾减灾救灾和安全生产工作。 人形机器人国家标准体系",
+   "comment": "",
+   "score": 39,
    "cached": true
   }
  ]
