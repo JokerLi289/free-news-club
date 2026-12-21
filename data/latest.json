@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-21 17:19",
+ "generated_at": "2026-12-21 18:14",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -82,7 +82,7 @@
    "published_at": "2026-12-21T08:39:15+00:00",
    "summary": "12月21日，A股全天震荡上涨，三大股指集体收高，沪指窄幅盘整，深成指、创业板均涨超1%，受到半导体权重股回落影响，科创50跌超1%。AI安全、网络安全、AI办公等概念股爆发，航天军工、文化传媒、生物科技、汽车零部件等板块走强。贵金属、食品、电力等板块陷入调整。 港股全天高开高走，恒指、恒科指双双上涨，恒指盘中一度涨1%，收涨近1%，恒科指涨超3%。权重科网股多数反弹，快手大涨12%，哔哩哔哩、阿",
    "comment": "",
-   "score": 51
+   "score": 50
   },
   {
    "group": "学术",
@@ -115,7 +115,18 @@
    "published_at": "2026-12-21T07:23:33+00:00",
    "summary": "12月19日，在由华尔街见闻和中欧国际工商学院 EMBA 联合主办，宁波银行特约呈现的第九届「Alpha峰会」上，点拾投资创始人朱昂主持“AI如何改变投研？”圆桌对话，与弘则研究董事长王沛、进门创始人兼CEO程建辉、万得副总裁兼首席产品官孙骏探讨了一线机构怎么用AI、投研流程怎么改，以及买方和卖方未来的饭碗怎么分。 三位嘉宾给出了各自的一线观察：在弘则，四个智能体（Agent）接力并每天自动修正研",
    "comment": "",
-   "score": 48
+   "score": 47
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美团加码个人智能体，向AI开放小额支付权限",
+   "link": "https://wallstreetcn.com/articles/3788584",
+   "time": "2026-12-21 15:04",
+   "published_at": "2026-12-21T07:04:39+00:00",
+   "summary": "美团旗下AI助手小美，进一步获得了代替用户付款的权限。 12月21日，美团推出全新小美App。据美团介绍，此次上线的新版小美基于个人智能体（Personal Agent）架构重构，以独立App形式提供服务，并新增AI钱包，支持在用户授权的预算范围内自动比价、下单及支付。 根据美团当日发布、将于12月28日生效的新版《小美隐私政策》，用户可以授权小美完成美团外卖、闪购等小额订单的支付，单笔及授权总额",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "快讯",
@@ -182,17 +193,6 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
    "score": 39
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI股延续反弹势头，美股期指走高，英伟达盘前涨近2%，美元走弱，金油齐跌",
-   "link": "https://wallstreetcn.com/articles/3788567",
-   "time": "2026-12-21 17:16",
-   "published_at": "2026-12-21T09:16:04+00:00",
-   "summary": "人工智能类股的反弹势头延续至新一周，提振美股股指期货，市场对美股年末强势收官的预期随之升温。 周一，美股盘前，纳斯达克100指数期货上涨0.6%，标普500指数期货上涨0.4%。英伟达涨近2%，CoreWeave涨超3%，特斯拉涨超2.3%；Anthropic跌超2%；谷歌涨超3%，公司上新模型Gemini Helium，评分追平Claude Opus 5，任务成本少七成。 韩国首尔综指涨幅扩大至",
-   "comment": "",
-   "score": 34
   },
   {
    "group": "快讯",
