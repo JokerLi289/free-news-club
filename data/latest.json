@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-21 23:13",
+ "generated_at": "2026-12-22 00:15",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -63,6 +63,17 @@
    "score": 59
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧",
+   "link": "https://wallstreetcn.com/articles/3788614",
+   "time": "2026-12-22 00:03",
+   "published_at": "2026-12-21T16:03:24+00:00",
+   "summary": "在连续六个交易日大涨逾30%后，Anthropic股价突然急转直下，纳入纳斯达克100指数首日便遭遇猛烈抛售。 周一Anthropic盘中一度大跌11%，至138.35美元，创11月24日以来最大盘中跌幅。若这一跌势维持至收盘，将创下该公司自11月上市以来最糟糕的单日表现。同期，纳斯达克100指数下跌0.5%。 此前，受投资者对下一代AI模型的乐观预期推动，Anthropic股价录得六连涨。即便经",
+   "comment": "",
+   "score": 54
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
@@ -85,17 +96,6 @@
    "score": 50
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，联手Anthropic开启AI“守门人”时代",
-   "link": "https://wallstreetcn.com/articles/3788606",
-   "time": "2026-12-21 22:12",
-   "published_at": "2026-12-21T14:12:14+00:00",
-   "summary": "AI安全担忧推动科技巨头呼吁放缓前沿模型公开发布，但在公开发布踩下刹车的同时，OpenAI和Anthropic却通过定向授权，向少数企业开放尚未面世的尖端模型，将前沿AI能力变成一门有门槛的生意。 12月21日，据彭博报道， OpenAI正推出名为Voyager的计划，向经过筛选的企业和研究机构开放尚未公开发布的AI模型，其中包括新一代模型GPT-Ada，已被用于芯片设计、汽车工程和游戏开发等任务",
-   "comment": "",
-   "score": 49
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "PG-SB: Benchmarking Schema Discovery for Property Graphs",
@@ -105,6 +105,17 @@
    "summary": "arXiv:2612.31027v1 Announce Type: new Abstract: Property Graphs (PGs) enable flexible and evolving data modeling, but the absence of explicit schemas hinders data management. Despite recent advances, the field lacks a shared evaluation target and a standardized benchmark for reproducible evaluation. Primarily targeting GQL graph types with key-label-set typing, we introduce PG-SB, a benchmark-oriented specification of the discovery task: a fixed target language, input-relative validity conditions, and an explicit convention that selects one reference among the many valid schemas of a graph. PG-SB unifies ten heterogeneous real and synthetic datasets with systematically constructed reference schemas, a configurable perturbation framework, and a multi-metric evaluation suite, enabling controlled stress-testing across nine structural and semantic choke points. Our study reveals that no method is universally best: label-driven approaches excel on clean, fully labeled graphs but degrade sharply under missing labels and synonymy, whereas structure-aware methods remain more robust yet underperform on edge-type inference. Moreover, high F1 scores can coexist with inaccurate schemas, underlining the need for schema-level metrics. By relating failures to the conditions that cause them, PG-SB helps explain why methods fail and establishes a reproducible foundation for systematic progress in PG schema discovery.",
    "comment": "",
    "score": 49
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，联手Anthropic开启AI“守门人”时代",
+   "link": "https://wallstreetcn.com/articles/3788606",
+   "time": "2026-12-21 22:12",
+   "published_at": "2026-12-21T14:12:14+00:00",
+   "summary": "AI安全担忧推动科技巨头呼吁放缓前沿模型公开发布，但在公开发布踩下刹车的同时，OpenAI和Anthropic却通过定向授权，向少数企业开放尚未面世的尖端模型，将前沿AI能力变成一门有门槛的生意。 12月21日，据彭博报道， OpenAI正推出名为Voyager的计划，向经过筛选的企业和研究机构开放尚未公开发布的AI模型，其中包括新一代模型GPT-Ada，已被用于芯片设计、汽车工程和游戏开发等任务",
+   "comment": "",
+   "score": 47
   },
   {
    "group": "快讯",
@@ -184,17 +195,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "叫价25万起，赛豆与豆包豪赌“情绪溢价”",
-   "link": "https://wallstreetcn.com/articles/3788608",
-   "time": "2026-12-21 22:16",
-   "published_at": "2026-12-21T14:16:21+00:00",
-   "summary": "作者 | 周智宇 把大模型装进车里、讲一个“情绪价值”的故事不难，难的是让年轻人为此掏出25万元以上。 12月21日，赛豆科技旗下AIVA品牌首款量产车ME7开启预订，预售价25万至35万元。火山引擎从产品定义阶段就参与了这台车的座舱设计，负责造车的则是赛力斯。 “我们的底气就来自车尾上的三个字：赛力斯。”AIVA总裁、产品经理李博在发布会上说。 围绕豆包大模型，AIVA推出了MEEVO AI原生",
-   "comment": "",
-   "score": 40
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
@@ -203,7 +203,18 @@
    "published_at": "2026-12-17T02:22:56+00:00",
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
-   "score": 39
+   "score": 38
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+   "link": "https://latent.space/p/yc-ai/",
+   "time": "2026-12-22 00:00",
+   "published_at": "2026-12-21T16:00:00+00:00",
+   "summary": "The latest Forward Deployed podcast, hosted by Basil Chatha. We love this episode because it tells the story of Y Combinator’s controversial AI-native reinvention from the inside. Jared Friedman (YC p",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "AI与数据",
@@ -225,18 +236,7 @@
    "published_at": "2026-12-18T03:39:31+00:00",
    "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
    "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-   "link": "https://latent.space/p/harbor/",
-   "time": "2026-12-16 05:51",
-   "published_at": "2026-12-15T21:51:03+00:00",
-   "summary": "How did the team behind Terminal-Bench end up building the standard for AI agent evals? When we went to a Harbor meetup in February, it was standing room only. At NeurIPS, Xiangning Lin, a Har...",
-   "comment": "",
-   "score": 27
+   "score": 32
   },
   {
    "group": "AI与数据",
