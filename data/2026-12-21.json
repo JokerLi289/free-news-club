@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-21 18:14",
+ "generated_at": "2026-12-21 19:13",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -63,6 +63,17 @@
    "score": 59
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "GPT-6.3 Astra爆火，OpenAI一周新增吞吐量追平ChatGPT 7月整体水平",
+   "link": "https://wallstreetcn.com/articles/3788590",
+   "time": "2026-12-21 18:24",
+   "published_at": "2026-12-21T10:24:19+00:00",
+   "summary": "人工智能模型竞争正从单纯追求性能上限，转向能力、速度与推理成本的综合比拼。随着企业AI应用不断深入，模型能否以更低成本、更高效率完成复杂任务，正成为商业化竞争的关键。 OpenAI正式发布旗舰模型GPT-6.3 Astra， 在API定价不变的情况下，部分基准测试中的单项任务成本仅为竞争模型的十分之一，API处理速度提升25%。 新模型即日起向ChatGPT和Codex中的Plus、Pro、Bus",
+   "comment": "",
+   "score": 54
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
@@ -72,17 +83,6 @@
    "summary": "arXiv:2612.10198v2 Announce Type: replace Abstract: Semantic AISQL queries are increasingly used to analyze mltimodal data at scale by combining relational operators with semantic operators, in which semantic operators send requests to large language model (LLM) endpoints. As a result, in semantic queries, model inference dominate the execution cost, especially when a plan repeats requests or evaluates inputs that later operators discard. We present SWAN-AISQL, a query engine built as a DuckDB extension. At planning time, the optimizer uses semijoin reduction, limit pushdown, and semantic filter pull-up to restrict inference to rows that survive relational operations. At execution time, AIMaps evaluate each semantic operator once per distinct input and share its answer across rows. For semantic joins, a factorized representation lets the engine use these shared answers to prune candidate matches before materializing joined tuples and also limiting intermediate growth after semantic filter pull-up. The engine orders predicates at runtime based on evaluation cost, learned selectivity, and the number of rows that can reuse each answer. For the requests that remain, it schedules those with common prompt prefixes to take advantage of provider-side caching. In an evaluation of six AISQL systems across five workloads from three benchmarks, SWAN-AISQL ranks among the top two for answer quality on four workloads. SWAN-AISQL achieves the lowest average query latency on three of the five workloads. On the remaining two, MOVIE and ECOMM, it achieves the highest answer quality and ranks second in average query latency. On SWANBench 2.0, speedups in average query latency range from 1.3x over BlendSQL to 6.2x over PLOP-DP. On HybridBench, SWAN-AISQL uses PLOP-DP's semantic prompt templates and matches its answer quality with 17.5% fewer requests, 22.2% lower inference cost, and 17.8% lower average query latency.",
    "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板涨超1%，科创50跌1%，网络安全掀涨停潮，权重半导体调整，恒科指涨超2%，AI大模型股爆发",
-   "link": "https://wallstreetcn.com/articles/3788554",
-   "time": "2026-12-21 16:39",
-   "published_at": "2026-12-21T08:39:15+00:00",
-   "summary": "12月21日，A股全天震荡上涨，三大股指集体收高，沪指窄幅盘整，深成指、创业板均涨超1%，受到半导体权重股回落影响，科创50跌超1%。AI安全、网络安全、AI办公等概念股爆发，航天军工、文化传媒、生物科技、汽车零部件等板块走强。贵金属、食品、电力等板块陷入调整。 港股全天高开高走，恒指、恒科指双双上涨，恒指盘中一度涨1%，收涨近1%，恒科指涨超3%。权重科网股多数反弹，快手大涨12%，哔哩哔哩、阿",
-   "comment": "",
-   "score": 50
   },
   {
    "group": "学术",
@@ -109,13 +109,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "创业板涨超1%，科创50跌1%，网络安全掀涨停潮，权重半导体调整，恒科指涨超2%，AI大模型股爆发",
+   "link": "https://wallstreetcn.com/articles/3788554",
+   "time": "2026-12-21 16:39",
+   "published_at": "2026-12-21T08:39:15+00:00",
+   "summary": "12月21日，A股全天震荡上涨，三大股指集体收高，沪指窄幅盘整，深成指、创业板均涨超1%，受到半导体权重股回落影响，科创50跌超1%。AI安全、网络安全、AI办公等概念股爆发，航天军工、文化传媒、生物科技、汽车零部件等板块走强。贵金属、食品、电力等板块陷入调整。 港股全天高开高走，恒指、恒科指双双上涨，恒指盘中一度涨1%，收涨近1%，恒科指涨超3%。权重科网股多数反弹，快手大涨12%，哔哩哔哩、阿",
+   "comment": "",
+   "score": 48
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "AI金融投研圆桌会：当“硅基方法论”平起平坐，人靠什么跑赢？｜Alpha峰会",
    "link": "https://wallstreetcn.com/articles/3788534",
    "time": "2026-12-21 15:23",
    "published_at": "2026-12-21T07:23:33+00:00",
    "summary": "12月19日，在由华尔街见闻和中欧国际工商学院 EMBA 联合主办，宁波银行特约呈现的第九届「Alpha峰会」上，点拾投资创始人朱昂主持“AI如何改变投研？”圆桌对话，与弘则研究董事长王沛、进门创始人兼CEO程建辉、万得副总裁兼首席产品官孙骏探讨了一线机构怎么用AI、投研流程怎么改，以及买方和卖方未来的饭碗怎么分。 三位嘉宾给出了各自的一线观察：在弘则，四个智能体（Agent）接力并每天自动修正研",
    "comment": "",
-   "score": 47
+   "score": 45
   },
   {
    "group": "快讯",
@@ -195,17 +206,6 @@
    "score": 39
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Anthropic 研究封锁引发科技界集体反对！英伟达、马斯克与 Sacks 加入声讨",
-   "link": "https://wallstreetcn.com/articles/3788548",
-   "time": "2026-12-21 08:45",
-   "published_at": "2026-12-21T00:45:37+00:00",
-   "summary": "Anthropic 宣布限制旗下 Claude 模型协助外部 AI 研究的计划，在一个周末内演变为科技行业的集体声讨。这场风波已从社区论坛蔓延至英伟达、科技投资人与前白宫政策官员层面，直接威胁该公司的商业客户关系与行业公信力。 英伟达官方账号周六深夜发布帖子，援引 CEO 黄仁勋此前的开源言论，含蓄却清晰地表达对 Anthropic 政策的异议——该帖子截至周日下午浏览量已超过 290 万次。英伟",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "[From the Archives] Data Engineering After AI",
@@ -239,17 +239,6 @@
    "score": 27
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.51: Widgets and Workbenches",
-   "link": "https://stratechery.com/2026/widgets-and-workbenches/",
-   "time": "2026-12-19 02:00",
-   "published_at": "2026-12-18T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
-   "comment": "",
-   "score": 26
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
@@ -259,6 +248,17 @@
    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
    "comment": "",
    "score": 26
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.51: Widgets and Workbenches",
+   "link": "https://stratechery.com/2026/widgets-and-workbenches/",
+   "time": "2026-12-19 02:00",
+   "published_at": "2026-12-18T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+   "comment": "",
+   "score": 25
   },
   {
    "group": "AI与数据",
@@ -296,11 +296,11 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-   "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-   "time": "2026-12-17 19:00",
-   "published_at": "2026-12-17T11:00:00+00:00",
-   "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+   "title": "The 2026 Stratechery Year in Review",
+   "link": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+   "time": "2026-12-21 19:00",
+   "published_at": "2026-12-21T11:00:00+00:00",
+   "summary": "The most popular and most important posts on Stratechery in 2026.",
    "comment": "",
    "score": 24
   },
@@ -314,6 +314,17 @@
    "summary": "The rule of 72 versus the stock market. The post How Long Does it Take to Double Your Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
+   "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
+   "time": "2026-12-17 19:00",
+   "published_at": "2026-12-17T11:00:00+00:00",
+   "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
+   "comment": "",
+   "score": 23
   },
   {
    "group": "财经深度",
@@ -336,17 +347,6 @@
    "summary": "",
    "comment": "",
    "score": 22
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "AI Computers",
-   "link": "https://stratechery.com/2026/ai-computers/",
-   "time": "2026-12-14 19:45",
-   "published_at": "2026-12-14T11:45:43+00:00",
-   "summary": "The last paradigm was one device and many apps; the new paradigm is one AI and many devices.",
-   "comment": "",
-   "score": 21
   },
   {
    "group": "财经深度",
