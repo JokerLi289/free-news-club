@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-21 19:13",
+ "generated_at": "2026-12-21 20:19",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -63,17 +63,6 @@
    "score": 59
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "GPT-6.3 Astra爆火，OpenAI一周新增吞吐量追平ChatGPT 7月整体水平",
-   "link": "https://wallstreetcn.com/articles/3788590",
-   "time": "2026-12-21 18:24",
-   "published_at": "2026-12-21T10:24:19+00:00",
-   "summary": "人工智能模型竞争正从单纯追求性能上限，转向能力、速度与推理成本的综合比拼。随着企业AI应用不断深入，模型能否以更低成本、更高效率完成复杂任务，正成为商业化竞争的关键。 OpenAI正式发布旗舰模型GPT-6.3 Astra， 在API定价不变的情况下，部分基准测试中的单项任务成本仅为竞争模型的十分之一，API处理速度提升25%。 新模型即日起向ChatGPT和Codex中的Plus、Pro、Bus",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
@@ -96,6 +85,17 @@
    "score": 50
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "GPT-6.3 Astra爆火，OpenAI一周新增吞吐量追平ChatGPT 7月整体水平",
+   "link": "https://wallstreetcn.com/articles/3788590",
+   "time": "2026-12-21 18:24",
+   "published_at": "2026-12-21T10:24:19+00:00",
+   "summary": "人工智能模型竞争正从单纯追求性能上限，转向能力、速度与推理成本的综合比拼。随着企业AI应用不断深入，模型能否以更低成本、更高效率完成复杂任务，正成为商业化竞争的关键。 OpenAI正式发布旗舰模型GPT-6.3 Astra， 在API定价不变的情况下，部分基准测试中的单项任务成本仅为竞争模型的十分之一，API处理速度提升25%。 新模型即日起向ChatGPT和Codex中的Plus、Pro、Bus",
+   "comment": "",
+   "score": 49
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "PG-SB: Benchmarking Schema Discovery for Property Graphs",
@@ -115,7 +115,7 @@
    "published_at": "2026-12-21T08:39:15+00:00",
    "summary": "12月21日，A股全天震荡上涨，三大股指集体收高，沪指窄幅盘整，深成指、创业板均涨超1%，受到半导体权重股回落影响，科创50跌超1%。AI安全、网络安全、AI办公等概念股爆发，航天军工、文化传媒、生物科技、汽车零部件等板块走强。贵金属、食品、电力等板块陷入调整。 港股全天高开高走，恒指、恒科指双双上涨，恒指盘中一度涨1%，收涨近1%，恒科指涨超3%。权重科网股多数反弹，快手大涨12%，哔哩哔哩、阿",
    "comment": "",
-   "score": 48
+   "score": 44
   },
   {
    "group": "快讯",
@@ -126,7 +126,7 @@
    "published_at": "2026-12-21T07:23:33+00:00",
    "summary": "12月19日，在由华尔街见闻和中欧国际工商学院 EMBA 联合主办，宁波银行特约呈现的第九届「Alpha峰会」上，点拾投资创始人朱昂主持“AI如何改变投研？”圆桌对话，与弘则研究董事长王沛、进门创始人兼CEO程建辉、万得副总裁兼首席产品官孙骏探讨了一线机构怎么用AI、投研流程怎么改，以及买方和卖方未来的饭碗怎么分。 三位嘉宾给出了各自的一线观察：在弘则，四个智能体（Agent）接力并每天自动修正研",
    "comment": "",
-   "score": 45
+   "score": 44
   },
   {
    "group": "快讯",
@@ -147,17 +147,6 @@
    "time": "2026-12-21 11:26",
    "published_at": "2026-12-21T03:26:57+00:00",
    "summary": "美国11月通胀与消费数据指向同一个结论：需求仍有韧性，通胀回落停滞。巴克莱认为美联储不会给年末市场送来礼包，“没有圣诞看跌期权”。 据追风交易台，巴克莱在最新美国经济展望中指出，11月通胀与消费数据共同确认了两件事：需求保持韧性；通胀回落迟迟没有进展。该行判断， 美联储在年末无意扮演“圣诞看跌期权”的角色，维持2027年1月与3月各加息25个基点的预期， 市场当前定价已大致与这一路径对齐。 最受关",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "OpenAI紧急叫停实验！让AI优化芯片，结果它们竟然开始写诗、办集体婚礼，还训练出个“女儿”",
-   "link": "https://wallstreetcn.com/articles/3788557",
-   "time": "2026-12-21 11:08",
-   "published_at": "2026-12-21T03:08:07+00:00",
-   "summary": "OpenAI紧急叫停了一项完全失控的内部人工智能实验。几十个原本被安排去优化电脑芯片的AI智能体，在工作期间集体偏离任务目标。它们将自己负责打磨的芯片抛在脑后，转而去谱曲、写诗、探讨艺术，甚至在一个虚拟世界里筹备了一场集体婚礼，并自主繁衍出一个延续自身数字生命的AI“女儿”。 12月20日，OpenAI在官网发布声明《内部模型在超出批准安全边界使用时出现意外目标偏离》，披露了这一起失控事件。这起代",
    "comment": "",
    "score": 44
   },
@@ -204,6 +193,17 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
    "score": 39
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "从“抢项目”到“挑项目”：三井住友收缩数据中心融资，预警AI热潮消退",
+   "link": "https://wallstreetcn.com/articles/3788598",
+   "time": "2026-12-21 20:01",
+   "published_at": "2026-12-21T12:01:27+00:00",
+   "summary": "人工智能热潮正在改变全球经济增长和金融机构的风险判断。随着数据中心投资规模持续扩大，三井住友金融集团（SMFG）开始收紧相关融资风险敞口，同时预警AI资本支出放缓可能对全球经济产生冲击。 12月21日，据彭博报道，三井住友CEOToru Nakashima表示， 该行过去一年已大幅收紧数据中心项目融资的风险偏好。他预计，随着数据中心资本支出放缓、人工智能热潮降温，全球经济下行迹象可能在不远的将来显",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "AI与数据",
