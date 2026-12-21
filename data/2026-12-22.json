@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-22 02:16",
+ "generated_at": "2026-12-22 03:12",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -63,17 +63,6 @@
    "score": 59
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧",
-   "link": "https://wallstreetcn.com/articles/3788614",
-   "time": "2026-12-22 00:03",
-   "published_at": "2026-12-21T16:03:24+00:00",
-   "summary": "在连续六个交易日大涨逾30%后，Anthropic股价突然急转直下，纳入纳斯达克100指数首日便遭遇猛烈抛售。 周一Anthropic盘中一度大跌11%，至138.35美元，创11月24日以来最大盘中跌幅。若这一跌势维持至收盘，将创下该公司自11月上市以来最糟糕的单日表现。同期，纳斯达克100指数下跌0.5%。 此前，受投资者对下一代AI模型的乐观预期推动，Anthropic股价录得六连涨。即便经",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
@@ -83,6 +72,17 @@
    "summary": "arXiv:2612.10198v2 Announce Type: replace Abstract: Semantic AISQL queries are increasingly used to analyze mltimodal data at scale by combining relational operators with semantic operators, in which semantic operators send requests to large language model (LLM) endpoints. As a result, in semantic queries, model inference dominate the execution cost, especially when a plan repeats requests or evaluates inputs that later operators discard. We present SWAN-AISQL, a query engine built as a DuckDB extension. At planning time, the optimizer uses semijoin reduction, limit pushdown, and semantic filter pull-up to restrict inference to rows that survive relational operations. At execution time, AIMaps evaluate each semantic operator once per distinct input and share its answer across rows. For semantic joins, a factorized representation lets the engine use these shared answers to prune candidate matches before materializing joined tuples and also limiting intermediate growth after semantic filter pull-up. The engine orders predicates at runtime based on evaluation cost, learned selectivity, and the number of rows that can reuse each answer. For the requests that remain, it schedules those with common prompt prefixes to take advantage of provider-side caching. In an evaluation of six AISQL systems across five workloads from three benchmarks, SWAN-AISQL ranks among the top two for answer quality on four workloads. SWAN-AISQL achieves the lowest average query latency on three of the five workloads. On the remaining two, MOVIE and ECOMM, it achieves the highest answer quality and ranks second in average query latency. On SWANBench 2.0, speedups in average query latency range from 1.3x over BlendSQL to 6.2x over PLOP-DP. On HybridBench, SWAN-AISQL uses PLOP-DP's semantic prompt templates and matches its answer quality with 17.5% fewer requests, 22.2% lower inference cost, and 17.8% lower average query latency.",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "纳入纳指100首日，Anthropic盘中重挫11%，OpenAI融资条件收紧",
+   "link": "https://wallstreetcn.com/articles/3788614",
+   "time": "2026-12-22 00:03",
+   "published_at": "2026-12-21T16:03:24+00:00",
+   "summary": "在连续六个交易日大涨逾30%后，Anthropic股价突然急转直下，纳入纳斯达克100指数首日便遭遇猛烈抛售。 周一Anthropic盘中一度大跌11%，至138.35美元，创11月24日以来最大盘中跌幅。若这一跌势维持至收盘，将创下该公司自11月上市以来最糟糕的单日表现。同期，纳斯达克100指数下跌0.5%。 此前，受投资者对下一代AI模型的乐观预期推动，Anthropic股价录得六连涨。即便经",
+   "comment": "",
+   "score": 52
   },
   {
    "group": "学术",
@@ -115,7 +115,7 @@
    "published_at": "2026-12-21T14:12:14+00:00",
    "summary": "AI安全担忧推动科技巨头呼吁放缓前沿模型公开发布，但在公开发布踩下刹车的同时，OpenAI和Anthropic却通过定向授权，向少数企业开放尚未面世的尖端模型，将前沿AI能力变成一门有门槛的生意。 12月21日，据彭博报道， OpenAI正推出名为Voyager的计划，向经过筛选的企业和研究机构开放尚未公开发布的AI模型，其中包括新一代模型GPT-Ada，已被用于芯片设计、汽车工程和游戏开发等任务",
    "comment": "",
-   "score": 47
+   "score": 45
   },
   {
    "group": "快讯",
@@ -147,17 +147,6 @@
    "time": "2026-12-21 15:23",
    "published_at": "2026-12-21T07:23:33+00:00",
    "summary": "12月19日，在由华尔街见闻和中欧国际工商学院 EMBA 联合主办，宁波银行特约呈现的第九届「Alpha峰会」上，点拾投资创始人朱昂主持“AI如何改变投研？”圆桌对话，与弘则研究董事长王沛、进门创始人兼CEO程建辉、万得副总裁兼首席产品官孙骏探讨了一线机构怎么用AI、投研流程怎么改，以及买方和卖方未来的饭碗怎么分。 三位嘉宾给出了各自的一线观察：在弘则，四个智能体（Agent）接力并每天自动修正研",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美团加码个人智能体，向AI开放小额支付权限",
-   "link": "https://wallstreetcn.com/articles/3788584",
-   "time": "2026-12-21 15:04",
-   "published_at": "2026-12-21T07:04:39+00:00",
-   "summary": "美团旗下AI助手小美，进一步获得了代替用户付款的权限。 12月21日，美团推出全新小美App。据美团介绍，此次上线的新版小美基于个人智能体（Personal Agent）架构重构，以独立App形式提供服务，并新增AI钱包，支持在用户授权的预算范围内自动比价、下单及支付。 根据美团当日发布、将于12月28日生效的新版《小美隐私政策》，用户可以授权小美完成美团外卖、闪购等小额订单的支付，单笔及授权总额",
    "comment": "",
    "score": 44
   },
@@ -204,6 +193,17 @@
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
    "score": 38
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "叫价25万起，赛豆与豆包豪赌“情绪溢价”",
+   "link": "https://wallstreetcn.com/articles/3788608",
+   "time": "2026-12-21 22:16",
+   "published_at": "2026-12-21T14:16:21+00:00",
+   "summary": "作者 | 周智宇 把大模型装进车里、讲一个“情绪价值”的故事不难，难的是让年轻人为此掏出25万元以上。 12月21日，赛豆科技旗下AIVA品牌首款量产车ME7开启预订，预售价25万至35万元。火山引擎从产品定义阶段就参与了这台车的座舱设计，负责造车的则是赛力斯。 “我们的底气就来自车尾上的三个字：赛力斯。”AIVA总裁、产品经理李博在发布会上说。 围绕豆包大模型，AIVA推出了MEEVO AI原生",
+   "comment": "",
+   "score": 36
   },
   {
    "group": "AI与数据",
