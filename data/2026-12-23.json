@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 03:12",
+ "generated_at": "2026-12-23 04:14",
  "raw_total": 294,
  "source_status": {
   "华尔街见闻": "ok",
@@ -30,17 +30,6 @@
    "score": 76
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
-   "link": "https://wallstreetcn.com/articles/3788705",
-   "time": "2026-12-23 02:45",
-   "published_at": "2026-12-22T18:45:57+00:00",
-   "summary": "中期选举带来的乐观情绪昙花一现，美联储加息、股市动荡以及就业市场降温，再度打击美国消费者信心。 当地时间12月22日周二，世界大型企业联合会（Conference Board）公布的数据显示， 美国12月消费者信心指数大跌10.2点至92.2，低于彭博调查的所有经济学家的预期，几乎抹去了11月中期选举以来的全部涨幅。 尽管近期汽油价格回落，失业率也处于低位， 但高昂的生活成本和企业招聘疲软仍令美国",
-   "comment": "",
-   "score": 74
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
@@ -61,6 +50,17 @@
    "summary": "arXiv:2612.31645v1 Announce Type: new Abstract: Long-horizon large language model (LLM) agents need environments that preserve state during long I/O waits and provide strong isolation to prevent their actions from affecting other workloads. Amazon Bedrock AgentCore Runtime meets these needs through isolated, serverless microVM sessions, while scaling CPU to zero during I/O-only waits and reclaiming idle memory. To enable model customization for agents running on this execution foundation, we present AgentCore RL Toolkit (ART), an open-source toolkit for scalable and portable agentic reinforcement learning (RL). ART's server and rollout SDK coordinate long-running agent executions, while a shared rollout gateway captures token-level training trajectories and connects the same agent to different training frameworks and APIs. Users can therefore train existing agents on their chosen infrastructure while retaining their prompts, tools, and control flow. Across six industry and research applications, including code migration, automotive assistance, and biomedical evidence retrieval, RL training with ART yields relative performance gains of 11.6% to 78.8%.",
    "comment": "",
    "score": 74
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+   "link": "https://wallstreetcn.com/articles/3788705",
+   "time": "2026-12-23 02:45",
+   "published_at": "2026-12-22T18:45:57+00:00",
+   "summary": "中期选举带来的乐观情绪昙花一现，美联储加息、股市动荡以及就业市场降温，再度打击美国消费者信心。 当地时间12月22日周二，世界大型企业联合会（Conference Board）公布的数据显示， 美国12月消费者信心指数大跌10.2点至92.2，低于彭博调查的所有经济学家的预期，几乎抹去了11月中期选举以来的全部涨幅。 尽管近期汽油价格回落，失业率也处于低位， 但高昂的生活成本和企业招聘疲软仍令美国",
+   "comment": "",
+   "score": 73
   },
   {
    "group": "快讯",
@@ -93,7 +93,7 @@
    "published_at": "2026-12-22T14:38:33+00:00",
    "summary": "周二全球股市集体下挫，据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。 美股开盘，标普500指数跌0.48%，道琼斯工业平均指数跌0.03%，纳斯达克综合指数跌1.12%，纳斯达克100指数跌1.4%，半导体指数跌5%。 个股方面，英伟达跌4.4%，闪迪、SK海力士ADR、Cere",
    "comment": "",
-   "score": 57
+   "score": 56
   },
   {
    "group": "快讯",
@@ -104,7 +104,7 @@
    "published_at": "2026-12-22T13:11:55+00:00",
    "summary": "AI算力的下一轮扩张，可能不再局限于地面数据中心。随着AI从云端走向机器人、无人机、自动驾驶设备乃至太空，算力基础设施正在经历一场空间上的重新分配：大型数据中心负责训练和复杂推理，终端设备承担实时决策，模块化算力向边缘延伸，卫星网络则为轨道计算打开想象空间。 据追风交易台，摩根士丹利在最新发布的《2027机器人年鉴》第二卷中，将这一趋势概括为分布式推理云（Distributed Inference",
    "comment": "",
-   "score": 56
+   "score": 55
   },
   {
    "group": "快讯",
@@ -162,17 +162,6 @@
    "score": 52
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Bringing real-time security oversight to AI agents",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
-   "time": "2026-12-22 22:30",
-   "published_at": "2026-12-22T14:30:00+00:00",
-   "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "A Foundation Model for Time-Harmonic Electromagnetic Behavior",
@@ -193,6 +182,17 @@
    "summary": "arXiv:2612.31408v1 Announce Type: new Abstract: When a model writes statements into a knowledge graph next to curated data, the graph should say which statements came from a model, from which model, and which stored statements each was produced from, so that generated statements can be found, filtered, and removed when a statement they depended on is withdrawn. We describe a small provenance vocabulary for model-generated statements and its implementation in Loka, an RDF-star triplestore. Each generated triple carries RDF-star annotations in a reserved namespace: a generated flag, the generating model, a confidence, and quoted pointers to the stored statements the prediction procedure took as input, which we call selection provenance. Because these dependencies are graph edges, the store can query them with ordinary SPARQL-star, leave flagged statements out of the corpora it extracts, and retract by dependency: removing a node also removes every generated triple that transitively depended on one of its statements, without following ordinary data edges. Retraction agrees with an independent reference implementation on generated graphs, computes the set for a 106k-triple removal from a 5M-row store in about 85 ms in memory (deleting it from disk is measured separately), and on a real 2M-triple Wikidata store with chained predictions it matched an independently computed closure on all 8,621 required removals, counted as (entity, generated triple) pairs. The generated triples come from small transformers trained from scratch on Wikidata, which serve as the workload; on held-out triples they do not beat a predicate-frequency baseline. Selection provenance records what the procedure used, not what the model relied on. Code, checkpoints and corpora are released.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Bringing real-time security oversight to AI agents",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "time": "2026-12-22 22:30",
+   "published_at": "2026-12-22T14:30:00+00:00",
+   "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
+   "comment": "",
+   "score": 43
   },
   {
    "group": "学术",
@@ -229,14 +229,25 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "How Y Combinator Reinvented Itself for AI | Jared Friedman, Y Combinator",
-   "link": "https://latent.space/p/how-y-combinator-reinvented-itself-for-ai-jared-friedman-y-combinator/",
-   "time": "2026-12-22 03:58",
-   "published_at": "2026-12-21T19:58:55+00:00",
-   "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
+   "source": "Google DeepMind",
+   "title": "How we got Gemini back to the frontier",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "time": "2026-12-23 03:20",
+   "published_at": "2026-12-22T19:20:00+00:00",
+   "summary": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
    "comment": "",
-   "score": 33
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+   "link": "https://latent.space/p/ainews-claude-conjectures/",
+   "time": "2026-12-18 11:39",
+   "published_at": "2026-12-18T03:39:31+00:00",
+   "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+   "comment": "",
+   "score": 30
   },
   {
    "group": "AI与数据",
@@ -257,17 +268,6 @@
    "time": "2026-12-18 09:38",
    "published_at": "2026-12-18T01:38:26+00:00",
    "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "time": "2026-12-19 00:00",
-   "published_at": "2026-12-18T16:00:00+00:00",
-   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
    "comment": "",
    "score": 25
   },
@@ -307,11 +307,11 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "A new fund to help scientists validate AI-generated ideas",
-   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-   "time": "2026-12-18 01:00",
-   "published_at": "2026-12-17T17:00:00+00:00",
-   "summary": "Two people in lab coats standing at a lab bench holding lab equipment",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "time": "2026-12-19 00:00",
+   "published_at": "2026-12-18T16:00:00+00:00",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
    "comment": "",
    "score": 24
   },
