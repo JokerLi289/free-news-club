@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 01:13",
+ "generated_at": "2026-12-23 02:16",
  "raw_total": 294,
  "source_status": {
   "华尔街见闻": "ok",
@@ -296,17 +296,6 @@
   {
    "group": "AI与数据",
    "source": "Hugging Face",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "time": "2026-12-22 02:12",
-   "published_at": "2026-12-21T18:12:39+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
-   "source": "Hugging Face",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
    "link": "https://huggingface.co/blog/qwen4-harness-adapters",
    "time": "2026-12-18 08:00",
@@ -347,6 +336,17 @@
    "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
    "comment": "",
    "score": 22
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "time": "2026-12-17 08:00",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 21
   },
   {
    "group": "财经深度",
