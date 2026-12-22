@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-22 22:15",
+ "generated_at": "2026-12-22 23:14",
  "raw_total": 294,
  "source_status": {
   "华尔街见闻": "ok",
@@ -28,17 +28,6 @@
    "summary": "arXiv:2612.31546v1 Announce Type: new Abstract: Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Such functions often map to a small recurring domain or motif, yet existing text-protein retrieval models score whole proteins without linking text to residues. We formulate text-guided protein region search and build a sequence-split benchmark whose grounded-retrieval metric requires protein relevance and region overlap (IoU >= 0.5). We propose region-in-context alignment, tying each description to its annotated region's residues while encoding the full protein, supervised by InterPro annotations from a pool of 5.2B UniParc region instances. RegionSeek pairs a late-interaction residue-level retriever with a query-conditioned cross-attention grounder, deploys as a three-stage search (compressed indexing, millisecond curve detector, top-k grounding), and adds a joint global-local extension (RegionSeek+) for unlocalized and cross-ontology queries. On 4,357 queries over 13,720 test proteins, RegionSeek reaches 66.07% grounded-retrieval MAP@100 and 82.61% Family Recall@100 (more than doubling ProTrek-650M with complete-protein predictions: 29.97%, 34.89%), beats ProTrek-650M by 28.0 points in text-to-protein MAP@100, and keeps a 30.87-point grounded lead with 1M distractors (46.62% vs. 15.75%; 44.29% with a 7x smaller 4-bit index). Against an exact same-data single-vector control with the same grounder, RegionSeek leads by 5.44 retrieval and 4.08 grounded MAP@100 points (+9.99 / +8.03 at 1M distractors) and beats its full top-100 grounding (8.26 s) in both grounded MAP@100 and Family Recall@100 by k=10 (0.86 s est.). Beyond InterPro training, controlled checkpoints transfer to absent families, low-identity regions, and held-out labels; RegionSeek+ improves GO and M-CSA retrieval, and the grounder localizes curated catalytic residues (12.33% vs. 2.24% top-1).",
    "comment": "",
    "score": 76
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国会通过芯片管制法案，纳指期货跌幅扩大至1.5%，英伟达跌超5%，油价日内涨4%，美债上涨",
-   "link": "https://wallstreetcn.com/articles/3788662",
-   "time": "2026-12-22 21:22",
-   "published_at": "2026-12-22T13:22:16+00:00",
-   "summary": "周二全球股市集体下挫，据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。 美股股指期货持续下挫，纳指期货跌幅扩大至1.5%，标普500指数期货跌0.54%，英伟达跌超5%，闪迪跌超6%，阿斯麦跌近5%。国际油价上涨，WTI原油日内涨幅达4.0%，报84.94美元/桶。法德10年期国债",
-   "comment": "",
-   "score": 74
   },
   {
    "group": "学术",
@@ -87,13 +76,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美国会通过芯片管制法案，费半跌5%，英伟达跌超4%，油价日内涨4%，美债上涨",
+   "link": "https://wallstreetcn.com/articles/3788662",
+   "time": "2026-12-22 22:38",
+   "published_at": "2026-12-22T14:38:33+00:00",
+   "summary": "周二全球股市集体下挫，据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。 美股开盘，标普500指数跌0.48%，道琼斯工业平均指数跌0.03%，纳斯达克综合指数跌1.12%，纳斯达克100指数跌1.4%，半导体指数跌5%。 个股方面，英伟达跌4.4%，闪迪、SK海力士ADR、Cere",
+   "comment": "",
+   "score": 62
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "大摩2027机器人年鉴（二）：算力上天、推理下沉、无人机重塑战场，边缘算力迎4万倍爆发！",
    "link": "https://wallstreetcn.com/articles/3788695",
    "time": "2026-12-22 21:11",
    "published_at": "2026-12-22T13:11:55+00:00",
    "summary": "AI算力的下一轮扩张，可能不再局限于地面数据中心。随着AI从云端走向机器人、无人机、自动驾驶设备乃至太空，算力基础设施正在经历一场空间上的重新分配：大型数据中心负责训练和复杂推理，终端设备承担实时决策，模块化算力向边缘延伸，卫星网络则为轨道计算打开想象空间。 据追风交易台，摩根士丹利在最新发布的《2027机器人年鉴》第二卷中，将这一趋势概括为分布式推理云（Distributed Inference",
    "comment": "",
-   "score": 63
+   "score": 61
   },
   {
    "group": "快讯",
@@ -140,6 +140,17 @@
    "score": 54
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI Agent越强大，烧钱越凶！多家硅谷明星初创公司陷入负毛利率",
+   "link": "https://wallstreetcn.com/articles/3788697",
+   "time": "2026-12-22 22:57",
+   "published_at": "2026-12-22T14:57:01+00:00",
+   "summary": "AI带来的收入增长，正被高昂的算力账单侵蚀。 一批硅谷明星AI初创公司在业务高速扩张的同时，毛利率却跌入负值区间：每多服务一笔订单，都可能意味着向OpenAI、Anthropic等模型厂商支付更多费用。 据彭博查阅的一份文件，帮助银行家提升工作效率的十亿美元级初创公司Rogo Technologies，截至第三季度末毛利率为负167%。据报道援引知情人士，Sierra、Harvey和Perplex",
+   "comment": "",
+   "score": 53
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs",
@@ -151,15 +162,15 @@
    "score": 52
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "野村2027推演：美联储春季停手则AI行情续命，若加息拖到夏天，信用危机恐年内降临",
-   "link": "https://wallstreetcn.com/articles/3788689",
-   "time": "2026-12-22 19:18",
-   "published_at": "2026-12-22T11:18:10+00:00",
-   "summary": "2027年可能是AI狂热暂时喘息、市场重新拥抱增长的一年，也可能是下一场信用风暴提前到来的前夜。 据追风交易台，野村证券策略团队在最新报告中， 将2027年的投资主题定为“暴风雨前的平静” 。其基准判断是，如果美联储在明年春季前后暂停加息，AI投资乐观情绪有望重新升温，全球经济或迎来一段阶段性的“金发姑娘”行情。但这份乐观有一个重要前提：货币紧缩必须及时结束。 野村警告，AI、货币政策和政府政策三",
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Bringing real-time security oversight to AI agents",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "time": "2026-12-22 22:30",
+   "published_at": "2026-12-22T14:30:00+00:00",
+   "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
    "comment": "",
-   "score": 49
+   "score": 44
   },
   {
    "group": "学术",
@@ -240,28 +251,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-   "time": "2026-12-19 00:00",
-   "published_at": "2026-12-18T16:00:00+00:00",
-   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-   "comment": "",
-   "score": 26
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.51: Widgets and Workbenches",
-   "link": "https://stratechery.com/2026/widgets-and-workbenches/",
-   "time": "2026-12-19 02:00",
-   "published_at": "2026-12-18T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
    "link": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
@@ -274,13 +263,35 @@
   {
    "group": "AI与数据",
    "source": "Google DeepMind",
-   "title": "A new fund to help scientists validate AI-generated ideas",
-   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
-   "time": "2026-12-18 01:00",
-   "published_at": "2026-12-17T17:00:00+00:00",
-   "summary": "Two people in lab coats standing at a lab bench holding lab equipment",
+   "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+   "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+   "time": "2026-12-19 00:00",
+   "published_at": "2026-12-18T16:00:00+00:00",
+   "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
    "comment": "",
    "score": 25
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Winter Break: December 22nd to January 4th",
+   "link": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
+   "time": "2026-12-22 23:04",
+   "published_at": "2026-12-22T15:04:04+00:00",
+   "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the ",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.51: Widgets and Workbenches",
+   "link": "https://stratechery.com/2026/widgets-and-workbenches/",
+   "time": "2026-12-19 02:00",
+   "published_at": "2026-12-18T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+   "comment": "",
+   "score": 24
   },
   {
    "group": "AI与数据",
@@ -305,6 +316,17 @@
    "score": 24
   },
   {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "A new fund to help scientists validate AI-generated ideas",
+   "link": "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund/",
+   "time": "2026-12-18 01:00",
+   "published_at": "2026-12-17T17:00:00+00:00",
+   "summary": "Two people in lab coats standing at a lab bench holding lab equipment",
+   "comment": "",
+   "score": 24
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
@@ -313,7 +335,7 @@
    "published_at": "2026-12-17T11:00:00+00:00",
    "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
    "comment": "",
-   "score": 23
+   "score": 22
   },
   {
    "group": "财经深度",
@@ -325,28 +347,6 @@
    "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
    "comment": "",
    "score": 22
-  },
-  {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "How scientists really use AI, according to new data",
-   "link": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
-   "time": "2026-12-15 23:00",
-   "published_at": "2026-12-15T15:00:00+00:00",
-   "summary": "Dark blue graphic with a glowing mesh of connected dots and the text “Google AI & Economy. AI in Science: Early insights.”",
-   "comment": "",
-   "score": 19
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "The 2026 Stratechery Year in Review",
-   "link": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
-   "time": "2026-12-21 19:00",
-   "published_at": "2026-12-21T11:00:00+00:00",
-   "summary": "The most popular and most important posts on Stratechery in 2026.",
-   "comment": "",
-   "score": 16
   },
   {
    "group": "财经深度",
