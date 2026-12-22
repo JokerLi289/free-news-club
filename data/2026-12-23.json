@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 02:16",
+ "generated_at": "2026-12-23 03:12",
  "raw_total": 294,
  "source_status": {
   "华尔街见闻": "ok",
@@ -28,6 +28,17 @@
    "summary": "arXiv:2612.31546v1 Announce Type: new Abstract: Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Such functions often map to a small recurring domain or motif, yet existing text-protein retrieval models score whole proteins without linking text to residues. We formulate text-guided protein region search and build a sequence-split benchmark whose grounded-retrieval metric requires protein relevance and region overlap (IoU >= 0.5). We propose region-in-context alignment, tying each description to its annotated region's residues while encoding the full protein, supervised by InterPro annotations from a pool of 5.2B UniParc region instances. RegionSeek pairs a late-interaction residue-level retriever with a query-conditioned cross-attention grounder, deploys as a three-stage search (compressed indexing, millisecond curve detector, top-k grounding), and adds a joint global-local extension (RegionSeek+) for unlocalized and cross-ontology queries. On 4,357 queries over 13,720 test proteins, RegionSeek reaches 66.07% grounded-retrieval MAP@100 and 82.61% Family Recall@100 (more than doubling ProTrek-650M with complete-protein predictions: 29.97%, 34.89%), beats ProTrek-650M by 28.0 points in text-to-protein MAP@100, and keeps a 30.87-point grounded lead with 1M distractors (46.62% vs. 15.75%; 44.29% with a 7x smaller 4-bit index). Against an exact same-data single-vector control with the same grounder, RegionSeek leads by 5.44 retrieval and 4.08 grounded MAP@100 points (+9.99 / +8.03 at 1M distractors) and beats its full top-100 grounding (8.26 s) in both grounded MAP@100 and Family Recall@100 by k=10 (0.86 s est.). Beyond InterPro training, controlled checkpoints transfer to absent families, low-identity regions, and held-out labels; RegionSeek+ improves GO and M-CSA retrieval, and the grounder localizes curated catalytic residues (12.33% vs. 2.24% top-1).",
    "comment": "",
    "score": 76
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+   "link": "https://wallstreetcn.com/articles/3788705",
+   "time": "2026-12-23 02:45",
+   "published_at": "2026-12-22T18:45:57+00:00",
+   "summary": "中期选举带来的乐观情绪昙花一现，美联储加息、股市动荡以及就业市场降温，再度打击美国消费者信心。 当地时间12月22日周二，世界大型企业联合会（Conference Board）公布的数据显示， 美国12月消费者信心指数大跌10.2点至92.2，低于彭博调查的所有经济学家的预期，几乎抹去了11月中期选举以来的全部涨幅。 尽管近期汽油价格回落，失业率也处于低位， 但高昂的生活成本和企业招聘疲软仍令美国",
+   "comment": "",
+   "score": 74
   },
   {
    "group": "学术",
@@ -82,7 +93,7 @@
    "published_at": "2026-12-22T14:38:33+00:00",
    "summary": "周二全球股市集体下挫，据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。 美股开盘，标普500指数跌0.48%，道琼斯工业平均指数跌0.03%，纳斯达克综合指数跌1.12%，纳斯达克100指数跌1.4%，半导体指数跌5%。 个股方面，英伟达跌4.4%，闪迪、SK海力士ADR、Cere",
    "comment": "",
-   "score": 58
+   "score": 57
   },
   {
    "group": "快讯",
@@ -93,7 +104,7 @@
    "published_at": "2026-12-22T13:11:55+00:00",
    "summary": "AI算力的下一轮扩张，可能不再局限于地面数据中心。随着AI从云端走向机器人、无人机、自动驾驶设备乃至太空，算力基础设施正在经历一场空间上的重新分配：大型数据中心负责训练和复杂推理，终端设备承担实时决策，模块化算力向边缘延伸，卫星网络则为轨道计算打开想象空间。 据追风交易台，摩根士丹利在最新发布的《2027机器人年鉴》第二卷中，将这一趋势概括为分布式推理云（Distributed Inference",
    "comment": "",
-   "score": 57
+   "score": 56
   },
   {
    "group": "快讯",
@@ -149,17 +160,6 @@
    "summary": "arXiv:2612.31443v1 Announce Type: new Abstract: Edge databases must coordinate replica freshness, consistency requirements, and governance restrictions despite intermittent connectivity. This study specifies an Edge-Aware Database Management System (EA-DBMS) architecture centered on the Policy-Aware Distributed Edge Catalog (PADEC). Its architectural novelty within the reviewed literature is a shared metadata interface connecting these constraints to operator placement, local transaction admission, and reintegration. This design provides a basis for keeping permitted operations local during outages and combining authorized results across sites under explicit contracts. A worked example demonstrates how joint filtering rejects prohibited and stale candidates. The analysis formalizes policy-constrained operator placement and distinguishes NP-hard general cases from three subclasses admitting polynomial-time exact solutions. A reproducible analytical evaluation derives conditional latency trade-offs from published measurements, documented proxies, and explicit assumptions. At a 10 ms proxy catalog cost, local reads benefit in one of four paired network scenarios at the low end of the published execution-time range. Under baseline assumptions, reductive aggregation becomes beneficial above approximately 401 kB per window at a reduction factor of 0.189. In the modeled mixture, global coordination reduces the mean-latency advantage. The design targets industrial telemetry, disconnected local processing, and data-residency-constrained analytics, with catalog lookup cost and matched edge-cloud execution times as priorities for empirical evaluation.",
    "comment": "",
    "score": 52
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI Agent越强大，烧钱越凶！多家硅谷明星初创公司陷入负毛利率",
-   "link": "https://wallstreetcn.com/articles/3788697",
-   "time": "2026-12-22 22:57",
-   "published_at": "2026-12-22T14:57:01+00:00",
-   "summary": "AI带来的收入增长，正被高昂的算力账单侵蚀。 一批硅谷明星AI初创公司在业务高速扩张的同时，毛利率却跌入负值区间：每多服务一笔订单，都可能意味着向OpenAI、Anthropic等模型厂商支付更多费用。 据彭博查阅的一份文件，帮助银行家提升工作效率的十亿美元级初创公司Rogo Technologies，截至第三季度末毛利率为负167%。据报道援引知情人士，Sierra、Harvey和Perplex",
-   "comment": "",
-   "score": 49
   },
   {
    "group": "AI与数据",
