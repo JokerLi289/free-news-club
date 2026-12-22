@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-22 20:18",
+ "generated_at": "2026-12-22 21:15",
  "raw_total": 294,
  "source_status": {
   "华尔街见闻": "ok",
@@ -28,6 +28,17 @@
    "summary": "arXiv:2612.31546v1 Announce Type: new Abstract: Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Such functions often map to a small recurring domain or motif, yet existing text-protein retrieval models score whole proteins without linking text to residues. We formulate text-guided protein region search and build a sequence-split benchmark whose grounded-retrieval metric requires protein relevance and region overlap (IoU >= 0.5). We propose region-in-context alignment, tying each description to its annotated region's residues while encoding the full protein, supervised by InterPro annotations from a pool of 5.2B UniParc region instances. RegionSeek pairs a late-interaction residue-level retriever with a query-conditioned cross-attention grounder, deploys as a three-stage search (compressed indexing, millisecond curve detector, top-k grounding), and adds a joint global-local extension (RegionSeek+) for unlocalized and cross-ontology queries. On 4,357 queries over 13,720 test proteins, RegionSeek reaches 66.07% grounded-retrieval MAP@100 and 82.61% Family Recall@100 (more than doubling ProTrek-650M with complete-protein predictions: 29.97%, 34.89%), beats ProTrek-650M by 28.0 points in text-to-protein MAP@100, and keeps a 30.87-point grounded lead with 1M distractors (46.62% vs. 15.75%; 44.29% with a 7x smaller 4-bit index). Against an exact same-data single-vector control with the same grounder, RegionSeek leads by 5.44 retrieval and 4.08 grounded MAP@100 points (+9.99 / +8.03 at 1M distractors) and beats its full top-100 grounding (8.26 s) in both grounded MAP@100 and Family Recall@100 by k=10 (0.86 s est.). Beyond InterPro training, controlled checkpoints transfer to absent families, low-identity regions, and held-out labels; RegionSeek+ improves GO and M-CSA retrieval, and the grounder localizes curated catalytic residues (12.33% vs. 2.24% top-1).",
    "comment": "",
    "score": 76
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国会通过芯片管制法案，纳指期货跌幅扩大至1.5%，英伟达跌超5%，油价日内涨3%，美债上涨",
+   "link": "https://wallstreetcn.com/articles/3788662",
+   "time": "2026-12-22 21:05",
+   "published_at": "2026-12-22T13:05:33+00:00",
+   "summary": "周二全球股市集体下挫，据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。 美股股指期货持续下挫，纳指期货跌幅扩大至1.5%，标普500指数期货跌0.54%，英伟达跌超5%，闪迪跌超6%，阿斯麦跌近5%。国际油价上涨，WTI原油日内涨幅达3.0%，报84.12美元/桶。法德10年期国债",
+   "comment": "",
+   "score": 74
   },
   {
    "group": "学术",
@@ -82,18 +93,7 @@
    "published_at": "2026-12-22T10:36:51+00:00",
    "summary": "美国经济正呈现出三种相互矛盾的市场信号：12月美联储全票加息后，2年期美债收益率却没有继续上行，市场开始怀疑紧缩能否持续；部分AI数据中心项目因融资受阻而放慢建设，美股盈利预期却仍在上修。 国金证券宏观分析师钟天在最新报告中指出，这种分化背后，是市场分别看到了美国经济的三个历史切面：利率市场看到2019年初，信用市场看到2000年前后，权益市场看到1997年。三者分别对应货币政策转向、基础设施信用",
    "comment": "",
-   "score": 60
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "野村2027推演：美联储春季停手则AI行情续命，若加息拖到夏天，信用危机恐年内降临",
-   "link": "https://wallstreetcn.com/articles/3788689",
-   "time": "2026-12-22 19:18",
-   "published_at": "2026-12-22T11:18:10+00:00",
-   "summary": "2027年可能是AI狂热暂时喘息、市场重新拥抱增长的一年，也可能是下一场信用风暴提前到来的前夜。 据追风交易台，野村证券策略团队在最新报告中， 将2027年的投资主题定为“暴风雨前的平静” 。其基准判断是，如果美联储在明年春季前后暂停加息，AI投资乐观情绪有望重新升温，全球经济或迎来一段阶段性的“金发姑娘”行情。但这份乐观有一个重要前提：货币紧缩必须及时结束。 野村警告，AI、货币政策和政府政策三",
-   "comment": "",
-   "score": 54
+   "score": 55
   },
   {
    "group": "快讯",
@@ -103,17 +103,6 @@
    "time": "2026-12-22 17:45",
    "published_at": "2026-12-22T09:45:00+00:00",
    "summary": "英伟达最难被竞争对手复制的优势，可能正在迎来一次新的考验。 过去，AI芯片竞争不只是比谁的GPU算力更强。 英伟达真正难以撼动的优势，还在于围绕GPU建立的CUDA软件生态：开发工具、编译器、底层算子库以及庞大的开发者群体。客户一旦围绕CUDA搭建起开发和部署体系，转向其他芯片就意味着重新适配软件、优化算子，承担时间和工程成本。 这也是AMD等竞争对手长期面临的难题。即使硬件性能和价格具有吸引力，",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国会通过芯片管制法案，纳指期货跌1%，英伟达夜盘跌5%，韩股收跌2.2%，美债上涨，油价小幅走低",
-   "link": "https://wallstreetcn.com/articles/3788662",
-   "time": "2026-12-22 16:04",
-   "published_at": "2026-12-22T08:04:25+00:00",
-   "summary": "周二全球股市集体下挫，据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。 纳斯达克100指数期货跌幅扩大至1%；标普500指数期货下跌0.3%，AI芯片股夜盘持续走低，英伟达跌超5%，SK海力士、AMD跌超4%，阿斯麦、美光科技跌逾3%。英特尔美股夜盘跌幅收窄至2%，此前一度跌约4%",
    "comment": "",
    "score": 54
   },
@@ -153,13 +142,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "野村2027推演：美联储春季停手则AI行情续命，若加息拖到夏天，信用危机恐年内降临",
+   "link": "https://wallstreetcn.com/articles/3788689",
+   "time": "2026-12-22 19:18",
+   "published_at": "2026-12-22T11:18:10+00:00",
+   "summary": "2027年可能是AI狂热暂时喘息、市场重新拥抱增长的一年，也可能是下一场信用风暴提前到来的前夜。 据追风交易台，野村证券策略团队在最新报告中， 将2027年的投资主题定为“暴风雨前的平静” 。其基准判断是，如果美联储在明年春季前后暂停加息，AI投资乐观情绪有望重新升温，全球经济或迎来一段阶段性的“金发姑娘”行情。但这份乐观有一个重要前提：货币紧缩必须及时结束。 野村警告，AI、货币政策和政府政策三",
+   "comment": "",
+   "score": 50
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "大摩邢自强：中国“物理AI”决胜AI下半场，A股关键看稳市机制能否制度化，财政支出要“跟着人走” | Alpha峰会",
    "link": "https://wallstreetcn.com/articles/3788607",
    "time": "2026-12-22 18:15",
    "published_at": "2026-12-22T10:15:50+00:00",
    "summary": "精彩观点： 美国AI投资正面临政治、社会和金融环境的三重约束。 美国大型科技公司AI数据中心投资规模从2025年的5000亿美元，预计升至2027年的1.5万亿美元。仅三年，美国IT设备投资占GDP的比例就从3%升至6%，几乎走完了互联网革命十年的投资路径。 人民币2027年不会继续显著升值。 过去一年多人民币升值约9%，有美元贬值等特殊因素。邢自强认为，不能简单线性外推此前的升值趋势，汇率需要兼",
    "comment": "",
-   "score": 48
+   "score": 44
   },
   {
    "group": "学术",
@@ -283,17 +283,6 @@
    "score": 25
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: How to Improve the 60/40 Portfolio",
-   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-how-to-improve-the-60-40-portfolio/",
-   "time": "2026-12-21 21:00",
-   "published_at": "2026-12-21T13:00:40+00:00",
-   "summary": "On today’s show we speak with JD Gardner from Aptus Capital Advisors about the competitive landscape of the ETF space, why options have been a game-changer, how to take more equity risk in your portfo",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "AI与数据",
    "source": "Hugging Face",
    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
@@ -367,6 +356,17 @@
    "time": "2026-12-18 21:55",
    "published_at": "2026-12-18T13:55:05+00:00",
    "summary": "Skydive, Conjectures, Westmag, Neion, Ramp, and Antares Raise, Radiant Goes Critical, Base 1 GWh, π₁, Science Takes on Parkinsons, The Merge Part II, Receiver Theory of Genius + Extra Doses",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Talk Your Book: How to Improve the 60/40 Portfolio",
+   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-how-to-improve-the-60-40-portfolio/",
+   "time": "2026-12-21 21:00",
+   "published_at": "2026-12-21T13:00:40+00:00",
+   "summary": "On today’s show we speak with JD Gardner from Aptus Capital Advisors about the competitive landscape of the ETF space, why options have been a game-changer, how to take more equity risk in your portfo",
    "comment": "",
    "score": 16
   },
