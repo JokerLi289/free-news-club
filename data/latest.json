@@ -1,10 +1,10 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-22 11:16",
- "raw_total": 220,
+ "generated_at": "2026-12-22 12:15",
+ "raw_total": 280,
  "source_status": {
-  "华尔街见闻": "cached",
-  "国家统计局": "cached",
+  "华尔街见闻": "ok",
+  "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
   "Not Boring": "ok",
@@ -19,6 +19,17 @@
  },
  "items": [
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月22日",
+   "link": "https://wallstreetcn.com/articles/3788624",
+   "time": "2026-12-22 07:12",
+   "published_at": "2026-12-21T23:12:23+00:00",
+   "summary": "华见早安之声 市场概述 周一全球股市在年末缩短交易周开局普遍走强，AI交易回暖叠加以往年末季节性预期共同提振风险偏好，美股三大指数连续第四个交易日收高 ，欧洲与亚太市场同步上扬；但美联储加息预期与美国国债收益率升至5%上方，继续压制金银等无息资产，美元指数在连涨八周后小幅回落，国际油价则在中东局势升温推动下一路走高。市场目光转向本周稍晚公布的美国PCE通胀与三季度GDP数据，以判断后续加息路径。 ",
+   "comment": "",
+   "score": 84
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
@@ -28,6 +39,17 @@
    "summary": "arXiv:2612.29495v1 Announce Type: new Abstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking substantial variation in per-query compute requirements. We therefore study a novel problem of query-adaptive TTS routing: given a weak-to-strong LLM pool and a target average compute budget, the goal is to adaptively select the model, scaling strategy, and realized TTS graph for each query. This is challenging because non-Euclidean TTS graphs are difficult to predict directly, informative configuration signals remain unclear, and global compute must be allocated adaptively across queries. To address these challenges, our pilot experiments reveal three insights: (1) TTS graphs should adapt to runtime response quality; (2) per-action success probabilities provide a stable learning target; and (3) low-cost probe responses and verifier feedback improve routing reliability. Based on these insights, we propose TTS-Route, combining a budget-aware TTS-Router for per-action success estimation and Lagrangian action selection with a training-free TTS-Planner that constructs TTS graphs on the fly using verifier feedback. Experiments on three datasets show that TTS-Route achieves the strongest performance--cost trade-off among strong baselines and generalizes to monetary budgets and out-of-distribution queries.",
    "comment": "",
    "score": 68
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指早盘小幅下跌，科创50跌0.5%，机器人再度拉升，算力硬件下跌，恒科指走低，科网股回落",
+   "link": "https://wallstreetcn.com/articles/3788637",
+   "time": "2026-12-22 10:24",
+   "published_at": "2026-12-22T02:24:56+00:00",
+   "summary": "12月22日，A股早盘震荡整理，三大股指低开后盘初一度翻红，随后温和下跌，科创50冲高回落，物理AI、人形机器人等概念股再度拉升，此前OpenAI首次把机器人控制列为通用大模型的核心能力。网络安全、量子数、文化传媒等陷入调整。算力硬件、芯片半导体等走势较弱。 港股走势分化，恒指早盘震荡上涨，恒科指低开低走，权重科网股多数下跌，光模块、光纤、半导体等科技股集体走低。债市方面，国债期货震荡盘整，仅30",
+   "comment": "",
+   "score": 66
   },
   {
    "group": "学术",
@@ -63,6 +85,28 @@
    "score": 59
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
+   "link": "https://wallstreetcn.com/articles/3788606",
+   "time": "2026-12-22 08:53",
+   "published_at": "2026-12-22T00:53:25+00:00",
+   "summary": "GPT-Ada一夜杀麻！芯片、机器人、游戏全被攻陷了。 当地时间12月21日，OpenAI正式推出名为Voyager的计划，向经审查批准的企业和研究机构， 提供其未公开发布模型的有限邀请制预览，其中包括新一代前沿模型 GPT-Ada。 在OpenAI同步披露的报告与案例中，GPT-Ada展现出了令人胆寒的“降维打击”能力： 算力与芯片优化 ： 它能直接重写底层计算内核， 将国内开源模型Kimi的硬",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face",
+   "link": "https://wallstreetcn.com/articles/3788620",
+   "time": "2026-12-22 05:38",
+   "published_at": "2026-12-21T21:38:59+00:00",
+   "summary": "包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并 要求在发现违反反垄断法的情况下阻止该交易。 12月21日，据参议员办公室发布的新闻稿， 联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。 他们在信中警告称， 英伟达若收购这一开源人工智能核心平台，将掌",
+   "comment": "",
+   "score": 54
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
@@ -94,6 +138,28 @@
    "summary": "arXiv:2612.31027v1 Announce Type: new Abstract: Property Graphs (PGs) enable flexible and evolving data modeling, but the absence of explicit schemas hinders data management. Despite recent advances, the field lacks a shared evaluation target and a standardized benchmark for reproducible evaluation. Primarily targeting GQL graph types with key-label-set typing, we introduce PG-SB, a benchmark-oriented specification of the discovery task: a fixed target language, input-relative validity conditions, and an explicit convention that selects one reference among the many valid schemas of a graph. PG-SB unifies ten heterogeneous real and synthetic datasets with systematically constructed reference schemas, a configurable perturbation framework, and a multi-metric evaluation suite, enabling controlled stress-testing across nine structural and semantic choke points. Our study reveals that no method is universally best: label-driven approaches excel on clean, fully labeled graphs but degrade sharply under missing labels and synonymy, whereas structure-aware methods remain more robust yet underperform on edge-type inference. Moreover, high F1 scores can coexist with inaccurate schemas, underlining the need for schema-level metrics. By relating failures to the conditions that cause them, PG-SB helps explain why methods fail and establishes a reproducible foundation for systematic progress in PG schema discovery.",
    "comment": "",
    "score": 49
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "东京核心房价降幅超过雷曼危机，日本楼市拐点来了？",
+   "link": "https://wallstreetcn.com/articles/3788645",
+   "time": "2026-12-22 12:00",
+   "published_at": "2026-12-22T04:00:01+00:00",
+   "summary": "东京核心城区公寓降价幅度已超越2008年雷曼危机时期，成为日本楼市进入新一轮调整周期的最明确信号。随着日本央行将利率推至31年来最高点，低利率时代的终结正在重新定价核心资产。 据房地产研究机构Tokyo Kantei 12月21日发布的数据， 11月东京都心六区二手公寓挂牌价的平均降价幅度扩大至8.5%，超过2008年12月雷曼危机时期的8.1%，创2005年有可比记录以来的历史新高。 同期，近6",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
+   "link": "https://wallstreetcn.com/articles/3788619",
+   "time": "2026-12-22 06:00",
+   "published_at": "2026-12-21T22:00:55+00:00",
+   "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "学术",
@@ -137,7 +203,18 @@
    "published_at": "2026-12-17T02:22:56+00:00",
    "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
    "comment": "",
-   "score": 37
+   "score": 36
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "time": "2026-12-22 11:18",
+   "published_at": "2026-12-22T03:18:21+00:00",
+   "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "AI与数据",
@@ -148,18 +225,7 @@
    "published_at": "2026-12-21T19:58:55+00:00",
    "summary": "How YC companies now hit $2M ARR during the batch, and why the next big market is building for agents instead of humans",
    "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
-   "link": "https://latent.space/p/ainews-claude-conjectures/",
-   "time": "2026-12-18 11:39",
-   "published_at": "2026-12-18T03:39:31+00:00",
-   "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
-   "comment": "",
-   "score": 31
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -274,17 +340,6 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "How Long Does it Take to Double Your Money in the Stock Market?",
-   "link": "https://awealthofcommonsense.com/2026/12/how-long-does-it-take-to-double-your-money-in-the-stock-market/",
-   "time": "2026-12-21 11:36",
-   "published_at": "2026-12-21T03:36:06+00:00",
-   "summary": "The rule of 72 versus the stock market. The post How Long Does it Take to Double Your Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
    "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
    "time": "2026-12-16 21:00",
@@ -316,6 +371,17 @@
    "score": 16
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "How Long Does it Take to Double Your Money in the Stock Market?",
+   "link": "https://awealthofcommonsense.com/2026/12/how-long-does-it-take-to-double-your-money-in-the-stock-market/",
+   "time": "2026-12-21 11:36",
+   "published_at": "2026-12-21T03:36:06+00:00",
+   "summary": "The rule of 72 versus the stock market. The post How Long Does it Take to Double Your Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 15
+  },
+  {
    "group": "AI与数据",
    "source": "Lil'Log",
    "title": "LLM Powered Autonomous Agents",
@@ -339,6 +405,28 @@
   },
   {
    "group": "快讯",
+   "source": "国家统计局",
+   "title": "11月份经济运行总体平稳 向新向优态势明显",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+   "time": "2026-12-15 10:00",
+   "published_at": "2026-12-15T10:00:05+08:00",
+   "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
+   "comment": "",
+   "score": -2
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
+   "time": "2026-11-27 09:30",
+   "published_at": "2026-11-27T09:30:01+08:00",
+   "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。 1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
+   "comment": "",
+   "score": -2
+  },
+  {
+   "group": "快讯",
    "source": "美联储货币政策",
    "title": "Federal Reserve issues FOMC statement",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -347,6 +435,17 @@
    "summary": "Federal Reserve issues FOMC statement",
    "comment": "",
    "score": -2
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年11月份规模以上工业增加值增长4.6%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+   "time": "2026-12-15 10:00",
+   "published_at": "2026-12-15T10:00:04+08:00",
+   "summary": "11月份，规模以上工业增加值同比实际增长4.6%（增加值增速均为扣除价格因素的实际增长率）。从环比看，11月份，规模以上工业增加值比上月增长0.31%。1—11月份，规模以上工业增加值同比增长5.2%。 分三大门类看，11月份，采矿业增加值同比增长0.3%，制造业增长4.8%，电力、热力、燃气及水生产和供应业增长7.3...",
+   "comment": "",
+   "score": -3
   },
   {
    "group": "快讯",
@@ -391,114 +490,6 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -5
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月22日",
-   "link": "https://wallstreetcn.com/articles/3788624",
-   "time": "2026-12-22 07:12",
-   "published_at": "2026-12-21T23:12:23+00:00",
-   "summary": "华见早安之声 市场概述 周一全球股市在年末缩短交易周开局普遍走强，AI交易回暖叠加以往年末季节性预期共同提振风险偏好，美股三大指数连续第四个交易日收高 ，欧洲与亚太市场同步上扬；但美联储加息预期与美国国债收益率升至5%上方，继续压制金银等无息资产，美元指数在连涨八周后小幅回落，国际油价则在中东局势升温推动下一路走高。市场目光转向本周稍晚公布的美国PCE通胀与三季度GDP数据，以判断后续加息路径。 ",
-   "comment": "",
-   "score": 94,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face",
-   "link": "https://wallstreetcn.com/articles/3788620",
-   "time": "2026-12-22 05:38",
-   "published_at": "2026-12-21T21:38:59+00:00",
-   "summary": "包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并 要求在发现违反反垄断法的情况下阻止该交易。 12月21日，据参议员办公室发布的新闻稿， 联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。 他们在信中警告称， 英伟达若收购这一开源人工智能核心平台，将掌",
-   "comment": "",
-   "score": 63,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
-   "link": "https://wallstreetcn.com/articles/3788619",
-   "time": "2026-12-22 06:00",
-   "published_at": "2026-12-21T22:00:55+00:00",
-   "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌",
-   "comment": "",
-   "score": 52,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "GPT-6.3 Astra爆火，OpenAI一周新增吞吐量追平ChatGPT 7月整体水平",
-   "link": "https://wallstreetcn.com/articles/3788590",
-   "time": "2026-12-21 18:24",
-   "published_at": "2026-12-21T10:24:19+00:00",
-   "summary": "人工智能模型竞争正从单纯追求性能上限，转向能力、速度与推理成本的综合比拼。随着企业AI应用不断深入，模型能否以更低成本、更高效率完成复杂任务，正成为商业化竞争的关键。 OpenAI正式发布旗舰模型GPT-6.3 Astra， 在API定价不变的情况下，部分基准测试中的单项任务成本仅为竞争模型的十分之一，API处理速度提升25%。 新模型即日起向ChatGPT和Codex中的Plus、Pro、Bus",
-   "comment": "",
-   "score": 51,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "科技巨头力撑美股四连涨，Anthropic跌4.2%，10年期美债重回5%，金银下挫",
-   "link": "https://wallstreetcn.com/articles/3788567",
-   "time": "2026-12-22 07:00",
-   "published_at": "2026-12-21T23:00:02+00:00",
-   "summary": "市场风险偏好在圣诞假期前继续修复，大型科技股成为主要推动力。美股周一延续反弹，标普500指数连续第四个交易日收涨，录得自2025年4月以来最佳四日表现。 标普500指数上涨0.7%，纳斯达克综合指数上涨0.5%，道琼斯工业平均指数上涨0.5%。 随着连续上涨，标普500指数抹去12月以来的跌幅，距离10月创下的历史高点收窄至约6%。 参议院周日通过法案收紧AI芯片出口，压制美股半导体板块。 Ant",
-   "comment": "",
-   "score": 40,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "公开发布踩刹车，私下天价卖“特权”？OpenAI推Voyager计划开放GPT-Ada，AI进入“守门人”时代",
-   "link": "https://wallstreetcn.com/articles/3788606",
-   "time": "2026-12-22 06:34",
-   "published_at": "2026-12-21T22:34:32+00:00",
-   "summary": "前沿AI的商业化游戏，正在发生一次底层规则的改写。 一边，是以安全担忧为由呼吁放缓尖端模型公开发布、甚至在官宣前一天紧急关停“失控”实验模型的行业警报 ； 另一边 ，却是AI巨头将尚未面世的顶级模型放入“白名单”， 只向少数精选企业和研究机构开放，甚至探讨按收益分成、按项目里程碑收“赏金”。 当地时间12月21日，OpenAI正式推出名为Voyager的计划，向经审查批准的企业和研究机构， 提供其",
-   "comment": "",
-   "score": 39,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
-   "time": "2026-11-27 09:30",
-   "published_at": "2026-11-27T09:30:01+08:00",
-   "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。 1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
-   "comment": "",
-   "score": 7,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "11月份经济运行总体平稳 向新向优态势明显",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
-   "time": "2026-12-15 10:00",
-   "published_at": "2026-12-15T10:00:05+08:00",
-   "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
-   "comment": "",
-   "score": -2,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年11月份规模以上工业增加值增长4.6%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
-   "time": "2026-12-15 10:00",
-   "published_at": "2026-12-15T10:00:04+08:00",
-   "summary": "11月份，规模以上工业增加值同比实际增长4.6%（增加值增速均为扣除价格因素的实际增长率）。从环比看，11月份，规模以上工业增加值比上月增长0.31%。1—11月份，规模以上工业增加值同比增长5.2%。 分三大门类看，11月份，采矿业增加值同比增长0.3%，制造业增长4.8%，电力、热力、燃气及水生产和供应业增长7.3...",
-   "comment": "",
-   "score": -4,
-   "cached": true
   }
  ]
 }
