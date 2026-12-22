@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 00:16",
+ "generated_at": "2026-12-23 01:13",
  "raw_total": 294,
  "source_status": {
   "华尔街见闻": "ok",
@@ -82,7 +82,7 @@
    "published_at": "2026-12-22T14:38:33+00:00",
    "summary": "周二全球股市集体下挫，据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。 美股开盘，标普500指数跌0.48%，道琼斯工业平均指数跌0.03%，纳斯达克综合指数跌1.12%，纳斯达克100指数跌1.4%，半导体指数跌5%。 个股方面，英伟达跌4.4%，闪迪、SK海力士ADR、Cere",
    "comment": "",
-   "score": 61
+   "score": 58
   },
   {
    "group": "快讯",
@@ -93,7 +93,7 @@
    "published_at": "2026-12-22T13:11:55+00:00",
    "summary": "AI算力的下一轮扩张，可能不再局限于地面数据中心。随着AI从云端走向机器人、无人机、自动驾驶设备乃至太空，算力基础设施正在经历一场空间上的重新分配：大型数据中心负责训练和复杂推理，终端设备承担实时决策，模块化算力向边缘延伸，卫星网络则为轨道计算打开想象空间。 据追风交易台，摩根士丹利在最新发布的《2027机器人年鉴》第二卷中，将这一趋势概括为分布式推理云（Distributed Inference",
    "comment": "",
-   "score": 60
+   "score": 57
   },
   {
    "group": "快讯",
@@ -140,17 +140,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI Agent越强大，烧钱越凶！多家硅谷明星初创公司陷入负毛利率",
-   "link": "https://wallstreetcn.com/articles/3788697",
-   "time": "2026-12-22 22:57",
-   "published_at": "2026-12-22T14:57:01+00:00",
-   "summary": "AI带来的收入增长，正被高昂的算力账单侵蚀。 一批硅谷明星AI初创公司在业务高速扩张的同时，毛利率却跌入负值区间：每多服务一笔订单，都可能意味着向OpenAI、Anthropic等模型厂商支付更多费用。 据彭博查阅的一份文件，帮助银行家提升工作效率的十亿美元级初创公司Rogo Technologies，截至第三季度末毛利率为负167%。据报道援引知情人士，Sierra、Harvey和Perplex",
-   "comment": "",
-   "score": 52
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs",
@@ -160,6 +149,17 @@
    "summary": "arXiv:2612.31443v1 Announce Type: new Abstract: Edge databases must coordinate replica freshness, consistency requirements, and governance restrictions despite intermittent connectivity. This study specifies an Edge-Aware Database Management System (EA-DBMS) architecture centered on the Policy-Aware Distributed Edge Catalog (PADEC). Its architectural novelty within the reviewed literature is a shared metadata interface connecting these constraints to operator placement, local transaction admission, and reintegration. This design provides a basis for keeping permitted operations local during outages and combining authorized results across sites under explicit contracts. A worked example demonstrates how joint filtering rejects prohibited and stale candidates. The analysis formalizes policy-constrained operator placement and distinguishes NP-hard general cases from three subclasses admitting polynomial-time exact solutions. A reproducible analytical evaluation derives conditional latency trade-offs from published measurements, documented proxies, and explicit assumptions. At a 10 ms proxy catalog cost, local reads benefit in one of four paired network scenarios at the low end of the published execution-time range. Under baseline assumptions, reductive aggregation becomes beneficial above approximately 401 kB per window at a reduction factor of 0.189. In the modeled mixture, global coordination reduces the mean-latency advantage. The design targets industrial telemetry, disconnected local processing, and data-residency-constrained analytics, with catalog lookup cost and matched edge-cloud execution times as priorities for empirical evaluation.",
    "comment": "",
    "score": 52
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI Agent越强大，烧钱越凶！多家硅谷明星初创公司陷入负毛利率",
+   "link": "https://wallstreetcn.com/articles/3788697",
+   "time": "2026-12-22 22:57",
+   "published_at": "2026-12-22T14:57:01+00:00",
+   "summary": "AI带来的收入增长，正被高昂的算力账单侵蚀。 一批硅谷明星AI初创公司在业务高速扩张的同时，毛利率却跌入负值区间：每多服务一笔订单，都可能意味着向OpenAI、Anthropic等模型厂商支付更多费用。 据彭博查阅的一份文件，帮助银行家提升工作效率的十亿美元级初创公司Rogo Technologies，截至第三季度末毛利率为负167%。据报道援引知情人士，Sierra、Harvey和Perplex",
+   "comment": "",
+   "score": 49
   },
   {
    "group": "AI与数据",
