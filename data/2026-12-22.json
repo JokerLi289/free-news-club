@@ -1,9 +1,9 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-22 14:22",
- "raw_total": 205,
+ "generated_at": "2026-12-22 16:18",
+ "raw_total": 235,
  "source_status": {
-  "华尔街见闻": "cached",
+  "华尔街见闻": "ok",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
@@ -18,6 +18,72 @@
   "arXiv cs.DB": "cached"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股午后跌幅扩大，双创指数均大跌超3%，银行、白酒逆势走强，“易中天”集体重挫，恒科指跌2%，科网股回落",
+   "link": "https://wallstreetcn.com/articles/3788637",
+   "time": "2026-12-22 15:35",
+   "published_at": "2026-12-22T07:35:18+00:00",
+   "summary": "12月22日，A股午后跌幅扩大，三大股指进一步走低，创业板跌超3%，科创综指、科创50大幅下挫超3%，受到AI硬件、芯片半导体等科技股调整影响，光模块龙头“易中天”普遍大跌。午后白酒、银行等逆势走强。物理AI、人形机器人等概念股一度活跃，此前OpenAI首次把机器人控制列为通用大模型的核心能力。网络安全、量子技术、文化传媒等陷入调整。 港股走势分化，恒指早盘震荡上涨，恒科指低开低走，盘中跌超1%，",
+   "comment": "",
+   "score": 70
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国会通过芯片管制法案，纳指期货跌1%，英伟达夜盘跌5%，韩股收跌2.2%，美债上涨，油价小幅走低",
+   "link": "https://wallstreetcn.com/articles/3788662",
+   "time": "2026-12-22 16:04",
+   "published_at": "2026-12-22T08:04:25+00:00",
+   "summary": "周二全球股市集体下挫，据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。 纳斯达克100指数期货跌幅扩大至1%；标普500指数期货下跌0.3%，AI芯片股夜盘持续走低，英伟达跌超5%，SK海力士、AMD跌超4%，阿斯麦、美光科技跌逾3%。英特尔美股夜盘跌幅收窄至2%，此前一度跌约4%",
+   "comment": "",
+   "score": 63
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
+   "link": "https://wallstreetcn.com/articles/3788606",
+   "time": "2026-12-22 08:53",
+   "published_at": "2026-12-22T00:53:25+00:00",
+   "summary": "GPT-Ada一夜杀麻！芯片、机器人、游戏全被攻陷了。 当地时间12月21日，OpenAI正式推出名为Voyager的计划，向经审查批准的企业和研究机构， 提供其未公开发布模型的有限邀请制预览，其中包括新一代前沿模型 GPT-Ada。 在OpenAI同步披露的报告与案例中，GPT-Ada展现出了令人胆寒的“降维打击”能力： 算力与芯片优化 ： 它能直接重写底层计算内核， 将国内开源模型Kimi的硬",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "三星芯片部门下半年奖金是基本薪资的100%，手机部门仅25%",
+   "link": "https://wallstreetcn.com/articles/3788666",
+   "time": "2026-12-22 15:59",
+   "published_at": "2026-12-22T07:59:56+00:00",
+   "summary": "AI芯片需求持续升温，正在为三星电子半导体业务带来丰厚利润，也直接反映在员工奖金上。 12月22日，据韩联社报道，三星电子周二宣布， 半导体部门员工将获得相当于基本工资100%的下半年绩效奖金，奖金比例与上半年持平，款项将于周四发放。相比之下，智能手机业务部门员工的奖金比例仅为25% ，两个部门的差距凸显出三星不同业务板块当前的盈利分化。 据内部通知，三星半导体部门第三季度营业利润达到106.5万",
+   "comment": "",
+   "score": 52
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "出口管制与融资压力夹击，机构下调英伟达2027年高端GPU出货预测50万颗",
+   "link": "https://wallstreetcn.com/articles/3788658",
+   "time": "2026-12-22 14:38",
+   "published_at": "2026-12-22T06:38:26+00:00",
+   "summary": "美国出口趋严与新兴云服务商融资压力持续叠加，正从需求侧重塑AI算力市场格局，对英伟达2027年高端GPU出货量的冲击已超出此前预期。 市场研究机构集邦科技将英伟达2027年高端云GPU出货量预测从909.6万颗下调至859.6万颗，降幅50万颗，同比增速由此从18.2%收窄至11.7%。 集邦科技指出，美国商务部产业安全局(BIS)于2026年11月发布的新出口管制规则将产生最大冲击，此外，部分亚",
+   "comment": "",
+   "score": 47
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "顶尖模型开启“邀请制”！OpenAI、Anthropic希望“垄断收高价”，客户感觉被“勒索”",
+   "link": "https://wallstreetcn.com/articles/3788650",
+   "time": "2026-12-22 13:53",
+   "published_at": "2026-12-22T05:53:02+00:00",
+   "summary": "顶尖人工智能模型正告别面向大众的平价订阅时代，悄然迈入高门槛、闭门交易的“邀请制”阶段。 据美媒Axios于12月21日披露，OpenAI已推出封闭项目Voyager，仅向少数企业与研究伙伴开放尚未公开发布的前沿模型GPT-Ada及内部在研模型；此前Anthropic不仅对Mythos采取定向特供，还限制外部使用Claude开展AI研究。两家巨头动辄数百万美元、甚至在部分谈判中触及九位数规模的封闭",
+   "comment": "",
+   "score": 45
+  },
   {
    "group": "AI与数据",
    "source": "Latent Space",
@@ -316,18 +382,6 @@
    "score": -5
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月22日",
-   "link": "https://wallstreetcn.com/articles/3788624",
-   "time": "2026-12-22 07:12",
-   "published_at": "2026-12-21T23:12:23+00:00",
-   "summary": "华见早安之声 市场概述 周一全球股市在年末缩短交易周开局普遍走强，AI交易回暖叠加以往年末季节性预期共同提振风险偏好，美股三大指数连续第四个交易日收高 ，欧洲与亚太市场同步上扬；但美联储加息预期与美国国债收益率升至5%上方，继续压制金银等无息资产，美元指数在连涨八周后小幅回落，国际油价则在中东局势升温推动下一路走高。市场目光转向本周稍晚公布的美国PCE通胀与三季度GDP数据，以判断后续加息路径。 ",
-   "comment": "",
-   "score": 94,
-   "cached": true
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
@@ -349,42 +403,6 @@
    "summary": "arXiv:2606.11946v3 Announce Type: replace Abstract: The conventional approach to deep learning over relational databases applies neural models, such as Graph Neural Networks (GNNs), to a graph representation of the database. Recent approaches instead operate on databases directly, associating tuples with embeddings and extending query mechanisms to jointly process embeddings and relational content. Inspired by these developments, we introduce Neuro-Relational Programs (NRPs), a declarative query language for relational databases whose facts carry numeric vector embeddings. NRPs extend Datalog-style rules with operations that combine, aggregate, and transform embeddings, thereby interleaving relational reasoning and learnable neural components within a single formalism. This yields a general approach to neural computation over relational data: an NRP can be read both as a query plan with trainable components and as a neural architecture with relational structure built in. Natural syntactic fragments of NRPs recover existing architectures and query formalisms. Zero-ary NRPs correspond to non-adaptive query algorithms; monadic NRPs generalize GNN-style message passing and precisely capture Deep Homomorphism Networks, a connection that we extend to frontier-guarded NRPs over databases with row-ids. We characterize the expressive power of unrestricted NRPs with ReLU-FFN transformations by FOCQ, an extension of first-order logic with counting interpreted over real-weighted structures, yielding a precise connection with uniform TC$^0$ over ordered databases. Together, these results establish NRPs as a broad declarative framework for querying and neural computation over relational data.",
    "comment": "",
    "score": 66,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指早盘齐跌，双创指数均跌超1.8%，机器人逆势活跃，算力硬件下跌，恒科指跌1%，科网股回落",
-   "link": "https://wallstreetcn.com/articles/3788637",
-   "time": "2026-12-22 12:28",
-   "published_at": "2026-12-22T04:28:28+00:00",
-   "summary": "12月22日，A股早盘低开低走，三大股指盘中集体下跌，深成指、创业板跌超1%，科创综指、科创50齐跌，受到AI硬件等科技股调整影响。物理AI、人形机器人等概念股你是活跃，此前OpenAI首次把机器人控制列为通用大模型的核心能力。网络安全、量子技术、文化传媒等陷入调整。算力硬件、芯片半导体等走势较弱。 港股走势分化，恒指早盘震荡上涨，恒科指低开低走，盘中跌超1%，权重科网股多数下跌，快手、阿里、京东",
-   "comment": "",
-   "score": 63,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
-   "link": "https://wallstreetcn.com/articles/3788606",
-   "time": "2026-12-22 08:53",
-   "published_at": "2026-12-22T00:53:25+00:00",
-   "summary": "GPT-Ada一夜杀麻！芯片、机器人、游戏全被攻陷了。 当地时间12月21日，OpenAI正式推出名为Voyager的计划，向经审查批准的企业和研究机构， 提供其未公开发布模型的有限邀请制预览，其中包括新一代前沿模型 GPT-Ada。 在OpenAI同步披露的报告与案例中，GPT-Ada展现出了令人胆寒的“降维打击”能力： 算力与芯片优化 ： 它能直接重写底层计算内核， 将国内开源模型Kimi的硬",
-   "comment": "",
-   "score": 62,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face",
-   "link": "https://wallstreetcn.com/articles/3788620",
-   "time": "2026-12-22 05:38",
-   "published_at": "2026-12-21T21:38:59+00:00",
-   "summary": "包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并 要求在发现违反反垄断法的情况下阻止该交易。 12月21日，据参议员办公室发布的新闻稿， 联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。 他们在信中警告称， 英伟达若收购这一开源人工智能核心平台，将掌",
-   "comment": "",
-   "score": 61,
    "cached": true
   },
   {
@@ -424,18 +442,6 @@
    "cached": true
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
-   "link": "https://wallstreetcn.com/articles/3788619",
-   "time": "2026-12-22 06:00",
-   "published_at": "2026-12-21T22:00:55+00:00",
-   "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌",
-   "comment": "",
-   "score": 50,
-   "cached": true
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
@@ -469,18 +475,6 @@
    "summary": "arXiv:2612.31027v1 Announce Type: new Abstract: Property Graphs (PGs) enable flexible and evolving data modeling, but the absence of explicit schemas hinders data management. Despite recent advances, the field lacks a shared evaluation target and a standardized benchmark for reproducible evaluation. Primarily targeting GQL graph types with key-label-set typing, we introduce PG-SB, a benchmark-oriented specification of the discovery task: a fixed target language, input-relative validity conditions, and an explicit convention that selects one reference among the many valid schemas of a graph. PG-SB unifies ten heterogeneous real and synthetic datasets with systematically constructed reference schemas, a configurable perturbation framework, and a multi-metric evaluation suite, enabling controlled stress-testing across nine structural and semantic choke points. Our study reveals that no method is universally best: label-driven approaches excel on clean, fully labeled graphs but degrade sharply under missing labels and synonymy, whereas structure-aware methods remain more robust yet underperform on edge-type inference. Moreover, high F1 scores can coexist with inaccurate schemas, underlining the need for schema-level metrics. By relating failures to the conditions that cause them, PG-SB helps explain why methods fail and establishes a reproducible foundation for systematic progress in PG schema discovery.",
    "comment": "",
    "score": 43,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "东京核心房价降幅超过雷曼危机，日本楼市拐点来了？",
-   "link": "https://wallstreetcn.com/articles/3788645",
-   "time": "2026-12-22 12:00",
-   "published_at": "2026-12-22T04:00:01+00:00",
-   "summary": "东京核心城区公寓降价幅度已超越2008年雷曼危机时期，成为日本楼市进入新一轮调整周期的最明确信号。随着日本央行将利率推至31年来最高点，低利率时代的终结正在重新定价核心资产。 据房地产研究机构Tokyo Kantei 12月21日发布的数据， 11月东京都心六区二手公寓挂牌价的平均降价幅度扩大至8.5%，超过2008年12月雷曼危机时期的8.1%，创2005年有可比记录以来的历史新高。 同期，近6",
-   "comment": "",
-   "score": 39,
    "cached": true
   },
   {
