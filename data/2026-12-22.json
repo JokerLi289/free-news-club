@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-22 12:15",
- "raw_total": 280,
+ "generated_at": "2026-12-22 13:15",
+ "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -14,8 +14,8 @@
   "Data Engineering Weekly": "ok",
   "Hugging Face": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "ok",
-  "arXiv cs.DB": "ok"
+  "arXiv cs.LG": "cached",
+  "arXiv cs.DB": "cached"
  },
  "items": [
   {
@@ -30,59 +30,15 @@
    "score": 84
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
-   "link": "https://arxiv.org/abs/2612.29495",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29495v1 Announce Type: new Abstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking substantial variation in per-query compute requirements. We therefore study a novel problem of query-adaptive TTS routing: given a weak-to-strong LLM pool and a target average compute budget, the goal is to adaptively select the model, scaling strategy, and realized TTS graph for each query. This is challenging because non-Euclidean TTS graphs are difficult to predict directly, informative configuration signals remain unclear, and global compute must be allocated adaptively across queries. To address these challenges, our pilot experiments reveal three insights: (1) TTS graphs should adapt to runtime response quality; (2) per-action success probabilities provide a stable learning target; and (3) low-cost probe responses and verifier feedback improve routing reliability. Based on these insights, we propose TTS-Route, combining a budget-aware TTS-Router for per-action success estimation and Lagrangian action selection with a training-free TTS-Planner that constructs TTS graphs on the fly using verifier feedback. Experiments on three datasets show that TTS-Route achieves the strongest performance--cost trade-off among strong baselines and generalizes to monetary budgets and out-of-distribution queries.",
-   "comment": "",
-   "score": 68
-  },
-  {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股三大股指早盘小幅下跌，科创50跌0.5%，机器人再度拉升，算力硬件下跌，恒科指走低，科网股回落",
+   "title": "A股三大股指早盘齐跌，双创指数均跌超1.8%，机器人逆势活跃，算力硬件下跌，恒科指跌1%，科网股回落",
    "link": "https://wallstreetcn.com/articles/3788637",
-   "time": "2026-12-22 10:24",
-   "published_at": "2026-12-22T02:24:56+00:00",
-   "summary": "12月22日，A股早盘震荡整理，三大股指低开后盘初一度翻红，随后温和下跌，科创50冲高回落，物理AI、人形机器人等概念股再度拉升，此前OpenAI首次把机器人控制列为通用大模型的核心能力。网络安全、量子数、文化传媒等陷入调整。算力硬件、芯片半导体等走势较弱。 港股走势分化，恒指早盘震荡上涨，恒科指低开低走，权重科网股多数下跌，光模块、光纤、半导体等科技股集体走低。债市方面，国债期货震荡盘整，仅30",
+   "time": "2026-12-22 12:28",
+   "published_at": "2026-12-22T04:28:28+00:00",
+   "summary": "12月22日，A股早盘低开低走，三大股指盘中集体下跌，深成指、创业板跌超1%，科创综指、科创50齐跌，受到AI硬件等科技股调整影响。物理AI、人形机器人等概念股你是活跃，此前OpenAI首次把机器人控制列为通用大模型的核心能力。网络安全、量子技术、文化传媒等陷入调整。算力硬件、芯片半导体等走势较弱。 港股走势分化，恒指早盘震荡上涨，恒科指低开低走，盘中跌超1%，权重科网股多数下跌，快手、阿里、京东",
    "comment": "",
-   "score": 66
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Neuro-Relational Programs: Unifying Queries and Neural Computation over Structured Data",
-   "link": "https://arxiv.org/abs/2606.11946",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2606.11946v3 Announce Type: replace Abstract: The conventional approach to deep learning over relational databases applies neural models, such as Graph Neural Networks (GNNs), to a graph representation of the database. Recent approaches instead operate on databases directly, associating tuples with embeddings and extending query mechanisms to jointly process embeddings and relational content. Inspired by these developments, we introduce Neuro-Relational Programs (NRPs), a declarative query language for relational databases whose facts carry numeric vector embeddings. NRPs extend Datalog-style rules with operations that combine, aggregate, and transform embeddings, thereby interleaving relational reasoning and learnable neural components within a single formalism. This yields a general approach to neural computation over relational data: an NRP can be read both as a query plan with trainable components and as a neural architecture with relational structure built in. Natural syntactic fragments of NRPs recover existing architectures and query formalisms. Zero-ary NRPs correspond to non-adaptive query algorithms; monadic NRPs generalize GNN-style message passing and precisely capture Deep Homomorphism Networks, a connection that we extend to frontier-guarded NRPs over databases with row-ids. We characterize the expressive power of unrestricted NRPs with ReLU-FFN transformations by FOCQ, an extension of first-order logic with counting interpreted over real-weighted structures, yielding a precise connection with uniform TC$^0$ over ordered databases. Together, these results establish NRPs as a broad declarative framework for querying and neural computation over relational data.",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "From Search Knobs to Workload Depth: Workload-Calibrated ANNS Evaluation for Cross-Modal Retrieval",
-   "link": "https://arxiv.org/abs/2612.30078",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.30078v1 Announce Type: new Abstract: Approximate Nearest Neighbor Search (ANNS) benchmarks commonly compare indexes at fixed small retrieval depths such as K=10 or K=100. This convention can misrepresent cross-modal candidate generation, where the first-stage index must retrieve a candidate pool large enough to include task positives for a downstream reranker. We show that this depth is a workload property rather than a benchmark constant: on image-text workloads, the exact embedding depth needed for semantic coverage can range from hundreds to hundreds of thousands of candidates. We present a workload-calibrated experimental analysis of ANNS indexes in this large-K regime. We distinguish semantic coverage depth, which measures how deep exact embedding search must retrieve to include task positives at a target coverage level, from reranker-effective depths, which identify representative measured depths with near-optimal downstream utility. Using these depths, we re-evaluate representative raw-distance graph, out-of-distribution (OOD)-specialized graph, graph-quantization hybrid, partition-based, and scan-like methods under both KNN-Recall@K and task-level Target-Hit@K. Our results show that ANNS leaderboards are depth-dependent. Graph-quantization hybrids such as SymphonyQG are strong at shallow and moderate depths, but workload-calibrated depths expose different winners depending on the dataset, depth, and accuracy objective. Representative latency breakdowns explain this shift: raw graph search increasingly exposes frontier and visited-state costs, compressed graph search reduces scoring cost while retaining traversal overhead, and partition-based methods can benefit from contiguous scoring over selected partitions. These findings support depth-aware ANNS evaluation: measure semantic coverage and reranker utility, specify the accuracy objective, and compare routing and scoring implementations at the resulting depths.",
-   "comment": "",
-   "score": 63
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
-   "link": "https://arxiv.org/abs/2612.29491",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29491v1 Announce Type: new Abstract: Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capabilities. On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT; its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively. These results establish corpus-first trajectory construction as a practical complement to environment-first synthesis for training long-horizon agents.",
-   "comment": "",
-   "score": 59
+   "score": 62
   },
   {
    "group": "快讯",
@@ -107,50 +63,6 @@
    "score": 54
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
-   "link": "https://arxiv.org/abs/2612.10198",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.10198v2 Announce Type: replace Abstract: Semantic AISQL queries are increasingly used to analyze mltimodal data at scale by combining relational operators with semantic operators, in which semantic operators send requests to large language model (LLM) endpoints. As a result, in semantic queries, model inference dominate the execution cost, especially when a plan repeats requests or evaluates inputs that later operators discard. We present SWAN-AISQL, a query engine built as a DuckDB extension. At planning time, the optimizer uses semijoin reduction, limit pushdown, and semantic filter pull-up to restrict inference to rows that survive relational operations. At execution time, AIMaps evaluate each semantic operator once per distinct input and share its answer across rows. For semantic joins, a factorized representation lets the engine use these shared answers to prune candidate matches before materializing joined tuples and also limiting intermediate growth after semantic filter pull-up. The engine orders predicates at runtime based on evaluation cost, learned selectivity, and the number of rows that can reuse each answer. For the requests that remain, it schedules those with common prompt prefixes to take advantage of provider-side caching. In an evaluation of six AISQL systems across five workloads from three benchmarks, SWAN-AISQL ranks among the top two for answer quality on four workloads. SWAN-AISQL achieves the lowest average query latency on three of the five workloads. On the remaining two, MOVIE and ECOMM, it achieves the highest answer quality and ranks second in average query latency. On SWANBench 2.0, speedups in average query latency range from 1.3x over BlendSQL to 6.2x over PLOP-DP. On HybridBench, SWAN-AISQL uses PLOP-DP's semantic prompt templates and matches its answer quality with 17.5% fewer requests, 22.2% lower inference cost, and 17.8% lower average query latency.",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
-   "link": "https://arxiv.org/abs/2612.29482",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29482v1 Announce Type: new Abstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across different layers of the architecture, thereby transforming a deterministic downscaling architecture into an ensemble generator. Ensemble members are obtained from independent forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore, the architecture scales naturally with model size and supports multivariable extensions, providing a computationally efficient and extensible framework for probabilistic precipitation downscaling.",
-   "comment": "",
-   "score": 50
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "PG-SB: Benchmarking Schema Discovery for Property Graphs",
-   "link": "https://arxiv.org/abs/2612.31027",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.31027v1 Announce Type: new Abstract: Property Graphs (PGs) enable flexible and evolving data modeling, but the absence of explicit schemas hinders data management. Despite recent advances, the field lacks a shared evaluation target and a standardized benchmark for reproducible evaluation. Primarily targeting GQL graph types with key-label-set typing, we introduce PG-SB, a benchmark-oriented specification of the discovery task: a fixed target language, input-relative validity conditions, and an explicit convention that selects one reference among the many valid schemas of a graph. PG-SB unifies ten heterogeneous real and synthetic datasets with systematically constructed reference schemas, a configurable perturbation framework, and a multi-metric evaluation suite, enabling controlled stress-testing across nine structural and semantic choke points. Our study reveals that no method is universally best: label-driven approaches excel on clean, fully labeled graphs but degrade sharply under missing labels and synonymy, whereas structure-aware methods remain more robust yet underperform on edge-type inference. Moreover, high F1 scores can coexist with inaccurate schemas, underlining the need for schema-level metrics. By relating failures to the conditions that cause them, PG-SB helps explain why methods fail and establishes a reproducible foundation for systematic progress in PG schema discovery.",
-   "comment": "",
-   "score": 49
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "东京核心房价降幅超过雷曼危机，日本楼市拐点来了？",
-   "link": "https://wallstreetcn.com/articles/3788645",
-   "time": "2026-12-22 12:00",
-   "published_at": "2026-12-22T04:00:01+00:00",
-   "summary": "东京核心城区公寓降价幅度已超越2008年雷曼危机时期，成为日本楼市进入新一轮调整周期的最明确信号。随着日本央行将利率推至31年来最高点，低利率时代的终结正在重新定价核心资产。 据房地产研究机构Tokyo Kantei 12月21日发布的数据， 11月东京都心六区二手公寓挂牌价的平均降价幅度扩大至8.5%，超过2008年12月雷曼危机时期的8.1%，创2005年有可比记录以来的历史新高。 同期，近6",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
@@ -162,37 +74,15 @@
    "score": 44
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-   "link": "https://arxiv.org/abs/2612.29452",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29452v1 Announce Type: new Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed model's final answer is correct. Across five benchmarks spanning mathematics, law, and medicine, a probe on Qwen3.5-9B's attention heads achieves a mean AUROC of 0.824 for detecting incorrect GPT answers, compared with 0.789 for the strongest baseline, the same model prompted as a judge. We next ask whether a single MLP neuron or attention head can predict final-answer errors and find individual neurons also carry a strong error signal. Predictive information is accessible even from a small neuron subset: a probe on five MLP neurons in Llama-3.1-8B-Instruct, selected on AIME, achieves 0.765 AUROC on Omni-MATH without retraining. Finally, we use Glassbox to weight answers sampled by DeepSeek-V4-Pro by their estimated probability of correctness. Glassbox can also stop sampling once the leading answer is ahead of the runner-up by a preset margin in weighted votes. This matches the 73.8% accuracy of a five-solution majority vote with just two solutions per problem on average. Code is available at https://github.com/MingyuJ666/InterpReasoning.",
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "东京核心房价降幅超过雷曼危机，日本楼市拐点来了？",
+   "link": "https://wallstreetcn.com/articles/3788645",
+   "time": "2026-12-22 12:00",
+   "published_at": "2026-12-22T04:00:01+00:00",
+   "summary": "东京核心城区公寓降价幅度已超越2008年雷曼危机时期，成为日本楼市进入新一轮调整周期的最明确信号。随着日本央行将利率推至31年来最高点，低利率时代的终结正在重新定价核心资产。 据房地产研究机构Tokyo Kantei 12月21日发布的数据， 11月东京都心六区二手公寓挂牌价的平均降价幅度扩大至8.5%，超过2008年12月雷曼危机时期的8.1%，创2005年有可比记录以来的历史新高。 同期，近6",
    "comment": "",
-   "score": 44
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
-   "link": "https://arxiv.org/abs/2612.29594",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29594v1 Announce Type: new Abstract: Observational causal discovery usually identifies an equivalence class of causal graphs rather than a unique graph. In applied settings, background or expert knowledge can further constrain uncertain edge orientations, after which sound orientation rules propagate their logical consequences. We give a query-specific certificate: the fewest closure orientations that must be contradicted before a fixed adjustment set can fail, conditional on a correct equivalence class, computed exactly by retractions without enumerating the space of knowledge states. On synthetic graphs whose generator spreads instances across radius levels by targeting the treatment's separation from the adjustment set, this breakdown radius tracks survival to corrupted knowledge at a rank correlation of 0.75 to 0.81 under three- and four-tier corruption, against at most 0.14 for structural Hamming distance to the true graph. When the query is instead drawn without targeting separation, the radius ranks survival at 0.29 and the structural proxy separation at 0.34, both well above SHD, with the radius still leading SHD by about 0.3. On published networks, with knowledge scenarios constructed by large language model elicitation, it ranks survival within fixed knowledge states, where knowledge counts are constant. We release code and benchmarks so that a breakdown radius can be reported alongside any causal estimate that relies on an adjustment set.",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "AVMS-Bench: A Dataset and Benchmark for Dispatching Autonomous EV Fleets as Mobile Storage under Lossy Telemetry",
-   "link": "https://arxiv.org/abs/2612.29570",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29570v1 Announce Type: new Abstract: Fleets of autonomous electric vehicles (AVs) could carry energy to hospitals, water facilities and shelters during distribution outages. Studying this idea needs data that couple the feeder, the road network and the fleet, and that reflect what a dispatcher actually observes when communication is degraded. We are not aware of a public dataset of this kind. This paper releases AVMS-Bench, a dataset and benchmark built on two coupled systems, an IEEE 33-bus feeder with the Sioux Falls road network and an IEEE 69-bus feeder with the Eastern Massachusetts road network. It contains 301{,}800 outage scenarios with all hidden parameters, logged trajectories with hidden-state labels for 300{,}000 training episodes and every evaluation scenario, trained baseline checkpoints and per-scenario reference results. Repair times follow a lognormal fit to 1.71 million EAGLE-I outage events. Every evaluation scenario stores its random streams, so methods are compared on common random numbers. Two tasks are defined. Task~1 asks for the hidden grid, road and repair state from lossy and delayed telemetry. Task~2 asks for a closed-loop dispatch policy that minimises the weighted energy not served. The reference results show that a recurrent filter recovers bus and link states far better than the last received report on System~1 but not the link states on System~2, that no baseline predicts remaining repair time better than assuming the outage persists, and that the learned filter needs about a quarter of the training data before its dispatch beats an optimiser on stale telemetry. A clean-room regeneration reproduces every scenario file bit for bit and the published baseline results.",
-   "comment": "",
-   "score": 44
+   "score": 41
   },
   {
    "group": "AI与数据",
@@ -490,6 +380,126 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -5
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
+   "link": "https://arxiv.org/abs/2612.29495",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2612.29495v1 Announce Type: new Abstract: Test-Time Scaling (TTS) improves large language models (LLMs) by allocating additional computation at inference time. However, existing work typically optimizes task-level compute allocation, such as using a single TTS graph across a task, overlooking substantial variation in per-query compute requirements. We therefore study a novel problem of query-adaptive TTS routing: given a weak-to-strong LLM pool and a target average compute budget, the goal is to adaptively select the model, scaling strategy, and realized TTS graph for each query. This is challenging because non-Euclidean TTS graphs are difficult to predict directly, informative configuration signals remain unclear, and global compute must be allocated adaptively across queries. To address these challenges, our pilot experiments reveal three insights: (1) TTS graphs should adapt to runtime response quality; (2) per-action success probabilities provide a stable learning target; and (3) low-cost probe responses and verifier feedback improve routing reliability. Based on these insights, we propose TTS-Route, combining a budget-aware TTS-Router for per-action success estimation and Lagrangian action selection with a training-free TTS-Planner that constructs TTS graphs on the fly using verifier feedback. Experiments on three datasets show that TTS-Route achieves the strongest performance--cost trade-off among strong baselines and generalizes to monetary budgets and out-of-distribution queries.",
+   "comment": "",
+   "score": 66,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Neuro-Relational Programs: Unifying Queries and Neural Computation over Structured Data",
+   "link": "https://arxiv.org/abs/2606.11946",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2606.11946v3 Announce Type: replace Abstract: The conventional approach to deep learning over relational databases applies neural models, such as Graph Neural Networks (GNNs), to a graph representation of the database. Recent approaches instead operate on databases directly, associating tuples with embeddings and extending query mechanisms to jointly process embeddings and relational content. Inspired by these developments, we introduce Neuro-Relational Programs (NRPs), a declarative query language for relational databases whose facts carry numeric vector embeddings. NRPs extend Datalog-style rules with operations that combine, aggregate, and transform embeddings, thereby interleaving relational reasoning and learnable neural components within a single formalism. This yields a general approach to neural computation over relational data: an NRP can be read both as a query plan with trainable components and as a neural architecture with relational structure built in. Natural syntactic fragments of NRPs recover existing architectures and query formalisms. Zero-ary NRPs correspond to non-adaptive query algorithms; monadic NRPs generalize GNN-style message passing and precisely capture Deep Homomorphism Networks, a connection that we extend to frontier-guarded NRPs over databases with row-ids. We characterize the expressive power of unrestricted NRPs with ReLU-FFN transformations by FOCQ, an extension of first-order logic with counting interpreted over real-weighted structures, yielding a precise connection with uniform TC$^0$ over ordered databases. Together, these results establish NRPs as a broad declarative framework for querying and neural computation over relational data.",
+   "comment": "",
+   "score": 66,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Web2LongTraj: Scaling Long-Horizon Agent Trajectories from Natural Web Corpora for Mid-Training",
+   "link": "https://arxiv.org/abs/2612.29491",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2612.29491v1 Announce Type: new Abstract: Long-horizon agent trajectories are expensive to obtain because most existing pipelines synthesize them in manually engineered executable environments. We present Web2LongTraj, a corpus-first pipeline that mines natural web corpora for real multi-step problem-solving records and compiles them into source-grounded agent trajectories, with actions and outcomes constrained by the source and observations audited for machine-output form. Screening 317 million web records, Web2LongTraj first yields 1.15 million audited trajectories. We then propose two operators that expand short trajectories into long-horizon supervision along two axes: within-task dependency distance and multi-task composition. AnchorStretch extends dependency distances within a trajectory: it first identifies an early premise and a later step that depends on it, then inserts topically similar audited episodes between them. ArtifactStitch composes multi-task sessions by walking a graph that connects trajectories through shared artifacts and compatible working contexts. By expanding the 1.90B-token audited pool, the two operators generate 10.6B long-horizon trajectory tokens, more than a fivefold expansion without building new task environments. Mid-training Olmo-3-7B and Olmo-3-32B on Web2LongTraj yields consistent gains over equal-budget baselines on tool calling, multi-step interaction, long-horizon memory, and coding benchmarks under both Instruct and Think post-training recipes, while preserving general capabilities. On Olmo-3-7B, the full Web2LongTraj recipe improves all eight benchmarks by an average of 4.7 points under Instruct SFT and 9.9 points under Think SFT; its five-benchmark general-capability mean also increases by 0.4 and 3.3 points, respectively. These results establish corpus-first trajectory construction as a practical complement to environment-first synthesis for training long-horizon agents.",
+   "comment": "",
+   "score": 55,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "From Search Knobs to Workload Depth: Workload-Calibrated ANNS Evaluation for Cross-Modal Retrieval",
+   "link": "https://arxiv.org/abs/2612.30078",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2612.30078v1 Announce Type: new Abstract: Approximate Nearest Neighbor Search (ANNS) benchmarks commonly compare indexes at fixed small retrieval depths such as K=10 or K=100. This convention can misrepresent cross-modal candidate generation, where the first-stage index must retrieve a candidate pool large enough to include task positives for a downstream reranker. We show that this depth is a workload property rather than a benchmark constant: on image-text workloads, the exact embedding depth needed for semantic coverage can range from hundreds to hundreds of thousands of candidates. We present a workload-calibrated experimental analysis of ANNS indexes in this large-K regime. We distinguish semantic coverage depth, which measures how deep exact embedding search must retrieve to include task positives at a target coverage level, from reranker-effective depths, which identify representative measured depths with near-optimal downstream utility. Using these depths, we re-evaluate representative raw-distance graph, out-of-distribution (OOD)-specialized graph, graph-quantization hybrid, partition-based, and scan-like methods under both KNN-Recall@K and task-level Target-Hit@K. Our results show that ANNS leaderboards are depth-dependent. Graph-quantization hybrids such as SymphonyQG are strong at shallow and moderate depths, but workload-calibrated depths expose different winners depending on the dataset, depth, and accuracy objective. Representative latency breakdowns explain this shift: raw graph search increasingly exposes frontier and visited-state costs, compressed graph search reduces scoring cost while retaining traversal overhead, and partition-based methods can benefit from contiguous scoring over selected partitions. These findings support depth-aware ANNS evaluation: measure semantic coverage and reranker utility, specify the accuracy objective, and compare routing and scoring implementations at the resulting depths.",
+   "comment": "",
+   "score": 55,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "SWAN-AISQL: Relational Techniques for Efficient Semantic Query Execution",
+   "link": "https://arxiv.org/abs/2612.10198",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2612.10198v2 Announce Type: replace Abstract: Semantic AISQL queries are increasingly used to analyze mltimodal data at scale by combining relational operators with semantic operators, in which semantic operators send requests to large language model (LLM) endpoints. As a result, in semantic queries, model inference dominate the execution cost, especially when a plan repeats requests or evaluates inputs that later operators discard. We present SWAN-AISQL, a query engine built as a DuckDB extension. At planning time, the optimizer uses semijoin reduction, limit pushdown, and semantic filter pull-up to restrict inference to rows that survive relational operations. At execution time, AIMaps evaluate each semantic operator once per distinct input and share its answer across rows. For semantic joins, a factorized representation lets the engine use these shared answers to prune candidate matches before materializing joined tuples and also limiting intermediate growth after semantic filter pull-up. The engine orders predicates at runtime based on evaluation cost, learned selectivity, and the number of rows that can reuse each answer. For the requests that remain, it schedules those with common prompt prefixes to take advantage of provider-side caching. In an evaluation of six AISQL systems across five workloads from three benchmarks, SWAN-AISQL ranks among the top two for answer quality on four workloads. SWAN-AISQL achieves the lowest average query latency on three of the five workloads. On the remaining two, MOVIE and ECOMM, it achieves the highest answer quality and ranks second in average query latency. On SWANBench 2.0, speedups in average query latency range from 1.3x over BlendSQL to 6.2x over PLOP-DP. On HybridBench, SWAN-AISQL uses PLOP-DP's semantic prompt templates and matches its answer quality with 17.5% fewer requests, 22.2% lower inference cost, and 17.8% lower average query latency.",
+   "comment": "",
+   "score": 54,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
+   "link": "https://arxiv.org/abs/2612.29482",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2612.29482v1 Announce Type: new Abstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across different layers of the architecture, thereby transforming a deterministic downscaling architecture into an ensemble generator. Ensemble members are obtained from independent forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore, the architecture scales naturally with model size and supports multivariable extensions, providing a computationally efficient and extensible framework for probabilistic precipitation downscaling.",
+   "comment": "",
+   "score": 44,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "PG-SB: Benchmarking Schema Discovery for Property Graphs",
+   "link": "https://arxiv.org/abs/2612.31027",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2612.31027v1 Announce Type: new Abstract: Property Graphs (PGs) enable flexible and evolving data modeling, but the absence of explicit schemas hinders data management. Despite recent advances, the field lacks a shared evaluation target and a standardized benchmark for reproducible evaluation. Primarily targeting GQL graph types with key-label-set typing, we introduce PG-SB, a benchmark-oriented specification of the discovery task: a fixed target language, input-relative validity conditions, and an explicit convention that selects one reference among the many valid schemas of a graph. PG-SB unifies ten heterogeneous real and synthetic datasets with systematically constructed reference schemas, a configurable perturbation framework, and a multi-metric evaluation suite, enabling controlled stress-testing across nine structural and semantic choke points. Our study reveals that no method is universally best: label-driven approaches excel on clean, fully labeled graphs but degrade sharply under missing labels and synonymy, whereas structure-aware methods remain more robust yet underperform on edge-type inference. Moreover, high F1 scores can coexist with inaccurate schemas, underlining the need for schema-level metrics. By relating failures to the conditions that cause them, PG-SB helps explain why methods fail and establishes a reproducible foundation for systematic progress in PG schema discovery.",
+   "comment": "",
+   "score": 43,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
+   "link": "https://arxiv.org/abs/2612.29594",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2612.29594v1 Announce Type: new Abstract: Observational causal discovery usually identifies an equivalence class of causal graphs rather than a unique graph. In applied settings, background or expert knowledge can further constrain uncertain edge orientations, after which sound orientation rules propagate their logical consequences. We give a query-specific certificate: the fewest closure orientations that must be contradicted before a fixed adjustment set can fail, conditional on a correct equivalence class, computed exactly by retractions without enumerating the space of knowledge states. On synthetic graphs whose generator spreads instances across radius levels by targeting the treatment's separation from the adjustment set, this breakdown radius tracks survival to corrupted knowledge at a rank correlation of 0.75 to 0.81 under three- and four-tier corruption, against at most 0.14 for structural Hamming distance to the true graph. When the query is instead drawn without targeting separation, the radius ranks survival at 0.29 and the structural proxy separation at 0.34, both well above SHD, with the radius still leading SHD by about 0.3. On published networks, with knowledge scenarios constructed by large language model elicitation, it ranks survival within fixed knowledge states, where knowledge counts are constant. We release code and benchmarks so that a breakdown radius can be reported alongside any causal estimate that relies on an adjustment set.",
+   "comment": "",
+   "score": 42,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
+   "link": "https://arxiv.org/abs/2612.29452",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2612.29452v1 Announce Type: new Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed model's final answer is correct. Across five benchmarks spanning mathematics, law, and medicine, a probe on Qwen3.5-9B's attention heads achieves a mean AUROC of 0.824 for detecting incorrect GPT answers, compared with 0.789 for the strongest baseline, the same model prompted as a judge. We next ask whether a single MLP neuron or attention head can predict final-answer errors and find individual neurons also carry a strong error signal. Predictive information is accessible even from a small neuron subset: a probe on five MLP neurons in Llama-3.1-8B-Instruct, selected on AIME, achieves 0.765 AUROC on Omni-MATH without retraining. Finally, we use Glassbox to weight answers sampled by DeepSeek-V4-Pro by their estimated probability of correctness. Glassbox can also stop sampling once the leading answer is ahead of the runner-up by a preset margin in weighted votes. This matches the 73.8% accuracy of a five-solution majority vote with just two solutions per problem on average. Code is available at https://github.com/MingyuJ666/InterpReasoning.",
+   "comment": "",
+   "score": 33,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "AVMS-Bench: A Dataset and Benchmark for Dispatching Autonomous EV Fleets as Mobile Storage under Lossy Telemetry",
+   "link": "https://arxiv.org/abs/2612.29570",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2612.29570v1 Announce Type: new Abstract: Fleets of autonomous electric vehicles (AVs) could carry energy to hospitals, water facilities and shelters during distribution outages. Studying this idea needs data that couple the feeder, the road network and the fleet, and that reflect what a dispatcher actually observes when communication is degraded. We are not aware of a public dataset of this kind. This paper releases AVMS-Bench, a dataset and benchmark built on two coupled systems, an IEEE 33-bus feeder with the Sioux Falls road network and an IEEE 69-bus feeder with the Eastern Massachusetts road network. It contains 301{,}800 outage scenarios with all hidden parameters, logged trajectories with hidden-state labels for 300{,}000 training episodes and every evaluation scenario, trained baseline checkpoints and per-scenario reference results. Repair times follow a lognormal fit to 1.71 million EAGLE-I outage events. Every evaluation scenario stores its random streams, so methods are compared on common random numbers. Two tasks are defined. Task~1 asks for the hidden grid, road and repair state from lossy and delayed telemetry. Task~2 asks for a closed-loop dispatch policy that minimises the weighted energy not served. The reference results show that a recurrent filter recovers bus and link states far better than the last received report on System~1 but not the link states on System~2, that no baseline predicts remaining repair time better than assuming the outage persists, and that the learned filter needs about a quarter of the training data before its dispatch beats an optimiser on stale telemetry. A clean-room regeneration reproduces every scenario file bit for bit and the published baseline results.",
+   "comment": "",
+   "score": 32,
+   "cached": true
   }
  ]
 }
