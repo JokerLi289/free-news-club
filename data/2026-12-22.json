@@ -1,9 +1,9 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-22 13:15",
- "raw_total": 235,
+ "generated_at": "2026-12-22 14:22",
+ "raw_total": 205,
  "source_status": {
-  "华尔街见闻": "ok",
+  "华尔街见闻": "cached",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
@@ -18,72 +18,6 @@
   "arXiv cs.DB": "cached"
  },
  "items": [
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月22日",
-   "link": "https://wallstreetcn.com/articles/3788624",
-   "time": "2026-12-22 07:12",
-   "published_at": "2026-12-21T23:12:23+00:00",
-   "summary": "华见早安之声 市场概述 周一全球股市在年末缩短交易周开局普遍走强，AI交易回暖叠加以往年末季节性预期共同提振风险偏好，美股三大指数连续第四个交易日收高 ，欧洲与亚太市场同步上扬；但美联储加息预期与美国国债收益率升至5%上方，继续压制金银等无息资产，美元指数在连涨八周后小幅回落，国际油价则在中东局势升温推动下一路走高。市场目光转向本周稍晚公布的美国PCE通胀与三季度GDP数据，以判断后续加息路径。 ",
-   "comment": "",
-   "score": 84
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指早盘齐跌，双创指数均跌超1.8%，机器人逆势活跃，算力硬件下跌，恒科指跌1%，科网股回落",
-   "link": "https://wallstreetcn.com/articles/3788637",
-   "time": "2026-12-22 12:28",
-   "published_at": "2026-12-22T04:28:28+00:00",
-   "summary": "12月22日，A股早盘低开低走，三大股指盘中集体下跌，深成指、创业板跌超1%，科创综指、科创50齐跌，受到AI硬件等科技股调整影响。物理AI、人形机器人等概念股你是活跃，此前OpenAI首次把机器人控制列为通用大模型的核心能力。网络安全、量子技术、文化传媒等陷入调整。算力硬件、芯片半导体等走势较弱。 港股走势分化，恒指早盘震荡上涨，恒科指低开低走，盘中跌超1%，权重科网股多数下跌，快手、阿里、京东",
-   "comment": "",
-   "score": 62
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
-   "link": "https://wallstreetcn.com/articles/3788606",
-   "time": "2026-12-22 08:53",
-   "published_at": "2026-12-22T00:53:25+00:00",
-   "summary": "GPT-Ada一夜杀麻！芯片、机器人、游戏全被攻陷了。 当地时间12月21日，OpenAI正式推出名为Voyager的计划，向经审查批准的企业和研究机构， 提供其未公开发布模型的有限邀请制预览，其中包括新一代前沿模型 GPT-Ada。 在OpenAI同步披露的报告与案例中，GPT-Ada展现出了令人胆寒的“降维打击”能力： 算力与芯片优化 ： 它能直接重写底层计算内核， 将国内开源模型Kimi的硬",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face",
-   "link": "https://wallstreetcn.com/articles/3788620",
-   "time": "2026-12-22 05:38",
-   "published_at": "2026-12-21T21:38:59+00:00",
-   "summary": "包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并 要求在发现违反反垄断法的情况下阻止该交易。 12月21日，据参议员办公室发布的新闻稿， 联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。 他们在信中警告称， 英伟达若收购这一开源人工智能核心平台，将掌",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
-   "link": "https://wallstreetcn.com/articles/3788619",
-   "time": "2026-12-22 06:00",
-   "published_at": "2026-12-21T22:00:55+00:00",
-   "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "东京核心房价降幅超过雷曼危机，日本楼市拐点来了？",
-   "link": "https://wallstreetcn.com/articles/3788645",
-   "time": "2026-12-22 12:00",
-   "published_at": "2026-12-22T04:00:01+00:00",
-   "summary": "东京核心城区公寓降价幅度已超越2008年雷曼危机时期，成为日本楼市进入新一轮调整周期的最明确信号。随着日本央行将利率推至31年来最高点，低利率时代的终结正在重新定价核心资产。 据房地产研究机构Tokyo Kantei 12月21日发布的数据， 11月东京都心六区二手公寓挂牌价的平均降价幅度扩大至8.5%，超过2008年12月雷曼危机时期的8.1%，创2005年有可比记录以来的历史新高。 同期，近6",
-   "comment": "",
-   "score": 41
-  },
   {
    "group": "AI与数据",
    "source": "Latent Space",
@@ -382,6 +316,18 @@
    "score": -5
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月22日",
+   "link": "https://wallstreetcn.com/articles/3788624",
+   "time": "2026-12-22 07:12",
+   "published_at": "2026-12-21T23:12:23+00:00",
+   "summary": "华见早安之声 市场概述 周一全球股市在年末缩短交易周开局普遍走强，AI交易回暖叠加以往年末季节性预期共同提振风险偏好，美股三大指数连续第四个交易日收高 ，欧洲与亚太市场同步上扬；但美联储加息预期与美国国债收益率升至5%上方，继续压制金银等无息资产，美元指数在连涨八周后小幅回落，国际油价则在中东局势升温推动下一路走高。市场目光转向本周稍晚公布的美国PCE通胀与三季度GDP数据，以判断后续加息路径。 ",
+   "comment": "",
+   "score": 94,
+   "cached": true
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "TTS-Route: Query-Adaptive Test-Time Scaling Graphs on the Fly",
@@ -403,6 +349,42 @@
    "summary": "arXiv:2606.11946v3 Announce Type: replace Abstract: The conventional approach to deep learning over relational databases applies neural models, such as Graph Neural Networks (GNNs), to a graph representation of the database. Recent approaches instead operate on databases directly, associating tuples with embeddings and extending query mechanisms to jointly process embeddings and relational content. Inspired by these developments, we introduce Neuro-Relational Programs (NRPs), a declarative query language for relational databases whose facts carry numeric vector embeddings. NRPs extend Datalog-style rules with operations that combine, aggregate, and transform embeddings, thereby interleaving relational reasoning and learnable neural components within a single formalism. This yields a general approach to neural computation over relational data: an NRP can be read both as a query plan with trainable components and as a neural architecture with relational structure built in. Natural syntactic fragments of NRPs recover existing architectures and query formalisms. Zero-ary NRPs correspond to non-adaptive query algorithms; monadic NRPs generalize GNN-style message passing and precisely capture Deep Homomorphism Networks, a connection that we extend to frontier-guarded NRPs over databases with row-ids. We characterize the expressive power of unrestricted NRPs with ReLU-FFN transformations by FOCQ, an extension of first-order logic with counting interpreted over real-weighted structures, yielding a precise connection with uniform TC$^0$ over ordered databases. Together, these results establish NRPs as a broad declarative framework for querying and neural computation over relational data.",
    "comment": "",
    "score": 66,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指早盘齐跌，双创指数均跌超1.8%，机器人逆势活跃，算力硬件下跌，恒科指跌1%，科网股回落",
+   "link": "https://wallstreetcn.com/articles/3788637",
+   "time": "2026-12-22 12:28",
+   "published_at": "2026-12-22T04:28:28+00:00",
+   "summary": "12月22日，A股早盘低开低走，三大股指盘中集体下跌，深成指、创业板跌超1%，科创综指、科创50齐跌，受到AI硬件等科技股调整影响。物理AI、人形机器人等概念股你是活跃，此前OpenAI首次把机器人控制列为通用大模型的核心能力。网络安全、量子技术、文化传媒等陷入调整。算力硬件、芯片半导体等走势较弱。 港股走势分化，恒指早盘震荡上涨，恒科指低开低走，盘中跌超1%，权重科网股多数下跌，快手、阿里、京东",
+   "comment": "",
+   "score": 63,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "首次把机器人控制变成通用能力！OpenAI亮出最强模型GPT-Ada，却要锁进“VIP房间”",
+   "link": "https://wallstreetcn.com/articles/3788606",
+   "time": "2026-12-22 08:53",
+   "published_at": "2026-12-22T00:53:25+00:00",
+   "summary": "GPT-Ada一夜杀麻！芯片、机器人、游戏全被攻陷了。 当地时间12月21日，OpenAI正式推出名为Voyager的计划，向经审查批准的企业和研究机构， 提供其未公开发布模型的有限邀请制预览，其中包括新一代前沿模型 GPT-Ada。 在OpenAI同步披露的报告与案例中，GPT-Ada展现出了令人胆寒的“降维打击”能力： 算力与芯片优化 ： 它能直接重写底层计算内核， 将国内开源模型Kimi的硬",
+   "comment": "",
+   "score": 62,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "民主党称AI监管将成下届国会优先议题，舒默、沃伦要求严审英伟达收购Hugging Face",
+   "link": "https://wallstreetcn.com/articles/3788620",
+   "time": "2026-12-22 05:38",
+   "published_at": "2026-12-21T21:38:59+00:00",
+   "summary": "包括查克·舒默和伊丽莎白·沃伦在内的四位美国民主党参议员联名致信美国司法部，敦促其对英伟达收购Hugging Face的交易展开严格审查，并 要求在发现违反反垄断法的情况下阻止该交易。 12月21日，据参议员办公室发布的新闻稿， 联名致信的四位议员包括伊丽莎白·沃伦、即将出任参议院多数党领袖的查克·舒默、玛丽亚·坎特韦尔和亚当·希夫。 他们在信中警告称， 英伟达若收购这一开源人工智能核心平台，将掌",
+   "comment": "",
+   "score": 61,
    "cached": true
   },
   {
@@ -442,6 +424,18 @@
    "cached": true
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "Anthropic发布Claude 5.6系列模型：多项测试超越GPT-6.3，定价不变，进军3D设计与制造",
+   "link": "https://wallstreetcn.com/articles/3788619",
+   "time": "2026-12-22 06:00",
+   "published_at": "2026-12-21T22:00:55+00:00",
+   "summary": "Anthropic年末推出两款重磅AI模型，在维持上一代定价的同时，大幅提升编程和视觉推理能力，并将AI的应用场景进一步拓展至实体产品设计与制造。 美东时间12月21日周一，Anthropic正式发布Claude Opus 5.6和Claude Sonnet 5.6。据公司公布的测试结果， Opus 5.6在编程、综合智能、法律及科研等多项测试中领先于OpenAI的GPT-6.3 Astra和谷歌",
+   "comment": "",
+   "score": 50,
+   "cached": true
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "DownViT: A CRPS-Based Alternative to Generative Models for Climate Precipitation Downscaling",
@@ -451,6 +445,18 @@
    "summary": "arXiv:2612.29482v1 Announce Type: new Abstract: Generative deep learning methods have recently shown promising results in precipitation downscaling, particularly in their ability to reproduce extremes and fine-scale spatial structures. However, these methods typically require extensive hyperparameter optimization and substantial computational resources. We propose DownViT, a simple CRPS-based ensemble extension of a Vision Transformer that injects stochasticity by concatenating noise across different layers of the architecture, thereby transforming a deterministic downscaling architecture into an ensemble generator. Ensemble members are obtained from independent forward passes, avoiding the iterative inference required by methods such as diffusion models. To enhance spatial consistency, we adopt an augmented CRPS loss function combining grid-box and spectral terms through a weighting factor. Comparisons with state-of-the-art downscaling models from the CORDEX-ML-Bench show that DownViT reliably reproduces precipitation extremes, preserves spatial coherence across precipitation regimes, and achieves performance comparable to that of more complex generative approaches. Furthermore, the architecture scales naturally with model size and supports multivariable extensions, providing a computationally efficient and extensible framework for probabilistic precipitation downscaling.",
    "comment": "",
    "score": 44,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
+   "link": "https://arxiv.org/abs/2612.29594",
+   "time": "2026-12-21 13:00",
+   "published_at": "2026-12-21T05:00:00+00:00",
+   "summary": "arXiv:2612.29594v1 Announce Type: new Abstract: Observational causal discovery usually identifies an equivalence class of causal graphs rather than a unique graph. In applied settings, background or expert knowledge can further constrain uncertain edge orientations, after which sound orientation rules propagate their logical consequences. We give a query-specific certificate: the fewest closure orientations that must be contradicted before a fixed adjustment set can fail, conditional on a correct equivalence class, computed exactly by retractions without enumerating the space of knowledge states. On synthetic graphs whose generator spreads instances across radius levels by targeting the treatment's separation from the adjustment set, this breakdown radius tracks survival to corrupted knowledge at a rank correlation of 0.75 to 0.81 under three- and four-tier corruption, against at most 0.14 for structural Hamming distance to the true graph. When the query is instead drawn without targeting separation, the radius ranks survival at 0.29 and the structural proxy separation at 0.34, both well above SHD, with the radius still leading SHD by about 0.3. On published networks, with knowledge scenarios constructed by large language model elicitation, it ranks survival within fixed knowledge states, where knowledge counts are constant. We release code and benchmarks so that a breakdown radius can be reported alongside any causal estimate that relies on an adjustment set.",
+   "comment": "",
+   "score": 43,
    "cached": true
   },
   {
@@ -466,15 +472,15 @@
    "cached": true
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "A Diagnostic Radius for Knowledge-Induced Causal Effect Estimation",
-   "link": "https://arxiv.org/abs/2612.29594",
-   "time": "2026-12-21 13:00",
-   "published_at": "2026-12-21T05:00:00+00:00",
-   "summary": "arXiv:2612.29594v1 Announce Type: new Abstract: Observational causal discovery usually identifies an equivalence class of causal graphs rather than a unique graph. In applied settings, background or expert knowledge can further constrain uncertain edge orientations, after which sound orientation rules propagate their logical consequences. We give a query-specific certificate: the fewest closure orientations that must be contradicted before a fixed adjustment set can fail, conditional on a correct equivalence class, computed exactly by retractions without enumerating the space of knowledge states. On synthetic graphs whose generator spreads instances across radius levels by targeting the treatment's separation from the adjustment set, this breakdown radius tracks survival to corrupted knowledge at a rank correlation of 0.75 to 0.81 under three- and four-tier corruption, against at most 0.14 for structural Hamming distance to the true graph. When the query is instead drawn without targeting separation, the radius ranks survival at 0.29 and the structural proxy separation at 0.34, both well above SHD, with the radius still leading SHD by about 0.3. On published networks, with knowledge scenarios constructed by large language model elicitation, it ranks survival within fixed knowledge states, where knowledge counts are constant. We release code and benchmarks so that a breakdown radius can be reported alongside any causal estimate that relies on an adjustment set.",
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "东京核心房价降幅超过雷曼危机，日本楼市拐点来了？",
+   "link": "https://wallstreetcn.com/articles/3788645",
+   "time": "2026-12-22 12:00",
+   "published_at": "2026-12-22T04:00:01+00:00",
+   "summary": "东京核心城区公寓降价幅度已超越2008年雷曼危机时期，成为日本楼市进入新一轮调整周期的最明确信号。随着日本央行将利率推至31年来最高点，低利率时代的终结正在重新定价核心资产。 据房地产研究机构Tokyo Kantei 12月21日发布的数据， 11月东京都心六区二手公寓挂牌价的平均降价幅度扩大至8.5%，超过2008年12月雷曼危机时期的8.1%，创2005年有可比记录以来的历史新高。 同期，近6",
    "comment": "",
-   "score": 42,
+   "score": 39,
    "cached": true
   },
   {
@@ -486,7 +492,7 @@
    "published_at": "2026-12-21T05:00:00+00:00",
    "summary": "arXiv:2612.29452v1 Announce Type: new Abstract: Large language models (LLMs) can produce convincing reasoning traces that lead to incorrect answers. For black-box LLMs such as GPT, the internal states that may reveal such errors remain inaccessible. This raises a fundamental question: can a smaller open-weight white-box model detect an incorrect final answer by reading the reasoning traces? We introduce Glassbox, a verifier that predicts answer correctness from the internal activations of a frozen open-weight reader. A linear probe uses activations from either the reader's attention heads or its MLP neurons to predict whether the closed model's final answer is correct. Across five benchmarks spanning mathematics, law, and medicine, a probe on Qwen3.5-9B's attention heads achieves a mean AUROC of 0.824 for detecting incorrect GPT answers, compared with 0.789 for the strongest baseline, the same model prompted as a judge. We next ask whether a single MLP neuron or attention head can predict final-answer errors and find individual neurons also carry a strong error signal. Predictive information is accessible even from a small neuron subset: a probe on five MLP neurons in Llama-3.1-8B-Instruct, selected on AIME, achieves 0.765 AUROC on Omni-MATH without retraining. Finally, we use Glassbox to weight answers sampled by DeepSeek-V4-Pro by their estimated probability of correctness. Glassbox can also stop sampling once the leading answer is ahead of the runner-up by a preset margin in weighted votes. This matches the 73.8% accuracy of a five-solution majority vote with just two solutions per problem on average. Code is available at https://github.com/MingyuJ666/InterpReasoning.",
    "comment": "",
-   "score": 33,
+   "score": 32,
    "cached": true
   },
   {
