@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 18:15",
+ "generated_at": "2026-12-23 19:13",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -93,7 +93,18 @@
    "published_at": "2026-12-23T08:20:36+00:00",
    "summary": "12月23日，A股全线走低，三大股指午后进一步下跌，创业板跌超2%，科创综指、科创50均跌超2%。光刻机、光刻工厂概念股盘中活跃，煤炭、稀土、油气、银行等板块再度活跃。网络安全、生物科技、零售、农业等板块陷入调整。AI硬件股、芯片半导体等科技股仍然承压，PCB、光模块、光通信等概念股普遍下挫，中际旭创跌至年内新低，隔夜美股芯片股大跌。 今日两只宽基ETF现爆量成交，沪深300ETF易方达全天成交1",
    "comment": "",
-   "score": 59
+   "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "明年拟狂买2500亿美元芯片！SpaceX成英伟达最大客户，撑起后者三分之一预期营收",
+   "link": "https://wallstreetcn.com/articles/3788762",
+   "time": "2026-12-23 19:06",
+   "published_at": "2026-12-23T11:06:30+00:00",
+   "summary": "AI算力需求持续增长，马斯克与黄仁勋之间的商业联系也进一步加深。 据《纽约时报》12月23日报道， SpaceX预计明年将采购约2500亿美元英伟达芯片，相当于英伟达预计7000亿美元销售额的约36%。据报道援引知情人士透露，英伟达向SpaceX提供芯片及其他产品折扣，并在部分情况下给予优先采购待遇。 消息后，英伟达美股盘前短线拉升，现涨超1%。 两家公司的合作与马斯克和黄仁勋的私人关系密切相关。",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -105,17 +116,6 @@
    "summary": "OpenAI周一在公司博客中宣布启动一项名为Voyager的新计划，向挑选出来的客户付费开放其最新、也是最先进的模型GPT-Ada。按照计划设定，这些客户可以比其他人更早接触到OpenAI尚未公开的能力。 据The Information报道，头部AI实验室正逐步放弃公开发布最先进模型，转而采用受限访问模式。早期测试者反馈，GPT-Ada在芯片设计及优化现有模型在芯片上的运行性能方面进展显著。第三",
    "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "存储芯片抢货战升级！三星、SK海力士将长协延长至7年，订单锁定2033年",
-   "link": "https://wallstreetcn.com/articles/3788760",
-   "time": "2026-12-23 17:39",
-   "published_at": "2026-12-23T09:39:04+00:00",
-   "summary": "AI热潮持续推高存储芯片需求，全球头部科技企业争抢长期供应的势头愈发强劲。 12月23日，据《首尔经济日报》报道， 三星电子与SK海力士近期应科技客户要求，开始签订七年期存储芯片LTA，或将现有五年期合约续期两年。 据报道援引一名业内人士，部分客户已通过年度续约条款，将原有协议延长至七年。 美光科技也出现类似变化。该公司在12月18日向美国证券交易委员会（SEC）提交的2027财年第一季度报告中，",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "快讯",
@@ -151,6 +151,17 @@
    "score": 43
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "存储芯片抢货战升级！三星、SK海力士将长协延长至7年，订单锁定2033年",
+   "link": "https://wallstreetcn.com/articles/3788760",
+   "time": "2026-12-23 17:39",
+   "published_at": "2026-12-23T09:39:04+00:00",
+   "summary": "AI热潮持续推高存储芯片需求，全球头部科技企业争抢长期供应的势头愈发强劲。 12月23日，据《首尔经济日报》报道， 三星电子与SK海力士近期应科技客户要求，开始签订七年期存储芯片LTA，或将现有五年期合约续期两年。 据报道援引一名业内人士，部分客户已通过年度续约条款，将原有协议延长至七年。 美光科技也出现类似变化。该公司在12月18日向美国证券交易委员会（SEC）提交的2027财年第一季度报告中，",
+   "comment": "",
+   "score": 42
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
@@ -182,17 +193,6 @@
    "summary": "arXiv:2612.35577v1 Announce Type: new Abstract: Coherent X-ray diffraction imaging techniques map strain inside crystals with nanometer spatial resolution, but analyses rely on expert-guided non-convex phase retrieval procedures, where each dataset requires careful tuning of algorithm chains and candidate solutions. Here we show that training supplies judgement to language-model agents, reaching expert results via skills, robust procedures distilled from supervised analyses. Trained at the ESRF beamline ID01, an agent reconstructs complete coherent diffraction imaging datasets, where the expert's own sequence of algorithms without per-scan decisions solved only a quarter of the strained scans. A fresh agent given only the skills repeated the analysis from scratch and, on the scans it solved, matched the expert's fine-tuned results nearly as closely as the trained agent, with 14.6 GPU-hours against 112 for the whole training analysis. The agent now runs for the beamline's users, and their feedback extends its skills.",
    "comment": "",
    "score": 40
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普称仍在考虑是否否决芯片法案，纳指期货快速拉升转涨，稀土板块盘前普涨，美元小幅走高，油价结束五连涨",
-   "link": "https://wallstreetcn.com/articles/3788746",
-   "time": "2026-12-23 16:00",
-   "published_at": "2026-12-23T08:00:07+00:00",
-   "summary": "特朗普称仍在考虑否决芯片法案，纳指期货快速拉升转涨；亚洲股市周三普遍走低，芯片股首当其冲。 12月22日（周二）， 特朗普在佛罗里达海湖庄园对媒体说 ：“我们会看看。我们正在看，我刚拿到。”据《华尔街日报》当天刊出的采访，他对这份法案表达了保留意见：“芯片法案还有另一个问题，那可能把股价压得很低，对我们不利，因为我们自己在造芯片。” 纳斯达克100指数期货快速拉升，现涨0.07%。日经225指数收",
-   "comment": "",
-   "score": 38
   },
   {
    "group": "AI与数据",
