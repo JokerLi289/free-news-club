@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 21:14",
+ "generated_at": "2026-12-23 22:15",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -87,17 +87,6 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "“圣诞老人，请赐予2%通胀，还有8000点标普”：华尔街最乐观2027许愿单出炉，但美联储可不发礼物",
-   "link": "https://wallstreetcn.com/articles/3788770",
-   "time": "2026-12-23 20:58",
-   "published_at": "2026-12-23T12:58:51+00:00",
-   "summary": "Raymond James首席投资官Larry Adam给出了华尔街对2027年最乐观、也最自我矛盾的期待： 通胀回到2%，标普500站上8000点，房贷利率回到6%附近，而美联储同时维持低利率。 但按照美联储自己的预测，这几个愿望彼此冲突；如果通胀真能压回2%，政策利率大概率还要上行。 这份年度节日信息图于12月16日在Raymond James顾问站点上线，把2026年回顾写成圣诞韵文，并以十",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "A股双创指数午后均跌超2%，银行逆势走强，AI硬件大幅下跌，中际旭创创年内新低，恒指、恒科指均涨1%，腾讯大涨近5%",
    "link": "https://wallstreetcn.com/articles/3788728",
    "time": "2026-12-23 16:20",
@@ -109,13 +98,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "“圣诞老人，请赐予2%通胀，还有8000点标普”：华尔街最乐观2027许愿单出炉，但美联储可不发礼物",
+   "link": "https://wallstreetcn.com/articles/3788770",
+   "time": "2026-12-23 20:58",
+   "published_at": "2026-12-23T12:58:51+00:00",
+   "summary": "Raymond James首席投资官Larry Adam给出了华尔街对2027年最乐观、也最自我矛盾的期待： 通胀回到2%，标普500站上8000点，房贷利率回到6%附近，而美联储同时维持低利率。 但按照美联储自己的预测，这几个愿望彼此冲突；如果通胀真能压回2%，政策利率大概率还要上行。 这份年度节日信息图于12月16日在Raymond James顾问站点上线，把2026年回顾写成圣诞韵文，并以十",
+   "comment": "",
+   "score": 50
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
    "link": "https://wallstreetcn.com/articles/3788769",
    "time": "2026-12-23 20:30",
    "published_at": "2026-12-23T12:30:30+00:00",
    "summary": "英伟达2026年向人工智能产业链投出至少700亿美元，从芯片供应商变成整个行业的融资引擎，也因此被冠以\"AI央行\"的称号。但多位分析师认为， 随着AI交易承压、评级被下调、监管审查升级，这家芯片巨头在2027年可能减少投资。 据CNBC报道，英伟达在2026年参与了148轮融资，较2025年的97轮明显增加（数据来自Dealroom）。该公司12月9日提交的文件显示，2027财年前九个月（自1月底",
    "comment": "",
-   "score": 53
+   "score": 49
   },
   {
    "group": "快讯",
@@ -126,7 +126,18 @@
    "published_at": "2026-12-23T11:31:11+00:00",
    "summary": "华尔街预计，美国11月通胀将有所降温。但在1月加息已被市场高度定价的情况下，这份报告对美联储近期政策路径的影响可能有限，市场更关心的是：美联储会不会在1月之后继续加息。 北京时间12月23日21:30，美国经济分析局（BEA）将公布11月个人消费支出（PCE）报告。 市场预计，整体PCE同比涨幅将从3.8%降至3.7%，核心PCE环比涨幅从0.3%降至0.2%，同比则可能维持在3.3%至3.4%之",
    "comment": "",
-   "score": 50
+   "score": 46
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国三季度GDP终值维持4.3%，核心PCE小幅上修，经济增长与通胀压力并存",
+   "link": "https://wallstreetcn.com/articles/3788774",
+   "time": "2026-12-23 21:31",
+   "published_at": "2026-12-23T13:31:55+00:00",
+   "summary": "美国第三季度经济增长保持强劲。当地时间12月23日，美国经济分析局（BEA）公布的数据显示， 美国第三季度实际GDP年化季环比增长4.3%，与市场预期及初值一致，较第二季度的2.2%明显加快。 从经济增长动能来看，消费、投资和政府支出均对GDP增长形成支撑，出口则构成拖累。此前公布的二次估值显示，第三季度私人国内最终销售增长5.8%，反映美国内需仍具韧性。 通胀方面， 第三季度核心个人消费支出（P",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "快讯",
@@ -136,17 +147,6 @@
    "time": "2026-12-23 19:06",
    "published_at": "2026-12-23T11:06:30+00:00",
    "summary": "AI算力需求持续增长，马斯克与黄仁勋之间的商业联系也进一步加深。 据《纽约时报》12月23日报道， SpaceX预计明年将采购约2500亿美元英伟达芯片，相当于英伟达预计7000亿美元销售额的约36%。据报道援引知情人士透露，英伟达向SpaceX提供芯片及其他产品折扣，并在部分情况下给予优先采购待遇。 消息后，英伟达美股盘前短线拉升，现涨超1%。 两家公司的合作与马斯克和黄仁勋的私人关系密切相关。",
-   "comment": "",
-   "score": 48
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
-   "link": "https://wallstreetcn.com/articles/3788738",
-   "time": "2026-12-23 12:01",
-   "published_at": "2026-12-23T04:01:06+00:00",
-   "summary": "金价跌破3600美元，TD Cowen却把黄金选为2027年首选大宗商品，并给出每盎司5000美元的目标。 真正让它与华尔街同行区分开的不是目标价，而是路径：美联储必须先再加息两次，然后在经济与财政压力下被迫提前转向。 周二金价再跌1%，回落至3600美元下方，10年期美债收益率重回5.00%。就在这样的交易日，TD Cowen宏观团队在《Best Ideas 2027》中把黄金列为首选大宗商品，",
    "comment": "",
    "score": 44
   },
@@ -217,6 +217,17 @@
    "score": 35
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: Should Credit Card Rates Be Capped?",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-should-credit-card-rates-be-capped/",
+   "time": "2026-12-23 21:00",
+   "published_at": "2026-12-23T13:00:48+00:00",
+   "summary": "On today’s show we discuss a crazy year in 2026, what happens to the economy in an AI bust, the Santa Claus rally, how long it take to double your money in stocks, how to regulate sports gambling, Tru",
+   "comment": "",
+   "score": 34
+  },
+  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "How we got Gemini back to the frontier",
@@ -283,17 +294,6 @@
    "score": 24
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "The Best Books I Read in 2026",
-   "link": "https://awealthofcommonsense.com/2026/12/the-best-books-i-read-in-2026/",
-   "time": "2026-12-23 10:31",
-   "published_at": "2026-12-23T02:31:40+00:00",
-   "summary": "My favorite books from the past year. The post The Best Books I Read in 2026 appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "[From the Archives] Thinking Like a Data Engineer",
@@ -339,6 +339,17 @@
   },
   {
    "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "The Best Books I Read in 2026",
+   "link": "https://awealthofcommonsense.com/2026/12/the-best-books-i-read-in-2026/",
+   "time": "2026-12-23 10:31",
+   "published_at": "2026-12-23T02:31:40+00:00",
+   "summary": "My favorite books from the past year. The post The Best Books I Read in 2026 appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 23
+  },
+  {
+   "group": "财经深度",
    "source": "Stratechery",
    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
    "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
@@ -378,17 +389,6 @@
    "time": "2026-12-21 21:00",
    "published_at": "2026-12-21T13:00:40+00:00",
    "summary": "On today’s show we speak with JD Gardner from Aptus Capital Advisors about the competitive landscape of the ETF space, why options have been a game-changer, how to take more equity risk in your portfo",
-   "comment": "",
-   "score": 15
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "How Long Does it Take to Double Your Money in the Stock Market?",
-   "link": "https://awealthofcommonsense.com/2026/12/how-long-does-it-take-to-double-your-money-in-the-stock-market/",
-   "time": "2026-12-21 11:36",
-   "published_at": "2026-12-21T03:36:06+00:00",
-   "summary": "The rule of 72 versus the stock market. The post How Long Does it Take to Double Your Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 14
   },
