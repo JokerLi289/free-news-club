@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 11:16",
+ "generated_at": "2026-12-23 12:16",
  "raw_total": 294,
  "source_status": {
   "华尔街见闻": "ok",
@@ -87,22 +87,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "A股三大股指集体下跌，创业板跌超1%，光刻机逆势拉升，AI硬件继续承压，恒指、恒科指均涨2%，腾讯大涨5%",
+   "link": "https://wallstreetcn.com/articles/3788728",
+   "time": "2026-12-23 12:04",
+   "published_at": "2026-12-23T04:04:22+00:00",
+   "summary": "12月23日，A股早盘集体下跌，三大股指盘初走低，科创综指、科创50亦承压，沪指盘中翻红，创业板、科创50接近平盘，随后再度下跌，创业板跌超1%。光刻机、光刻工厂概念股活跃，煤炭、稀土、油气、银行等板块再度活跃。网络安全、生物科技、零售、农业等板块陷入调整。AI硬件股、芯片半导体等科技股仍然承压，PCB、光模块、光通信等概念股普遍走低。 港股高开高走，恒指、恒科指早盘均涨超2%，盘中持续拉升，恒科",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "隐藏思考过程，OpenAI最强模型GPT-Ada引发安全担忧，疑似采用“循环Transformer”技术",
    "link": "https://wallstreetcn.com/articles/3788725",
    "time": "2026-12-23 09:56",
    "published_at": "2026-12-23T01:56:55+00:00",
    "summary": "OpenAI周一在公司博客中宣布启动一项名为Voyager的新计划，向挑选出来的客户付费开放其最新、也是最先进的模型GPT-Ada。按照计划设定，这些客户可以比其他人更早接触到OpenAI尚未公开的能力。 据The Information报道，头部AI实验室正逐步放弃公开发布最先进模型，转而采用受限访问模式。早期测试者反馈，GPT-Ada在芯片设计及优化现有模型在芯片上的运行性能方面进展显著。第三",
-   "comment": "",
-   "score": 57
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "大摩2027机器人年鉴（二）：算力上天、推理下沉、无人机重塑战场，边缘算力迎4万倍爆发！",
-   "link": "https://wallstreetcn.com/articles/3788695",
-   "time": "2026-12-22 21:11",
-   "published_at": "2026-12-22T13:11:55+00:00",
-   "summary": "AI算力的下一轮扩张，可能不再局限于地面数据中心。随着AI从云端走向机器人、无人机、自动驾驶设备乃至太空，算力基础设施正在经历一场空间上的重新分配：大型数据中心负责训练和复杂推理，终端设备承担实时决策，模块化算力向边缘延伸，卫星网络则为轨道计算打开想象空间。 据追风交易台，摩根士丹利在最新发布的《2027机器人年鉴》第二卷中，将这一趋势概括为分布式推理云（Distributed Inference",
    "comment": "",
    "score": 54
   },
@@ -129,17 +129,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "沪指盘中翻红，双创指数接近平盘，光刻机逆势拉升，AI硬件承压，恒科指大涨3%，权重科网股爆发",
-   "link": "https://wallstreetcn.com/articles/3788728",
-   "time": "2026-12-23 10:45",
-   "published_at": "2026-12-23T02:45:56+00:00",
-   "summary": "12月23日，A股早盘震荡下跌，三大股指盘初继续走低，科创综指、科创50亦承压，沪指盘中翻红，创业板、科创50接近平盘，光刻机、光刻工厂概念股活跃，煤炭、稀土、油气、银行等板块再度活跃。网络安全、生物科技、零售、农业等板块陷入调整。AI硬件股、芯片半导体等科技股仍然承压，PCB、光模块、光通信等概念股普遍走低。 港股高开高走，恒指、恒科指早盘纷纷涨超1%，盘中持续拉升，恒科指涨3%，权重科网股集体",
-   "comment": "",
-   "score": 52
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs",
@@ -149,6 +138,17 @@
    "summary": "arXiv:2612.31443v1 Announce Type: new Abstract: Edge databases must coordinate replica freshness, consistency requirements, and governance restrictions despite intermittent connectivity. This study specifies an Edge-Aware Database Management System (EA-DBMS) architecture centered on the Policy-Aware Distributed Edge Catalog (PADEC). Its architectural novelty within the reviewed literature is a shared metadata interface connecting these constraints to operator placement, local transaction admission, and reintegration. This design provides a basis for keeping permitted operations local during outages and combining authorized results across sites under explicit contracts. A worked example demonstrates how joint filtering rejects prohibited and stale candidates. The analysis formalizes policy-constrained operator placement and distinguishes NP-hard general cases from three subclasses admitting polynomial-time exact solutions. A reproducible analytical evaluation derives conditional latency trade-offs from published measurements, documented proxies, and explicit assumptions. At a 10 ms proxy catalog cost, local reads benefit in one of four paired network scenarios at the low end of the published execution-time range. Under baseline assumptions, reductive aggregation becomes beneficial above approximately 401 kB per window at a reduction factor of 0.189. In the modeled mixture, global coordination reduces the mean-latency advantage. The design targets industrial telemetry, disconnected local processing, and data-residency-constrained analytics, with catalog lookup cost and matched edge-cloud execution times as priorities for empirical evaluation.",
    "comment": "",
    "score": 52
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "2027，机器人的“GPT时刻”来了吗？",
+   "link": "https://wallstreetcn.com/articles/3788730",
+   "time": "2026-12-23 11:12",
+   "published_at": "2026-12-23T03:12:00+00:00",
+   "summary": "通用大模型能否取代机器人专用模型、成为具身智能的新“大脑”，将在2027年得到更清晰的验证。这一问题的答案，正在左右整个人形机器人产业链的投资逻辑。 广发证券于12月22日发布的机械设备行业年度策略报告认为， 2027年人形机器人产业将进入量产放量与模型迭代共振阶段，发展重心由硬件方案竞争转向模型能力及产业化应用 。报告行业评级维持“买入”。 过去数月，RoboCurve、英伟达、苹果、Anthr",
+   "comment": "",
+   "score": 51
   },
   {
    "group": "快讯",
@@ -218,17 +218,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-   "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-   "time": "2026-12-22 11:18",
-   "published_at": "2026-12-22T03:18:21+00:00",
-   "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "How we got Gemini back to the frontier",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
@@ -248,6 +237,17 @@
    "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
    "comment": "",
    "score": 30
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "time": "2026-12-22 11:18",
+   "published_at": "2026-12-22T03:18:21+00:00",
+   "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "AI与数据",
