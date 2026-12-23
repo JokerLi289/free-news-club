@@ -1,9 +1,9 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 07:13",
- "raw_total": 294,
+ "generated_at": "2026-12-23 08:31",
+ "raw_total": 264,
  "source_status": {
-  "华尔街见闻": "ok",
+  "华尔街见闻": "cached",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
@@ -52,17 +52,6 @@
    "score": 74
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
-   "link": "https://wallstreetcn.com/articles/3788705",
-   "time": "2026-12-23 02:45",
-   "published_at": "2026-12-22T18:45:57+00:00",
-   "summary": "中期选举带来的乐观情绪昙花一现，美联储加息、股市动荡以及就业市场降温，再度打击美国消费者信心。 当地时间12月22日周二，世界大型企业联合会（Conference Board）公布的数据显示， 美国12月消费者信心指数大跌10.2点至92.2，低于彭博调查的所有经济学家的预期，几乎抹去了11月中期选举以来的全部涨幅。 尽管近期汽油价格回落，失业率也处于低位， 但高昂的生活成本和企业招聘疲软仍令美国",
-   "comment": "",
-   "score": 66
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases",
@@ -72,39 +61,6 @@
    "summary": "arXiv:2612.35121v1 Announce Type: new Abstract: LLM agents increasingly explore alternative actions by forking database state, and disaggregated databases make such forks cheap by sharing unchanged pages across branches in storage. Reading a branch, however, remains expensive. Each branch runs on its own compute node with a cold buffer pool, so the storage layer reconstructs every inherited page version separately for each branch that reads it, even when sibling branches read the same versions. We present UBPool, a shared page pool built on UnifiedBus (UB), Huawei's high-speed hardware interconnect that provides memory-semantic access to remote resources through load/store, asynchronous read/write, and atomic operations. The pool holds reconstructed page versions once and serves them to all compute nodes. The PageServer fills the pool, and compute nodes read from it directly over UB. UBPool identifies each page version by the write that created it rather than by the branch that requests it. Branches that inherit the same version therefore find the same entry without coordination, and only the first request pays for reconstruction. We implement UBPool in openGauss with a Neon-style disaggregated storage layer and evaluate it on BranchMem, a branching workload derived from agent-memory evolution. Without the pool, the PageServer reconstructs each page version 26 times on average across a 155-branch tree. UBPool removes 93.8% of PageServer fetches and reduces page transfer from 1.77GB to 112MB. It serves a hit in about 4$\\mu$s instead of about 237$\\mu$s for a fetch, and it shortens execution of the full tree by 24% with 20000 memories in the store.",
    "comment": "",
    "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "大摩2027机器人年鉴（二）：算力上天、推理下沉、无人机重塑战场，边缘算力迎4万倍爆发！",
-   "link": "https://wallstreetcn.com/articles/3788695",
-   "time": "2026-12-22 21:11",
-   "published_at": "2026-12-22T13:11:55+00:00",
-   "summary": "AI算力的下一轮扩张，可能不再局限于地面数据中心。随着AI从云端走向机器人、无人机、自动驾驶设备乃至太空，算力基础设施正在经历一场空间上的重新分配：大型数据中心负责训练和复杂推理，终端设备承担实时决策，模块化算力向边缘延伸，卫星网络则为轨道计算打开想象空间。 据追风交易台，摩根士丹利在最新发布的《2027机器人年鉴》第二卷中，将这一趋势概括为分布式推理云（Distributed Inference",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储加息加出三个时代？AI重演1997乐观，新云厂商重演2000融资困局，债市却在押注2019式转向",
-   "link": "https://wallstreetcn.com/articles/3788675",
-   "time": "2026-12-22 18:36",
-   "published_at": "2026-12-22T10:36:51+00:00",
-   "summary": "美国经济正呈现出三种相互矛盾的市场信号：12月美联储全票加息后，2年期美债收益率却没有继续上行，市场开始怀疑紧缩能否持续；部分AI数据中心项目因融资受阻而放慢建设，美股盈利预期却仍在上修。 国金证券宏观分析师钟天在最新报告中指出，这种分化背后，是市场分别看到了美国经济的三个历史切面：利率市场看到2019年初，信用市场看到2000年前后，权益市场看到1997年。三者分别对应货币政策转向、基础设施信用",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "GPT-Ada绕过CUDA，撼动英伟达最强护城河？",
-   "link": "https://wallstreetcn.com/articles/3788672",
-   "time": "2026-12-22 17:45",
-   "published_at": "2026-12-22T09:45:00+00:00",
-   "summary": "英伟达最难被竞争对手复制的优势，可能正在迎来一次新的考验。 过去，AI芯片竞争不只是比谁的GPU算力更强。 英伟达真正难以撼动的优势，还在于围绕GPU建立的CUDA软件生态：开发工具、编译器、底层算子库以及庞大的开发者群体。客户一旦围绕CUDA搭建起开发和部署体系，转向其他芯片就意味着重新适配软件、优化算子，承担时间和工程成本。 这也是AMD等竞争对手长期面临的难题。即使硬件性能和价格具有吸引力，",
-   "comment": "",
-   "score": 54
   },
   {
    "group": "学术",
@@ -129,17 +85,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
-   "link": "https://wallstreetcn.com/articles/3788662",
-   "time": "2026-12-23 07:00",
-   "published_at": "2026-12-22T23:00:20+00:00",
-   "summary": "美国会通过芯片管制法案，叠加英伟达信用评级遭下调，美股三大指数结束连续四个交易日的上涨，半导体、AI基础设施及存储芯片股集体走低。 周二标普500跌0.42%，纳斯达克综合指数跌1.08%，道指跌0.04%，波动率指数盘中逼近18。 据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。",
-   "comment": "",
-   "score": 53
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs",
@@ -149,17 +94,6 @@
    "summary": "arXiv:2612.31443v1 Announce Type: new Abstract: Edge databases must coordinate replica freshness, consistency requirements, and governance restrictions despite intermittent connectivity. This study specifies an Edge-Aware Database Management System (EA-DBMS) architecture centered on the Policy-Aware Distributed Edge Catalog (PADEC). Its architectural novelty within the reviewed literature is a shared metadata interface connecting these constraints to operator placement, local transaction admission, and reintegration. This design provides a basis for keeping permitted operations local during outages and combining authorized results across sites under explicit contracts. A worked example demonstrates how joint filtering rejects prohibited and stale candidates. The analysis formalizes policy-constrained operator placement and distinguishes NP-hard general cases from three subclasses admitting polynomial-time exact solutions. A reproducible analytical evaluation derives conditional latency trade-offs from published measurements, documented proxies, and explicit assumptions. At a 10 ms proxy catalog cost, local reads benefit in one of four paired network scenarios at the low end of the published execution-time range. Under baseline assumptions, reductive aggregation becomes beneficial above approximately 401 kB per window at a reduction factor of 0.189. In the modeled mixture, global coordination reduces the mean-latency advantage. The design targets industrial telemetry, disconnected local processing, and data-residency-constrained analytics, with catalog lookup cost and matched edge-cloud execution times as priorities for empirical evaluation.",
    "comment": "",
    "score": 52
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "OpenAI金融版ChatGPT全新升级：成本骤降70%！能扒财报脚注、还能电话会音文同步",
-   "link": "https://wallstreetcn.com/articles/3788709",
-   "time": "2026-12-23 05:00",
-   "published_at": "2026-12-22T21:00:18+00:00",
-   "summary": "12月22日，OpenAI对既有的金融服务版ChatGPT进行了一次重磅升级。 OpenAI此前就已经推出过面向银行、资管和投资机构的金融专属版本，也接通了部分基础数据源和Office插件。 但这一次，它直接换装了本月初刚发布的GPT-6.3 Astra模型，重建了金融搜索索引，并一口气补齐了公司筛选器、邮件端对比工具以及LSEG一致预期、Grata私营公司数据库等核心拼图。 在通用AI越来越卷的",
-   "comment": "",
-   "score": 48
   },
   {
    "group": "学术",
@@ -490,6 +424,78 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -5
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+   "link": "https://wallstreetcn.com/articles/3788705",
+   "time": "2026-12-23 02:45",
+   "published_at": "2026-12-22T18:45:57+00:00",
+   "summary": "中期选举带来的乐观情绪昙花一现，美联储加息、股市动荡以及就业市场降温，再度打击美国消费者信心。 当地时间12月22日周二，世界大型企业联合会（Conference Board）公布的数据显示， 美国12月消费者信心指数大跌10.2点至92.2，低于彭博调查的所有经济学家的预期，几乎抹去了11月中期选举以来的全部涨幅。 尽管近期汽油价格回落，失业率也处于低位， 但高昂的生活成本和企业招聘疲软仍令美国",
+   "comment": "",
+   "score": 74,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "大摩2027机器人年鉴（二）：算力上天、推理下沉、无人机重塑战场，边缘算力迎4万倍爆发！",
+   "link": "https://wallstreetcn.com/articles/3788695",
+   "time": "2026-12-22 21:11",
+   "published_at": "2026-12-22T13:11:55+00:00",
+   "summary": "AI算力的下一轮扩张，可能不再局限于地面数据中心。随着AI从云端走向机器人、无人机、自动驾驶设备乃至太空，算力基础设施正在经历一场空间上的重新分配：大型数据中心负责训练和复杂推理，终端设备承担实时决策，模块化算力向边缘延伸，卫星网络则为轨道计算打开想象空间。 据追风交易台，摩根士丹利在最新发布的《2027机器人年鉴》第二卷中，将这一趋势概括为分布式推理云（Distributed Inference",
+   "comment": "",
+   "score": 63,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储加息加出三个时代？AI重演1997乐观，新云厂商重演2000融资困局，债市却在押注2019式转向",
+   "link": "https://wallstreetcn.com/articles/3788675",
+   "time": "2026-12-22 18:36",
+   "published_at": "2026-12-22T10:36:51+00:00",
+   "summary": "美国经济正呈现出三种相互矛盾的市场信号：12月美联储全票加息后，2年期美债收益率却没有继续上行，市场开始怀疑紧缩能否持续；部分AI数据中心项目因融资受阻而放慢建设，美股盈利预期却仍在上修。 国金证券宏观分析师钟天在最新报告中指出，这种分化背后，是市场分别看到了美国经济的三个历史切面：利率市场看到2019年初，信用市场看到2000年前后，权益市场看到1997年。三者分别对应货币政策转向、基础设施信用",
+   "comment": "",
+   "score": 62,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "GPT-Ada绕过CUDA，撼动英伟达最强护城河？",
+   "link": "https://wallstreetcn.com/articles/3788672",
+   "time": "2026-12-22 17:45",
+   "published_at": "2026-12-22T09:45:00+00:00",
+   "summary": "英伟达最难被竞争对手复制的优势，可能正在迎来一次新的考验。 过去，AI芯片竞争不只是比谁的GPU算力更强。 英伟达真正难以撼动的优势，还在于围绕GPU建立的CUDA软件生态：开发工具、编译器、底层算子库以及庞大的开发者群体。客户一旦围绕CUDA搭建起开发和部署体系，转向其他芯片就意味着重新适配软件、优化算子，承担时间和工程成本。 这也是AMD等竞争对手长期面临的难题。即使硬件性能和价格具有吸引力，",
+   "comment": "",
+   "score": 61,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
+   "link": "https://wallstreetcn.com/articles/3788662",
+   "time": "2026-12-23 07:00",
+   "published_at": "2026-12-22T23:00:20+00:00",
+   "summary": "美国会通过芯片管制法案，叠加英伟达信用评级遭下调，美股三大指数结束连续四个交易日的上涨，半导体、AI基础设施及存储芯片股集体走低。 周二标普500跌0.42%，纳斯达克综合指数跌1.08%，道指跌0.04%，波动率指数盘中逼近18。 据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。",
+   "comment": "",
+   "score": 50,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "OpenAI金融版ChatGPT全新升级：成本骤降70%！能扒财报脚注、还能电话会音文同步",
+   "link": "https://wallstreetcn.com/articles/3788709",
+   "time": "2026-12-23 05:00",
+   "published_at": "2026-12-22T21:00:18+00:00",
+   "summary": "12月22日，OpenAI对既有的金融服务版ChatGPT进行了一次重磅升级。 OpenAI此前就已经推出过面向银行、资管和投资机构的金融专属版本，也接通了部分基础数据源和Office插件。 但这一次，它直接换装了本月初刚发布的GPT-6.3 Astra模型，重建了金融搜索索引，并一口气补齐了公司筛选器、邮件端对比工具以及LSEG一致预期、Grata私营公司数据库等核心拼图。 在通用AI越来越卷的",
+   "comment": "",
+   "score": 49,
+   "cached": true
   }
  ]
 }
