@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 20:19",
+ "generated_at": "2026-12-23 21:14",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -87,6 +87,17 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "“圣诞老人，请赐予2%通胀，还有8000点标普”：华尔街最乐观2027许愿单出炉，但美联储可不发礼物",
+   "link": "https://wallstreetcn.com/articles/3788770",
+   "time": "2026-12-23 20:58",
+   "published_at": "2026-12-23T12:58:51+00:00",
+   "summary": "Raymond James首席投资官Larry Adam给出了华尔街对2027年最乐观、也最自我矛盾的期待： 通胀回到2%，标普500站上8000点，房贷利率回到6%附近，而美联储同时维持低利率。 但按照美联储自己的预测，这几个愿望彼此冲突；如果通胀真能压回2%，政策利率大概率还要上行。 这份年度节日信息图于12月16日在Raymond James顾问站点上线，把2026年回顾写成圣诞韵文，并以十",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "A股双创指数午后均跌超2%，银行逆势走强，AI硬件大幅下跌，中际旭创创年内新低，恒指、恒科指均涨1%，腾讯大涨近5%",
    "link": "https://wallstreetcn.com/articles/3788728",
    "time": "2026-12-23 16:20",
@@ -98,13 +109,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "AI“央行”要踩刹车了？英伟达明年或收紧投资",
+   "link": "https://wallstreetcn.com/articles/3788769",
+   "time": "2026-12-23 20:30",
+   "published_at": "2026-12-23T12:30:30+00:00",
+   "summary": "英伟达2026年向人工智能产业链投出至少700亿美元，从芯片供应商变成整个行业的融资引擎，也因此被冠以\"AI央行\"的称号。但多位分析师认为， 随着AI交易承压、评级被下调、监管审查升级，这家芯片巨头在2027年可能减少投资。 据CNBC报道，英伟达在2026年参与了148轮融资，较2025年的97轮明显增加（数据来自Dealroom）。该公司12月9日提交的文件显示，2027财年前九个月（自1月底",
+   "comment": "",
+   "score": 53
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "今晚PCE即使降温，美联储也未必收手？",
    "link": "https://wallstreetcn.com/articles/3788765",
    "time": "2026-12-23 19:31",
    "published_at": "2026-12-23T11:31:11+00:00",
    "summary": "华尔街预计，美国11月通胀将有所降温。但在1月加息已被市场高度定价的情况下，这份报告对美联储近期政策路径的影响可能有限，市场更关心的是：美联储会不会在1月之后继续加息。 北京时间12月23日21:30，美国经济分析局（BEA）将公布11月个人消费支出（PCE）报告。 市场预计，整体PCE同比涨幅将从3.8%降至3.7%，核心PCE环比涨幅从0.3%降至0.2%，同比则可能维持在3.3%至3.4%之",
    "comment": "",
-   "score": 52
+   "score": 50
   },
   {
    "group": "快讯",
@@ -115,7 +137,7 @@
    "published_at": "2026-12-23T11:06:30+00:00",
    "summary": "AI算力需求持续增长，马斯克与黄仁勋之间的商业联系也进一步加深。 据《纽约时报》12月23日报道， SpaceX预计明年将采购约2500亿美元英伟达芯片，相当于英伟达预计7000亿美元销售额的约36%。据报道援引知情人士透露，英伟达向SpaceX提供芯片及其他产品折扣，并在部分情况下给予优先采购待遇。 消息后，英伟达美股盘前短线拉升，现涨超1%。 两家公司的合作与马斯克和黄仁勋的私人关系密切相关。",
    "comment": "",
-   "score": 50
+   "score": 48
   },
   {
    "group": "快讯",
@@ -127,28 +149,6 @@
    "summary": "金价跌破3600美元，TD Cowen却把黄金选为2027年首选大宗商品，并给出每盎司5000美元的目标。 真正让它与华尔街同行区分开的不是目标价，而是路径：美联储必须先再加息两次，然后在经济与财政压力下被迫提前转向。 周二金价再跌1%，回落至3600美元下方，10年期美债收益率重回5.00%。就在这样的交易日，TD Cowen宏观团队在《Best Ideas 2027》中把黄金列为首选大宗商品，",
    "comment": "",
    "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "2027，机器人的“GPT时刻”来了吗？",
-   "link": "https://wallstreetcn.com/articles/3788730",
-   "time": "2026-12-23 11:12",
-   "published_at": "2026-12-23T03:12:00+00:00",
-   "summary": "通用大模型能否取代机器人专用模型、成为具身智能的新“大脑”，将在2027年得到更清晰的验证。这一问题的答案，正在左右整个人形机器人产业链的投资逻辑。 广发证券于12月22日发布的机械设备行业年度策略报告认为， 2027年人形机器人产业将进入量产放量与模型迭代共振阶段，发展重心由硬件方案竞争转向模型能力及产业化应用 。报告行业评级维持“买入”。 过去数月，RoboCurve、英伟达、苹果、Anthr",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI芯片封装再升级！三星联手博通，瞄准12组HBM下一代XPU",
-   "link": "https://wallstreetcn.com/articles/3788766",
-   "time": "2026-12-23 19:38",
-   "published_at": "2026-12-23T11:38:45+00:00",
-   "summary": "三星电子与博通的先进封装合作取得实质性进展，双方正推进用于下一代AI加速器的面板级封装（PLP）技术，目标是满足集成12组高带宽内存（HBM）的大型芯片封装需求。 12月23日，据《首尔经济日报》援引业内人士消息， 博通目前正在三星天安C5工厂验证面板级封装工艺 。这是两家公司自今年7月宣布未来五年开展超过2000亿美元半导体合作以来，首个取得实质性进展的项目。 三星正在开发名为2.3D Cube",
-   "comment": "",
-   "score": 43
   },
   {
    "group": "AI与数据",
@@ -349,17 +349,6 @@
    "score": 22
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: The Fed Just Might Crash the Stock Market",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-the-fed-just-might-crash-the-stock-market/",
-   "time": "2026-12-16 21:00",
-   "published_at": "2026-12-16T13:00:24+00:00",
-   "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
-   "comment": "",
-   "score": 21
-  },
-  {
    "group": "AI与数据",
    "source": "Hugging Face",
    "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
@@ -391,6 +380,17 @@
    "summary": "On today’s show we speak with JD Gardner from Aptus Capital Advisors about the competitive landscape of the ETF space, why options have been a game-changer, how to take more equity risk in your portfo",
    "comment": "",
    "score": 15
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "How Long Does it Take to Double Your Money in the Stock Market?",
+   "link": "https://awealthofcommonsense.com/2026/12/how-long-does-it-take-to-double-your-money-in-the-stock-market/",
+   "time": "2026-12-21 11:36",
+   "published_at": "2026-12-21T03:36:06+00:00",
+   "summary": "The rule of 72 versus the stock market. The post How Long Does it Take to Double Your Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 14
   },
   {
    "group": "AI与数据",
