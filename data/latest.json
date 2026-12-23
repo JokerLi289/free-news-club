@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-24 00:15",
+ "generated_at": "2026-12-24 04:14",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -93,18 +93,7 @@
    "published_at": "2026-12-23T14:50:57+00:00",
    "summary": "美国消费者支出保持韧性 ，最新通胀数据进一步强化了美联储继续加息的理由，美股近期强劲反弹的势头趋于停滞。盘前特朗普称仍在考虑否决芯片法案，纳指期货一度拉升转涨；亚洲股市周三普遍走低，芯片股首当其冲。 12月22日（周二）， 特朗普在佛罗里达海湖庄园对媒体说 ：“我们会看看。我们正在看，我刚拿到。”据《华尔街日报》当天刊出的采访，他对这份法案表达了保留意见：“芯片法案还有另一个问题，那可能把股价压得",
    "comment": "",
-   "score": 60
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "大摩2027机器人年鉴（三）：算力瓶颈倒逼大模型“上岸”，物理AI成科技巨头终极消费级入口",
-   "link": "https://wallstreetcn.com/articles/3788777",
-   "time": "2026-12-24 00:09",
-   "published_at": "2026-12-23T16:09:17+00:00",
-   "summary": "当单纯依靠堆砌算力推动大模型进化的路径面临越来越多的现实约束，科技巨头的下一场争夺战，可能将在物理世界展开。 美东时间12月22日，摩根士丹利Adam Jonas领衔的具身AI研究团队发布《2027机器人年鉴》第三卷，聚焦自动驾驶、脑机接口以及科技巨头的机器人野心。 大摩指出，随着电力供应、资本投入、安全问题以及当地居民对数据中心建设的抵制可能限制算力扩张，前沿AI实验室或将被迫向产业链上层的应用",
-   "comment": "",
-   "score": 54
+   "score": 59
   },
   {
    "group": "快讯",
@@ -120,13 +109,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "大摩2027机器人年鉴（三）：算力瓶颈倒逼大模型“上岸”，物理AI成科技巨头终极消费级入口",
+   "link": "https://wallstreetcn.com/articles/3788777",
+   "time": "2026-12-24 00:09",
+   "published_at": "2026-12-23T16:09:17+00:00",
+   "summary": "当单纯依靠堆砌算力推动大模型进化的路径面临越来越多的现实约束，科技巨头的下一场争夺战，可能将在物理世界展开。 美东时间12月22日，摩根士丹利Adam Jonas领衔的具身AI研究团队发布《2027机器人年鉴》第三卷，聚焦自动驾驶、脑机接口以及科技巨头的机器人野心。 大摩指出，随着电力供应、资本投入、安全问题以及当地居民对数据中心建设的抵制可能限制算力扩张，前沿AI实验室或将被迫向产业链上层的应用",
+   "comment": "",
+   "score": 53
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
    "link": "https://wallstreetcn.com/articles/3788773",
    "time": "2026-12-23 23:33",
    "published_at": "2026-12-23T15:33:40+00:00",
    "summary": "美国通胀压力仍未消退。尽管整体PCE通胀略有放缓，但11月核心PCE同比涨幅仍超出预期，创2023年末以来新高，进一步加大美联储维持紧缩立场、最快于明年1月加息的压力。 12月23日，美国经济分析局公布的数据显示， 11月核心PCE物价指数同比上涨3.4%，高于市场预期的3.3%，也高于10月的3.3%，创2023年11月以来新高；环比上涨0.2%，符合预期，低于10月的0.3%。 11月整体PC",
    "comment": "",
-   "score": 52
+   "score": 51
   },
   {
    "group": "快讯",
@@ -240,17 +240,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "How we got Gemini back to the frontier",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-   "time": "2026-12-23 03:20",
-   "published_at": "2026-12-22T19:20:00+00:00",
-   "summary": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
    "link": "https://latent.space/p/ainews-claude-conjectures/",
@@ -259,6 +248,17 @@
    "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
    "comment": "",
    "score": 28
+  },
+  {
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "How we got Gemini back to the frontier",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+   "time": "2026-12-23 03:20",
+   "published_at": "2026-12-22T19:20:00+00:00",
+   "summary": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "AI与数据",
