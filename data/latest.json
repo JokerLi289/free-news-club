@@ -1,10 +1,10 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 10:18",
- "raw_total": 234,
+ "generated_at": "2026-12-23 11:16",
+ "raw_total": 294,
  "source_status": {
-  "华尔街见闻": "cached",
-  "国家统计局": "cached",
+  "华尔街见闻": "ok",
+  "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
   "Not Boring": "ok",
@@ -30,6 +30,17 @@
    "score": 76
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "油价极速反弹，金价应声三连跌，今年走势有望创2013年以来最差",
+   "link": "https://wallstreetcn.com/articles/3788723",
+   "time": "2026-12-23 08:40",
+   "published_at": "2026-12-23T00:40:50+00:00",
+   "summary": "周二（12月22日）， 国际现货黄金连续第三个交易日下跌，徘徊在3600美元/盎司附近，市场对油价飙升和美联储进一步加息的担忧加剧。 中东航运遇袭威胁供应，推动油价周二暴涨逾3%，能源价格上行重燃通胀预期，削弱了无息资产黄金的吸引力。 10年期美债收益率突破5%关口 ，高企的能源价格使持续性通胀风险升温。与此同时，彭博美元现货指数收于20个月高位，进一步打压以美元计价的大宗商品。 黄金今年的表现正",
+   "comment": "",
+   "score": 74
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "ParaGen-Bench: A Benchmark for Neural Network Parameter Generation",
@@ -52,6 +63,17 @@
    "score": 74
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
+   "link": "https://wallstreetcn.com/articles/3788705",
+   "time": "2026-12-23 02:45",
+   "published_at": "2026-12-22T18:45:57+00:00",
+   "summary": "中期选举带来的乐观情绪昙花一现，美联储加息、股市动荡以及就业市场降温，再度打击美国消费者信心。 当地时间12月22日周二，世界大型企业联合会（Conference Board）公布的数据显示， 美国12月消费者信心指数大跌10.2点至92.2，低于彭博调查的所有经济学家的预期，几乎抹去了11月中期选举以来的全部涨幅。 尽管近期汽油价格回落，失业率也处于低位， 但高昂的生活成本和企业招聘疲软仍令美国",
+   "comment": "",
+   "score": 64
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "BranchMem: A Shared Page Pool for Efficient Reads in Branching Databases",
@@ -61,6 +83,28 @@
    "summary": "arXiv:2612.35121v1 Announce Type: new Abstract: LLM agents increasingly explore alternative actions by forking database state, and disaggregated databases make such forks cheap by sharing unchanged pages across branches in storage. Reading a branch, however, remains expensive. Each branch runs on its own compute node with a cold buffer pool, so the storage layer reconstructs every inherited page version separately for each branch that reads it, even when sibling branches read the same versions. We present UBPool, a shared page pool built on UnifiedBus (UB), Huawei's high-speed hardware interconnect that provides memory-semantic access to remote resources through load/store, asynchronous read/write, and atomic operations. The pool holds reconstructed page versions once and serves them to all compute nodes. The PageServer fills the pool, and compute nodes read from it directly over UB. UBPool identifies each page version by the write that created it rather than by the branch that requests it. Branches that inherit the same version therefore find the same entry without coordination, and only the first request pays for reconstruction. We implement UBPool in openGauss with a Neon-style disaggregated storage layer and evaluate it on BranchMem, a branching workload derived from agent-memory evolution. Without the pool, the PageServer reconstructs each page version 26 times on average across a 155-branch tree. UBPool removes 93.8% of PageServer fetches and reduces page transfer from 1.77GB to 112MB. It serves a hit in about 4$\\mu$s instead of about 237$\\mu$s for a fetch, and it shortens execution of the full tree by 24% with 20000 memories in the store.",
    "comment": "",
    "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "隐藏思考过程，OpenAI最强模型GPT-Ada引发安全担忧，疑似采用“循环Transformer”技术",
+   "link": "https://wallstreetcn.com/articles/3788725",
+   "time": "2026-12-23 09:56",
+   "published_at": "2026-12-23T01:56:55+00:00",
+   "summary": "OpenAI周一在公司博客中宣布启动一项名为Voyager的新计划，向挑选出来的客户付费开放其最新、也是最先进的模型GPT-Ada。按照计划设定，这些客户可以比其他人更早接触到OpenAI尚未公开的能力。 据The Information报道，头部AI实验室正逐步放弃公开发布最先进模型，转而采用受限访问模式。早期测试者反馈，GPT-Ada在芯片设计及优化现有模型在芯片上的运行性能方面进展显著。第三",
+   "comment": "",
+   "score": 57
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "大摩2027机器人年鉴（二）：算力上天、推理下沉、无人机重塑战场，边缘算力迎4万倍爆发！",
+   "link": "https://wallstreetcn.com/articles/3788695",
+   "time": "2026-12-22 21:11",
+   "published_at": "2026-12-22T13:11:55+00:00",
+   "summary": "AI算力的下一轮扩张，可能不再局限于地面数据中心。随着AI从云端走向机器人、无人机、自动驾驶设备乃至太空，算力基础设施正在经历一场空间上的重新分配：大型数据中心负责训练和复杂推理，终端设备承担实时决策，模块化算力向边缘延伸，卫星网络则为轨道计算打开想象空间。 据追风交易台，摩根士丹利在最新发布的《2027机器人年鉴》第二卷中，将这一趋势概括为分布式推理云（Distributed Inference",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "学术",
@@ -85,6 +129,17 @@
    "score": 54
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "沪指盘中翻红，双创指数接近平盘，光刻机逆势拉升，AI硬件承压，恒科指大涨3%，权重科网股爆发",
+   "link": "https://wallstreetcn.com/articles/3788728",
+   "time": "2026-12-23 10:45",
+   "published_at": "2026-12-23T02:45:56+00:00",
+   "summary": "12月23日，A股早盘震荡下跌，三大股指盘初继续走低，科创综指、科创50亦承压，沪指盘中翻红，创业板、科创50接近平盘，光刻机、光刻工厂概念股活跃，煤炭、稀土、油气、银行等板块再度活跃。网络安全、生物科技、零售、农业等板块陷入调整。AI硬件股、芯片半导体等科技股仍然承压，PCB、光模块、光通信等概念股普遍走低。 港股高开高走，恒指、恒科指早盘纷纷涨超1%，盘中持续拉升，恒科指涨3%，权重科网股集体",
+   "comment": "",
+   "score": 52
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Policy-Constrained Query Placement at the Edge: A Catalog Architecture, Complexity Analysis, and Latency Trade-Offs",
@@ -94,6 +149,17 @@
    "summary": "arXiv:2612.31443v1 Announce Type: new Abstract: Edge databases must coordinate replica freshness, consistency requirements, and governance restrictions despite intermittent connectivity. This study specifies an Edge-Aware Database Management System (EA-DBMS) architecture centered on the Policy-Aware Distributed Edge Catalog (PADEC). Its architectural novelty within the reviewed literature is a shared metadata interface connecting these constraints to operator placement, local transaction admission, and reintegration. This design provides a basis for keeping permitted operations local during outages and combining authorized results across sites under explicit contracts. A worked example demonstrates how joint filtering rejects prohibited and stale candidates. The analysis formalizes policy-constrained operator placement and distinguishes NP-hard general cases from three subclasses admitting polynomial-time exact solutions. A reproducible analytical evaluation derives conditional latency trade-offs from published measurements, documented proxies, and explicit assumptions. At a 10 ms proxy catalog cost, local reads benefit in one of four paired network scenarios at the low end of the published execution-time range. Under baseline assumptions, reductive aggregation becomes beneficial above approximately 401 kB per window at a reduction factor of 0.189. In the modeled mixture, global coordination reduces the mean-latency advantage. The design targets industrial telemetry, disconnected local processing, and data-residency-constrained analytics, with catalog lookup cost and matched edge-cloud execution times as priorities for empirical evaluation.",
    "comment": "",
    "score": 52
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
+   "link": "https://wallstreetcn.com/articles/3788662",
+   "time": "2026-12-23 07:30",
+   "published_at": "2026-12-22T23:30:36+00:00",
+   "summary": "美国会通过芯片管制法案，叠加英伟达信用评级遭下调，美股三大指数结束连续四个交易日的上涨，半导体、AI基础设施及存储芯片股集体走低。 周二标普500跌0.42%，纳斯达克综合指数跌1.08%，道指跌0.04%，波动率指数盘中逼近18。 据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "学术",
@@ -228,6 +294,17 @@
    "score": 24
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "The Best Books I Read in 2026",
+   "link": "https://awealthofcommonsense.com/2026/12/the-best-books-i-read-in-2026/",
+   "time": "2026-12-23 10:31",
+   "published_at": "2026-12-23T02:31:40+00:00",
+   "summary": "My favorite books from the past year. The post The Best Books I Read in 2026 appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 24
+  },
+  {
    "group": "AI与数据",
    "source": "Hugging Face",
    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
@@ -269,7 +346,7 @@
    "published_at": "2026-12-16T13:00:24+00:00",
    "summary": "On today’s show we discuss the market narratives for 2027, the Fed is a risk to the stock market, what will stop consumer & data center spending, how 2027 could be a wonderful buying opportunity, an i",
    "comment": "",
-   "score": 22
+   "score": 21
   },
   {
    "group": "AI与数据",
@@ -302,17 +379,6 @@
    "published_at": "2026-12-21T13:00:40+00:00",
    "summary": "On today’s show we speak with JD Gardner from Aptus Capital Advisors about the competitive landscape of the ETF space, why options have been a game-changer, how to take more equity risk in your portfo",
    "comment": "",
-   "score": 16
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "How Long Does it Take to Double Your Money in the Stock Market?",
-   "link": "https://awealthofcommonsense.com/2026/12/how-long-does-it-take-to-double-your-money-in-the-stock-market/",
-   "time": "2026-12-21 11:36",
-   "published_at": "2026-12-21T03:36:06+00:00",
-   "summary": "The rule of 72 versus the stock market. The post How Long Does it Take to Double Your Money in the Stock Market? appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
    "score": 15
   },
   {
@@ -339,6 +405,28 @@
   },
   {
    "group": "快讯",
+   "source": "国家统计局",
+   "title": "11月份经济运行总体平稳 向新向优态势明显",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+   "time": "2026-12-15 10:00",
+   "published_at": "2026-12-15T10:00:05+08:00",
+   "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
+   "comment": "",
+   "score": -2
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
+   "time": "2026-11-27 09:30",
+   "published_at": "2026-11-27T09:30:01+08:00",
+   "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。 1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
+   "comment": "",
+   "score": -2
+  },
+  {
+   "group": "快讯",
    "source": "美联储货币政策",
    "title": "Federal Reserve issues FOMC statement",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -347,6 +435,17 @@
    "summary": "Federal Reserve issues FOMC statement",
    "comment": "",
    "score": -2
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年11月份规模以上工业增加值增长4.6%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
+   "time": "2026-12-15 10:00",
+   "published_at": "2026-12-15T10:00:04+08:00",
+   "summary": "11月份，规模以上工业增加值同比实际增长4.6%（增加值增速均为扣除价格因素的实际增长率）。从环比看，11月份，规模以上工业增加值比上月增长0.31%。1—11月份，规模以上工业增加值同比增长5.2%。 分三大门类看，11月份，采矿业增加值同比增长0.3%，制造业增长4.8%，电力、热力、燃气及水生产和供应业增长7.3...",
+   "comment": "",
+   "score": -3
   },
   {
    "group": "快讯",
@@ -391,114 +490,6 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -5
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国12月消费者信心超预期大跌，超2/3受访者预计未来一年利率继续走高",
-   "link": "https://wallstreetcn.com/articles/3788705",
-   "time": "2026-12-23 02:45",
-   "published_at": "2026-12-22T18:45:57+00:00",
-   "summary": "中期选举带来的乐观情绪昙花一现，美联储加息、股市动荡以及就业市场降温，再度打击美国消费者信心。 当地时间12月22日周二，世界大型企业联合会（Conference Board）公布的数据显示， 美国12月消费者信心指数大跌10.2点至92.2，低于彭博调查的所有经济学家的预期，几乎抹去了11月中期选举以来的全部涨幅。 尽管近期汽油价格回落，失业率也处于低位， 但高昂的生活成本和企业招聘疲软仍令美国",
-   "comment": "",
-   "score": 74,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "大摩2027机器人年鉴（二）：算力上天、推理下沉、无人机重塑战场，边缘算力迎4万倍爆发！",
-   "link": "https://wallstreetcn.com/articles/3788695",
-   "time": "2026-12-22 21:11",
-   "published_at": "2026-12-22T13:11:55+00:00",
-   "summary": "AI算力的下一轮扩张，可能不再局限于地面数据中心。随着AI从云端走向机器人、无人机、自动驾驶设备乃至太空，算力基础设施正在经历一场空间上的重新分配：大型数据中心负责训练和复杂推理，终端设备承担实时决策，模块化算力向边缘延伸，卫星网络则为轨道计算打开想象空间。 据追风交易台，摩根士丹利在最新发布的《2027机器人年鉴》第二卷中，将这一趋势概括为分布式推理云（Distributed Inference",
-   "comment": "",
-   "score": 63,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储加息加出三个时代？AI重演1997乐观，新云厂商重演2000融资困局，债市却在押注2019式转向",
-   "link": "https://wallstreetcn.com/articles/3788675",
-   "time": "2026-12-22 18:36",
-   "published_at": "2026-12-22T10:36:51+00:00",
-   "summary": "美国经济正呈现出三种相互矛盾的市场信号：12月美联储全票加息后，2年期美债收益率却没有继续上行，市场开始怀疑紧缩能否持续；部分AI数据中心项目因融资受阻而放慢建设，美股盈利预期却仍在上修。 国金证券宏观分析师钟天在最新报告中指出，这种分化背后，是市场分别看到了美国经济的三个历史切面：利率市场看到2019年初，信用市场看到2000年前后，权益市场看到1997年。三者分别对应货币政策转向、基础设施信用",
-   "comment": "",
-   "score": 62,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "GPT-Ada绕过CUDA，撼动英伟达最强护城河？",
-   "link": "https://wallstreetcn.com/articles/3788672",
-   "time": "2026-12-22 17:45",
-   "published_at": "2026-12-22T09:45:00+00:00",
-   "summary": "英伟达最难被竞争对手复制的优势，可能正在迎来一次新的考验。 过去，AI芯片竞争不只是比谁的GPU算力更强。 英伟达真正难以撼动的优势，还在于围绕GPU建立的CUDA软件生态：开发工具、编译器、底层算子库以及庞大的开发者群体。客户一旦围绕CUDA搭建起开发和部署体系，转向其他芯片就意味着重新适配软件、优化算子，承担时间和工程成本。 这也是AMD等竞争对手长期面临的难题。即使硬件性能和价格具有吸引力，",
-   "comment": "",
-   "score": 61,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌",
-   "link": "https://wallstreetcn.com/articles/3788662",
-   "time": "2026-12-23 07:00",
-   "published_at": "2026-12-22T23:00:20+00:00",
-   "summary": "美国会通过芯片管制法案，叠加英伟达信用评级遭下调，美股三大指数结束连续四个交易日的上涨，半导体、AI基础设施及存储芯片股集体走低。 周二标普500跌0.42%，纳斯达克综合指数跌1.08%，道指跌0.04%，波动率指数盘中逼近18。 据 商务部新闻办公室 ，美国会审议通过《2026年出口管制现代化法案》，中方回应：如美方一意孤行，中方必将坚决采取措施予以反制。市场对AI相关盈利可持续性的疑虑升温。",
-   "comment": "",
-   "score": 50,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "OpenAI金融版ChatGPT全新升级：成本骤降70%！能扒财报脚注、还能电话会音文同步",
-   "link": "https://wallstreetcn.com/articles/3788709",
-   "time": "2026-12-23 05:00",
-   "published_at": "2026-12-22T21:00:18+00:00",
-   "summary": "12月22日，OpenAI对既有的金融服务版ChatGPT进行了一次重磅升级。 OpenAI此前就已经推出过面向银行、资管和投资机构的金融专属版本，也接通了部分基础数据源和Office插件。 但这一次，它直接换装了本月初刚发布的GPT-6.3 Astra模型，重建了金融搜索索引，并一口气补齐了公司筛选器、邮件端对比工具以及LSEG一致预期、Grata私营公司数据库等核心拼图。 在通用AI越来越卷的",
-   "comment": "",
-   "score": 49,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
-   "time": "2026-11-27 09:30",
-   "published_at": "2026-11-27T09:30:01+08:00",
-   "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。 1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
-   "comment": "",
-   "score": 7,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "11月份经济运行总体平稳 向新向优态势明显",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
-   "time": "2026-12-15 10:00",
-   "published_at": "2026-12-15T10:00:05+08:00",
-   "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
-   "comment": "",
-   "score": -2,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年11月份规模以上工业增加值增长4.6%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966083.html",
-   "time": "2026-12-15 10:00",
-   "published_at": "2026-12-15T10:00:04+08:00",
-   "summary": "11月份，规模以上工业增加值同比实际增长4.6%（增加值增速均为扣除价格因素的实际增长率）。从环比看，11月份，规模以上工业增加值比上月增长0.31%。1—11月份，规模以上工业增加值同比增长5.2%。 分三大门类看，11月份，采矿业增加值同比增长0.3%，制造业增长4.8%，电力、热力、燃气及水生产和供应业增长7.3...",
-   "comment": "",
-   "score": -4,
-   "cached": true
   }
  ]
 }
