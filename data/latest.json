@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-23 16:17",
+ "generated_at": "2026-12-23 17:15",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -98,6 +98,17 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "A股双创指数午后均跌超2%，银行逆势走强，AI硬件大幅下跌，中际旭创创年内新低，恒指、恒科指均涨1%，腾讯大涨近5%",
+   "link": "https://wallstreetcn.com/articles/3788728",
+   "time": "2026-12-23 16:20",
+   "published_at": "2026-12-23T08:20:36+00:00",
+   "summary": "12月23日，A股全线走低，三大股指午后进一步下跌，创业板跌超2%，科创综指、科创50均跌超2%。光刻机、光刻工厂概念股盘中活跃，煤炭、稀土、油气、银行等板块再度活跃。网络安全、生物科技、零售、农业等板块陷入调整。AI硬件股、芯片半导体等科技股仍然承压，PCB、光模块、光通信等概念股普遍下挫，中际旭创跌至年内新低，隔夜美股芯片股大跌。 今日两只宽基ETF现爆量成交，沪深300ETF易方达全天成交1",
+   "comment": "",
+   "score": 61
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "隐藏思考过程，OpenAI最强模型GPT-Ada引发安全担忧，疑似采用“循环Transformer”技术",
    "link": "https://wallstreetcn.com/articles/3788725",
    "time": "2026-12-23 09:56",
@@ -109,33 +120,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股双创指数午后均跌2%，银行逆势走强，AI硬件大幅下跌，中际旭创创年内新低，恒指、恒科指均涨1%，腾讯大涨5%",
-   "link": "https://wallstreetcn.com/articles/3788728",
-   "time": "2026-12-23 14:13",
-   "published_at": "2026-12-23T06:13:28+00:00",
-   "summary": "12月23日，A股午后进一步下跌，三大股指继续走低，创业板跌2%，科创综指、科创50均跌超2%。光刻机、光刻工厂概念股活跃，煤炭、稀土、油气、银行等板块再度活跃。网络安全、生物科技、零售、农业等板块陷入调整。AI硬件股、芯片半导体等科技股仍然承压，PCB、光模块、光通信等概念股普遍走低。 港股午后涨幅收窄，恒指、恒科指午后涨幅收窄至1%左右，早盘均涨超2%，恒科指一度涨3%，权重科网股集体反弹，腾",
-   "comment": "",
-   "score": 49
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "金价跌回3600美元下方后，黄金多头仍看“2027年底冲向5000”，前提是美联储先加息两次再被迫转向",
    "link": "https://wallstreetcn.com/articles/3788738",
    "time": "2026-12-23 12:01",
    "published_at": "2026-12-23T04:01:06+00:00",
    "summary": "金价跌破3600美元，TD Cowen却把黄金选为2027年首选大宗商品，并给出每盎司5000美元的目标。 真正让它与华尔街同行区分开的不是目标价，而是路径：美联储必须先再加息两次，然后在经济与财政压力下被迫提前转向。 周二金价再跌1%，回落至3600美元下方，10年期美债收益率重回5.00%。就在这样的交易日，TD Cowen宏观团队在《Best Ideas 2027》中把黄金列为首选大宗商品，",
-   "comment": "",
-   "score": 46
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普称仍在考虑是否否决芯片法案，纳指期货快速拉升转涨，美元小幅走高，油价结束五连涨",
-   "link": "https://wallstreetcn.com/articles/3788746",
-   "time": "2026-12-23 16:00",
-   "published_at": "2026-12-23T08:00:07+00:00",
-   "summary": "特朗普称仍在考虑否决芯片法案，纳指期货快速拉升转涨；亚洲股市周三普遍走低，芯片股首当其冲。 12月22日（周二）， 特朗普在佛罗里达海湖庄园对媒体说 ：“我们会看看。我们正在看，我刚拿到。”据《华尔街日报》当天刊出的采访，他对这份法案表达了保留意见：“芯片法案还有另一个问题，那可能把股价压得很低，对我们不利，因为我们自己在造芯片。” 纳斯达克100指数期货快速拉升，现涨0.07%。日经225指数收",
    "comment": "",
    "score": 44
   },
@@ -182,6 +171,17 @@
    "summary": "arXiv:2612.35575v1 Announce Type: new Abstract: LLM-based agents are increasingly being developed for end-to-end computer science research (CSR), with further progress depending on reliable environments that can be constructed at scale to support their evaluation and improvement. Existing studies provide essential resources for evaluating research agents, but converting these resources into executable tasks remains challenging, as research objectives, experimental constraints, and evaluation protocols should be made explicit. We introduce CSForge, an automated pipeline that transforms published research papers and their released artifacts into verifiable CSR environments through three stages: paper filtering, task synthesis, and environment deployment. Drawing on human research experience, CSForge formulates structured research tasks and refines their evaluation protocols through iterative attack-and-repair to address shortcut solutions. It then reproduces reference experiments and constructs executable environments, checking their consistency with the source artifacts, reported findings, and repeated runs. Across sampled filter-passing papers from seven CS subfields, 86.8% of construction attempts yield executable environments, and 80.0% yield environments that pass human quality review. Experiments with six frontier models show that, even with access to baseline methods and executable environments, current agents struggle to consistently match or improve upon baseline performance. These findings highlight persistent limitations in research-agent performance across real research tasks and point to opportunities for further improvement. We would like to publicly release the complete CSForge pipeline and the resulting environment dataset to support further research.",
    "comment": "",
    "score": 41
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "特朗普称仍在考虑是否否决芯片法案，纳指期货快速拉升转涨，美元小幅走高，油价结束五连涨",
+   "link": "https://wallstreetcn.com/articles/3788746",
+   "time": "2026-12-23 16:00",
+   "published_at": "2026-12-23T08:00:07+00:00",
+   "summary": "特朗普称仍在考虑否决芯片法案，纳指期货快速拉升转涨；亚洲股市周三普遍走低，芯片股首当其冲。 12月22日（周二）， 特朗普在佛罗里达海湖庄园对媒体说 ：“我们会看看。我们正在看，我刚拿到。”据《华尔街日报》当天刊出的采访，他对这份法案表达了保留意见：“芯片法案还有另一个问题，那可能把股价压得很低，对我们不利，因为我们自己在造芯片。” 纳斯达克100指数期货快速拉升，现涨0.07%。日经225指数收",
+   "comment": "",
+   "score": 40
   },
   {
    "group": "学术",
