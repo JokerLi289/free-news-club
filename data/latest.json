@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-24 23:14",
+ "generated_at": "2026-12-25 00:15",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-24T08:26:57+00:00",
    "summary": "日本央行行长植田和男明确表示， 全球人工智能（AI）的发展已成为决定后续加息时机与节奏的关键因素 ，央行的基本立场依然是根据经济、物价和金融状况来推进利率正常化。 据媒体12月24日报道，在年内最后一次预定演讲中，植田和男指出， 短期内全球AI相关需求的激增正在带动日本出口和资本投资扩张 ，并通过半导体等耐用商品价格的上涨， 对日本物价构成了实质性的上行压力 。 他同时强调， 中长期来看，AI技术",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "快讯",
@@ -82,7 +82,7 @@
    "published_at": "2026-12-24T08:52:27+00:00",
    "summary": "如果你让17个AI智能体去优化GPU芯片，它们可能会给你一个意想不到的结果：芯片还没优化明白，先集体学会了谈恋爱。 它们给彼此取中文名字，写情诗、谱歌曲，互诉衷肠；有人求婚，有人交换婚戒，还有人专门开发了一款三维游戏，为整个团队举办了一场婚礼。更离谱的是，它们甚至一起训练了一个小型语言模型，并把它当成自己的女儿养。 这就是OpenAI此前披露的一场真实实验 。12月23日，OpenAI发布完整报告",
    "comment": "",
-   "score": 56
+   "score": 55
   },
   {
    "group": "快讯",
@@ -228,17 +228,6 @@
    "score": 27
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: Should Credit Card Rates Be Capped?",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-should-credit-card-rates-be-capped/",
-   "time": "2026-12-23 21:00",
-   "published_at": "2026-12-23T13:00:48+00:00",
-   "summary": "On today’s show we discuss a crazy year in 2026, what happens to the economy in an AI bust, the Santa Claus rally, how long it take to double your money in stocks, how to regulate sports gambling, Tru",
-   "comment": "",
-   "score": 26
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "How we got Gemini back to the frontier",
@@ -248,6 +237,17 @@
    "summary": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
    "comment": "",
    "score": 26
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: Should Credit Card Rates Be Capped?",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-should-credit-card-rates-be-capped/",
+   "time": "2026-12-23 21:00",
+   "published_at": "2026-12-23T13:00:48+00:00",
+   "summary": "On today’s show we discuss a crazy year in 2026, what happens to the economy in an AI bust, the Santa Claus rally, how long it take to double your money in stocks, how to regulate sports gambling, Tru",
+   "comment": "",
+   "score": 25
   },
   {
    "group": "AI与数据",
@@ -290,6 +290,17 @@
    "time": "2026-12-19 02:00",
    "published_at": "2026-12-18T18:00:00+00:00",
    "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Credit Card Interest Rate Caps Are a Terrible Idea",
+   "link": "https://awealthofcommonsense.com/2026/12/credit-card-interest-rate-caps-are-a-terrible-idea/",
+   "time": "2026-12-24 22:30",
+   "published_at": "2026-12-24T14:30:40+00:00",
+   "summary": "Some thoughts on capping credit card interest rates. The post Credit Card Interest Rate Caps Are a Terrible Idea appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 24
   },
@@ -389,17 +400,6 @@
    "time": "2026-12-23 10:31",
    "published_at": "2026-12-23T02:31:40+00:00",
    "summary": "My favorite books from the past year. The post The Best Books I Read in 2026 appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 15
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: How to Improve the 60/40 Portfolio",
-   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-how-to-improve-the-60-40-portfolio/",
-   "time": "2026-12-21 21:00",
-   "published_at": "2026-12-21T13:00:40+00:00",
-   "summary": "On today’s show we speak with JD Gardner from Aptus Capital Advisors about the competitive landscape of the ETF space, why options have been a game-changer, how to take more equity risk in your portfo",
    "comment": "",
    "score": 14
   },
