@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-24 10:18",
+ "generated_at": "2026-12-24 11:16",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -85,6 +85,17 @@
    "score": 74
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "GPT-Ada又整新活！用代码制作动画电影，拍完还能改，甚至能做成游戏",
+   "link": "https://wallstreetcn.com/articles/3788809",
+   "time": "2026-12-24 10:32",
+   "published_at": "2026-12-24T02:32:36+00:00",
+   "summary": "假如你是动画导演，AI已经按照你的要求，拍好了一只恐龙穿过山谷的镜头。 看完成片，你又有了几个新想法。 给山谷种满树，来一场暴雨。 把暴雨换成漫天大雪，给恐龙加上羽冠。 再给它添上三只角，把身上的花纹改成蓝色。 算了，还是直接换成一只机械恐龙吧。 这些修改，来自OpenAI12月23日公布的 GPT-Ada动画创作演示 。 两天前还在展示如何优化大模型推理、辅助设计芯片的GPT-Ada，这一次跑进",
+   "comment": "",
+   "score": 71
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Geometric Deep Learning for Molecular Modelling and Design",
@@ -98,13 +109,35 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "孙正义：收益与梦想成正比，若选错大方向则满盘皆输",
+   "link": "https://wallstreetcn.com/articles/3788807",
+   "time": "2026-12-24 11:01",
+   "published_at": "2026-12-24T03:01:37+00:00",
+   "summary": "12月23日，挪威主权财富基金CEO Nicolai Tangen发布的最新一期播客节目中，软银集团创始人兼CEO孙正义详细阐述了他对超级人工智能（ASI）的投资逻辑与产业判断。 孙正义在对谈中明确反对开源AI模型，并测算到2040年，超级人工智能与机器人将占据全球20%的GDP。他将当前的AI市场波动与2000年互联网泡沫时期进行了对比， 强调只要选对产业大方向，短期的市场震荡不足为惧。 选对大",
+   "comment": "",
+   "score": 63
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大股指早盘震荡盘整，物理AI爆发，算力芯片反弹，恒指、恒科指双双走低，AI大模型逆势反弹",
+   "link": "https://wallstreetcn.com/articles/3788808",
+   "time": "2026-12-24 10:26",
+   "published_at": "2026-12-24T02:26:24+00:00",
+   "summary": "12月24日，A股早盘震荡走高，三大股指低开，盘初有所回暖，物理AI爆发，减速器、人形机器人等概念股集体拉升，网络安全、AI安全概念股活跃。半导体板块局部回暖，燧原科技、摩尔线程等算力芯片股走高。农业、零售、制药等板块调整。光模块、电路板、光通信等AI硬件股整体仍承压，中际旭创、天孚通信、新易盛等龙头股走低。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，2027年实际出货量预期继",
+   "comment": "",
+   "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "未来三年，美国债市将迎“史上最大垃圾债到期潮”",
    "link": "https://wallstreetcn.com/articles/3788799",
    "time": "2026-12-24 08:51",
    "published_at": "2026-12-24T00:51:11+00:00",
    "summary": "橡树资本管理公司警告，美国垃圾级企业将在未来三年面临日益加剧的偿债压力：约1.7万亿美元债务陆续到期，而融资成本仍处高位。该公司认为，这一到期规模与时间窗口的组合，违约率上行和破产案例增多几乎难以避免。 橡树资本信贷策略联席主管Jared Parker在彭博Intelligence最新Credit Edge播客节目上表示，“这个数字是橡树资本成立以来见过的最大规模，” 他预计违约率将上升，破产数量",
    "comment": "",
-   "score": 50
+   "score": 45
   },
   {
    "group": "快讯",
@@ -114,39 +147,6 @@
    "time": "2026-12-24 03:10",
    "published_at": "2026-12-23T19:10:10+00:00",
    "summary": "美国国会两党一致通过的AI芯片出口管制法案，正遭遇来自特朗普的强烈质疑。 当地时间周三凌晨两点刚过，美国总统特朗普在发给《华尔街日报》的短信中警告， “芯片市场正在崩盘！”他表示，该法案一旦成为法律，将损害美国经济，并“很可能引发一场大规模贸易战，甚至带来更糟糕的后果”。 对于芯片出口管制的范围，特朗普明确表示： “我们应该只保护Blackwell和未来的顶级芯片。其他的全部卖出去。” 据彭博，特",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "大摩2027机器人年鉴（三）：算力瓶颈倒逼大模型“上岸”，物理AI成科技巨头终极消费级入口",
-   "link": "https://wallstreetcn.com/articles/3788777",
-   "time": "2026-12-24 00:09",
-   "published_at": "2026-12-23T16:09:17+00:00",
-   "summary": "当单纯依靠堆砌算力推动大模型进化的路径面临越来越多的现实约束，科技巨头的下一场争夺战，可能将在物理世界展开。 美东时间12月22日，摩根士丹利Adam Jonas领衔的具身AI研究团队发布《2027机器人年鉴》第三卷，聚焦自动驾驶、脑机接口以及科技巨头的机器人野心。 大摩指出，随着电力供应、资本投入、安全问题以及当地居民对数据中心建设的抵制可能限制算力扩张，前沿AI实验室或将被迫向产业链上层的应用",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息",
-   "link": "https://wallstreetcn.com/articles/3788773",
-   "time": "2026-12-23 23:33",
-   "published_at": "2026-12-23T15:33:40+00:00",
-   "summary": "美国通胀压力仍未消退。尽管整体PCE通胀略有放缓，但11月核心PCE同比涨幅仍超出预期，创2023年末以来新高，进一步加大美联储维持紧缩立场、最快于明年1月加息的压力。 12月23日，美国经济分析局公布的数据显示， 11月核心PCE物价指数同比上涨3.4%，高于市场预期的3.3%，也高于10月的3.3%，创2023年11月以来新高；环比上涨0.2%，符合预期，低于10月的0.3%。 11月整体PC",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "“圣诞老人，请赐予2%通胀，还有8000点标普”：华尔街最乐观2027许愿单出炉，但美联储可不发礼物",
-   "link": "https://wallstreetcn.com/articles/3788770",
-   "time": "2026-12-23 20:58",
-   "published_at": "2026-12-23T12:58:51+00:00",
-   "summary": "Raymond James首席投资官Larry Adam给出了华尔街对2027年最乐观、也最自我矛盾的期待： 通胀回到2%，标普500站上8000点，房贷利率回到6%附近，而美联储同时维持低利率。 但按照美联储自己的预测，这几个愿望彼此冲突；如果通胀真能压回2%，政策利率大概率还要上行。 这份年度节日信息图于12月16日在Raymond James顾问站点上线，把2026年回顾写成圣诞韵文，并以十",
    "comment": "",
    "score": 44
   },
@@ -182,17 +182,6 @@
    "summary": "arXiv:2612.35577v1 Announce Type: new Abstract: Coherent X-ray diffraction imaging techniques map strain inside crystals with nanometer spatial resolution, but analyses rely on expert-guided non-convex phase retrieval procedures, where each dataset requires careful tuning of algorithm chains and candidate solutions. Here we show that training supplies judgement to language-model agents, reaching expert results via skills, robust procedures distilled from supervised analyses. Trained at the ESRF beamline ID01, an agent reconstructs complete coherent diffraction imaging datasets, where the expert's own sequence of algorithms without per-scan decisions solved only a quarter of the strained scans. A fresh agent given only the skills repeated the analysis from scratch and, on the scans it solved, matched the expert's fine-tuned results nearly as closely as the trained agent, with 14.6 GPU-hours against 112 for the whole training analysis. The agent now runs for the beamline's users, and their feedback extends its skills.",
    "comment": "",
    "score": 40
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-   "link": "https://latent.space/p/dyno/",
-   "time": "2026-12-17 10:22",
-   "published_at": "2026-12-17T02:22:56+00:00",
-   "summary": "What’s the most valuable thing an AI model can do for a biologist? Sam Sinai has a pretty good answer. Save them an experiment. Sam and Adrian Veres were roommates long before they were cofounders. At",
-   "comment": "",
-   "score": 36
   },
   {
    "group": "AI与数据",
@@ -295,6 +284,17 @@
   },
   {
    "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+   "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+   "time": "2026-12-22 11:18",
+   "published_at": "2026-12-22T03:18:21+00:00",
+   "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "[From the Archives] Thinking Like a Data Engineer",
    "link": "https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a",
@@ -339,17 +339,6 @@
   },
   {
    "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "The Best Books I Read in 2026",
-   "link": "https://awealthofcommonsense.com/2026/12/the-best-books-i-read-in-2026/",
-   "time": "2026-12-23 10:31",
-   "published_at": "2026-12-23T02:31:40+00:00",
-   "summary": "My favorite books from the past year. The post The Best Books I Read in 2026 appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "财经深度",
    "source": "Stratechery",
    "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
    "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
@@ -391,6 +380,17 @@
    "summary": "",
    "comment": "",
    "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "The Best Books I Read in 2026",
+   "link": "https://awealthofcommonsense.com/2026/12/the-best-books-i-read-in-2026/",
+   "time": "2026-12-23 10:31",
+   "published_at": "2026-12-23T02:31:40+00:00",
+   "summary": "My favorite books from the past year. The post The Best Books I Read in 2026 appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 15
   },
   {
    "group": "财经深度",
