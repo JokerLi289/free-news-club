@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-25 02:16",
+ "generated_at": "2026-12-25 04:14",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -173,17 +173,6 @@
    "score": 35
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-   "link": "https://latent.space/p/ainews-agent-oversight/",
-   "time": "2026-12-24 16:09",
-   "published_at": "2026-12-24T08:09:05+00:00",
-   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
@@ -219,13 +208,24 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "link": "https://latent.space/p/ainews-agent-oversight/",
+   "time": "2026-12-24 16:09",
+   "published_at": "2026-12-24T08:09:05+00:00",
+   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
+   "comment": "",
+   "score": 33
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
    "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
    "link": "https://latent.space/p/ainews-claude-conjectures/",
    "time": "2026-12-18 11:39",
    "published_at": "2026-12-18T03:39:31+00:00",
    "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
    "comment": "",
-   "score": 27
+   "score": 26
   },
   {
    "group": "AI与数据",
@@ -246,17 +246,6 @@
    "time": "2026-12-23 21:00",
    "published_at": "2026-12-23T13:00:48+00:00",
    "summary": "On today’s show we discuss a crazy year in 2026, what happens to the economy in an AI bust, the Santa Claus rally, how long it take to double your money in stocks, how to regulate sports gambling, Tru",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-   "link": "https://latent.space/p/openai-agentic-modes/",
-   "time": "2026-12-23 23:00",
-   "published_at": "2026-12-23T15:00:00+00:00",
-   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
    "comment": "",
    "score": 25
   },
@@ -301,6 +290,17 @@
    "time": "2026-12-24 22:30",
    "published_at": "2026-12-24T14:30:40+00:00",
    "summary": "Some thoughts on capping credit card interest rates. The post Credit Card Interest Rate Caps Are a Terrible Idea appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+   "link": "https://latent.space/p/greptile/",
+   "time": "2026-12-25 03:22",
+   "published_at": "2026-12-24T19:22:22+00:00",
+   "summary": "Greptile’s customers gave the bot permission to merge pull requests before Greptile did. The people who built it knew all the ways it could be wrong. If you can, watch the annotated episode on YouTube",
    "comment": "",
    "score": 24
   },
