@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-24 07:13",
+ "generated_at": "2026-12-24 08:31",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -39,6 +39,17 @@
    "summary": "arXiv:2612.35915v1 Announce Type: new Abstract: The ever-growing volumes of unstructured data, often associated with different modalities, necessitate efficient management of such data. Traditional relational databases are not well-suited for managing and querying multi-modal unstructured data. Advances in Large Language Model (LLM) have ushered in a new paradigm that enables natural language processing tasks on unstructured text. Since LLMs are susceptible to `hallucination', Retrieval Augmented Generation (RAG) guided by vector indexes has emerged as a key enabler for LLM oriented data analysis. Consequently, several specialized vector database systems have been proposed. However, maintaining different data systems for different data tasks is fraught with challenges. A unified vector-relational database can offer the best of both worlds and hence may be preferable over custom solutions. Although vector-relational databases, based on vector extensions, have been introduced recently, their functionalities and performance vary widely. Recent innovations in LLMs technology have led to Vision-Language Models (VLMs) that can incorporate visual inputs. This has opened up new possibilities for analyzing multimedia data, besides text, through multi-modal retrieval. In this paper, we present a multi-faceted and systematic experimental evaluation of VLM supported multi-modal RAG search with two open-source vector-relational databases. For our experimental analysis, we utilize an AI-assisted personalized nutrition application that we have developed, as well as a synthetic dataset with different data volumes to evaluate the scalability. Our study reveals several interesting findings and a few issues with existing systems, and it points to some future research directions.",
    "comment": "",
    "score": 80
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "市场聚焦贸易信号，芯片股领涨美股，稀土股冲高回落，Anthropic大涨11%，油价大跌",
+   "link": "https://wallstreetcn.com/articles/3788746",
+   "time": "2026-12-24 06:52",
+   "published_at": "2026-12-23T22:52:49+00:00",
+   "summary": "市场在圣诞假期前迎来一轮风险偏好修复，特朗普表示芯片出口管制法案可能引发大规模贸易战，收盘前美国财长贝森特释放中美贸易向好信号，美股周三无视通胀压力全线收高。 周三标普500收于7,378.44点，涨0.82%；纳斯达克综合指数收于25,028.96点，涨1.14%；道琼斯工业平均指数收于50,106.46点，涨0.65%。科技板块涨1.35%、工业板块涨1.31%领涨，通信服务板块涨0.11%垫",
+   "comment": "",
+   "score": 79
   },
   {
    "group": "学术",
@@ -87,24 +98,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股双创指数午后均跌超2%，银行逆势走强，AI硬件大幅下跌，中际旭创创年内新低，恒指、恒科指均涨1%，腾讯大涨近5%",
-   "link": "https://wallstreetcn.com/articles/3788728",
-   "time": "2026-12-23 16:20",
-   "published_at": "2026-12-23T08:20:36+00:00",
-   "summary": "12月23日，A股全线走低，三大股指午后进一步下跌，创业板跌超2%，科创综指、科创50均跌超2%。光刻机、光刻工厂概念股盘中活跃，煤炭、稀土、油气、银行等板块再度活跃。网络安全、生物科技、零售、农业等板块陷入调整。AI硬件股、芯片半导体等科技股仍然承压，PCB、光模块、光通信等概念股普遍下挫，中际旭创跌至年内新低，隔夜美股芯片股大跌。 今日两只宽基ETF现爆量成交，沪深300ETF易方达全天成交1",
+   "title": "特朗普暗示倾向否决芯片管制法案：担心引发“严重贸易战”，“芯片市场在崩盘！”",
+   "link": "https://wallstreetcn.com/articles/3788782",
+   "time": "2026-12-24 03:10",
+   "published_at": "2026-12-23T19:10:10+00:00",
+   "summary": "美国国会两党一致通过的AI芯片出口管制法案，正遭遇来自特朗普的强烈质疑。 当地时间周三凌晨两点刚过，美国总统特朗普在发给《华尔街日报》的短信中警告， “芯片市场正在崩盘！”他表示，该法案一旦成为法律，将损害美国经济，并“很可能引发一场大规模贸易战，甚至带来更糟糕的后果”。 对于芯片出口管制的范围，特朗普明确表示： “我们应该只保护Blackwell和未来的顶级芯片。其他的全部卖出去。” 据彭博，特",
    "comment": "",
-   "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "特朗普质疑芯片管制法案，芯片股带动美股指反弹，美矿产股冲高回落，原油下挫",
-   "link": "https://wallstreetcn.com/articles/3788746",
-   "time": "2026-12-24 06:52",
-   "published_at": "2026-12-23T22:52:49+00:00",
-   "summary": "市场在圣诞假期前迎来一轮风险偏好修复，特朗普表示芯片出口管制法案可能引发大规模贸易战，收盘前美国财长贝森特释放中美贸易向好信号，美股周三无视通胀压力全线收高。 周三标普500收于7,378.44点，涨0.82%；纳斯达克综合指数收于25,028.96点，涨1.14%；道琼斯工业平均指数收于50,106.46点，涨0.65%。科技板块涨1.35%、工业板块涨1.31%领涨，通信服务板块涨0.11%垫",
-   "comment": "",
-   "score": 53
+   "score": 44
   },
   {
    "group": "快讯",
@@ -115,7 +115,7 @@
    "published_at": "2026-12-23T16:09:17+00:00",
    "summary": "当单纯依靠堆砌算力推动大模型进化的路径面临越来越多的现实约束，科技巨头的下一场争夺战，可能将在物理世界展开。 美东时间12月22日，摩根士丹利Adam Jonas领衔的具身AI研究团队发布《2027机器人年鉴》第三卷，聚焦自动驾驶、脑机接口以及科技巨头的机器人野心。 大摩指出，随着电力供应、资本投入、安全问题以及当地居民对数据中心建设的抵制可能限制算力扩张，前沿AI实验室或将被迫向产业链上层的应用",
    "comment": "",
-   "score": 48
+   "score": 44
   },
   {
    "group": "快讯",
@@ -126,7 +126,7 @@
    "published_at": "2026-12-23T15:33:40+00:00",
    "summary": "美国通胀压力仍未消退。尽管整体PCE通胀略有放缓，但11月核心PCE同比涨幅仍超出预期，创2023年末以来新高，进一步加大美联储维持紧缩立场、最快于明年1月加息的压力。 12月23日，美国经济分析局公布的数据显示， 11月核心PCE物价指数同比上涨3.4%，高于市场预期的3.3%，也高于10月的3.3%，创2023年11月以来新高；环比上涨0.2%，符合预期，低于10月的0.3%。 11月整体PC",
    "comment": "",
-   "score": 46
+   "score": 44
   },
   {
    "group": "快讯",
@@ -349,17 +349,6 @@
    "score": 22
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-   "time": "2026-12-17 08:00",
-   "published_at": "2026-12-17T00:00:00+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 21
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Winter Break: December 22nd to January 4th",
@@ -378,6 +367,17 @@
    "time": "2026-12-18 21:55",
    "published_at": "2026-12-18T13:55:05+00:00",
    "summary": "Skydive, Conjectures, Westmag, Neion, Ramp, and Antares Raise, Radiant Goes Critical, Base 1 GWh, π₁, Science Takes on Parkinsons, The Merge Part II, Receiver Theory of Genius + Extra Doses",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "time": "2026-12-22 02:12",
+   "published_at": "2026-12-21T18:12:39+00:00",
+   "summary": "",
    "comment": "",
    "score": 16
   },
