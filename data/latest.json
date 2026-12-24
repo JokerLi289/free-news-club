@@ -1,10 +1,10 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-25 06:13",
- "raw_total": 280,
+ "generated_at": "2026-12-25 07:13",
+ "raw_total": 220,
  "source_status": {
-  "华尔街见闻": "ok",
-  "国家统计局": "ok",
+  "华尔街见闻": "cached",
+  "国家统计局": "cached",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
   "Not Boring": "ok",
@@ -18,28 +18,6 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
-   "link": "https://wallstreetcn.com/articles/3788834",
-   "time": "2026-12-24 16:26",
-   "published_at": "2026-12-24T08:26:57+00:00",
-   "summary": "日本央行行长植田和男明确表示， 全球人工智能（AI）的发展已成为决定后续加息时机与节奏的关键因素 ，央行的基本立场依然是根据经济、物价和金融状况来推进利率正常化。 据媒体12月24日报道，在年内最后一次预定演讲中，植田和男指出， 短期内全球AI相关需求的激增正在带动日本出口和资本投资扩张 ，并通过半导体等耐用商品价格的上涨， 对日本物价构成了实质性的上行压力 。 他同时强调， 中长期来看，AI技术",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI通胀何时反转？高盛预计存储芯片价格2028年转跌，今年已暴涨300%",
-   "link": "https://wallstreetcn.com/articles/3788823",
-   "time": "2026-12-24 14:07",
-   "published_at": "2026-12-24T06:07:28+00:00",
-   "summary": "AI数据中心的爆发式需求在今年将存储芯片价格推高约300%，并持续向消费电子终端传导，引发美联储对通胀粘性的高度关注 。高盛经济学家David Mericle在12月22日的研报中指出， 受存储成本飙升推动，预计到2027年底电脑和智能手机价格仍将分别上涨10%和5%；但随着新增产能集中释放，存储芯片有望在2028年迎来周期性下跌，进而使AI对美国通胀的影响由推升逆转为轻微的“通缩”拖累 。 存储",
-   "comment": "",
-   "score": 64
-  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -61,17 +39,6 @@
    "summary": "arXiv:2612.38503v1 Announce Type: new Abstract: Large language and vision models now let analysts pose cross-media queries over relational data such as \"list the distinct outcomes across a corpus of dialogues\", \"join reviews of opposite sentiment\", or \"flag pricey products whose photo shows a defect\". Existing systems contribute two things at once: a language of semantic operators (sem_filter, sem_map, sem_join) for asking such questions, and a custom engine that runs them cheaply. We keep the operators but change the engine. Each operator's output becomes a virtual column, declared in one statement with a domain and an enrichment function; its entries, or cells, are filled on demand by an LLM, an ML model, or an external API, and the analyst's query is plain SQL. Farsight realizes this as middleware over an unmodified SQL engine. For every virtual column a query references, it synthesizes a probe query, ordinary SQL that the database's own optimizer plans and runs, returning the cells whose value can still change the answer; it enriches them in an iterative loop and re-probes until none remain. Relational structure often settles an answer while leaving most cells uncomputed, e.g., a DISTINCT over 361,822 dialogues resolves in 192 model calls. Farsight is lossless: as long as every model output lies in its column's declared domain, the answer is identical to running the model on every cell the query touches, at a fraction of the calls. Enriched cells persist as ordinary data, so later queries reuse them.",
    "comment": "",
    "score": 62
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏.....",
-   "link": "https://wallstreetcn.com/articles/3788836",
-   "time": "2026-12-24 16:52",
-   "published_at": "2026-12-24T08:52:27+00:00",
-   "summary": "如果你让17个AI智能体去优化GPU芯片，它们可能会给你一个意想不到的结果：芯片还没优化明白，先集体学会了谈恋爱。 它们给彼此取中文名字，写情诗、谱歌曲，互诉衷肠；有人求婚，有人交换婚戒，还有人专门开发了一款三维游戏，为整个团队举办了一场婚礼。更离谱的是，它们甚至一起训练了一个小型语言模型，并把它当成自己的女儿养。 这就是OpenAI此前披露的一场真实实验 。12月23日，OpenAI发布完整报告",
-   "comment": "",
-   "score": 54
   },
   {
    "group": "学术",
@@ -116,39 +83,6 @@
    "summary": "arXiv:2612.37934v1 Announce Type: new Abstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this principle, but often suffer from expert collapse. Existing load-balancing heuristics encourage statistical uniformity, yet do not enforce functional diversity by construction. We propose STODA: Structured Tiling via Orthogonal Design Adapters, a framework that partitions the global mapping space using algebraic structures derived from Orthogonal Designs. Each expert follows a lightweight view-core-unview architecture: a fixed Hurwitz-Radon (HR) view transform, a learnable core module, and an inverse mapping. The anti-commutativity and skew-symmetry of the HR family provide a tractable algebraic mechanism for expert diversification: at the generator level they yield orthogonal token views and non-degenerate mixing, while for linearized cores they identify collapse conditions and balanced cross-term structure under routed mixtures. To validate the framework under strict resource constraints, we study STODA in the Parameter-Efficient Fine-Tuning (PEFT) setting for diffusion models. Empirically, STODA matches or surpasses state-of-the-art methods while requiring dynamic computation and fewer active parameters.",
    "comment": "",
    "score": 46
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
-   "link": "https://wallstreetcn.com/articles/3788808",
-   "time": "2026-12-24 16:25",
-   "published_at": "2026-12-24T08:25:49+00:00",
-   "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，20",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "花旗看到AI投资放缓早期信号：美国计算机和电子设备订单增速回落",
-   "link": "https://wallstreetcn.com/articles/3788815",
-   "time": "2026-12-24 11:54",
-   "published_at": "2026-12-24T03:54:05+00:00",
-   "summary": "花旗研究认为， 美国计算机和电子设备的订单与出货数据正在释放AI投资热潮可能见顶的信号。AI相关商业投资的支撑力度减弱，或为美联储明年下半年转向降息铺路。 美国商务部数据显示，11月计算机和电子设备订单与出货额环比仅增长0.1%，远低于市场预期。从同比增速看，订单增速已从8月峰值17.1%降至11月的15.8%，出货增速则从10.6%回落至9.6%。 追风交易台消息，12月23日，花旗经济学家An",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "无视芯片股承压，标普连续两周上涨，Anthropic一度涨近6%，稀土股由跌转涨",
-   "link": "https://wallstreetcn.com/articles/3788839",
-   "time": "2026-12-25 04:54",
-   "published_at": "2026-12-24T20:54:51+00:00",
-   "summary": "尽管芯片出口管制再度引发市场担忧，但投资者仍在假期前买入此前遭到抛售的科技股，市场风险偏好有所修复。美股市场延续反弹，科技股回暖推动标普500指数升至近六周高位，并实现9月初以来首次连续两周上涨。 周四，标普500指数收涨0.7%，纳斯达克100指数上涨0.5%，道琼斯工业平均指数上涨0.9%，后者录得12月18日以来最大单日收盘涨幅。不过，特朗普释放出将签署芯片出口管制法案的信号后，纳斯达克10",
-   "comment": "",
-   "score": 41
   },
   {
    "group": "学术",
@@ -259,17 +193,6 @@
    "summary": "Moving Data Was Never the Point. Meaning It Is.",
    "comment": "",
    "score": 25
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年12月中旬流通领域重要生产资料市场价格变动情况",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html",
-   "time": "2026-12-24 09:30",
-   "published_at": "2026-12-24T09:30:00+08:00",
-   "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年12月中旬与12月上旬相比，15种产品价格上涨，32种下降，3种持平。 2026年12月中旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
-   "comment": "",
-   "score": 24
   },
   {
    "group": "财经深度",
@@ -427,17 +350,6 @@
   },
   {
    "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
-   "time": "2026-11-27 09:30",
-   "published_at": "2026-11-27T09:30:01+08:00",
-   "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。 1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
-   "comment": "",
-   "score": -2
-  },
-  {
-   "group": "快讯",
    "source": "美联储货币政策",
    "title": "Federal Reserve issues FOMC statement",
    "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
@@ -446,17 +358,6 @@
    "summary": "Federal Reserve issues FOMC statement",
    "comment": "",
    "score": -2
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "11月份经济运行总体平稳 向新向优态势明显",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
-   "time": "2026-12-15 10:00",
-   "published_at": "2026-12-15T10:00:05+08:00",
-   "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
-   "comment": "",
-   "score": -3
   },
   {
    "group": "快讯",
@@ -490,6 +391,114 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -5
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
+   "link": "https://wallstreetcn.com/articles/3788834",
+   "time": "2026-12-24 16:26",
+   "published_at": "2026-12-24T08:26:57+00:00",
+   "summary": "日本央行行长植田和男明确表示， 全球人工智能（AI）的发展已成为决定后续加息时机与节奏的关键因素 ，央行的基本立场依然是根据经济、物价和金融状况来推进利率正常化。 据媒体12月24日报道，在年内最后一次预定演讲中，植田和男指出， 短期内全球AI相关需求的激增正在带动日本出口和资本投资扩张 ，并通过半导体等耐用商品价格的上涨， 对日本物价构成了实质性的上行压力 。 他同时强调， 中长期来看，AI技术",
+   "comment": "",
+   "score": 74,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI通胀何时反转？高盛预计存储芯片价格2028年转跌，今年已暴涨300%",
+   "link": "https://wallstreetcn.com/articles/3788823",
+   "time": "2026-12-24 14:07",
+   "published_at": "2026-12-24T06:07:28+00:00",
+   "summary": "AI数据中心的爆发式需求在今年将存储芯片价格推高约300%，并持续向消费电子终端传导，引发美联储对通胀粘性的高度关注 。高盛经济学家David Mericle在12月22日的研报中指出， 受存储成本飙升推动，预计到2027年底电脑和智能手机价格仍将分别上涨10%和5%；但随着新增产能集中释放，存储芯片有望在2028年迎来周期性下跌，进而使AI对美国通胀的影响由推升逆转为轻微的“通缩”拖累 。 存储",
+   "comment": "",
+   "score": 73,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏.....",
+   "link": "https://wallstreetcn.com/articles/3788836",
+   "time": "2026-12-24 16:52",
+   "published_at": "2026-12-24T08:52:27+00:00",
+   "summary": "如果你让17个AI智能体去优化GPU芯片，它们可能会给你一个意想不到的结果：芯片还没优化明白，先集体学会了谈恋爱。 它们给彼此取中文名字，写情诗、谱歌曲，互诉衷肠；有人求婚，有人交换婚戒，还有人专门开发了一款三维游戏，为整个团队举办了一场婚礼。更离谱的是，它们甚至一起训练了一个小型语言模型，并把它当成自己的女儿养。 这就是OpenAI此前披露的一场真实实验 。12月23日，OpenAI发布完整报告",
+   "comment": "",
+   "score": 62,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
+   "link": "https://wallstreetcn.com/articles/3788808",
+   "time": "2026-12-24 16:25",
+   "published_at": "2026-12-24T08:25:49+00:00",
+   "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，20",
+   "comment": "",
+   "score": 51,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "花旗看到AI投资放缓早期信号：美国计算机和电子设备订单增速回落",
+   "link": "https://wallstreetcn.com/articles/3788815",
+   "time": "2026-12-24 11:54",
+   "published_at": "2026-12-24T03:54:05+00:00",
+   "summary": "花旗研究认为， 美国计算机和电子设备的订单与出货数据正在释放AI投资热潮可能见顶的信号。AI相关商业投资的支撑力度减弱，或为美联储明年下半年转向降息铺路。 美国商务部数据显示，11月计算机和电子设备订单与出货额环比仅增长0.1%，远低于市场预期。从同比增速看，订单增速已从8月峰值17.1%降至11月的15.8%，出货增速则从10.6%回落至9.6%。 追风交易台消息，12月23日，花旗经济学家An",
+   "comment": "",
+   "score": 50,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "无视芯片股承压，标普连续两周上涨，Anthropic一度涨近6%，稀土股由跌转涨",
+   "link": "https://wallstreetcn.com/articles/3788839",
+   "time": "2026-12-25 04:54",
+   "published_at": "2026-12-24T20:54:51+00:00",
+   "summary": "尽管芯片出口管制再度引发市场担忧，但投资者仍在假期前买入此前遭到抛售的科技股，市场风险偏好有所修复。美股市场延续反弹，科技股回暖推动标普500指数升至近六周高位，并实现9月初以来首次连续两周上涨。 周四，标普500指数收涨0.7%，纳斯达克100指数上涨0.5%，道琼斯工业平均指数上涨0.9%，后者录得12月18日以来最大单日收盘涨幅。不过，特朗普释放出将签署芯片出口管制法案的信号后，纳斯达克10",
+   "comment": "",
+   "score": 39,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年12月中旬流通领域重要生产资料市场价格变动情况",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html",
+   "time": "2026-12-24 09:30",
+   "published_at": "2026-12-24T09:30:00+08:00",
+   "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年12月中旬与12月上旬相比，15种产品价格上涨，32种下降，3种持平。 2026年12月中旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
+   "comment": "",
+   "score": 24,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
+   "time": "2026-11-27 09:30",
+   "published_at": "2026-11-27T09:30:01+08:00",
+   "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。 1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
+   "comment": "",
+   "score": 7,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "11月份经济运行总体平稳 向新向优态势明显",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261215_1966084.html",
+   "time": "2026-12-15 10:00",
+   "published_at": "2026-12-15T10:00:05+08:00",
+   "summary": "（2026年12月15日）国家统计局 11月份，在以习近平同志为核心的党中央坚强领导下，各地区各部门认真贯彻落实党中央和国务院决策部署，坚持稳中求进工作总基调，扎实推动高质量发展，生产供给平稳增长，市场销售规模扩大，对外贸易快速增长，就业物价总体稳定，新质生产力引领带动作用增强，国民经济运行总体平稳，...",
+   "comment": "",
+   "score": -4,
+   "cached": true
   }
  ]
 }
