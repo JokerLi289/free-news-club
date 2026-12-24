@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-24 21:14",
+ "generated_at": "2026-12-24 23:14",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-24T08:26:57+00:00",
    "summary": "日本央行行长植田和男明确表示， 全球人工智能（AI）的发展已成为决定后续加息时机与节奏的关键因素 ，央行的基本立场依然是根据经济、物价和金融状况来推进利率正常化。 据媒体12月24日报道，在年内最后一次预定演讲中，植田和男指出， 短期内全球AI相关需求的激增正在带动日本出口和资本投资扩张 ，并通过半导体等耐用商品价格的上涨， 对日本物价构成了实质性的上行压力 。 他同时强调， 中长期来看，AI技术",
    "comment": "",
-   "score": 67
+   "score": 65
   },
   {
    "group": "快讯",
@@ -82,7 +82,7 @@
    "published_at": "2026-12-24T08:52:27+00:00",
    "summary": "如果你让17个AI智能体去优化GPU芯片，它们可能会给你一个意想不到的结果：芯片还没优化明白，先集体学会了谈恋爱。 它们给彼此取中文名字，写情诗、谱歌曲，互诉衷肠；有人求婚，有人交换婚戒，还有人专门开发了一款三维游戏，为整个团队举办了一场婚礼。更离谱的是，它们甚至一起训练了一个小型语言模型，并把它当成自己的女儿养。 这就是OpenAI此前披露的一场真实实验 。12月23日，OpenAI发布完整报告",
    "comment": "",
-   "score": 58
+   "score": 56
   },
   {
    "group": "快讯",
@@ -129,17 +129,6 @@
    "score": 49
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
-   "link": "https://wallstreetcn.com/articles/3788808",
-   "time": "2026-12-24 16:25",
-   "published_at": "2026-12-24T08:25:49+00:00",
-   "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，20",
-   "comment": "",
-   "score": 46
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
@@ -149,6 +138,17 @@
    "summary": "arXiv:2612.37934v1 Announce Type: new Abstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this principle, but often suffer from expert collapse. Existing load-balancing heuristics encourage statistical uniformity, yet do not enforce functional diversity by construction. We propose STODA: Structured Tiling via Orthogonal Design Adapters, a framework that partitions the global mapping space using algebraic structures derived from Orthogonal Designs. Each expert follows a lightweight view-core-unview architecture: a fixed Hurwitz-Radon (HR) view transform, a learnable core module, and an inverse mapping. The anti-commutativity and skew-symmetry of the HR family provide a tractable algebraic mechanism for expert diversification: at the generator level they yield orthogonal token views and non-degenerate mixing, while for linearized cores they identify collapse conditions and balanced cross-term structure under routed mixtures. To validate the framework under strict resource constraints, we study STODA in the Parameter-Efficient Fine-Tuning (PEFT) setting for diffusion models. Empirically, STODA matches or surpasses state-of-the-art methods while requiring dynamic computation and fewer active parameters.",
    "comment": "",
    "score": 46
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
+   "link": "https://wallstreetcn.com/articles/3788808",
+   "time": "2026-12-24 16:25",
+   "published_at": "2026-12-24T08:25:49+00:00",
+   "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，20",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "学术",
@@ -219,17 +219,6 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-   "link": "https://latent.space/p/openai-agentic-modes/",
-   "time": "2026-12-23 23:00",
-   "published_at": "2026-12-23T15:00:00+00:00",
-   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
    "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
    "link": "https://latent.space/p/ainews-claude-conjectures/",
    "time": "2026-12-18 11:39",
@@ -259,6 +248,17 @@
    "summary": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
    "comment": "",
    "score": 26
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "link": "https://latent.space/p/openai-agentic-modes/",
+   "time": "2026-12-23 23:00",
+   "published_at": "2026-12-23T15:00:00+00:00",
+   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "comment": "",
+   "score": 25
   },
   {
    "group": "AI与数据",
