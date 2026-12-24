@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-24 18:13",
+ "generated_at": "2026-12-24 19:13",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-24T08:26:57+00:00",
    "summary": "日本央行行长植田和男明确表示， 全球人工智能（AI）的发展已成为决定后续加息时机与节奏的关键因素 ，央行的基本立场依然是根据经济、物价和金融状况来推进利率正常化。 据媒体12月24日报道，在年内最后一次预定演讲中，植田和男指出， 短期内全球AI相关需求的激增正在带动日本出口和资本投资扩张 ，并通过半导体等耐用商品价格的上涨， 对日本物价构成了实质性的上行压力 。 他同时强调， 中长期来看，AI技术",
    "comment": "",
-   "score": 71
+   "score": 70
   },
   {
    "group": "快讯",
@@ -38,7 +38,7 @@
    "published_at": "2026-12-24T06:07:28+00:00",
    "summary": "AI数据中心的爆发式需求在今年将存储芯片价格推高约300%，并持续向消费电子终端传导，引发美联储对通胀粘性的高度关注 。高盛经济学家David Mericle在12月22日的研报中指出， 受存储成本飙升推动，预计到2027年底电脑和智能手机价格仍将分别上涨10%和5%；但随着新增产能集中释放，存储芯片有望在2028年迎来周期性下跌，进而使AI对美国通胀的影响由推升逆转为轻微的“通缩”拖累 。 存储",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "快讯",
@@ -63,17 +63,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信，建学校、办节日，画风越来越偏.....",
-   "link": "https://wallstreetcn.com/articles/3788836",
-   "time": "2026-12-24 16:52",
-   "published_at": "2026-12-24T08:52:27+00:00",
-   "summary": "如果你让17个AI智能体去优化GPU芯片，它们可能会给你一个意想不到的结果：芯片还没优化明白，先集体学会了谈恋爱。 它们给彼此取中文名字，写情诗、谱歌曲，互诉衷肠；有人求婚，有人交换婚戒，还有人专门开发了一款三维游戏，为整个团队举办了一场婚礼。更离谱的是，它们甚至一起训练了一个小型语言模型，并把它当成自己的女儿养。 这就是OpenAI此前披露的一场真实实验 。12月23日，OpenAI发布完整报告",
-   "comment": "",
-   "score": 62
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Farsight: A Database-Native Framework for LLM-Backed Query Processing",
@@ -83,6 +72,17 @@
    "summary": "arXiv:2612.38503v1 Announce Type: new Abstract: Large language and vision models now let analysts pose cross-media queries over relational data such as \"list the distinct outcomes across a corpus of dialogues\", \"join reviews of opposite sentiment\", or \"flag pricey products whose photo shows a defect\". Existing systems contribute two things at once: a language of semantic operators (sem_filter, sem_map, sem_join) for asking such questions, and a custom engine that runs them cheaply. We keep the operators but change the engine. Each operator's output becomes a virtual column, declared in one statement with a domain and an enrichment function; its entries, or cells, are filled on demand by an LLM, an ML model, or an external API, and the analyst's query is plain SQL. Farsight realizes this as middleware over an unmodified SQL engine. For every virtual column a query references, it synthesizes a probe query, ordinary SQL that the database's own optimizer plans and runs, returning the cells whose value can still change the answer; it enriches them in an iterative loop and re-probes until none remain. Relational structure often settles an answer while leaving most cells uncomputed, e.g., a DISTINCT over 361,822 dialogues resolves in 192 model calls. Farsight is lossless: as long as every model output lies in its column's declared domain, the answer is identical to running the model on every cell the query touches, at a fraction of the calls. Enriched cells persist as ordinary data, so later queries reuse them.",
    "comment": "",
    "score": 62
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏.....",
+   "link": "https://wallstreetcn.com/articles/3788836",
+   "time": "2026-12-24 16:52",
+   "published_at": "2026-12-24T08:52:27+00:00",
+   "summary": "如果你让17个AI智能体去优化GPU芯片，它们可能会给你一个意想不到的结果：芯片还没优化明白，先集体学会了谈恋爱。 它们给彼此取中文名字，写情诗、谱歌曲，互诉衷肠；有人求婚，有人交换婚戒，还有人专门开发了一款三维游戏，为整个团队举办了一场婚礼。更离谱的是，它们甚至一起训练了一个小型语言模型，并把它当成自己的女儿养。 这就是OpenAI此前披露的一场真实实验 。12月23日，OpenAI发布完整报告",
+   "comment": "",
+   "score": 61
   },
   {
    "group": "快讯",
@@ -126,7 +126,7 @@
    "published_at": "2026-12-24T08:25:49+00:00",
    "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，20",
    "comment": "",
-   "score": 50
+   "score": 49
   },
   {
    "group": "学术",
@@ -329,17 +329,6 @@
   {
    "group": "财经深度",
    "source": "Stratechery",
-   "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce",
-   "link": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/",
-   "time": "2026-12-17 19:00",
-   "published_at": "2026-12-17T11:00:00+00:00",
-   "summary": "An interview with Amazon CEO Andy Jassy about building AWS, why AI is the biggest opportunity Amazon has ever seen, and what exactly agentic commerce means.",
-   "comment": "",
-   "score": 22
-  },
-  {
-   "group": "财经深度",
-   "source": "Stratechery",
    "title": "Winter Break: December 22nd to January 4th",
    "link": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
    "time": "2026-12-22 23:04",
@@ -380,6 +369,17 @@
    "summary": "",
    "comment": "",
    "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "The 2026 Stratechery Year in Review",
+   "link": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
+   "time": "2026-12-21 19:00",
+   "published_at": "2026-12-21T11:00:00+00:00",
+   "summary": "The most popular and most important posts on Stratechery in 2026.",
+   "comment": "",
+   "score": 15
   },
   {
    "group": "财经深度",
