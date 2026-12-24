@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-24 17:15",
+ "generated_at": "2026-12-24 18:13",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-24T08:26:57+00:00",
    "summary": "日本央行行长植田和男明确表示， 全球人工智能（AI）的发展已成为决定后续加息时机与节奏的关键因素 ，央行的基本立场依然是根据经济、物价和金融状况来推进利率正常化。 据媒体12月24日报道，在年内最后一次预定演讲中，植田和男指出， 短期内全球AI相关需求的激增正在带动日本出口和资本投资扩张 ，并通过半导体等耐用商品价格的上涨， 对日本物价构成了实质性的上行压力 。 他同时强调， 中长期来看，AI技术",
    "comment": "",
-   "score": 73
+   "score": 71
   },
   {
    "group": "快讯",
@@ -38,7 +38,7 @@
    "published_at": "2026-12-24T06:07:28+00:00",
    "summary": "AI数据中心的爆发式需求在今年将存储芯片价格推高约300%，并持续向消费电子终端传导，引发美联储对通胀粘性的高度关注 。高盛经济学家David Mericle在12月22日的研报中指出， 受存储成本飙升推动，预计到2027年底电脑和智能手机价格仍将分别上涨10%和5%；但随着新增产能集中释放，存储芯片有望在2028年迎来周期性下跌，进而使AI对美国通胀的影响由推升逆转为轻微的“通缩”拖累 。 存储",
    "comment": "",
-   "score": 67
+   "score": 65
   },
   {
    "group": "快讯",
@@ -61,6 +61,17 @@
    "summary": "arXiv:2612.37907v1 Announce Type: new Abstract: Compiling database queries into compact and efficient machine code yields excellent performance. However, query compilation still suffers from three limitations: (1) machine code is specialized to a static plan with inaccurate cardinality estimation, (2) heavy query compilation overhead often exceeds the query execution time and hinders opportunities for dynamic plan adjustments during runtime, and (3) query compilers are tightly coupled to their host engine, causing significant system complexity in implementing them for different DBMSs. To address these challenges, we propose JITHub, a portable framework that uses runtime statistics to optimize query compilation adaptively while reducing compilation latency. To demonstrate portability, we integrate JITHub with two widely used DBMS engines, DuckDB and PostgreSQL, and evaluate it on the Join Order Benchmark (JOB) and the Decision Support Benchmark (DSB). JITHub speeds up PostgreSQL by 3.05x on JOB and 1.65x on DSB, and DuckDB by 2.0x on JOB and 1.08x on DSB, demonstrating the effectiveness of JITHub in accelerating query execution while amortizing the compilation overhead.",
    "comment": "",
    "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信，建学校、办节日，画风越来越偏.....",
+   "link": "https://wallstreetcn.com/articles/3788836",
+   "time": "2026-12-24 16:52",
+   "published_at": "2026-12-24T08:52:27+00:00",
+   "summary": "如果你让17个AI智能体去优化GPU芯片，它们可能会给你一个意想不到的结果：芯片还没优化明白，先集体学会了谈恋爱。 它们给彼此取中文名字，写情诗、谱歌曲，互诉衷肠；有人求婚，有人交换婚戒，还有人专门开发了一款三维游戏，为整个团队举办了一场婚礼。更离谱的是，它们甚至一起训练了一个小型语言模型，并把它当成自己的女儿养。 这就是OpenAI此前披露的一场真实实验 。12月23日，OpenAI发布完整报告",
+   "comment": "",
+   "score": 62
   },
   {
    "group": "学术",
@@ -96,17 +107,6 @@
    "score": 53
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
-   "link": "https://wallstreetcn.com/articles/3788808",
-   "time": "2026-12-24 16:25",
-   "published_at": "2026-12-24T08:25:49+00:00",
-   "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，20",
-   "comment": "",
-   "score": 52
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "PRISM: Dynamic Pricing System for Vector Retrieval Services",
@@ -116,6 +116,17 @@
    "summary": "arXiv:2612.38609v1 Announce Type: new Abstract: Dynamic pricing can improve the reward of vector retrieval services by balancing retrieval quality, computational cost, and buyer demand. This presents two main challenges: (1) selecting an appropriate retrieval configuration for each query with low online overhead, and (2) accurately and interpretably learning marketplace demand, including buyers' willingness to pay and their sensitivity to retrieval quality and latency. However, existing state-of-the-art methods fall into two extremes. Static methods avoid online exploration but cannot adapt to constantly changing marketplace demand. Online methods adopt black-box multi-armed bandits to explore retrieval configurations and prices, resulting in cold-start inefficiency and poor interpretability. To address these challenges, we propose PRISM, a dynamic pricing system that separates offline-profileable system information from unobservable marketplace demand learned online and integrates both to jointly optimize retrieval configurations and prices for each query. PRISM profiles retrieval configurations offline, enabling low-cost evaluation of candidate configurations for each query while executing only the final selected one. To learn marketplace demand, PRISM uses a two-dimensional probit model to estimate buyers' willingness to pay from acceptance feedback. It further uses a three-dimensional residual logit model to estimate market sensitivity to retrieval quality and latency from post-retrieval satisfaction feedback. By considering both buyer acceptance and satisfaction, PRISM estimates the expected reward of each retrieval configuration-price plan and selects the best one. Extensive experiments show that PRISM consistently outperforms baselines, improving average reward by 32.45%-94.56%, reducing cumulative regret by 72.69%-83.16%, and decreasing end-to-end pricing latency by 26.53%-42.42% compared with the state-of-the-art VTHB.",
    "comment": "",
    "score": 51
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
+   "link": "https://wallstreetcn.com/articles/3788808",
+   "time": "2026-12-24 16:25",
+   "published_at": "2026-12-24T08:25:49+00:00",
+   "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，20",
+   "comment": "",
+   "score": 50
   },
   {
    "group": "学术",
@@ -138,17 +149,6 @@
    "summary": "arXiv:2612.37934v1 Announce Type: new Abstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this principle, but often suffer from expert collapse. Existing load-balancing heuristics encourage statistical uniformity, yet do not enforce functional diversity by construction. We propose STODA: Structured Tiling via Orthogonal Design Adapters, a framework that partitions the global mapping space using algebraic structures derived from Orthogonal Designs. Each expert follows a lightweight view-core-unview architecture: a fixed Hurwitz-Radon (HR) view transform, a learnable core module, and an inverse mapping. The anti-commutativity and skew-symmetry of the HR family provide a tractable algebraic mechanism for expert diversification: at the generator level they yield orthogonal token views and non-degenerate mixing, while for linearized cores they identify collapse conditions and balanced cross-term structure under routed mixtures. To validate the framework under strict resource constraints, we study STODA in the Parameter-Efficient Fine-Tuning (PEFT) setting for diffusion models. Empirically, STODA matches or surpasses state-of-the-art methods while requiring dynamic computation and fewer active parameters.",
    "comment": "",
    "score": 46
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "花旗看到AI投资放缓早期信号：美国计算机和电子设备订单增速回落",
-   "link": "https://wallstreetcn.com/articles/3788815",
-   "time": "2026-12-24 11:54",
-   "published_at": "2026-12-24T03:54:05+00:00",
-   "summary": "花旗研究认为， 美国计算机和电子设备的订单与出货数据正在释放AI投资热潮可能见顶的信号。AI相关商业投资的支撑力度减弱，或为美联储明年下半年转向降息铺路。 美国商务部数据显示，11月计算机和电子设备订单与出货额环比仅增长0.1%，远低于市场预期。从同比增速看，订单增速已从8月峰值17.1%降至11月的15.8%，出货增速则从10.6%回落至9.6%。 追风交易台消息，12月23日，花旗经济学家An",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "学术",
