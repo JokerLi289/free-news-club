@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-24 15:15",
+ "generated_at": "2026-12-24 16:18",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-24T06:07:28+00:00",
    "summary": "AI数据中心的爆发式需求在今年将存储芯片价格推高约300%，并持续向消费电子终端传导，引发美联储对通胀粘性的高度关注 。高盛经济学家David Mericle在12月22日的研报中指出， 受存储成本飙升推动，预计到2027年底电脑和智能手机价格仍将分别上涨10%和5%；但随着新增产能集中释放，存储芯片有望在2028年迎来周期性下跌，进而使AI对美国通胀的影响由推升逆转为轻微的“通缩”拖累 。 存储",
    "comment": "",
-   "score": 83
+   "score": 82
   },
   {
    "group": "快讯",
@@ -82,7 +82,7 @@
    "published_at": "2026-12-24T04:04:55+00:00",
    "summary": "12月24日，A股早盘市场早间冲高回落，三大指数涨跌互现，深成指、创业板小幅上涨，物理AI爆发，减速器、人形机器人等概念股集体拉升，宇树科技、上纬新材等涨幅居前，网络安全、AI安全概念股活跃。半导体板块局部回暖，燧原科技、摩尔线程等算力芯片股走高。农业、零售、制药等板块调整。 光模块、电路板、光通信等AI硬件股整体仍承压，中际旭创、天孚通信、新易盛等龙头股走低，中际旭创高开超3%，午盘下跌近1%。",
    "comment": "",
-   "score": 59
+   "score": 58
   },
   {
    "group": "快讯",
@@ -148,7 +148,7 @@
    "published_at": "2026-12-24T03:54:05+00:00",
    "summary": "花旗研究认为， 美国计算机和电子设备的订单与出货数据正在释放AI投资热潮可能见顶的信号。AI相关商业投资的支撑力度减弱，或为美联储明年下半年转向降息铺路。 美国商务部数据显示，11月计算机和电子设备订单与出货额环比仅增长0.1%，远低于市场预期。从同比增速看，订单增速已从8月峰值17.1%降至11月的15.8%，出货增速则从10.6%回落至9.6%。 追风交易台消息，12月23日，花旗经济学家An",
    "comment": "",
-   "score": 45
+   "score": 44
   },
   {
    "group": "学术",
@@ -186,11 +186,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-   "link": "https://latent.space/p/openai-agentic-modes/",
-   "time": "2026-12-23 23:00",
-   "published_at": "2026-12-23T15:00:00+00:00",
-   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "link": "https://latent.space/p/ainews-agent-oversight/",
+   "time": "2026-12-24 16:09",
+   "published_at": "2026-12-24T08:09:05+00:00",
+   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
    "comment": "",
    "score": 34
   },
@@ -230,13 +230,24 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "link": "https://latent.space/p/openai-agentic-modes/",
+   "time": "2026-12-23 23:00",
+   "published_at": "2026-12-23T15:00:00+00:00",
+   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "comment": "",
+   "score": 33
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
    "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
    "link": "https://latent.space/p/ainews-claude-conjectures/",
    "time": "2026-12-18 11:39",
    "published_at": "2026-12-18T03:39:31+00:00",
    "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
    "comment": "",
-   "score": 28
+   "score": 27
   },
   {
    "group": "AI与数据",
@@ -279,17 +290,6 @@
    "time": "2026-12-19 02:00",
    "published_at": "2026-12-18T18:00:00+00:00",
    "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-   "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-   "time": "2026-12-22 11:18",
-   "published_at": "2026-12-22T03:18:21+00:00",
-   "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
    "comment": "",
    "score": 24
   },
