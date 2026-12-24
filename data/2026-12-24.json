@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-24 13:14",
- "raw_total": 235,
+ "generated_at": "2026-12-24 14:22",
+ "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -14,8 +14,8 @@
   "Data Engineering Weekly": "ok",
   "Hugging Face": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "cached",
-  "arXiv cs.DB": "cached"
+  "arXiv cs.LG": "ok",
+  "arXiv cs.DB": "ok"
  },
  "items": [
   {
@@ -41,6 +41,17 @@
    "score": 64
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "JITHub: An Adaptive, Low-Latency, and Portable Query Compilation Framework",
+   "link": "https://arxiv.org/abs/2612.37907",
+   "time": "2026-12-24 13:00",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "arXiv:2612.37907v1 Announce Type: new Abstract: Compiling database queries into compact and efficient machine code yields excellent performance. However, query compilation still suffers from three limitations: (1) machine code is specialized to a static plan with inaccurate cardinality estimation, (2) heavy query compilation overhead often exceeds the query execution time and hinders opportunities for dynamic plan adjustments during runtime, and (3) query compilers are tightly coupled to their host engine, causing significant system complexity in implementing them for different DBMSs. To address these challenges, we propose JITHub, a portable framework that uses runtime statistics to optimize query compilation adaptively while reducing compilation latency. To demonstrate portability, we integrate JITHub with two widely used DBMS engines, DuckDB and PostgreSQL, and evaluate it on the Join Order Benchmark (JOB) and the Decision Support Benchmark (DSB). JITHub speeds up PostgreSQL by 3.05x on JOB and 1.65x on DSB, and DuckDB by 2.0x on JOB and 1.08x on DSB, demonstrating the effectiveness of JITHub in accelerating query execution while amortizing the compilation overhead.",
+   "comment": "",
+   "score": 64
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "创业板冲高回落午盘微涨0.1%，物理AI爆发，AI硬件仍承压，恒指、恒科指齐涨，AI大模型股反弹",
@@ -48,6 +59,17 @@
    "time": "2026-12-24 12:04",
    "published_at": "2026-12-24T04:04:55+00:00",
    "summary": "12月24日，A股早盘市场早间冲高回落，三大指数涨跌互现，深成指、创业板小幅上涨，物理AI爆发，减速器、人形机器人等概念股集体拉升，宇树科技、上纬新材等涨幅居前，网络安全、AI安全概念股活跃。半导体板块局部回暖，燧原科技、摩尔线程等算力芯片股走高。农业、零售、制药等板块调整。 光模块、电路板、光通信等AI硬件股整体仍承压，中际旭创、天孚通信、新易盛等龙头股走低，中际旭创高开超3%，午盘下跌近1%。",
+   "comment": "",
+   "score": 62
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Farsight: A Database-Native Framework for LLM-Backed Query Processing",
+   "link": "https://arxiv.org/abs/2612.38503",
+   "time": "2026-12-24 13:00",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "arXiv:2612.38503v1 Announce Type: new Abstract: Large language and vision models now let analysts pose cross-media queries over relational data such as \"list the distinct outcomes across a corpus of dialogues\", \"join reviews of opposite sentiment\", or \"flag pricey products whose photo shows a defect\". Existing systems contribute two things at once: a language of semantic operators (sem_filter, sem_map, sem_join) for asking such questions, and a custom engine that runs them cheaply. We keep the operators but change the engine. Each operator's output becomes a virtual column, declared in one statement with a domain and an enrichment function; its entries, or cells, are filled on demand by an LLM, an ML model, or an external API, and the analyst's query is plain SQL. Farsight realizes this as middleware over an unmodified SQL engine. For every virtual column a query references, it synthesizes a probe query, ordinary SQL that the database's own optimizer plans and runs, returning the cells whose value can still change the answer; it enriches them in an iterative loop and re-probes until none remain. Relational structure often settles an answer while leaving most cells uncomputed, e.g., a DISTINCT over 361,822 dialogues resolves in 192 model calls. Farsight is lossless: as long as every model output lies in its column's declared domain, the answer is identical to running the model on every cell the query touches, at a fraction of the calls. Enriched cells persist as ordinary data, so later queries reuse them.",
    "comment": "",
    "score": 62
   },
@@ -63,6 +85,39 @@
    "score": 55
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "IntentGuard: SQL Recovery When the Initial Query Is Wrong",
+   "link": "https://arxiv.org/abs/2612.38209",
+   "time": "2026-12-24 13:00",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "arXiv:2612.38209v1 Announce Type: new Abstract: When SQL synthesized from natural language times out, preserving equivalence to the failed query can silently reproduce temporal-boundary or join-fanout errors. We present IntentGuard, a pre-execution verifier that compiles a compact structural contract from the user's question and schema DDL, then symbolically screens candidate rewrites via SQL abstract syntax tree analysis before database execution (1.41 ms median, 3.88 ms P99). We formalize a checked relational fragment and prove soundness properties for precision-aware temporal normalization and bottom-up superkey and multiplicity propagation across non-recursive CTEs, subqueries, and scoped outer joins. On ContractSemantics-112, IntentGuard achieves 104/104 correct in-scope verdicts, compared with 55/104 for an unhardened outer-block checker. We evaluate seven PostgreSQL 16 cohorts covering 11.62 million distinct rows, including four prospective cohorts with a frozen verifier, a three-call LLM budget, and a 15-second recovery deadline. On natural timeouts, IntentGuard achieves 59/59 correct recoveries on GPT-4.1 and 38/42 on GPT-4.1-mini, with no silent wrong answers, outperforming prompt-only contracts (25/59 and 11/42) and an LLM contract critic (24/59 and 11/42). On held-out warehouses, it achieves 29/30 correct recoveries without fabricating answers to six ambiguous questions. Under consistent timeout conditions, symbolic screening improves accuracy from 71/96 to 86/96 (p = 0.000061) and reduces silent errors from 17 to 1. We also identify limitations from contract compiler over-abstention and physical scan latency, observing parity with prompt-only recovery (32/60) on a timestamp-free workload derived from BIRD-Dev.",
+   "comment": "",
+   "score": 53
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "PRISM: Dynamic Pricing System for Vector Retrieval Services",
+   "link": "https://arxiv.org/abs/2612.38609",
+   "time": "2026-12-24 13:00",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "arXiv:2612.38609v1 Announce Type: new Abstract: Dynamic pricing can improve the reward of vector retrieval services by balancing retrieval quality, computational cost, and buyer demand. This presents two main challenges: (1) selecting an appropriate retrieval configuration for each query with low online overhead, and (2) accurately and interpretably learning marketplace demand, including buyers' willingness to pay and their sensitivity to retrieval quality and latency. However, existing state-of-the-art methods fall into two extremes. Static methods avoid online exploration but cannot adapt to constantly changing marketplace demand. Online methods adopt black-box multi-armed bandits to explore retrieval configurations and prices, resulting in cold-start inefficiency and poor interpretability. To address these challenges, we propose PRISM, a dynamic pricing system that separates offline-profileable system information from unobservable marketplace demand learned online and integrates both to jointly optimize retrieval configurations and prices for each query. PRISM profiles retrieval configurations offline, enabling low-cost evaluation of candidate configurations for each query while executing only the final selected one. To learn marketplace demand, PRISM uses a two-dimensional probit model to estimate buyers' willingness to pay from acceptance feedback. It further uses a three-dimensional residual logit model to estimate market sensitivity to retrieval quality and latency from post-retrieval satisfaction feedback. By considering both buyer acceptance and satisfaction, PRISM estimates the expected reward of each retrieval configuration-price plan and selects the best one. Extensive experiments show that PRISM consistently outperforms baselines, improving average reward by 32.45%-94.56%, reducing cumulative regret by 72.69%-83.16%, and decreasing end-to-end pricing latency by 26.53%-42.42% compared with the state-of-the-art VTHB.",
+   "comment": "",
+   "score": 51
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "PBench - Benchmarking Relational Provenance Systems (Extended Version)",
+   "link": "https://arxiv.org/abs/2612.39600",
+   "time": "2026-12-24 13:00",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "arXiv:2612.39600v1 Announce Type: new Abstract: Data provenance is fundamental to establishing trust in data, debugging complex computations, explaining query outcomes, and supporting auditing and compliance. Over the past two decades, several relational provenance systems have been proposed, but comparing them remains difficult because they differ not only in runtime, but also in the provenance models they support, the SQL features they handle, the representation they produce, and the extent to which captured provenance can support downstream tasks. Existing evaluations typically focus on a subset of these dimensions, making it difficult to understand the practical trade-offs among competing designs. We present PBench, the first benchmark for relational provenance systems that evaluates these dimensions jointly. Using PBench, we compare four representative provenance systems - GProM, ProvSQL, SQLProv, and SmokedDuck. Our results reveal clear trade-offs between capture cost, storage overhead, provenance expressiveness, and downstream utility.",
+   "comment": "",
+   "score": 49
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "花旗看到AI投资放缓早期信号：美国计算机和电子设备订单增速回落",
@@ -74,6 +129,17 @@
    "score": 48
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
+   "link": "https://arxiv.org/abs/2612.37934",
+   "time": "2026-12-24 13:00",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "arXiv:2612.37934v1 Announce Type: new Abstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this principle, but often suffer from expert collapse. Existing load-balancing heuristics encourage statistical uniformity, yet do not enforce functional diversity by construction. We propose STODA: Structured Tiling via Orthogonal Design Adapters, a framework that partitions the global mapping space using algebraic structures derived from Orthogonal Designs. Each expert follows a lightweight view-core-unview architecture: a fixed Hurwitz-Radon (HR) view transform, a learnable core module, and an inverse mapping. The anti-commutativity and skew-symmetry of the HR family provide a tractable algebraic mechanism for expert diversification: at the generator level they yield orthogonal token views and non-degenerate mixing, while for linearized cores they identify collapse conditions and balanced cross-term structure under routed mixtures. To validate the framework under strict resource constraints, we study STODA in the Parameter-Efficient Fine-Tuning (PEFT) setting for diffusion models. Empirically, STODA matches or surpasses state-of-the-art methods while requiring dynamic computation and fewer active parameters.",
+   "comment": "",
+   "score": 46
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "未来三年，美国债市将迎“史上最大垃圾债到期潮”",
@@ -83,6 +149,17 @@
    "summary": "橡树资本管理公司警告，美国垃圾级企业将在未来三年面临日益加剧的偿债压力：约1.7万亿美元债务陆续到期，而融资成本仍处高位。该公司认为，这一到期规模与时间窗口的组合，违约率上行和破产案例增多几乎难以避免。 橡树资本信贷策略联席主管Jared Parker在彭博Intelligence最新Credit Edge播客节目上表示，“这个数字是橡树资本成立以来见过的最大规模，” 他预计违约率将上升，破产数量",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+   "link": "https://arxiv.org/abs/2612.37926",
+   "time": "2026-12-24 13:00",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "arXiv:2612.37926v1 Announce Type: new Abstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to keep detail that does not help this prediction. In this work, we investigate to what extent reconstruction-free representation learning focuses on the information relevant for world modelling when the observations change from privileged 2D map renderings to camera images of 3D driving scenes. For this comparison, we introduce DreamJEPA, a DreamerV3 agent that replaces the pixel decoder with a JEPA objective, a Sketched Isotropic Gaussian Regularization (SIGReg) term, and a floor on the spread of the encoder output to learn sufficient representations for world modelling, with one configuration for all benchmarks. On 15 CarDreamer driving tasks, DreamJEPA outperforms DreamerV3 on camera observations, with an interquartile mean success rate of 68.7% against 47.3%, while it falls behind on the simpler bird's-eye-view maps (77.3% against 88.5%). With the same configuration, DreamJEPA is competitive with DreamerV3 and R2-Dreamer on the 26 Atari 100k games (interquartile mean human-normalized score 0.41 against 0.34 and 0.47).",
+   "comment": "",
+   "score": 37
   },
   {
    "group": "AI与数据",
@@ -114,6 +191,39 @@
    "time": "2026-12-23 23:00",
    "published_at": "2026-12-23T15:00:00+00:00",
    "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+   "link": "https://arxiv.org/abs/2612.37772",
+   "time": "2026-12-24 13:00",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "arXiv:2612.37772v1 Announce Type: new Abstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such interacting representations remains largely unexplored. We probed and edited the recurrent state of agents trained to survive in a partially observable multi-agent environment under a homeostatic reward. The state encoded the agent's bodily condition, position, recent path and out-of-view resources. Removing the encoded path disrupted forward movement, while rotating it redirected movement. Weakening the representation of a familiar water source reduced the likelihood of drinking there next. Conversely, perceived thirst accelerated returns to remembered water, and perceived need increased the persistence of spatial memories even under identical external observations. Model-free reinforcement learning can thus give rise to a minimal world model that supports bodily regulation and is itself shaped by the needs it helps satisfy.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Self-Distillation for Multi-Objective Alignment",
+   "link": "https://arxiv.org/abs/2612.38087",
+   "time": "2026-12-24 13:00",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "arXiv:2612.38087v1 Announce Type: new Abstract: Foundation model (FM) alignment is inherently a multi-objective optimization problem that requires balancing competing goals, such as suppressing undesirable behaviors while complying with legitimate requests. Existing solutions typically optimize weighted combinations of objective-specific losses or reconcile conflicting gradients, but often require extensive hyperparameter tuning and may favor certain sub-objectives. We identify a central need for effective multi-objective alignment: characterizing an ideal posterior distribution of each alignment objective that provides richer supervision while reducing negative transfer. Motivated by FMs' few-shot learning ability to produce steerable predictive distributions, we propose a divide and conquer strategy that constructs objective-specific supervision from the target model itself. Specifically, the model is conditioned on goal-specific instructions, which generates self-supervised teacher distribution that better characterizes the target distribution yet mitigates the distributional divergence across alignment goals. We evaluate our method in two settings where goal conflicts are especially pronounced: unlearning and safety alignment. Comprehensive evaluations show that our method achieves the strongest overall balance among competing objectives without sacrificing performance on individual learning objectives.",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Diversity-Preserving RLVR via Information Projection",
+   "link": "https://arxiv.org/abs/2612.38168",
+   "time": "2026-12-24 13:00",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "arXiv:2612.38168v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generative models. Although GRPO improves reasoning accuracy, it can also over-sharpen model output distributions, suppressing alternative correct responses and reducing solution diversity. We mitigate this issue through information projection, seeking the policy that best preserves the response diversity of the base model at a target expected reward. Divergence from the base policy serves as a proxy for diversity loss. To this end, we propose $\\beta$-Bregman Policy Optimization ($\\beta$BPO), a family of representation-based policy updates derived from information-projection dynamics under $\\beta$-Bregman divergences. In a tabular model, we characterize the resulting projection flow and prove that it minimizes the corresponding divergence from the base policy at every attained reward level. Experiments on the Hyper-Grid task and HypoSpace benchmark illustrate that $\\beta$BPO attains a reward-maximizing policy while preserving diversity among high-reward actions. Extensive experiments on mathematical reasoning further show that $\\beta$BPO maintains competitive Pass@1 while improving Pass@$k$ at large sampling budgets, and achieves the $KL$-divergence-accuracy Pareto frontier, supporting information projection as a principled framework for mitigating over-sharpening during RLVR.",
    "comment": "",
    "score": 34
   },
@@ -380,126 +490,6 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -5
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
-   "link": "https://arxiv.org/abs/2612.36815",
-   "time": "2026-12-23 13:00",
-   "published_at": "2026-12-23T05:00:00+00:00",
-   "summary": "arXiv:2612.36815v1 Announce Type: new Abstract: Long-running AI agents and large language model (LLM) based systems require persistent, evolving memory that spans sessions and interactions over time. This tutorial proposes and reviews the current long-term memory systems as a workload for multiple database systems (i.e. polyglot persistence systems). In particular, we propose to handle the storage and processing of long-term memories with five database paradigms, including knowledge graph databases, multi-model databases, spatiotemporal databases, probabilistic databases, and streaming databases. There are six tasks for long-term memory management, including consolidation, indexing, updating, compression, forgetting and retrieval. We discuss how to solve these six challenges of long-term memory with the five database systems. This tutorial will demonstrate two systems to show how to develop a polyglot database system to implement long-term memory. The tutorial targets researchers and practitioners who are interested in the synergy between AI agent memory and data management.",
-   "comment": "",
-   "score": 86,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation",
-   "link": "https://arxiv.org/abs/2612.35915",
-   "time": "2026-12-23 13:00",
-   "published_at": "2026-12-23T05:00:00+00:00",
-   "summary": "arXiv:2612.35915v1 Announce Type: new Abstract: The ever-growing volumes of unstructured data, often associated with different modalities, necessitate efficient management of such data. Traditional relational databases are not well-suited for managing and querying multi-modal unstructured data. Advances in Large Language Model (LLM) have ushered in a new paradigm that enables natural language processing tasks on unstructured text. Since LLMs are susceptible to `hallucination', Retrieval Augmented Generation (RAG) guided by vector indexes has emerged as a key enabler for LLM oriented data analysis. Consequently, several specialized vector database systems have been proposed. However, maintaining different data systems for different data tasks is fraught with challenges. A unified vector-relational database can offer the best of both worlds and hence may be preferable over custom solutions. Although vector-relational databases, based on vector extensions, have been introduced recently, their functionalities and performance vary widely. Recent innovations in LLMs technology have led to Vision-Language Models (VLMs) that can incorporate visual inputs. This has opened up new possibilities for analyzing multimedia data, besides text, through multi-modal retrieval. In this paper, we present a multi-faceted and systematic experimental evaluation of VLM supported multi-modal RAG search with two open-source vector-relational databases. For our experimental analysis, we utilize an AI-assisted personalized nutrition application that we have developed, as well as a synthetic dataset with different data volumes to evaluate the scalability. Our study reveals several interesting findings and a few issues with existing systems, and it points to some future research directions.",
-   "comment": "",
-   "score": 75,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search",
-   "link": "https://arxiv.org/abs/2612.37231",
-   "time": "2026-12-23 13:00",
-   "published_at": "2026-12-23T05:00:00+00:00",
-   "summary": "arXiv:2612.37231v1 Announce Type: new Abstract: Filtered vector search has become a fundamental capability in modern retrieval systems, as many applications need to combine semantic nearest-neighbor search with structured constraints. Applications such as online product search and RAG systems require vector indexes to serve metadata-filtered queries while incorporating incremental data. Existing hybrid indexes, however, cannot balance query performance and update throughput on such evolving workloads. To address this challenge, we propose HIG, a dynamically updatable index that augments a two-level IVF hierarchy with portal centroid graph refinement, enabling cross-partition routing repair under a fixed probing budget without vector-level graph maintenance. To quantify the query-update trade-off, we introduce the matched-recall Query-Update Geometric Mean (QUGM) as a unified metric for evaluating query-update efficiency. Experiments show that HIG achieves the highest trade-off across all three evaluated datasets, demonstrating the best overall balance between query and update performance.",
-   "comment": "",
-   "score": 74,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension",
-   "link": "https://arxiv.org/abs/2612.36185",
-   "time": "2026-12-23 13:00",
-   "published_at": "2026-12-23T05:00:00+00:00",
-   "summary": "arXiv:2612.36185v1 Announce Type: cross Abstract: Personal on-device agents continuously accumulate embeddings that outgrow mobile DRAM, forcing approximate nearest neighbor search (ANNS) onto flash storage. Storage I/O dominates latency and exposes a fundamental tension between online adaptivity and flash efficiency: prior systems either lock reads to full vectors and static budgets, or use fine-grained pruning that fails to yield flash speedups. We observe that Matryoshka Representation Learning bridges this gap through progressive nested levels aligned with flash blocks. We present \\textsc{MAD-ANNS}, an on-device ANNS engine co-designing prefix-guided progressive search, combining prefix-only navigation, calibrated cross-level early stopping and staged reranking, and decoupled residual refinement, with a flash-aligned runtime featuring graph-ordered tiered storage, stage-aware prefetching, and shared caching with cross-query reuse. Across mobile and desktop platforms, \\textsc{MAD-ANNS} reduces latency by up to $7.36\\times$ over widely-adopted systems at matched recall and DRAM budgets.",
-   "comment": "",
-   "score": 72,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Geometric Deep Learning for Molecular Modelling and Design",
-   "link": "https://arxiv.org/abs/2612.35952",
-   "time": "2026-12-23 13:00",
-   "published_at": "2026-12-23T05:00:00+00:00",
-   "summary": "arXiv:2612.35952v1 Announce Type: new Abstract: Molecules are the foundations of biological life and physical materials. Computational modelling of molecular behaviour remains a grand challenge as molecules span a spectrum of complexity: from periodic crystals to non-periodic biomolecules; from small drug-like molecules to massive proteins; and from data-rich to data-scarce domains. Despite this diversity, all molecular systems share fundamental building blocks: atoms and their interactions in 3D space governed by physical laws. This thesis develops Geometric Deep Learning models that leverage these shared principles to advance molecular modelling. The first part establishes unified foundations for molecular representation learning and generative modelling. I introduce the Geometric Weisfeiler-Leman Test (GWL), a mathematical framework that characterizes the expressive power of invariant and equivariant Graph Neural Networks, and offers mechanistic insights into how they distinguish 3D molecular structures. Building on these insights, I introduce the All-atom Diffusion Transformer (ADiT), a unified generative architecture that models both periodic crystals and non-periodic molecules. ADiT shows that joint training across diverse datasets enables scaling capabilities analogous to large language models, achieving state-of-the-art performance across molecular generation benchmarks. The second part introduces gRNAde, a structure-conditioned RNA language model for inverse design that addresses the limited data and inherent flexibility of RNA molecules. Validated through wet lab experiments, gRNAde outperforms physics-based methods and achieves human expert-level accuracy in pseudoknotted RNA design while remaining fully automated and scalable. Most notably, gRNAde generates functional RNA enzymes that are evolutionarily distant from known sequences, opening new avenues for designing RNA structures with programmable functions.",
-   "comment": "",
-   "score": 66,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "ReplayKV: Bounded-Replay Long-Context Serving with a Self-Built Index",
-   "link": "https://arxiv.org/abs/2612.35550",
-   "time": "2026-12-23 13:00",
-   "published_at": "2026-12-23T05:00:00+00:00",
-   "summary": "arXiv:2612.35550v1 Announce Type: new Abstract: Long-context serving costs memory and compute proportional to context length, although for most queries only a small, query-dependent fraction of the context is relevant. We present ReplayKV, a serving architecture for evidence-shaped long-context workloads (retrieval, tracking, aggregation, multi-hop QA) in which the serving engine indexes its own token stream: one CPU pass computes per-block lexical statistics and looks up semantic tags from a 2.4 MB table distilled offline from an embedding model, so no neural network, vector store, or second model exists in the serving path. At query time, typed operators select a bounded working set of a few thousand tokens; the model attends only to those tokens, making GPU memory independent of context length. The claim is scoped to a better serving architecture for this workload class, not general reasoning over arbitrary long contexts. On official RULER at 128K tokens, ReplayKV scores 95.38 (Qwen2.5-7B), 98.46 (14B), and 100.0 (32B), exceeding dense full-context attention at every scale (by 15.5-27.4 points) and on a held-out family (Llama-3.1-8B: 95.38 vs. 76.36). From 1M to 8M tokens, quality remains 95.0-100.0 (n=5 per task) on a single A100 at a constant 33.4 GB, context lengths where dense attention cannot run on this hardware. Eviction baselines (SnapKV, StreamingLLM) retaining 50x more tokens score 19.1-26.4 on the same data, and an embedding-retrieval pipeline at matched replay budget trails end-to-end while requiring roughly 100x the index size and a second resident model. ReplayKV is implemented as a vLLM plugin and an engine-agnostic proxy for local inference engines. All benchmarks use official data generators; code, runners, configurations, and per-sample artifacts are available at https://github.com/KookiesNKareem/replaykv",
-   "comment": "",
-   "score": 63,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "TiaoQi: A Solved Game as Exact Ground Truth for Concept Discovery and Its Validators",
-   "link": "https://arxiv.org/abs/2612.35534",
-   "time": "2026-12-23 13:00",
-   "published_at": "2026-12-23T05:00:00+00:00",
-   "summary": "arXiv:2612.35534v1 Announce Type: new Abstract: Concept-discovery methods return features with names, and the field validates a name against the model, its activations or human labels, never against whether the concept is true. A strongly solved game supplies that ground truth: every position has an exact value, so a claimed concept can be checked against it, and so can the test that validated it. We introduce TiaoQi, a benchmark on Chinese checkers that, to our knowledge, is the first to check every concept claim about a network against exact truth, and the first to use the same truth to grade its own tests, by measuring how often they pass a random direction and how often a passing feature passes again. On it, a standard sparse-autoencoder pipeline returns few but real causal handles on the network's moves: 39-62 features per agent whose overwriting moves the network's play as the concept predicts, where random directions would pass 0-3.8 times under the same rule. The handles fall on the positions of concepts that players of the game name, the features returned for a concept are needed for play as a set, and the count holds across seeds, layers, positions, dictionaries and rule variants. The same truth grades four of the field's validation practices. A control that shuffles the labels passes every dictionary we graded, while a random direction fired at the same rate does not. A pass rule that scores a feature by how it moves the network's value estimate, a common readout, lets 1.8% to 5.5% of random directions through. A single feature's label survives a fresh draw of controls about half the time, so claims belong at the level of counts. What a probe can read from the network and what the network's play uses come apart in both directions.",
-   "comment": "",
-   "score": 35,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "CSForge: Towards Autonomous Construction of Verifiable Environments for Computer Science Research Agents",
-   "link": "https://arxiv.org/abs/2612.35575",
-   "time": "2026-12-23 13:00",
-   "published_at": "2026-12-23T05:00:00+00:00",
-   "summary": "arXiv:2612.35575v1 Announce Type: new Abstract: LLM-based agents are increasingly being developed for end-to-end computer science research (CSR), with further progress depending on reliable environments that can be constructed at scale to support their evaluation and improvement. Existing studies provide essential resources for evaluating research agents, but converting these resources into executable tasks remains challenging, as research objectives, experimental constraints, and evaluation protocols should be made explicit. We introduce CSForge, an automated pipeline that transforms published research papers and their released artifacts into verifiable CSR environments through three stages: paper filtering, task synthesis, and environment deployment. Drawing on human research experience, CSForge formulates structured research tasks and refines their evaluation protocols through iterative attack-and-repair to address shortcut solutions. It then reproduces reference experiments and constructs executable environments, checking their consistency with the source artifacts, reported findings, and repeated runs. Across sampled filter-passing papers from seven CS subfields, 86.8% of construction attempts yield executable environments, and 80.0% yield environments that pass human quality review. Experiments with six frontier models show that, even with access to baseline methods and executable environments, current agents struggle to consistently match or improve upon baseline performance. These findings highlight persistent limitations in research-agent performance across real research tasks and point to opportunities for further improvement. We would like to publicly release the complete CSForge pipeline and the resulting environment dataset to support further research.",
-   "comment": "",
-   "score": 34,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Language-model agents trained on expert analyses reconstruct coherent X-ray diffraction data",
-   "link": "https://arxiv.org/abs/2612.35577",
-   "time": "2026-12-23 13:00",
-   "published_at": "2026-12-23T05:00:00+00:00",
-   "summary": "arXiv:2612.35577v1 Announce Type: new Abstract: Coherent X-ray diffraction imaging techniques map strain inside crystals with nanometer spatial resolution, but analyses rely on expert-guided non-convex phase retrieval procedures, where each dataset requires careful tuning of algorithm chains and candidate solutions. Here we show that training supplies judgement to language-model agents, reaching expert results via skills, robust procedures distilled from supervised analyses. Trained at the ESRF beamline ID01, an agent reconstructs complete coherent diffraction imaging datasets, where the expert's own sequence of algorithms without per-scan decisions solved only a quarter of the strained scans. A fresh agent given only the skills repeated the analysis from scratch and, on the scans it solved, matched the expert's fine-tuned results nearly as closely as the trained agent, with 14.6 GPU-hours against 112 for the whole training analysis. The agent now runs for the beamline's users, and their feedback extends its skills.",
-   "comment": "",
-   "score": 33,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Learning to Warm-Start the Network Pricing Problem",
-   "link": "https://arxiv.org/abs/2612.35705",
-   "time": "2026-12-23 13:00",
-   "published_at": "2026-12-23T05:00:00+00:00",
-   "summary": "arXiv:2612.35705v1 Announce Type: new Abstract: The Network Pricing Problem (NPP) is a bilevel problem in which a leader sets tolls on some arcs of a network and users respond by taking shortest paths. Exact mixed-integer linear programming (MILP) formulations become slow on large networks, and local search depends strongly on where it starts. Because operators often solve similar NPP instances repeatedly, we propose to learn good starting points from previously solved instances. An ensemble of graph neural networks, trained on solutions produced by heuristics, predicts toll vectors for a new instance. A breakpoint coordinate search then refines these predictions, evaluating each candidate with the exact response of the users. On 200 public benchmark instances, under a 60-second budget that includes inference, the learned starting points reach 93.5% of the best-known revenue, 1.5 percentage points above the best method without learning. This gain grows to 3.2 and 3.6 points on two classes of larger networks unseen during training, one of which has a topology absent from the training data, and all three gains are statistically significant. We also find that cheap heuristic labels train better starting points than time-limited MILP labels, and that high-revenue toll vectors are usually concentrated in a single region, so a point regressor is sufficient.",
-   "comment": "",
-   "score": 32,
-   "cached": true
   }
  ]
 }
