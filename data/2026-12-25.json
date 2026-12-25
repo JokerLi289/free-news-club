@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-25 13:14",
- "raw_total": 265,
+ "generated_at": "2026-12-25 14:22",
+ "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -15,9 +15,75 @@
   "Hugging Face": "ok",
   "Google DeepMind": "ok",
   "arXiv cs.LG": "ok",
-  "arXiv cs.DB": "cached"
+  "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
+   "link": "https://arxiv.org/abs/2612.40654",
+   "time": "2026-12-25 13:00",
+   "published_at": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.40654v1 Announce Type: new Abstract: Large database management systems accumulate faults across query optimization, execution, storage, recovery, and cloud-service boundaries. Synthetic testing provides executable oracles, while production telemetry shows customer exposure, but neither alone connects a suspicious implementation path to a reproducible, prioritized, independently reviewed engineering change. We present Regression Scout, a deployed workflow combining feature-specific telemetry ontologies, code knowledge graphs, incident and retrospective knowledge, parallel bug-hunting agents, independent tester agents, isolated DBMS reproduction, duplicate detection, and a production-evidence gate. The gate permits a defect to be rated High or Critical only when production telemetry shows its symptom or exact trigger, with a narrow exception for code-proven security defects. In an observational deployment on Microsoft SQL Server, 47 runs produced 679 candidate records. Independent testers confirmed 372 defects; 73 candidates were duplicates and 177 remained below the publication threshold. The current evidence policy classified 166 confirmed defects for filing: 127 High and 39 Critical, spanning 68 features in seven engine areas. Of these, 145 had production telemetry evidence and 21 used the security exception. All 97 filed defects executable in an isolated retail SQL Server environment reproduced; 69 depended on cloud services or distributed components and were validated using path-specific tests plus production evidence. Ninety-four percent were latent, pre-existing faults rather than recent regressions. Two case studies show a per-execution vector-search memory leak and a restore-time metadata defect crossing service and storage-engine boundaries.",
+   "comment": "",
+   "score": 73
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG",
+   "link": "https://arxiv.org/abs/2411.00744",
+   "time": "2026-12-25 13:00",
+   "published_at": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2411.00744v3 Announce Type: replace Abstract: Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieval-Augmented Generation (RAG) mitigates this by retrieving and incorporating external knowledge into input prompts. In particular, due to LLMs' context window limitations and long-context hallucinations, only the most relevant \"chunks\" are retrieved. However, current RAG systems face three key challenges: (1) chunks are often retrieved independently without considering their relationships, such as redundancy and ordering; (2) the utility of chunks is non-monotonic, as adding more chunks can degrade quality; and (3) retrieval strategies fail to adapt to the unique characteristics of different queries. To overcome these challenges, we design a cost-constrained retrieval optimization framework for RAG. We adopt a Monte Carlo Tree Search (MCTS) based strategy to find the optimal chunk combination order, which considers the chunks' correlations. In addition, to address the non-monotonicity of chunk utility, instead of treating budget exhaustion as the termination condition, we design a utility computation strategy to identify the optimal chunk combination without necessarily exhausting the budget. Furthermore, we propose a configuration agent that predicts optimal configurations for each query domain, improving our framework's adaptability and efficiency. Experimental results demonstrate up to a 30% improvement over baseline models, highlighting the framework's effectiveness, scalability, and suitability. Our source code has been released at https://github.com/wang0702/CARROT.",
+   "comment": "",
+   "score": 66
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "SAGE: Selective Attention-Guided Extraction for Token-Efficient Document Indexing",
+   "link": "https://arxiv.org/abs/2604.15583",
+   "time": "2026-12-25 13:00",
+   "published_at": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2604.15583v3 Announce Type: replace Abstract: Large language models with long context windows can answer complex questions directly from full-length academic, technical, and policy documents, but passing entire documents is often costly, slow, and can degrade answer quality. This paper targets the common setting of answering many heterogeneous questions over long document(s), where fixed position heuristics and standard retrieval-augmented generation (RAG) can fail due to document structure variability and weak query-chunk semantic similarity, which often requires task- and domain-specific tuning of embedding retrievers. We propose Selective Attention-Guided Extraction (SAGE), a training-free, plug-and-play context reduction framework that uses only the prefilling stage of a lightweight local LLM and turns its attention into a query-specific relevance heatmap at configurable granularities. SAGE further introduces differential attention strategies to better isolate question-relevant evidence, then selects the top-scoring units under a user-defined token budget and forwards only this reduced context to a downstream LLM for answer generation. SAGE surpasses traditional reduction techniques across multiple long-document QA benchmarks without the need for model fine-tuning or complex calibration. On QuALITY-hard, it stays within 2.25 points of full-context accuracy using only 30% of the context, showing that carefully selected attention-guided evidence can outperform much larger retrieved or compressed contexts.",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
+   "link": "https://arxiv.org/abs/2612.39832",
+   "time": "2026-12-25 13:00",
+   "published_at": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A snapshot records the field over the spatial grid at one sampling time. Each snapshot yields a block of $K_x$ rows, one per spatial query point. The block contains a target vector for the selected state component and a library matrix with one column per candidate PDE term. We use randomized sketching to reduce storage. A single fixed Gaussian sketch, shared by all snapshots, reduces each block from $K_x$ to $k$ rows. It combines only rows from the same sampling time. We integrate the retained blocks over the full observation interval. Sparse regression estimates PDE coefficients without reconstructing the original snapshots. For fixed $k$, storage per sketched block is independent of spatial resolution. The empirically selected $k$ is the only additional tuning parameter. We derive a sufficient condition on $k$ under which the relative difference between the solutions to the sketched and unsketched full-library least squares sub-problems associated with the sparse regression is bounded with high probability. Empirical tests on four benchmark PDEs show accuracy comparable to offline WSINDy with reduced memory requirements. The method provides more reliable recovery of the correct terms than an online variant of WSINDy under comparable, limited memory budgets.",
+   "comment": "",
+   "score": 62
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
+   "link": "https://arxiv.org/abs/2612.40938",
+   "time": "2026-12-25 13:00",
+   "published_at": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.40938v1 Announce Type: new Abstract: DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid. We also implement locality-aware block placement and two strategies for reusing retrieved nodes: query-local caching and immediate neighborhood expansion. We add support for larger blocks and additional lightweight on-disk vector codecs to fit more nodes per block and increase opportunities for reuse. We integrate asynchronous I/O into the search loop to help offset the additional computational cost by overlapping traversal with disk reads. We evaluate combined configurations against corresponding DiskANN baselines on four datasets containing up to one billion vectors, using graphs constructed with Vamana and CAGRA. Even with the original disk layout, the enhanced traversal configuration reduces logical reads per query by approximately 15-44%. At dataset-specific recall@10 targets, the selected configurations achieve 1.45-3.11x the throughput of their baselines on Vamana-built graphs and 1.56-3.63x on CAGRA-built graphs. We publicly release our implementation, benchmark framework, configurations, and experimental results.",
+   "comment": "",
+   "score": 60
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Agent-Driven Optimization for Semantic Query Plans",
+   "link": "https://arxiv.org/abs/2612.26961",
+   "time": "2026-12-25 13:00",
+   "published_at": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.26961v2 Announce Type: replace Abstract: Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engines execute trees of LLM-powered and relational operators called semantic query plans. Optimizing these plans is difficult due to the combinatorial nature of the plan search space and the complex performance trade-offs between optimizations. Current optimizers for these plans are ineffective and inefficient: they often fail to find the best-performing plans and have large optimization overheads. To address these limitations, we present RAPTOR: an agent-driven query optimizer that efficiently finds high-performing plans by iteratively exploring the dataset and plan performance, writing semantic query plans, and learning optimization trade-offs. Unlike existing optimizers that use predefined algorithms to apply one optimization at a time, our agent-driven framework fully leverages frontier LLMs' strong reasoning capabilities to make several high-potential query rewrites and accelerate the search process. Furthermore, RAPTOR supports a broader space of operator- and plan-level optimizations and is equipped with finer-grained metrics to better understand complex interactions between operators. We evaluated RAPTOR on workloads with varying domains, query tasks, and query complexity against baselines and MOAR, a state-of-the-art optimizer. RAPTOR's plans achieved higher quality than any plan on MOAR's frontier in 28% of queries with an average 1.12x quality improvement. Compared to MOAR plans with a similar quality, RAPTOR averaged 4.85x lower cost. RAPTOR achieved these gains while also searching very efficiently. Averaged across searches, 58% of RAPTOR's explored plans improved the cost-quality Pareto frontier (only 23% of MOAR's did) and RAPTOR incurred 6.05x and 2.89x lower optimization cost and latency.",
+   "comment": "",
+   "score": 54
+  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -27,18 +93,51 @@
    "published_at": "2026-12-25T03:08:54+00:00",
    "summary": "华尔街对2027年美国经济的主流判断分成两派。一派讲软着陆，顺带指望AI提高生产率；另一派认为增长恐慌已经开场。研究机构TS Lombard给出了第三种答案：先加速，后坠落。 TS Lombard首席经济学家Freya Beamish率全球团队在近日发布报告《2027年度展望：加速驶向悬崖》。报告预计， 美国经济明年提速，失业率降到3.7%，沃什领导的美联储一路加息到5%附近；到2028年初，经济",
    "comment": "",
-   "score": 49
+   "score": 44
   },
   {
    "group": "学术",
    "source": "arXiv cs.LG",
-   "title": "STODA: Structured Tiling via Orthogonal Design Adapters",
-   "link": "https://arxiv.org/abs/2612.37934",
+   "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
+   "link": "https://arxiv.org/abs/2612.40043",
    "time": "2026-12-25 13:00",
    "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.37934v1 Announce Type: new Abstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this principle, but often suffer from expert collapse. Existing load-balancing heuristics encourage statistical uniformity, yet do not enforce functional diversity by construction. We propose STODA: Structured Tiling via Orthogonal Design Adapters, a framework that partitions the global mapping space using algebraic structures derived from Orthogonal Designs. Each expert follows a lightweight view-core-unview architecture: a fixed Hurwitz-Radon (HR) view transform, a learnable core module, and an inverse mapping. The anti-commutativity and skew-symmetry of the HR family provide a tractable algebraic mechanism for expert diversification: at the generator level they yield orthogonal token views and non-degenerate mixing, while for linearized cores they identify collapse conditions and balanced cross-term structure under routed mixtures. To validate the framework under strict resource constraints, we study STODA in the Parameter-Efficient Fine-Tuning (PEFT) setting for diffusion models. Empirically, STODA matches or surpasses state-of-the-art methods while requiring dynamic computation and fewer active parameters.",
+   "summary": "arXiv:2612.40043v1 Announce Type: new Abstract: In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training labels, so the head is fit on embeddings that are more predictive than the ones it sees at test time. Out-of-fold cross-fitting, which is the standard remedy for such leakage, does not carry over to embeddings, because separately tuned encoders embed rows into different spaces. We propose MMView for ensemble-based tabular heads such as tabular foundation models. Each member of the ensemble receives its embeddings either from a layer of the frozen encoder or from one of several LoRA adapters fine-tuned jointly in a single run. On the recent MulTaBench benchmark of image-text-table datasets, our method sets a new state-of-the-art and expands the cost-accuracy frontier.",
    "comment": "",
-   "score": 46
+   "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction",
+   "link": "https://arxiv.org/abs/2612.40226",
+   "time": "2026-12-25 13:00",
+   "published_at": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.40226v1 Announce Type: new Abstract: Temporal link predictors are trained against sampled negatives and evaluated on sampled candidate lists, and both samplers shape what a ranker learns. In this paper, we study both on the Temporal Graph Benchmark (TGB), whose lists draw up to half of their negatives from the past destinations of the source. These lists can reveal their own answer, because for a source with a long history, every list holds the same number of historical negatives, and hence a positive that the source has visited before adds one more. An audit confirms this on every query of four shipped test files. We then train log-linear, multilayer perceptron (MLP), list-aware, and DyGFormer rankers. Historical training negatives give the log-linear and MLP rankers an offset that the lists of tgbl-review and tgbl-comment reward and uniform lists penalize. Subtracting the log sampling probability removes this offset for the MLP but only in part for the log-linear ranker. A list-aware ranker trained on TGB-style lists learns their composition as a shortcut, and on lists that hide it, its mean reciprocal rank on the affected repeat positives falls by up to 66.6 points. To remove this shortcut, we propose a generator that fixes the number of historical candidates, with the positive included, and gives the list a closed-form posterior. A list-aware ranker trained on its lists keeps its accuracy on both kinds of lists. An MLP matches this ranker without training on whole lists when its negatives and scores are both corrected for their sampling probabilities.",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "梁汝波接管大模型两周后，字节Seed原负责人吴永辉将离职",
+   "link": "https://wallstreetcn.com/articles/3788895",
+   "time": "2026-12-25 13:40",
+   "published_at": "2026-12-25T05:40:13+00:00",
+   "summary": "加入字节跳动不到两年，吴永辉即将离开。 12月25日消息，接近字节的知情人士向华尔街见闻透露，字节跳动Seed基础研究负责人吴永辉出于个人和家庭方面的考虑，将回到美国硅谷工作生活。截至目前，字节跳动尚未就此事公开回应。 就在两周前，字节跳动刚刚完成新一轮组织架构调整，CEO梁汝波亲自兼任Seed Model部门负责人，吴永辉、项亮、时光、朱文佳等向梁汝波汇报。 从引入海外顶尖科学家掌舵大模型研发，",
+   "comment": "",
+   "score": 41
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
+   "link": "https://arxiv.org/abs/2612.39913",
+   "time": "2026-12-25 13:00",
+   "published_at": "2026-12-25T05:00:00+00:00",
+   "summary": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics, undermining the motivation of diffusion-based generation. In this work, we introduce BReSC (Balanced Remasking with Staleness Control), a training-free remasking sampler grounded in a principled Markov chain Monte Carlo (MCMC) viewpoint. We identify two fundamental biases in parallel remasking: drift bias caused by unbalanced transitions, and a staleness bias caused by simultaneously updating coupled tokens from stale contexts. BReSC addresses these biases through an entropy-balanced remasking policy satisfying coordinate-wise detailed balance, together with an online optimization routine that reduces a staleness proxy by suppressing high-interference parallel updates. We theoretically characterize both biases under idealized assumptions, guiding the design of our practical sampler. We benchmark BReSC on OpenWebText unconditional generation and downstream LLaDA tasks against existing baselines.",
+   "comment": "",
+   "score": 39
   },
   {
    "group": "快讯",
@@ -48,17 +147,6 @@
    "time": "2026-12-25 12:03",
    "published_at": "2026-12-25T04:03:49+00:00",
    "summary": "12月25日，A股早盘震荡下跌，沪指盘初一度上冲，随后回落接近平盘，深成指、创业板指承压，科创综指、科创50延续跌势，AI硬件股再度下挫，电路板、光模块、光通信等概念股集体走低。此外，AI应用、AI短剧、物理AI等概念股同样走低。稀土、网络安全、量子技术等概念股逆势活跃。保险、券商、银行等大金融走强。油气、港口、军工等板块上涨。 港股今天因假期休市。债市方面，国债期货集体下跌。商品方面，国内商品期",
-   "comment": "",
-   "score": 43
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
-   "link": "https://arxiv.org/abs/2612.37926",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.37926v1 Announce Type: new Abstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to keep detail that does not help this prediction. In this work, we investigate to what extent reconstruction-free representation learning focuses on the information relevant for world modelling when the observations change from privileged 2D map renderings to camera images of 3D driving scenes. For this comparison, we introduce DreamJEPA, a DreamerV3 agent that replaces the pixel decoder with a JEPA objective, a Sketched Isotropic Gaussian Regularization (SIGReg) term, and a floor on the spread of the encoder output to learn sufficient representations for world modelling, with one configuration for all benchmarks. On 15 CarDreamer driving tasks, DreamJEPA outperforms DreamerV3 on camera observations, with an interquartile mean success rate of 68.7% against 47.3%, while it falls behind on the simpler bird's-eye-view maps (77.3% against 88.5%). With the same configuration, DreamJEPA is competitive with DreamerV3 and R2-Dreamer on the 26 Atari 100k games (interquartile mean human-normalized score 0.41 against 0.34 and 0.47).",
    "comment": "",
    "score": 37
   },
@@ -72,6 +160,17 @@
    "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
    "comment": "",
    "score": 35
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "宇树科技双臂人形机器人G1-D在汽配工厂落地，G1单款累计出货约1-2万台",
+   "link": "https://wallstreetcn.com/articles/3788897",
+   "time": "2026-12-25 14:14",
+   "published_at": "2026-12-25T06:14:54+00:00",
+   "summary": "宇树科技将双臂人形机器人G1-D部署进汽车配件工厂，承担多任务上下料作业，这是人形机器人从展示走向产线的一次实质性推进。 据宇树科技2026年12月24日发布的信息， G1-D已在汽车座舱内饰件供应商的零部件生产现场落地，覆盖多种工种的取放料作业。该项目阶段性试点验证显示，机器人的操作精度、控制速度和使用寿命基本满足受测工位要求。 宇树此前公布的出货数据显示，自2024年5月发布以来，G1已累计生",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "快讯",
@@ -96,46 +195,13 @@
    "score": 34
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨",
-   "link": "https://wallstreetcn.com/articles/3788839",
-   "time": "2026-12-25 07:21",
-   "published_at": "2026-12-24T23:21:52+00:00",
-   "summary": "尽管芯片出口管制再度引发市场担忧，但投资者仍在假期前买入此前遭到抛售的科技股，市场风险偏好有所修复。 标普500指数升至近六周高位，并实现9月初以来首次连续两周上涨。 周四，标普500指数收涨0.7%，纳斯达克100指数上涨0.5%，道琼斯工业平均指数上涨0.9%，后者录得12月18日以来最大单日收盘涨幅。 不过，特朗普释放出将签署芯片出口管制法案的信号后，纳斯达克100指数尾盘有所回吐涨幅，费城",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
-   "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
-   "link": "https://arxiv.org/abs/2612.37772",
+   "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
+   "link": "https://arxiv.org/abs/2612.39772",
    "time": "2026-12-25 13:00",
    "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.37772v1 Announce Type: new Abstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such interacting representations remains largely unexplored. We probed and edited the recurrent state of agents trained to survive in a partially observable multi-agent environment under a homeostatic reward. The state encoded the agent's bodily condition, position, recent path and out-of-view resources. Removing the encoded path disrupted forward movement, while rotating it redirected movement. Weakening the representation of a familiar water source reduced the likelihood of drinking there next. Conversely, perceived thirst accelerated returns to remembered water, and perceived need increased the persistence of spatial memories even under identical external observations. Model-free reinforcement learning can thus give rise to a minimal world model that supports bodily regulation and is itself shaped by the needs it helps satisfy.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Self-Distillation for Multi-Objective Alignment",
-   "link": "https://arxiv.org/abs/2612.38087",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.38087v1 Announce Type: new Abstract: Foundation model (FM) alignment is inherently a multi-objective optimization problem that requires balancing competing goals, such as suppressing undesirable behaviors while complying with legitimate requests. Existing solutions typically optimize weighted combinations of objective-specific losses or reconcile conflicting gradients, but often require extensive hyperparameter tuning and may favor certain sub-objectives. We identify a central need for effective multi-objective alignment: characterizing an ideal posterior distribution of each alignment objective that provides richer supervision while reducing negative transfer. Motivated by FMs' few-shot learning ability to produce steerable predictive distributions, we propose a divide and conquer strategy that constructs objective-specific supervision from the target model itself. Specifically, the model is conditioned on goal-specific instructions, which generates self-supervised teacher distribution that better characterizes the target distribution yet mitigates the distributional divergence across alignment goals. We evaluate our method in two settings where goal conflicts are especially pronounced: unlearning and safety alignment. Comprehensive evaluations show that our method achieves the strongest overall balance among competing objectives without sacrificing performance on individual learning objectives.",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Diversity-Preserving RLVR via Information Projection",
-   "link": "https://arxiv.org/abs/2612.38168",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.38168v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR), exemplified by Group Relative Policy Optimization (GRPO), is widely used for post-training of modern generative models. Although GRPO improves reasoning accuracy, it can also over-sharpen model output distributions, suppressing alternative correct responses and reducing solution diversity. We mitigate this issue through information projection, seeking the policy that best preserves the response diversity of the base model at a target expected reward. Divergence from the base policy serves as a proxy for diversity loss. To this end, we propose $\\beta$-Bregman Policy Optimization ($\\beta$BPO), a family of representation-based policy updates derived from information-projection dynamics under $\\beta$-Bregman divergences. In a tabular model, we characterize the resulting projection flow and prove that it minimizes the corresponding divergence from the base policy at every attained reward level. Experiments on the Hyper-Grid task and HypoSpace benchmark illustrate that $\\beta$BPO attains a reward-maximizing policy while preserving diversity among high-reward actions. Extensive experiments on mathematical reasoning further show that $\\beta$BPO maintains competitive Pass@1 while improving Pass@$k$ at large sampling budgets, and achieves the $KL$-divergence-accuracy Pareto frontier, supporting information projection as a principled framework for mitigating over-sharpening during RLVR.",
+   "summary": "arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear attention and the delta rule, and halting is undecidable for all three. The proof simulates counter machines one token per step: the last token carries the machine's label, and the attention state holds its counters. A Lean proof of Minsky's theorem links counter machines to the partial recursive functions, and all proofs use only Lean's standard axioms. With fixed precision the same models accept only regular languages, so precision is the resource that must grow. Our constructions need O(log t) bits after t tokens for vanilla and normalized attention, and O(t) bits for the delta rule. We compare the model part by part with deployed linear-attention models and with earlier proofs, and we read unbounded precision as an idealization of competence rather than a defect of the result.",
    "comment": "",
    "score": 34
   },
@@ -149,17 +215,6 @@
    "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
    "comment": "",
    "score": 33
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "与一年前相比几乎全面推翻！Claude Code 之父再发12条AI使用建议",
-   "link": "https://wallstreetcn.com/articles/3788879",
-   "time": "2026-12-25 11:19",
-   "published_at": "2026-12-25T03:19:14+00:00",
-   "summary": "Claude Code的创造者Boris Cherny于12月24日发布长帖，完整分享了自己当前使用Claude Code的12条建议，工作方式与一年前相比几乎全面推翻： 95%的工作已在Projects中完成，任务全部搬上云端，所有会话默认开启auto mode（自动模式） ，而他自己最初写下的CLI，如今用得也不多了。 这次分享距今年1月初的上一轮经验帖不足一年。当时他会在终端里同时运行5个C",
-   "comment": "",
-   "score": 30
   },
   {
    "group": "AI与数据",
@@ -435,66 +490,6 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -5
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "JITHub: An Adaptive, Low-Latency, and Portable Query Compilation Framework",
-   "link": "https://arxiv.org/abs/2612.37907",
-   "time": "2026-12-24 13:00",
-   "published_at": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.37907v1 Announce Type: new Abstract: Compiling database queries into compact and efficient machine code yields excellent performance. However, query compilation still suffers from three limitations: (1) machine code is specialized to a static plan with inaccurate cardinality estimation, (2) heavy query compilation overhead often exceeds the query execution time and hinders opportunities for dynamic plan adjustments during runtime, and (3) query compilers are tightly coupled to their host engine, causing significant system complexity in implementing them for different DBMSs. To address these challenges, we propose JITHub, a portable framework that uses runtime statistics to optimize query compilation adaptively while reducing compilation latency. To demonstrate portability, we integrate JITHub with two widely used DBMS engines, DuckDB and PostgreSQL, and evaluate it on the Join Order Benchmark (JOB) and the Decision Support Benchmark (DSB). JITHub speeds up PostgreSQL by 3.05x on JOB and 1.65x on DSB, and DuckDB by 2.0x on JOB and 1.08x on DSB, demonstrating the effectiveness of JITHub in accelerating query execution while amortizing the compilation overhead.",
-   "comment": "",
-   "score": 56,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Farsight: A Database-Native Framework for LLM-Backed Query Processing",
-   "link": "https://arxiv.org/abs/2612.38503",
-   "time": "2026-12-24 13:00",
-   "published_at": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.38503v1 Announce Type: new Abstract: Large language and vision models now let analysts pose cross-media queries over relational data such as \"list the distinct outcomes across a corpus of dialogues\", \"join reviews of opposite sentiment\", or \"flag pricey products whose photo shows a defect\". Existing systems contribute two things at once: a language of semantic operators (sem_filter, sem_map, sem_join) for asking such questions, and a custom engine that runs them cheaply. We keep the operators but change the engine. Each operator's output becomes a virtual column, declared in one statement with a domain and an enrichment function; its entries, or cells, are filled on demand by an LLM, an ML model, or an external API, and the analyst's query is plain SQL. Farsight realizes this as middleware over an unmodified SQL engine. For every virtual column a query references, it synthesizes a probe query, ordinary SQL that the database's own optimizer plans and runs, returning the cells whose value can still change the answer; it enriches them in an iterative loop and re-probes until none remain. Relational structure often settles an answer while leaving most cells uncomputed, e.g., a DISTINCT over 361,822 dialogues resolves in 192 model calls. Farsight is lossless: as long as every model output lies in its column's declared domain, the answer is identical to running the model on every cell the query touches, at a fraction of the calls. Enriched cells persist as ordinary data, so later queries reuse them.",
-   "comment": "",
-   "score": 55,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "IntentGuard: SQL Recovery When the Initial Query Is Wrong",
-   "link": "https://arxiv.org/abs/2612.38209",
-   "time": "2026-12-24 13:00",
-   "published_at": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.38209v1 Announce Type: new Abstract: When SQL synthesized from natural language times out, preserving equivalence to the failed query can silently reproduce temporal-boundary or join-fanout errors. We present IntentGuard, a pre-execution verifier that compiles a compact structural contract from the user's question and schema DDL, then symbolically screens candidate rewrites via SQL abstract syntax tree analysis before database execution (1.41 ms median, 3.88 ms P99). We formalize a checked relational fragment and prove soundness properties for precision-aware temporal normalization and bottom-up superkey and multiplicity propagation across non-recursive CTEs, subqueries, and scoped outer joins. On ContractSemantics-112, IntentGuard achieves 104/104 correct in-scope verdicts, compared with 55/104 for an unhardened outer-block checker. We evaluate seven PostgreSQL 16 cohorts covering 11.62 million distinct rows, including four prospective cohorts with a frozen verifier, a three-call LLM budget, and a 15-second recovery deadline. On natural timeouts, IntentGuard achieves 59/59 correct recoveries on GPT-4.1 and 38/42 on GPT-4.1-mini, with no silent wrong answers, outperforming prompt-only contracts (25/59 and 11/42) and an LLM contract critic (24/59 and 11/42). On held-out warehouses, it achieves 29/30 correct recoveries without fabricating answers to six ambiguous questions. Under consistent timeout conditions, symbolic screening improves accuracy from 71/96 to 86/96 (p = 0.000061) and reduces silent errors from 17 to 1. We also identify limitations from contract compiler over-abstention and physical scan latency, observing parity with prompt-only recovery (32/60) on a timestamp-free workload derived from BIRD-Dev.",
-   "comment": "",
-   "score": 44,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "PRISM: Dynamic Pricing System for Vector Retrieval Services",
-   "link": "https://arxiv.org/abs/2612.38609",
-   "time": "2026-12-24 13:00",
-   "published_at": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.38609v1 Announce Type: new Abstract: Dynamic pricing can improve the reward of vector retrieval services by balancing retrieval quality, computational cost, and buyer demand. This presents two main challenges: (1) selecting an appropriate retrieval configuration for each query with low online overhead, and (2) accurately and interpretably learning marketplace demand, including buyers' willingness to pay and their sensitivity to retrieval quality and latency. However, existing state-of-the-art methods fall into two extremes. Static methods avoid online exploration but cannot adapt to constantly changing marketplace demand. Online methods adopt black-box multi-armed bandits to explore retrieval configurations and prices, resulting in cold-start inefficiency and poor interpretability. To address these challenges, we propose PRISM, a dynamic pricing system that separates offline-profileable system information from unobservable marketplace demand learned online and integrates both to jointly optimize retrieval configurations and prices for each query. PRISM profiles retrieval configurations offline, enabling low-cost evaluation of candidate configurations for each query while executing only the final selected one. To learn marketplace demand, PRISM uses a two-dimensional probit model to estimate buyers' willingness to pay from acceptance feedback. It further uses a three-dimensional residual logit model to estimate market sensitivity to retrieval quality and latency from post-retrieval satisfaction feedback. By considering both buyer acceptance and satisfaction, PRISM estimates the expected reward of each retrieval configuration-price plan and selects the best one. Extensive experiments show that PRISM consistently outperforms baselines, improving average reward by 32.45%-94.56%, reducing cumulative regret by 72.69%-83.16%, and decreasing end-to-end pricing latency by 26.53%-42.42% compared with the state-of-the-art VTHB.",
-   "comment": "",
-   "score": 43,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "PBench - Benchmarking Relational Provenance Systems (Extended Version)",
-   "link": "https://arxiv.org/abs/2612.39600",
-   "time": "2026-12-24 13:00",
-   "published_at": "2026-12-24T05:00:00+00:00",
-   "summary": "arXiv:2612.39600v1 Announce Type: new Abstract: Data provenance is fundamental to establishing trust in data, debugging complex computations, explaining query outcomes, and supporting auditing and compliance. Over the past two decades, several relational provenance systems have been proposed, but comparing them remains difficult because they differ not only in runtime, but also in the provenance models they support, the SQL features they handle, the representation they produce, and the extent to which captured provenance can support downstream tasks. Existing evaluations typically focus on a subset of these dimensions, making it difficult to understand the practical trade-offs among competing designs. We present PBench, the first benchmark for relational provenance systems that evaluates these dimensions jointly. Using PBench, we compare four representative provenance systems - GProM, ProvSQL, SQLProv, and SmokedDuck. Our results reveal clear trade-offs between capture cost, storage overhead, provenance expressiveness, and downstream utility.",
-   "comment": "",
-   "score": 42,
-   "cached": true
   }
  ]
 }
