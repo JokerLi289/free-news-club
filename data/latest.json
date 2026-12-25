@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-25 19:12",
+ "generated_at": "2026-12-25 20:18",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -52,17 +52,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "中国AI云市场上半年同比增长123%，阿里和火山引擎合占52.8%",
-   "link": "https://wallstreetcn.com/articles/3788912",
-   "time": "2026-12-25 18:42",
-   "published_at": "2026-12-25T10:42:15+00:00",
-   "summary": "中国AI云市场正进入高速增长阶段，随着大模型推理需求和企业级智能体应用加速落地，云厂商的竞争也从算力资源向模型服务、推理效率及全栈AI能力延伸。 国际数据公司（IDC）最新发布的报告显示， 2026年上半年，中国AI云市场规模达到609.7亿元，同比增长123.0%，阿里巴巴与火山引擎合计占据52.8%的市场份额。 IDC预计，到2030年，中国AI云市场规模将达到9498.6亿元，2026年至2",
-   "comment": "",
-   "score": 63
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
@@ -72,6 +61,17 @@
    "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A snapshot records the field over the spatial grid at one sampling time. Each snapshot yields a block of $K_x$ rows, one per spatial query point. The block contains a target vector for the selected state component and a library matrix with one column per candidate PDE term. We use randomized sketching to reduce storage. A single fixed Gaussian sketch, shared by all snapshots, reduces each block from $K_x$ to $k$ rows. It combines only rows from the same sampling time. We integrate the retained blocks over the full observation interval. Sparse regression estimates PDE coefficients without reconstructing the original snapshots. For fixed $k$, storage per sketched block is independent of spatial resolution. The empirically selected $k$ is the only additional tuning parameter. We derive a sufficient condition on $k$ under which the relative difference between the solutions to the sketched and unsketched full-library least squares sub-problems associated with the sparse regression is bounded with high probability. Empirical tests on four benchmark PDEs show accuracy comparable to offline WSINDy with reduced memory requirements. The method provides more reliable recovery of the correct terms than an online variant of WSINDy under comparable, limited memory budgets.",
    "comment": "",
    "score": 62
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "中国AI云市场上半年同比增长123%，阿里和火山引擎合占52.8%",
+   "link": "https://wallstreetcn.com/articles/3788912",
+   "time": "2026-12-25 18:42",
+   "published_at": "2026-12-25T10:42:15+00:00",
+   "summary": "中国AI云市场正进入高速增长阶段，随着大模型推理需求和企业级智能体应用加速落地，云厂商的竞争也从算力资源向模型服务、推理效率及全栈AI能力延伸。 国际数据公司（IDC）最新发布的报告显示， 2026年上半年，中国AI云市场规模达到609.7亿元，同比增长123.0%，阿里巴巴与火山引擎合计占据52.8%的市场份额。 IDC预计，到2030年，中国AI云市场规模将达到9498.6亿元，2026年至2",
+   "comment": "",
+   "score": 60
   },
   {
    "group": "学术",
@@ -105,6 +105,17 @@
    "summary": "arXiv:2612.26961v2 Announce Type: replace Abstract: Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engines execute trees of LLM-powered and relational operators called semantic query plans. Optimizing these plans is difficult due to the combinatorial nature of the plan search space and the complex performance trade-offs between optimizations. Current optimizers for these plans are ineffective and inefficient: they often fail to find the best-performing plans and have large optimization overheads. To address these limitations, we present RAPTOR: an agent-driven query optimizer that efficiently finds high-performing plans by iteratively exploring the dataset and plan performance, writing semantic query plans, and learning optimization trade-offs. Unlike existing optimizers that use predefined algorithms to apply one optimization at a time, our agent-driven framework fully leverages frontier LLMs' strong reasoning capabilities to make several high-potential query rewrites and accelerate the search process. Furthermore, RAPTOR supports a broader space of operator- and plan-level optimizations and is equipped with finer-grained metrics to better understand complex interactions between operators. We evaluated RAPTOR on workloads with varying domains, query tasks, and query complexity against baselines and MOAR, a state-of-the-art optimizer. RAPTOR's plans achieved higher quality than any plan on MOAR's frontier in 28% of queries with an average 1.12x quality improvement. Compared to MOAR plans with a similar quality, RAPTOR averaged 4.85x lower cost. RAPTOR achieved these gains while also searching very efficiently. Averaged across searches, 58% of RAPTOR's explored plans improved the cost-quality Pareto frontier (only 23% of MOAR's did) and RAPTOR incurred 6.05x and 2.89x lower optimization cost and latency.",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "子公司IPO搁浅，孙正义5000亿美元数据中心豪赌迎融资大考",
+   "link": "https://wallstreetcn.com/articles/3788928",
+   "time": "2026-12-25 19:48",
+   "published_at": "2026-12-25T11:48:53+00:00",
+   "summary": "全球AI基础设施投资热潮正面临融资能力与项目交付能力的双重考验，孙正义押注美国AI数据中心的宏大计划也迎来关键关口。 12月25日，据彭博援引知情人士报道， 软银集团正暂缓主导俄亥俄州巨型数据中心项目开发的子公司SB Energy的上市计划。 与此同时，软银团队正在研究应急方案，包括扩大马来西亚的数据中心容量，以应对俄亥俄州项目可能出现的数年延期。 上市暂缓可能令项目筹资更加复杂。英伟达最高105",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "快讯",
@@ -162,17 +173,6 @@
    "score": 39
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指集体收跌，创业板跌超2%，中际旭创再创年内新低，大金融、稀土、网安逆势拉升",
-   "link": "https://wallstreetcn.com/articles/3788878",
-   "time": "2026-12-25 15:49",
-   "published_at": "2026-12-25T07:49:21+00:00",
-   "summary": "12月25日，A股全天低开低走，午后进一步下跌，三大股指纷纷扩大跌幅，深成指跌超1%，创业板跌超2%，科创综指、科创50则继续大跌，双双跌超2%，AI硬件股再度下挫，电路板、光模块、光通信等概念股集体走低。此外，AI应用、AI短剧、物理AI等概念股同样走低。稀土、网络安全、量子技术等概念股逆势活跃。保险、券商、银行等大金融走强。油气、港口、军工等板块上涨。 多只宽基ETF午后放量，托抬部分科技权重",
-   "comment": "",
-   "score": 35
-  },
-  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Bringing real-time security oversight to AI agents",
@@ -186,11 +186,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "刚清仓英伟达，“大空头”Burry就转向做多博通，称其是AI本地化浪潮下的“天然赢家”",
-   "link": "https://wallstreetcn.com/articles/3788902",
-   "time": "2026-12-25 15:13",
-   "published_at": "2026-12-25T07:13:28+00:00",
-   "summary": "知名投资者、“大空头”Michael Burry在迅速清仓英伟达后，已建立博通的多头头寸。他押注随着人工智能向本地化和小语言模型转型，博通将迎来营收的高速增长期。 Burry于12月23日在其Substack专栏中透露，他已买入“规模可观”的博通普通股和长期期权（LEAPS）。他直言， 随着英伟达统治地位的衰退，博通将成为AI领域的“天然赢家” 。 这一建仓动作发生在他彻底退出英伟达交易的几天后。",
+   "title": "A股三大股指集体收跌，创业板跌超2%，中际旭创再创年内新低，大金融、稀土、网安逆势拉升",
+   "link": "https://wallstreetcn.com/articles/3788878",
+   "time": "2026-12-25 15:49",
+   "published_at": "2026-12-25T07:49:21+00:00",
+   "summary": "12月25日，A股全天低开低走，午后进一步下跌，三大股指纷纷扩大跌幅，深成指跌超1%，创业板跌超2%，科创综指、科创50则继续大跌，双双跌超2%，AI硬件股再度下挫，电路板、光模块、光通信等概念股集体走低。此外，AI应用、AI短剧、物理AI等概念股同样走低。稀土、网络安全、量子技术等概念股逆势活跃。保险、券商、银行等大金融走强。油气、港口、军工等板块上涨。 多只宽基ETF午后放量，托抬部分科技权重",
    "comment": "",
    "score": 34
   },
