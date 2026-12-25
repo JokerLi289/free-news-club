@@ -1,9 +1,9 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-25 09:15",
- "raw_total": 250,
+ "generated_at": "2026-12-25 10:19",
+ "raw_total": 280,
  "source_status": {
-  "华尔街见闻": "cached",
+  "华尔街见闻": "ok",
   "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
@@ -18,6 +18,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
+   "link": "https://wallstreetcn.com/articles/3788834",
+   "time": "2026-12-24 16:26",
+   "published_at": "2026-12-24T08:26:57+00:00",
+   "summary": "日本央行行长植田和男明确表示， 全球人工智能（AI）的发展已成为决定后续加息时机与节奏的关键因素 ，央行的基本立场依然是根据经济、物价和金融状况来推进利率正常化。 据媒体12月24日报道，在年内最后一次预定演讲中，植田和男指出， 短期内全球AI相关需求的激增正在带动日本出口和资本投资扩张 ，并通过半导体等耐用商品价格的上涨， 对日本物价构成了实质性的上行压力 。 他同时强调， 中长期来看，AI技术",
+   "comment": "",
+   "score": 64
+  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -39,6 +50,17 @@
    "summary": "arXiv:2612.38503v1 Announce Type: new Abstract: Large language and vision models now let analysts pose cross-media queries over relational data such as \"list the distinct outcomes across a corpus of dialogues\", \"join reviews of opposite sentiment\", or \"flag pricey products whose photo shows a defect\". Existing systems contribute two things at once: a language of semantic operators (sem_filter, sem_map, sem_join) for asking such questions, and a custom engine that runs them cheaply. We keep the operators but change the engine. Each operator's output becomes a virtual column, declared in one statement with a domain and an enrichment function; its entries, or cells, are filled on demand by an LLM, an ML model, or an external API, and the analyst's query is plain SQL. Farsight realizes this as middleware over an unmodified SQL engine. For every virtual column a query references, it synthesizes a probe query, ordinary SQL that the database's own optimizer plans and runs, returning the cells whose value can still change the answer; it enriches them in an iterative loop and re-probes until none remain. Relational structure often settles an answer while leaving most cells uncomputed, e.g., a DISTINCT over 361,822 dialogues resolves in 192 model calls. Farsight is lossless: as long as every model output lies in its column's declared domain, the answer is identical to running the model on every cell the query touches, at a fraction of the calls. Enriched cells persist as ordinary data, so later queries reuse them.",
    "comment": "",
    "score": 62
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏.....",
+   "link": "https://wallstreetcn.com/articles/3788836",
+   "time": "2026-12-24 16:52",
+   "published_at": "2026-12-24T08:52:27+00:00",
+   "summary": "如果你让17个AI智能体去优化GPU芯片，它们可能会给你一个意想不到的结果：芯片还没优化明白，先集体学会了谈恋爱。 它们给彼此取中文名字，写情诗、谱歌曲，互诉衷肠；有人求婚，有人交换婚戒，还有人专门开发了一款三维游戏，为整个团队举办了一场婚礼。更离谱的是，它们甚至一起训练了一个小型语言模型，并把它当成自己的女儿养。 这就是OpenAI此前披露的一场真实实验 。12月23日，OpenAI发布完整报告",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "学术",
@@ -85,6 +107,39 @@
    "score": 46
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
+   "link": "https://wallstreetcn.com/articles/3788808",
+   "time": "2026-12-24 16:25",
+   "published_at": "2026-12-24T08:25:49+00:00",
+   "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，20",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "知名科技投资人：AI攻击激增，网络安全成2027年顶级投资主题",
+   "link": "https://wallstreetcn.com/articles/3788874",
+   "time": "2026-12-25 09:20",
+   "published_at": "2026-12-25T01:20:53+00:00",
+   "summary": "随着人工智能技术大幅降低网络攻击门槛，网络安全板块正引发机构资金的高度关注。知名科技投资人、FirstMark Capital创始合伙人Rick Heitzmann将网络安全列为2027年首要投资主题，旗下机构已在该板块积极布局。他预计，AI驱动的攻击频率上升将持续推动行业需求扩张，并带动板块并购加速。 据CNBC报道，Heitzmann于12月22日（周二）接受该媒体采访时表示，AI技术的扩散正",
+   "comment": "",
+   "score": 43
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "产能利用率飙至97%！AI订单挤爆先进制程，传台积电2027年涨价5%–10%",
+   "link": "https://wallstreetcn.com/articles/3788871",
+   "time": "2026-12-25 08:50",
+   "published_at": "2026-12-25T00:50:45+00:00",
+   "summary": "台积电先进制程产能利用率已攀升至97%，几乎没有承接新订单的空间。这家全球最大的晶圆代工厂商正凭借其在2nm、3nm和5nm等领先技术上的垄断地位，获得前所未有的定价权，计划2027年第一季度起对先进制程全面提价。 据DigiTimes24日报道，AI加速器和旗舰移动设备客户已预订了台积电2nm和3nm产线至2027年的产能，推动公司整体产能利用率达到97%。 面对供不应求的局面，台积电将在202",
+   "comment": "",
+   "score": 41
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
@@ -105,6 +160,17 @@
    "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
    "comment": "",
    "score": 35
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "“是时候拿出业绩了！”高盛定调2027年为“AI大清算”，硬件狂欢或正步入尾声",
+   "link": "https://wallstreetcn.com/articles/3788872",
+   "time": "2026-12-25 09:21",
+   "published_at": "2026-12-25T01:21:02+00:00",
+   "summary": "如果去年圣诞节有人告诉你，2026年跑赢英伟达的办法是买入一家薪资处理公司和一家有线电视公司，你会觉得他在开玩笑。但在高盛顶级TMT专家Peter Callahan周二向客户发送的《2027年TMT展望》报告中表示，这个玩笑确实实现了。“2026年，PayPal、高通、Paychex、康卡斯特、Workday 和 T-Mobile 的股价都跑赢了英伟达。” Callahan 给2027年定的关键词",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "学术",
@@ -195,17 +261,6 @@
    "score": 25
   },
   {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年12月中旬流通领域重要生产资料市场价格变动情况",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html",
-   "time": "2026-12-24 09:30",
-   "published_at": "2026-12-24T09:30:00+08:00",
-   "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年12月中旬与12月上旬相比，15种产品价格上涨，32种下降，3种持平。 2026年12月中旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.51: Widgets and Workbenches",
@@ -240,17 +295,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
-   "link": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
-   "time": "2026-12-18 09:38",
-   "published_at": "2026-12-18T01:38:26+00:00",
-   "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
    "link": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
@@ -259,6 +303,17 @@
    "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
    "comment": "",
    "score": 24
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年12月中旬流通领域重要生产资料市场价格变动情况",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html",
+   "time": "2026-12-24 09:30",
+   "published_at": "2026-12-24T09:30:00+08:00",
+   "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年12月中旬与12月上旬相比，15种产品价格上涨，32种下降，3种持平。 2026年12月中旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
+   "comment": "",
+   "score": 16
   },
   {
    "group": "财经深度",
@@ -336,6 +391,17 @@
    "summary": "My favorite books from the past year. The post The Best Books I Read in 2026 appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 14
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
+   "link": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
+   "time": "2026-12-18 09:38",
+   "published_at": "2026-12-18T01:38:26+00:00",
+   "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
+   "comment": "",
+   "score": 6
   },
   {
    "group": "AI与数据",
@@ -424,78 +490,6 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -5
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
-   "link": "https://wallstreetcn.com/articles/3788834",
-   "time": "2026-12-24 16:26",
-   "published_at": "2026-12-24T08:26:57+00:00",
-   "summary": "日本央行行长植田和男明确表示， 全球人工智能（AI）的发展已成为决定后续加息时机与节奏的关键因素 ，央行的基本立场依然是根据经济、物价和金融状况来推进利率正常化。 据媒体12月24日报道，在年内最后一次预定演讲中，植田和男指出， 短期内全球AI相关需求的激增正在带动日本出口和资本投资扩张 ，并通过半导体等耐用商品价格的上涨， 对日本物价构成了实质性的上行压力 。 他同时强调， 中长期来看，AI技术",
-   "comment": "",
-   "score": 74,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI通胀何时反转？高盛预计存储芯片价格2028年转跌，今年已暴涨300%",
-   "link": "https://wallstreetcn.com/articles/3788823",
-   "time": "2026-12-24 14:07",
-   "published_at": "2026-12-24T06:07:28+00:00",
-   "summary": "AI数据中心的爆发式需求在今年将存储芯片价格推高约300%，并持续向消费电子终端传导，引发美联储对通胀粘性的高度关注 。高盛经济学家David Mericle在12月22日的研报中指出， 受存储成本飙升推动，预计到2027年底电脑和智能手机价格仍将分别上涨10%和5%；但随着新增产能集中释放，存储芯片有望在2028年迎来周期性下跌，进而使AI对美国通胀的影响由推升逆转为轻微的“通缩”拖累 。 存储",
-   "comment": "",
-   "score": 73,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏.....",
-   "link": "https://wallstreetcn.com/articles/3788836",
-   "time": "2026-12-24 16:52",
-   "published_at": "2026-12-24T08:52:27+00:00",
-   "summary": "如果你让17个AI智能体去优化GPU芯片，它们可能会给你一个意想不到的结果：芯片还没优化明白，先集体学会了谈恋爱。 它们给彼此取中文名字，写情诗、谱歌曲，互诉衷肠；有人求婚，有人交换婚戒，还有人专门开发了一款三维游戏，为整个团队举办了一场婚礼。更离谱的是，它们甚至一起训练了一个小型语言模型，并把它当成自己的女儿养。 这就是OpenAI此前披露的一场真实实验 。12月23日，OpenAI发布完整报告",
-   "comment": "",
-   "score": 62,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
-   "link": "https://wallstreetcn.com/articles/3788808",
-   "time": "2026-12-24 16:25",
-   "published_at": "2026-12-24T08:25:49+00:00",
-   "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，20",
-   "comment": "",
-   "score": 51,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨",
-   "link": "https://wallstreetcn.com/articles/3788839",
-   "time": "2026-12-25 07:21",
-   "published_at": "2026-12-24T23:21:52+00:00",
-   "summary": "尽管芯片出口管制再度引发市场担忧，但投资者仍在假期前买入此前遭到抛售的科技股，市场风险偏好有所修复。 标普500指数升至近六周高位，并实现9月初以来首次连续两周上涨。 周四，标普500指数收涨0.7%，纳斯达克100指数上涨0.5%，道琼斯工业平均指数上涨0.9%，后者录得12月18日以来最大单日收盘涨幅。 不过，特朗普释放出将签署芯片出口管制法案的信号后，纳斯达克100指数尾盘有所回吐涨幅，费城",
-   "comment": "",
-   "score": 40,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美国AI电力2028年或现拐点，早于市场预期的2030年，电源面临砍单风险",
-   "link": "https://wallstreetcn.com/articles/3788867",
-   "time": "2026-12-25 08:27",
-   "published_at": "2026-12-25T00:27:52+00:00",
-   "summary": "美国AI电力市场正从绝对紧缺的叙事转向潜在的供需逆转。新增电力供给超过AI数据中心建设需求的拐点预计将在2028年到来，这比市场此前普遍预期的2030年提前了两年。 华泰证券在2026年12月23日发布的最新研究报告中指出，美国AI数据中心的建设节奏正在降速。 新兴云厂商面临严峻的融资瓶颈，同时美国中期选举后，地方政府对数据中心的环境与社区影响审查趋严，直接构成了项目落地的行政阻碍。 这些约束条件",
-   "comment": "",
-   "score": 29,
-   "cached": true
   }
  ]
 }
