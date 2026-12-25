@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-26 00:15",
+ "generated_at": "2026-12-26 02:16",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-25T12:05:04+00:00",
    "summary": "2026年的美股指数看似波澜不惊，标普500全年上涨6.7%，略好于现金、略逊于美元，但这条平缓的年度曲线之下，是一段几乎找不到先例的剧烈震荡。 摩根士丹利Matthew Garman的“20组数据总结2026”与高盛多份年终报告显示，这一年经历了美国对加拉加斯的突袭、与伊朗的战争及油价冲击、AI交易的史上最佳单季与最差半年、四家央行从预期降息转向加息，以及下半年让多数人致富的股票平均缩水三分之一",
    "comment": "",
-   "score": 77
+   "score": 76
   },
   {
    "group": "学术",
@@ -50,6 +50,17 @@
    "summary": "arXiv:2411.00744v3 Announce Type: replace Abstract: Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieval-Augmented Generation (RAG) mitigates this by retrieving and incorporating external knowledge into input prompts. In particular, due to LLMs' context window limitations and long-context hallucinations, only the most relevant \"chunks\" are retrieved. However, current RAG systems face three key challenges: (1) chunks are often retrieved independently without considering their relationships, such as redundancy and ordering; (2) the utility of chunks is non-monotonic, as adding more chunks can degrade quality; and (3) retrieval strategies fail to adapt to the unique characteristics of different queries. To overcome these challenges, we design a cost-constrained retrieval optimization framework for RAG. We adopt a Monte Carlo Tree Search (MCTS) based strategy to find the optimal chunk combination order, which considers the chunks' correlations. In addition, to address the non-monotonicity of chunk utility, instead of treating budget exhaustion as the termination condition, we design a utility computation strategy to identify the optimal chunk combination without necessarily exhausting the budget. Furthermore, we propose a configuration agent that predicts optimal configurations for each query domain, improving our framework's adaptability and efficiency. Experimental results demonstrate up to a 30% improvement over baseline models, highlighting the framework's effectiveness, scalability, and suitability. Our source code has been released at https://github.com/wang0702/CARROT.",
    "comment": "",
    "score": 66
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI推理重塑芯片格局！瑞穗：明年ASIC出货量将超越GPU，博通成最大赢家",
+   "link": "https://wallstreetcn.com/articles/3788945",
+   "time": "2026-12-26 01:50",
+   "published_at": "2026-12-25T17:50:46+00:00",
+   "summary": "随着AI产业重心从训练向推理转移，英伟达GPU主导的AI芯片市场，或将在明年迎来一个重要转折点。 12月23日，瑞穗证券（Mizuho）分析师Vijay Rakesh团队发布最新研报，在举行季度AI专用集成电路（ASIC）技术路线图电话会议后指出， 2027年，定制ASIC出货量有望首次超过GPU，占全球AI加速器出货量的54%。 瑞穗预计， 2026年至2028年，ASIC出货量将增至原来的2.",
+   "comment": "",
+   "score": 64
   },
   {
    "group": "学术",
@@ -126,18 +137,7 @@
    "published_at": "2026-12-25T13:55:43+00:00",
    "summary": "2027年全球市场将走向何方？AI投资热潮能否持续，政府托市会否进一步扭曲市场定价，美联储又将如何应对通胀与经济增长之间的矛盾？这些问题正成为投资者展望新一年的焦点。 在各大卖方机构密集发布2027年市场展望之际，TS Lombard经济学家Dario Perkins选择用一份与众不同的报告回应这些问题。他在年度讽刺报告《2027年不会发生的事》中，以一系列荒诞预测描绘未来一年的金融市场，将政府干",
    "comment": "",
-   "score": 52
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "黄金势创13年来最差年度表现，华尔街押注明年反弹，多家大行看至5000美元",
-   "link": "https://wallstreetcn.com/articles/3788944",
-   "time": "2026-12-25 23:50",
-   "published_at": "2026-12-25T15:50:08+00:00",
-   "summary": "经历了13年来最惨烈的年度抛售后，华尔街仍然看好黄金，预计随着美国货币政策转向宽松，叠加全球央行持续购金及黄金ETF需求回升，金价有望在2027年重拾涨势。 据英国《金融时报》对华尔街分析师进行的一项调查， 受访分析师对2027年底金价的预测中值约为4500美元/盎司，较当前水平有约24%的上涨空间。 其中， 高盛预计，金价将在2027年底逐步攀升至4650美元，并于2028年底进一步涨至5600",
-   "comment": "",
-   "score": 44
+   "score": 51
   },
   {
    "group": "快讯",
@@ -262,17 +262,6 @@
   },
   {
    "group": "财经深度",
-   "source": "Stratechery",
-   "title": "2026.51: Widgets and Workbenches",
-   "link": "https://stratechery.com/2026/widgets-and-workbenches/",
-   "time": "2026-12-19 02:00",
-   "published_at": "2026-12-18T18:00:00+00:00",
-   "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
-   "comment": "",
-   "score": 24
-  },
-  {
-   "group": "财经深度",
    "source": "Not Boring",
    "title": "Weekly Dose of Optimism #225",
    "link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
@@ -391,6 +380,17 @@
    "summary": "My favorite books from the past year. The post The Best Books I Read in 2026 appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 14
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.50: Apple, Apps, and AI",
+   "link": "https://stratechery.com/2026/apple-apps-and-ai/",
+   "time": "2026-12-12 02:00",
+   "published_at": "2026-12-11T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
+   "comment": "",
+   "score": 10
   },
   {
    "group": "AI与数据",
