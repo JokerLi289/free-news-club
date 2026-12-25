@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-25 10:19",
+ "generated_at": "2026-12-25 11:16",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,17 +18,6 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "日本央行行长：AI是判断后续加息时机与步伐的重要因素，短期推高通胀、中长期或压低通胀",
-   "link": "https://wallstreetcn.com/articles/3788834",
-   "time": "2026-12-24 16:26",
-   "published_at": "2026-12-24T08:26:57+00:00",
-   "summary": "日本央行行长植田和男明确表示， 全球人工智能（AI）的发展已成为决定后续加息时机与节奏的关键因素 ，央行的基本立场依然是根据经济、物价和金融状况来推进利率正常化。 据媒体12月24日报道，在年内最后一次预定演讲中，植田和男指出， 短期内全球AI相关需求的激增正在带动日本出口和资本投资扩张 ，并通过半导体等耐用商品价格的上涨， 对日本物价构成了实质性的上行压力 。 他同时强调， 中长期来看，AI技术",
-   "comment": "",
-   "score": 64
-  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -54,11 +43,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "AI不止喜欢谈恋爱！OpenAI发现智能体迷上中文，写诗写信、建学校、办节日，画风越来越偏.....",
-   "link": "https://wallstreetcn.com/articles/3788836",
-   "time": "2026-12-24 16:52",
-   "published_at": "2026-12-24T08:52:27+00:00",
-   "summary": "如果你让17个AI智能体去优化GPU芯片，它们可能会给你一个意想不到的结果：芯片还没优化明白，先集体学会了谈恋爱。 它们给彼此取中文名字，写情诗、谱歌曲，互诉衷肠；有人求婚，有人交换婚戒，还有人专门开发了一款三维游戏，为整个团队举办了一场婚礼。更离谱的是，它们甚至一起训练了一个小型语言模型，并把它当成自己的女儿养。 这就是OpenAI此前披露的一场真实实验 。12月23日，OpenAI发布完整报告",
+   "title": "2027年，美国经济加速驶向悬崖？",
+   "link": "https://wallstreetcn.com/articles/3788882",
+   "time": "2026-12-25 11:08",
+   "published_at": "2026-12-25T03:08:54+00:00",
+   "summary": "华尔街对2027年美国经济的主流判断分成两派。一派讲软着陆，顺带指望AI提高生产率；另一派认为增长恐慌已经开场。研究机构TS Lombard给出了第三种答案：先加速，后坠落。 TS Lombard首席经济学家Freya Beamish率全球团队在近日发布报告《2027年度展望：加速驶向悬崖》。报告预计， 美国经济明年提速，失业率降到3.7%，沃什领导的美联储一路加息到5%附近；到2028年初，经济",
    "comment": "",
    "score": 54
   },
@@ -109,13 +98,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股三大指数缩量收涨，科创50尾盘拉升涨超1%，物理AI爆发，恒指、恒科指齐涨，AI大模型股反弹",
-   "link": "https://wallstreetcn.com/articles/3788808",
-   "time": "2026-12-24 16:25",
-   "published_at": "2026-12-24T08:25:49+00:00",
-   "summary": "12月24日，A股全天震荡上涨，午后三大股指小幅上涨，物理AI、人形机器人、网络安全爆发，个股掀起涨停潮，宇树科技、上纬新材等显著拉升。尾盘科创50拉升，收涨超1%，算力硬件局部回暖，光模块、电路板、光通信等概念股活跃。农业、零售、制药等板块调整。光模块龙头股中际旭创、天孚通信、新易盛走势分化，中际旭创高开超3%，收盘涨0.5%。中际旭创23日召开电话会议，明确表示未见客户砍单，在手订单充裕，20",
+   "title": "A股三大股指早盘震荡下跌，科创50再跌超1%，AI硬件承压，大金融、稀土逆势拉升",
+   "link": "https://wallstreetcn.com/articles/3788878",
+   "time": "2026-12-25 10:41",
+   "published_at": "2026-12-25T02:41:34+00:00",
+   "summary": "12月25日，A股早盘震荡下跌，沪指盘初一度上冲，随后回落接近平盘，深成指、创业板指承压，科创综指、科创50延续跌势，AI硬件股再度下挫，电路板、光模块、光通信等概念股集体走低。此外，AI应用、AI短剧、物理AI等概念股同样走低。稀土、网络安全、量子技术等概念股逆势活跃。保险、券商、银行等大金融走强。油气、港口、军工等板块上涨。 港股今天因假期休市。债市方面，国债期货集体下跌。商品方面，国内商品期",
    "comment": "",
-   "score": 44
+   "score": 41
   },
   {
    "group": "快讯",
@@ -126,18 +115,7 @@
    "published_at": "2026-12-25T01:20:53+00:00",
    "summary": "随着人工智能技术大幅降低网络攻击门槛，网络安全板块正引发机构资金的高度关注。知名科技投资人、FirstMark Capital创始合伙人Rick Heitzmann将网络安全列为2027年首要投资主题，旗下机构已在该板块积极布局。他预计，AI驱动的攻击频率上升将持续推动行业需求扩张，并带动板块并购加速。 据CNBC报道，Heitzmann于12月22日（周二）接受该媒体采访时表示，AI技术的扩散正",
    "comment": "",
-   "score": 43
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "产能利用率飙至97%！AI订单挤爆先进制程，传台积电2027年涨价5%–10%",
-   "link": "https://wallstreetcn.com/articles/3788871",
-   "time": "2026-12-25 08:50",
-   "published_at": "2026-12-25T00:50:45+00:00",
-   "summary": "台积电先进制程产能利用率已攀升至97%，几乎没有承接新订单的空间。这家全球最大的晶圆代工厂商正凭借其在2nm、3nm和5nm等领先技术上的垄断地位，获得前所未有的定价权，计划2027年第一季度起对先进制程全面提价。 据DigiTimes24日报道，AI加速器和旗舰移动设备客户已预订了台积电2nm和3nm产线至2027年的产能，推动公司整体产能利用率达到97%。 面对供不应求的局面，台积电将在202",
-   "comment": "",
-   "score": 41
+   "score": 38
   },
   {
    "group": "学术",
@@ -149,6 +127,17 @@
    "summary": "arXiv:2612.37926v1 Announce Type: new Abstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to keep detail that does not help this prediction. In this work, we investigate to what extent reconstruction-free representation learning focuses on the information relevant for world modelling when the observations change from privileged 2D map renderings to camera images of 3D driving scenes. For this comparison, we introduce DreamJEPA, a DreamerV3 agent that replaces the pixel decoder with a JEPA objective, a Sketched Isotropic Gaussian Regularization (SIGReg) term, and a floor on the spread of the encoder output to learn sufficient representations for world modelling, with one configuration for all benchmarks. On 15 CarDreamer driving tasks, DreamJEPA outperforms DreamerV3 on camera observations, with an interquartile mean success rate of 68.7% against 47.3%, while it falls behind on the simpler bird's-eye-view maps (77.3% against 88.5%). With the same configuration, DreamJEPA is competitive with DreamerV3 and R2-Dreamer on the 26 Atari 100k games (interquartile mean human-normalized score 0.41 against 0.34 and 0.47).",
    "comment": "",
    "score": 37
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "产能利用率飙至97%！AI订单挤爆先进制程，传台积电2027年涨价5%–10%",
+   "link": "https://wallstreetcn.com/articles/3788871",
+   "time": "2026-12-25 08:50",
+   "published_at": "2026-12-25T00:50:45+00:00",
+   "summary": "台积电先进制程产能利用率已攀升至97%，几乎没有承接新订单的空间。这家全球最大的晶圆代工厂商正凭借其在2nm、3nm和5nm等领先技术上的垄断地位，获得前所未有的定价权，计划2027年第一季度起对先进制程全面提价。 据DigiTimes24日报道，AI加速器和旗舰移动设备客户已预订了台积电2nm和3nm产线至2027年的产能，推动公司整体产能利用率达到97%。 面对供不应求的局面，台积电将在202",
+   "comment": "",
+   "score": 36
   },
   {
    "group": "AI与数据",
@@ -164,11 +153,22 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "“是时候拿出业绩了！”高盛定调2027年为“AI大清算”，硬件狂欢或正步入尾声",
-   "link": "https://wallstreetcn.com/articles/3788872",
-   "time": "2026-12-25 09:21",
-   "published_at": "2026-12-25T01:21:02+00:00",
-   "summary": "如果去年圣诞节有人告诉你，2026年跑赢英伟达的办法是买入一家薪资处理公司和一家有线电视公司，你会觉得他在开玩笑。但在高盛顶级TMT专家Peter Callahan周二向客户发送的《2027年TMT展望》报告中表示，这个玩笑确实实现了。“2026年，PayPal、高通、Paychex、康卡斯特、Workday 和 T-Mobile 的股价都跑赢了英伟达。” Callahan 给2027年定的关键词",
+   "title": "无视芯片股承压，美股指两连阳，Anthropic一度涨近6%，中概股走强，稀土股由跌转涨",
+   "link": "https://wallstreetcn.com/articles/3788839",
+   "time": "2026-12-25 07:21",
+   "published_at": "2026-12-24T23:21:52+00:00",
+   "summary": "尽管芯片出口管制再度引发市场担忧，但投资者仍在假期前买入此前遭到抛售的科技股，市场风险偏好有所修复。 标普500指数升至近六周高位，并实现9月初以来首次连续两周上涨。 周四，标普500指数收涨0.7%，纳斯达克100指数上涨0.5%，道琼斯工业平均指数上涨0.9%，后者录得12月18日以来最大单日收盘涨幅。 不过，特朗普释放出将签署芯片出口管制法案的信号后，纳斯达克100指数尾盘有所回吐涨幅，费城",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI交易转向应用，投资者最爱还是芯片？高盛交易台看2027年科技股",
+   "link": "https://wallstreetcn.com/articles/3788850",
+   "time": "2026-12-24 22:19",
+   "published_at": "2026-12-24T14:19:47+00:00",
+   "summary": "如果在去年圣诞节告诉投资者，2026年跑赢英伟达的方法是买入一家薪资管理服务商和一家有线电视公司，恐怕很少有人会相信。 但这恰恰是今年美股市场的现实。随着AI交易从基础设施建设逐步转向应用落地，过去几年主导科技股行情的“卖铲人”光环正在褪去。然而，展望2027年，半导体依然是投资者最青睐的科技板块。 高盛交易台科技、TMT专家Peter Callahan在周二发给客户的2027年展望报告中指出， ",
    "comment": "",
    "score": 34
   },
