@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-26 05:12",
+ "generated_at": "2026-12-26 06:13",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -74,17 +74,6 @@
    "score": 62
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI推理重塑芯片格局！瑞穗：明年ASIC出货量将超越GPU，博通成最大赢家",
-   "link": "https://wallstreetcn.com/articles/3788945",
-   "time": "2026-12-26 01:50",
-   "published_at": "2026-12-25T17:50:46+00:00",
-   "summary": "随着AI产业重心从训练向推理转移，英伟达GPU主导的AI芯片市场，或将在明年迎来一个重要转折点。 12月23日，瑞穗证券（Mizuho）分析师Vijay Rakesh团队发布最新研报，在举行季度AI专用集成电路（ASIC）技术路线图电话会议后指出， 2027年，定制ASIC出货量有望首次超过GPU，占全球AI加速器出货量的54%。 瑞穗预计， 2026年至2028年，ASIC出货量将增至原来的2.",
-   "comment": "",
-   "score": 61
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
@@ -94,6 +83,17 @@
    "summary": "arXiv:2612.40938v1 Announce Type: new Abstract: DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid. We also implement locality-aware block placement and two strategies for reusing retrieved nodes: query-local caching and immediate neighborhood expansion. We add support for larger blocks and additional lightweight on-disk vector codecs to fit more nodes per block and increase opportunities for reuse. We integrate asynchronous I/O into the search loop to help offset the additional computational cost by overlapping traversal with disk reads. We evaluate combined configurations against corresponding DiskANN baselines on four datasets containing up to one billion vectors, using graphs constructed with Vamana and CAGRA. Even with the original disk layout, the enhanced traversal configuration reduces logical reads per query by approximately 15-44%. At dataset-specific recall@10 targets, the selected configurations achieve 1.45-3.11x the throughput of their baselines on Vamana-built graphs and 1.56-3.63x on CAGRA-built graphs. We publicly release our implementation, benchmark framework, configurations, and experimental results.",
    "comment": "",
    "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI推理重塑芯片格局！瑞穗：明年ASIC出货量将超越GPU，博通成最大赢家",
+   "link": "https://wallstreetcn.com/articles/3788945",
+   "time": "2026-12-26 01:50",
+   "published_at": "2026-12-25T17:50:46+00:00",
+   "summary": "随着AI产业重心从训练向推理转移，英伟达GPU主导的AI芯片市场，或将在明年迎来一个重要转折点。 12月23日，瑞穗证券（Mizuho）分析师Vijay Rakesh团队发布最新研报，在举行季度AI专用集成电路（ASIC）技术路线图电话会议后指出， 2027年，定制ASIC出货量有望首次超过GPU，占全球AI加速器出货量的54%。 瑞穗预计， 2026年至2028年，ASIC出货量将增至原来的2.",
+   "comment": "",
+   "score": 59
   },
   {
    "group": "快讯",
@@ -126,7 +126,7 @@
    "published_at": "2026-12-25T20:25:37+00:00",
    "summary": "“ 我圣诞节唯一的愿望，就是让Grok来一次出色的训练！ ” 当地时间12月25日，马斯克在社交平台X上许下了自己的圣诞愿望。当其他人忙着拆圣诞礼物时，这位全球首富正忙着向外界展示其AI大模型训练的最新进展。 马斯克透露，得益于基于第一性原理重新构建的C/C++技术栈，SpaceX如今仅需约20天，就能利用22万块英伟达GB300 GPU训练一个3.6万亿参数的循环模型。而如果沿用此前的JAX技术",
    "comment": "",
-   "score": 53
+   "score": 51
   },
   {
    "group": "快讯",
@@ -137,7 +137,7 @@
    "published_at": "2026-12-25T20:08:42+00:00",
    "summary": "中星微技术股份有限公司（以下简称“中星微”）科创板IPO首发申请正式获得上交所受理，标志着这家源自“星光中国芯工程”的感知AI企业迈出登陆A股市场的关键一步。 12月25日，据上交所官网披露，中星微首次公开发行股票并在科创板上市的审核状态变更为“已受理”，本次发行的保荐机构为中国银河证券，公司拟募集资金38.5亿元。 此次募资将重点投向新一代分布式AI产品研发与协同创新项目、面向AGI(通用人工智",
    "comment": "",
-   "score": 52
+   "score": 50
   },
   {
    "group": "快讯",
@@ -148,7 +148,7 @@
    "published_at": "2026-12-25T13:55:43+00:00",
    "summary": "2027年全球市场将走向何方？AI投资热潮能否持续，政府托市会否进一步扭曲市场定价，美联储又将如何应对通胀与经济增长之间的矛盾？这些问题正成为投资者展望新一年的焦点。 在各大卖方机构密集发布2027年市场展望之际，TS Lombard经济学家Dario Perkins选择用一份与众不同的报告回应这些问题。他在年度讽刺报告《2027年不会发生的事》中，以一系列荒诞预测描绘未来一年的金融市场，将政府干",
    "comment": "",
-   "score": 48
+   "score": 46
   },
   {
    "group": "学术",
