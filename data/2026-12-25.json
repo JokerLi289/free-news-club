@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-25 15:15",
+ "generated_at": "2026-12-25 16:17",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -63,17 +63,6 @@
    "score": 62
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "东京核心通胀升至3.1%创一年半新高，日本央行加息预期升温",
-   "link": "https://wallstreetcn.com/articles/3788900",
-   "time": "2026-12-25 14:28",
-   "published_at": "2026-12-25T06:28:49+00:00",
-   "summary": "东京12月剔除新鲜食品的核心通胀升至3.1%，为2025年6月以来最快，受能源和住宿成本上升推动，其中电价飙升11.6%。该读数低于市场预期中值3.2%，但高于11月的2.9%。 剔除生鲜食品和燃料价格的东京双核心CPI同比上涨2.6%，高于11月的2.5%。 该指标被日本央行视为更能反映趋势通胀的指标，东京数据则被普遍视为全国通胀走势的先行指标。 日本央行将于1月21日至22日召开政策会议，东京",
-   "comment": "",
-   "score": 60
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
@@ -83,6 +72,17 @@
    "summary": "arXiv:2612.40938v1 Announce Type: new Abstract: DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid. We also implement locality-aware block placement and two strategies for reusing retrieved nodes: query-local caching and immediate neighborhood expansion. We add support for larger blocks and additional lightweight on-disk vector codecs to fit more nodes per block and increase opportunities for reuse. We integrate asynchronous I/O into the search loop to help offset the additional computational cost by overlapping traversal with disk reads. We evaluate combined configurations against corresponding DiskANN baselines on four datasets containing up to one billion vectors, using graphs constructed with Vamana and CAGRA. Even with the original disk layout, the enhanced traversal configuration reduces logical reads per query by approximately 15-44%. At dataset-specific recall@10 targets, the selected configurations achieve 1.45-3.11x the throughput of their baselines on Vamana-built graphs and 1.56-3.63x on CAGRA-built graphs. We publicly release our implementation, benchmark framework, configurations, and experimental results.",
    "comment": "",
    "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "东京核心通胀升至3.1%创一年半新高，日本央行加息预期升温",
+   "link": "https://wallstreetcn.com/articles/3788900",
+   "time": "2026-12-25 14:28",
+   "published_at": "2026-12-25T06:28:49+00:00",
+   "summary": "东京12月剔除新鲜食品的核心通胀升至3.1%，为2025年6月以来最快，受能源和住宿成本上升推动，其中电价飙升11.6%。该读数低于市场预期中值3.2%，但高于11月的2.9%。 剔除生鲜食品和燃料价格的东京双核心CPI同比上涨2.6%，高于11月的2.5%。 该指标被日本央行视为更能反映趋势通胀的指标，东京数据则被普遍视为全国通胀走势的先行指标。 日本央行将于1月21日至22日召开政策会议，东京",
+   "comment": "",
+   "score": 55
   },
   {
    "group": "学术",
@@ -104,29 +104,7 @@
    "published_at": "2026-12-25T06:42:20+00:00",
    "summary": "12月25日，硅光集成芯片厂商羲禾科技登陆科创板，开盘报322元/股，较88.70元/股的发行价上涨263.02%，总市值突破419亿元。按开盘价计算，中一签（500股）浮盈约11.67万元。 今年以来新股市场表现活跃，按上市首日开盘价计算，单签收益排名靠前的个股还有宇树科技、频准激光、联讯仪器、鸿富诚、长进光子等。截至发稿，羲禾科技涨198%。 这家2025年全球硅光集成芯片市场份额约13%、位",
    "comment": "",
-   "score": 52
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指午后继续下跌，创业板跌2%，科创50再跌超3%，光通信、光模块走低，大金融、稀土逆势拉升",
-   "link": "https://wallstreetcn.com/articles/3788878",
-   "time": "2026-12-25 14:11",
-   "published_at": "2026-12-25T06:11:56+00:00",
-   "summary": "12月25日，A股午后进一步下跌，三大股指纷纷扩大跌幅，深成指跌超1%，创业板一度跌超2%，科创综指、科创50则继续大跌，双双跌3%，AI硬件股再度下挫，电路板、光模块、光通信等概念股集体走低。此外，AI应用、AI短剧、物理AI等概念股同样走低。稀土、网络安全、量子技术等概念股逆势活跃。保险、券商、银行等大金融走强。油气、港口、军工等板块上涨。 港股今天因假期休市。债市方面，国债期货集体下跌。商品",
-   "comment": "",
-   "score": 48
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "外需增长换挡、内需修复接棒，AI投资与产业升级打开新空间......十大券商展望2027中国经济",
-   "link": "https://wallstreetcn.com/articles/3788843",
-   "time": "2026-12-25 15:02",
-   "published_at": "2026-12-25T07:02:19+00:00",
-   "summary": "2027年是“十五五”规划实施的第二年，中国经济将在稳增长与结构转型并行中继续寻求新的增长动能。华尔街见闻在此整理了国内十大券商对2027年中国经济的展望报告。 在宏观增长与价格修复上，各大券商对经济增速的判断高度接近，普遍预计2027年实际GDP增速在4.5%至4.6%之间，部分机构预计名义GDP增速在5.0%至5.3%左右。 物价方面，机构整体预期温和修复。 在需求结构与增长动能切换上，各家机",
-   "comment": "",
-   "score": 44
+   "score": 47
   },
   {
    "group": "快讯",
@@ -164,13 +142,35 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "硅谷爱上占卜，OpenAI、Meta部分团队被曝聘请占星师，AI竞赛到玄学这一环了？",
-   "link": "https://wallstreetcn.com/articles/3788899",
-   "time": "2026-12-25 14:43",
-   "published_at": "2026-12-25T06:43:30+00:00",
-   "summary": "当万亿美元级科技巨头在台前比拼算力集群与大模型参数时，硅谷幕后的部分团队却悄悄在办公室点起鼠尾草、摆上招财黄水晶，甚至对着星盘规划业务走向。 据《商业内幕》（Business Insider）最新调查披露，从OpenAI、Meta到Salesforce、Figma，一批身处人工智能竞速旋涡的硅谷科技从业者与业务团队正纷纷求助于巫师、占星师和通灵师。在这场被业内戏称为“魔法资本主义”的暗流中， 最前",
+   "title": "A股三大股指集体收跌，创业板跌超2%，中际旭创再创年内新低，大金融、稀土、网安逆势拉升",
+   "link": "https://wallstreetcn.com/articles/3788878",
+   "time": "2026-12-25 15:49",
+   "published_at": "2026-12-25T07:49:21+00:00",
+   "summary": "12月25日，A股全天低开低走，午后进一步下跌，三大股指纷纷扩大跌幅，深成指跌超1%，创业板跌超2%，科创综指、科创50则继续大跌，双双跌超2%，AI硬件股再度下挫，电路板、光模块、光通信等概念股集体走低。此外，AI应用、AI短剧、物理AI等概念股同样走低。稀土、网络安全、量子技术等概念股逆势活跃。保险、券商、银行等大金融走强。油气、港口、军工等板块上涨。 多只宽基ETF午后放量，托抬部分科技权重",
    "comment": "",
-   "score": 43
+   "score": 42
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "刚清仓英伟达，“大空头”Burry就转投博通，称其是AI本地化浪潮下的“天然赢家”",
+   "link": "https://wallstreetcn.com/articles/3788902",
+   "time": "2026-12-25 15:13",
+   "published_at": "2026-12-25T07:13:28+00:00",
+   "summary": "知名投资者、“大空头”Michael Burry在迅速清仓英伟达后，已建立博通的多头头寸。他押注随着人工智能向本地化和小语言模型转型，博通将迎来营收的高速增长期。 Burry于12月23日在其Substack专栏中透露，他已买入“规模可观”的博通普通股和长期期权（LEAPS）。他直言， 随着英伟达统治地位的衰退，博通将成为AI领域的“天然赢家” 。 这一建仓动作发生在他彻底退出英伟达交易的几天后。",
+   "comment": "",
+   "score": 40
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "外需增长换挡、内需修复接棒，AI投资与产业升级打开新空间......十大券商展望2027中国经济",
+   "link": "https://wallstreetcn.com/articles/3788843",
+   "time": "2026-12-25 15:02",
+   "published_at": "2026-12-25T07:02:19+00:00",
+   "summary": "2027年是“十五五”规划实施的第二年，中国经济将在稳增长与结构转型并行中继续寻求新的增长动能。华尔街见闻在此整理了国内十大券商对2027年中国经济的展望报告。 在宏观增长与价格修复上，各大券商对经济增速的判断高度接近，普遍预计2027年实际GDP增速在4.5%至4.6%之间，部分机构预计名义GDP增速在5.0%至5.3%左右。 物价方面，机构整体预期温和修复。 在需求结构与增长动能切换上，各家机",
+   "comment": "",
+   "score": 39
   },
   {
    "group": "学术",
@@ -207,17 +207,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-   "link": "https://latent.space/p/ainews-agent-oversight/",
-   "time": "2026-12-24 16:09",
-   "published_at": "2026-12-24T08:09:05+00:00",
-   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "How we got Gemini back to the frontier",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
@@ -235,6 +224,17 @@
    "time": "2026-12-23 21:00",
    "published_at": "2026-12-23T13:00:48+00:00",
    "summary": "On today’s show we discuss a crazy year in 2026, what happens to the economy in an AI bust, the Santa Claus rally, how long it take to double your money in stocks, how to regulate sports gambling, Tru",
+   "comment": "",
+   "score": 25
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "link": "https://latent.space/p/ainews-agent-oversight/",
+   "time": "2026-12-24 16:09",
+   "published_at": "2026-12-24T08:09:05+00:00",
+   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
    "comment": "",
    "score": 25
   },
