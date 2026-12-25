@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-26 02:16",
+ "generated_at": "2026-12-26 03:12",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -250,17 +250,6 @@
    "score": 25
   },
   {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "国家统计局关于2026年棉花产量的公告",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
-   "time": "2026-12-25 03:00",
-   "published_at": "2026-12-25T03:00:01+08:00",
-   "summary": "根据对全国31个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），2026年全国棉花播种面积、单位面积产量和总产量分别如下： 一、全国棉花播种面积3018.7千公顷（4528.0万亩），比2025年增加39.5千公顷（59.3万亩），增长1.3%。 二、全国棉花单位面积产量2181.0公斤/公顷（145.4公斤/亩），比...",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "财经深度",
    "source": "Not Boring",
    "title": "Weekly Dose of Optimism #225",
@@ -292,6 +281,17 @@
    "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
    "comment": "",
    "score": 24
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "国家统计局关于2026年棉花产量的公告",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
+   "time": "2026-12-25 03:00",
+   "published_at": "2026-12-25T03:00:01+08:00",
+   "summary": "根据对全国31个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），2026年全国棉花播种面积、单位面积产量和总产量分别如下： 一、全国棉花播种面积3018.7千公顷（4528.0万亩），比2025年增加39.5千公顷（59.3万亩），增长1.3%。 二、全国棉花单位面积产量2181.0公斤/公顷（145.4公斤/亩），比...",
+   "comment": "",
+   "score": 16
   },
   {
    "group": "财经深度",
