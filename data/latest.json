@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-25 21:13",
+ "generated_at": "2026-12-25 22:14",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,6 +18,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达市值蒸发2.75万亿美元、白银一度暴跌69%、AI交易“过山车”…20组数据看懂疯狂的2026年",
+   "link": "https://wallstreetcn.com/articles/3788932",
+   "time": "2026-12-25 20:05",
+   "published_at": "2026-12-25T12:05:04+00:00",
+   "summary": "2026年的美股指数看似波澜不惊，标普500全年上涨6.7%，略好于现金、略逊于美元，但这条平缓的年度曲线之下，是一段几乎找不到先例的剧烈震荡。 摩根士丹利Matthew Garman的“20组数据总结2026”与高盛多份年终报告显示，这一年经历了美国对加拉加斯的突袭、与伊朗的战争及油价冲击、AI交易的史上最佳单季与最差半年、四家央行从预期降息转向加息，以及下半年让多数人致富的股票平均缩水三分之一",
+   "comment": "",
+   "score": 79
+  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -76,13 +87,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "AI泡沫、政府托市、美联储迷失方向！TS Lombard发布2027年最疯狂预测",
+   "link": "https://wallstreetcn.com/articles/3788940",
+   "time": "2026-12-25 21:55",
+   "published_at": "2026-12-25T13:55:43+00:00",
+   "summary": "2027年全球市场将走向何方？AI投资热潮能否持续，政府托市会否进一步扭曲市场定价，美联储又将如何应对通胀与经济增长之间的矛盾？这些问题正成为投资者展望新一年的焦点。 在各大卖方机构密集发布2027年市场展望之际，TS Lombard经济学家Dario Perkins选择用一份与众不同的报告回应这些问题。他在年度讽刺报告《2027年不会发生的事》中，以一系列荒诞预测描绘未来一年的金融市场，将政府干",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "中国AI云市场上半年同比增长123%，阿里和火山引擎合占52.8%",
    "link": "https://wallstreetcn.com/articles/3788912",
    "time": "2026-12-25 18:42",
    "published_at": "2026-12-25T10:42:15+00:00",
    "summary": "中国AI云市场正进入高速增长阶段，随着大模型推理需求和企业级智能体应用加速落地，云厂商的竞争也从算力资源向模型服务、推理效率及全栈AI能力延伸。 国际数据公司（IDC）最新发布的报告显示， 2026年上半年，中国AI云市场规模达到609.7亿元，同比增长123.0%，阿里巴巴与火山引擎合计占据52.8%的市场份额。 IDC预计，到2030年，中国AI云市场规模将达到9498.6亿元，2026年至2",
    "comment": "",
-   "score": 59
+   "score": 54
   },
   {
    "group": "快讯",
@@ -118,17 +140,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "2027年，美国经济加速驶向悬崖？",
-   "link": "https://wallstreetcn.com/articles/3788882",
-   "time": "2026-12-25 11:08",
-   "published_at": "2026-12-25T03:08:54+00:00",
-   "summary": "华尔街对2027年美国经济的主流判断分成两派。一派讲软着陆，顺带指望AI提高生产率；另一派认为增长恐慌已经开场。研究机构TS Lombard给出了第三种答案：先加速，后坠落。 TS Lombard首席经济学家Freya Beamish率全球团队在近日发布报告《2027年度展望：加速驶向悬崖》。报告预计， 美国经济明年提速，失业率降到3.7%，沃什领导的美联储一路加息到5%附近；到2028年初，经济",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
@@ -153,11 +164,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "子公司IPO搁浅，孙正义5000亿美元数据中心豪赌迎融资大考",
-   "link": "https://wallstreetcn.com/articles/3788928",
-   "time": "2026-12-25 19:48",
-   "published_at": "2026-12-25T11:48:53+00:00",
-   "summary": "全球AI基础设施投资热潮正面临融资能力与项目交付能力的双重考验，孙正义押注美国AI数据中心的宏大计划也迎来关键关口。 12月25日，据彭博援引知情人士报道， 软银集团正暂缓主导俄亥俄州巨型数据中心项目开发的子公司SB Energy的上市计划。 与此同时，软银团队正在研究应急方案，包括扩大马来西亚的数据中心容量，以应对俄亥俄州项目可能出现的数年延期。 上市暂缓可能令项目筹资更加复杂。英伟达最高105",
+   "title": "全球流动性酝酿拐点、盈利增速下台阶、AI从硬件走向应用……十大券商一文展望2027年A股",
+   "link": "https://wallstreetcn.com/articles/3788913",
+   "time": "2026-12-25 21:43",
+   "published_at": "2026-12-25T13:43:16+00:00",
+   "summary": "如果明年科技和资源板块的利润增长慢下来，A股靠什么接上？这是十大券商2027年策略报告共同回答的问题，也是2026年留给市场的一道题。 这一年的起落足够剧烈。据国信证券复盘，上半年，受益于海外算力订单的通信行业累计上涨74%；从年中到11月20日，这个曾经的领涨行业又跌去58%。其间，海外云厂商仍在扩建数据中心，中国供应商仍在交付订单，资本市场对这些订单的定价却已发生变化。上半年，投资者看的是算力",
    "comment": "",
    "score": 43
   },
@@ -182,17 +193,6 @@
    "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
    "comment": "",
    "score": 35
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股三大股指集体收跌，创业板跌超2%，中际旭创再创年内新低，大金融、稀土、网安逆势拉升",
-   "link": "https://wallstreetcn.com/articles/3788878",
-   "time": "2026-12-25 15:49",
-   "published_at": "2026-12-25T07:49:21+00:00",
-   "summary": "12月25日，A股全天低开低走，午后进一步下跌，三大股指纷纷扩大跌幅，深成指跌超1%，创业板跌超2%，科创综指、科创50则继续大跌，双双跌超2%，AI硬件股再度下挫，电路板、光模块、光通信等概念股集体走低。此外，AI应用、AI短剧、物理AI等概念股同样走低。稀土、网络安全、量子技术等概念股逆势活跃。保险、券商、银行等大金融走强。油气、港口、军工等板块上涨。 多只宽基ETF午后放量，托抬部分科技权重",
-   "comment": "",
-   "score": 34
   },
   {
    "group": "学术",
@@ -273,6 +273,17 @@
   },
   {
    "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Weekly Dose of Optimism #225",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+   "time": "2026-12-25 21:23",
+   "published_at": "2026-12-25T13:23:43+00:00",
+   "summary": "Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Credit Card Interest Rate Caps Are a Terrible Idea",
    "link": "https://awealthofcommonsense.com/2026/12/credit-card-interest-rate-caps-are-a-terrible-idea/",
@@ -323,17 +334,6 @@
    "time": "2026-12-22 23:04",
    "published_at": "2026-12-22T15:04:04+00:00",
    "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the ",
-   "comment": "",
-   "score": 16
-  },
-  {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #224",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-224",
-   "time": "2026-12-18 21:55",
-   "published_at": "2026-12-18T13:55:05+00:00",
-   "summary": "Skydive, Conjectures, Westmag, Neion, Ramp, and Antares Raise, Radiant Goes Critical, Base 1 GWh, π₁, Science Takes on Parkinsons, The Merge Part II, Receiver Theory of Genius + Extra Doses",
    "comment": "",
    "score": 16
   },
@@ -478,7 +478,7 @@
    "published_at": "2026-12-13T14:03:18+00:00",
    "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
    "comment": "",
-   "score": -3
+   "score": -4
   },
   {
    "group": "财经深度",
@@ -489,7 +489,7 @@
    "published_at": "2026-12-08T13:57:07+00:00",
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
-   "score": -5
+   "score": -6
   }
  ]
 }
