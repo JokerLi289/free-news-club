@@ -377,6 +377,7 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href=
          "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
          f'<title>Free News Club · {gen_time}</title><style>{CSS}</style><script>{JS}</script>'
          f'<link rel="stylesheet" href="{asset_prefix}reader.css"><link rel="stylesheet" href="{asset_prefix}editorial.css"><script defer src="{asset_prefix}reader.js"></script></head><body>',
+         ('<div class="admin-toolbar"><a class="admin-entry" href="https://free-news-club-admin.my-name-is-li-xiao.workers.dev/"><span aria-hidden="true">⚙</span> 管理后台 · 登录 <span aria-hidden="true">↗</span></a></div>' if archive_href == "archive.html" else ""),
          '<header class="masthead">',
          f'<img class="hero-img" src="{asset_prefix}editorial-hero.svg" alt="" width="470" height="255">',
          '<div class="masthead-copy"><p class="masthead-kicker">THE DAILY BRIEF</p><h1>Free News <span class="accent">Club</span></h1><div class="rule"></div>',
@@ -386,9 +387,7 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href=
          f'<span class="chip">从 {raw_total} 条候选中精选</span>'
          f'<span class="chip">更新时间（北京时间）：{gen_time}</span>'
          f'<span class="chip"><a href="{archive_href.replace("archive.html", "dashboard.html")}">近 7 天看板 ↗</a></span>'
-         f'<span class="chip"><a href="{archive_href}">历史存档 ↗</a></span></div>'
-         + ('<a class="admin-entry" href="https://free-news-club-admin.my-name-is-li-xiao.workers.dev/">管理员入口 ↗</a>' if archive_href == "archive.html" else "")
-         + '</div></header>']
+         f'<span class="chip"><a href="{archive_href}">历史存档 ↗</a></span></div></div></header>']
     btns = '<button onclick="goNav(\'top\')" style="background:#0d1b2e;border:1px solid #e8b64c;color:#e8b64c">⭐ 本期重点</button>'
     btns += "".join(
         f'<button onclick="goNav(\'{THEMES[n]["anchor"]}\')" style="background:linear-gradient(120deg,{THEMES[n]["c1"]},{THEMES[n]["c2"]})">{THEMES[n]["icon"]} {n}</button>'

@@ -65,5 +65,8 @@ footer a{color:#28535a}
 .reader-controls .reader-fields label.reader-delta-toggle {display: flex; grid-column: 1 / -1; flex-direction: row; align-items: center; min-height: 2rem; gap: .35rem;}
 .reader-controls input[type=checkbox] {width: auto; min-height: 0; accent-color: #176a5c;}
 
-.masthead .admin-entry{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin-top:12px;border:1px solid #ffcb97;border-radius:8px;background:#ffcb97;color:#102a32;font-size:14px;font-weight:750;text-decoration:none}
-.masthead .admin-entry:hover{background:#ffe0bc;text-decoration:underline}
+.admin-toolbar{display:flex;justify-content:flex-end;align-items:center;min-height:56px;padding:6px max(24px,calc((100vw - 1120px)/2));background:#10222e;border-bottom:1px solid #466067}
+.admin-toolbar .admin-entry{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1px solid #ffcb97;border-radius:8px;background:#ffcb97;color:#102a32;font-size:16px;font-weight:750;line-height:1.25;text-decoration:none;white-space:nowrap}
+.admin-toolbar .admin-entry:hover{background:#ffe0bc;text-decoration:underline}
+.admin-toolbar .admin-entry:focus-visible{outline:3px solid #fffaf1;outline-offset:3px}
+@media(max-width:545px){.admin-toolbar{padding:6px 16px}.admin-toolbar .admin-entry{font-size:15px}}
