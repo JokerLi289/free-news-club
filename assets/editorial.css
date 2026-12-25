@@ -64,3 +64,6 @@ footer a{color:#28535a}
 .primary-reference p {margin: .5rem 0 0; overflow-wrap: anywhere;}
 .reader-controls .reader-fields label.reader-delta-toggle {display: flex; grid-column: 1 / -1; flex-direction: row; align-items: center; min-height: 2rem; gap: .35rem;}
 .reader-controls input[type=checkbox] {width: auto; min-height: 0; accent-color: #176a5c;}
+
+.masthead .admin-entry{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;margin-top:12px;border:1px solid #ffcb97;border-radius:8px;background:#ffcb97;color:#102a32;font-size:14px;font-weight:750;text-decoration:none}
+.masthead .admin-entry:hover{background:#ffe0bc;text-decoration:underline}
