@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-25 20:18",
+ "generated_at": "2026-12-25 21:13",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -63,17 +63,6 @@
    "score": 62
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "中国AI云市场上半年同比增长123%，阿里和火山引擎合占52.8%",
-   "link": "https://wallstreetcn.com/articles/3788912",
-   "time": "2026-12-25 18:42",
-   "published_at": "2026-12-25T10:42:15+00:00",
-   "summary": "中国AI云市场正进入高速增长阶段，随着大模型推理需求和企业级智能体应用加速落地，云厂商的竞争也从算力资源向模型服务、推理效率及全栈AI能力延伸。 国际数据公司（IDC）最新发布的报告显示， 2026年上半年，中国AI云市场规模达到609.7亿元，同比增长123.0%，阿里巴巴与火山引擎合计占据52.8%的市场份额。 IDC预计，到2030年，中国AI云市场规模将达到9498.6亿元，2026年至2",
-   "comment": "",
-   "score": 60
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
@@ -83,6 +72,17 @@
    "summary": "arXiv:2612.40938v1 Announce Type: new Abstract: DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid. We also implement locality-aware block placement and two strategies for reusing retrieved nodes: query-local caching and immediate neighborhood expansion. We add support for larger blocks and additional lightweight on-disk vector codecs to fit more nodes per block and increase opportunities for reuse. We integrate asynchronous I/O into the search loop to help offset the additional computational cost by overlapping traversal with disk reads. We evaluate combined configurations against corresponding DiskANN baselines on four datasets containing up to one billion vectors, using graphs constructed with Vamana and CAGRA. Even with the original disk layout, the enhanced traversal configuration reduces logical reads per query by approximately 15-44%. At dataset-specific recall@10 targets, the selected configurations achieve 1.45-3.11x the throughput of their baselines on Vamana-built graphs and 1.56-3.63x on CAGRA-built graphs. We publicly release our implementation, benchmark framework, configurations, and experimental results.",
    "comment": "",
    "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "中国AI云市场上半年同比增长123%，阿里和火山引擎合占52.8%",
+   "link": "https://wallstreetcn.com/articles/3788912",
+   "time": "2026-12-25 18:42",
+   "published_at": "2026-12-25T10:42:15+00:00",
+   "summary": "中国AI云市场正进入高速增长阶段，随着大模型推理需求和企业级智能体应用加速落地，云厂商的竞争也从算力资源向模型服务、推理效率及全栈AI能力延伸。 国际数据公司（IDC）最新发布的报告显示， 2026年上半年，中国AI云市场规模达到609.7亿元，同比增长123.0%，阿里巴巴与火山引擎合计占据52.8%的市场份额。 IDC预计，到2030年，中国AI云市场规模将达到9498.6亿元，2026年至2",
+   "comment": "",
+   "score": 59
   },
   {
    "group": "快讯",
@@ -105,17 +105,6 @@
    "summary": "arXiv:2612.26961v2 Announce Type: replace Abstract: Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engines execute trees of LLM-powered and relational operators called semantic query plans. Optimizing these plans is difficult due to the combinatorial nature of the plan search space and the complex performance trade-offs between optimizations. Current optimizers for these plans are ineffective and inefficient: they often fail to find the best-performing plans and have large optimization overheads. To address these limitations, we present RAPTOR: an agent-driven query optimizer that efficiently finds high-performing plans by iteratively exploring the dataset and plan performance, writing semantic query plans, and learning optimization trade-offs. Unlike existing optimizers that use predefined algorithms to apply one optimization at a time, our agent-driven framework fully leverages frontier LLMs' strong reasoning capabilities to make several high-potential query rewrites and accelerate the search process. Furthermore, RAPTOR supports a broader space of operator- and plan-level optimizations and is equipped with finer-grained metrics to better understand complex interactions between operators. We evaluated RAPTOR on workloads with varying domains, query tasks, and query complexity against baselines and MOAR, a state-of-the-art optimizer. RAPTOR's plans achieved higher quality than any plan on MOAR's frontier in 28% of queries with an average 1.12x quality improvement. Compared to MOAR plans with a similar quality, RAPTOR averaged 4.85x lower cost. RAPTOR achieved these gains while also searching very efficiently. Averaged across searches, 58% of RAPTOR's explored plans improved the cost-quality Pareto frontier (only 23% of MOAR's did) and RAPTOR incurred 6.05x and 2.89x lower optimization cost and latency.",
    "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "子公司IPO搁浅，孙正义5000亿美元数据中心豪赌迎融资大考",
-   "link": "https://wallstreetcn.com/articles/3788928",
-   "time": "2026-12-25 19:48",
-   "published_at": "2026-12-25T11:48:53+00:00",
-   "summary": "全球AI基础设施投资热潮正面临融资能力与项目交付能力的双重考验，孙正义押注美国AI数据中心的宏大计划也迎来关键关口。 12月25日，据彭博援引知情人士报道， 软银集团正暂缓主导俄亥俄州巨型数据中心项目开发的子公司SB Energy的上市计划。 与此同时，软银团队正在研究应急方案，包括扩大马来西亚的数据中心容量，以应对俄亥俄州项目可能出现的数年延期。 上市暂缓可能令项目筹资更加复杂。英伟达最高105",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "快讯",
@@ -160,6 +149,17 @@
    "summary": "arXiv:2612.40226v1 Announce Type: new Abstract: Temporal link predictors are trained against sampled negatives and evaluated on sampled candidate lists, and both samplers shape what a ranker learns. In this paper, we study both on the Temporal Graph Benchmark (TGB), whose lists draw up to half of their negatives from the past destinations of the source. These lists can reveal their own answer, because for a source with a long history, every list holds the same number of historical negatives, and hence a positive that the source has visited before adds one more. An audit confirms this on every query of four shipped test files. We then train log-linear, multilayer perceptron (MLP), list-aware, and DyGFormer rankers. Historical training negatives give the log-linear and MLP rankers an offset that the lists of tgbl-review and tgbl-comment reward and uniform lists penalize. Subtracting the log sampling probability removes this offset for the MLP but only in part for the log-linear ranker. A list-aware ranker trained on TGB-style lists learns their composition as a shortcut, and on lists that hide it, its mean reciprocal rank on the affected repeat positives falls by up to 66.6 points. To remove this shortcut, we propose a generator that fixes the number of historical candidates, with the positive included, and gives the list a closed-form posterior. A list-aware ranker trained on its lists keeps its accuracy on both kinds of lists. An MLP matches this ranker without training on whole lists when its negatives and scores are both corrected for their sampling probabilities.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "子公司IPO搁浅，孙正义5000亿美元数据中心豪赌迎融资大考",
+   "link": "https://wallstreetcn.com/articles/3788928",
+   "time": "2026-12-25 19:48",
+   "published_at": "2026-12-25T11:48:53+00:00",
+   "summary": "全球AI基础设施投资热潮正面临融资能力与项目交付能力的双重考验，孙正义押注美国AI数据中心的宏大计划也迎来关键关口。 12月25日，据彭博援引知情人士报道， 软银集团正暂缓主导俄亥俄州巨型数据中心项目开发的子公司SB Energy的上市计划。 与此同时，软银团队正在研究应急方案，包括扩大马来西亚的数据中心容量，以应对俄亥俄州项目可能出现的数年延期。 上市暂缓可能令项目筹资更加复杂。英伟达最高105",
+   "comment": "",
+   "score": 43
   },
   {
    "group": "学术",
