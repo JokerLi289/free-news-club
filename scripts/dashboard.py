@@ -7,6 +7,11 @@ from datetime import date, timedelta
 from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
+if __package__:
+    from .selection import prior_selection_from_folder, new_selection_keys
+else:
+    from selection import prior_selection_from_folder, new_selection_keys
+
 GROUPS = ("快讯", "财经深度", "AI与数据", "学术")
 TOPICS = (
     ("利率与央行", r"美联储|央行|降息|加息|利率|\bfed\b|\bfomc\b|\brate (?:cut|hike)s?\b"),
@@ -65,6 +70,10 @@ def collect(folder):
         if d not in editions:
             continue
         day = days[d] = {"articles": {}, "groups": Counter(), "status": editions[d].get("source_status") or {}}
+        comparison = prior_selection_from_folder(folder, d.isoformat())
+        day["baseline"] = comparison[0]
+        day["new_count"] = len(new_selection_keys(editions[d]["items"], comparison)) if comparison[0] else None
+        day["stamp"] = editions[d]["generated_at"]
         for it in editions[d]["items"]:
             if not isinstance(it, dict):
                 continue
@@ -113,7 +122,34 @@ def render(folder, archive_folder):
                 '<ul class="totals" aria-label="各栏目独立文章数">']
         for g in GROUPS:
             out.append(f'<li>{g} <b>{groups[g]}</b></li>')
-        out.append('</ul></section><section><h2>连续出现的话题</h2><p class="muted">按标题关键词归类，仅列出至少两天出现的主题。展开可看原文示例和信源。</p>')
+        out.append('</ul></section>')
+        out += ['<section aria-labelledby="delta-title"><h2 id="delta-title">每日新增链接</h2>',
+                '<p class="muted">比较各日最近一期与上一个有效日期存档。新增指当时新入选的链接，不等于当天发布；原链接修订与缓存条目不计入新增。最新日期也仅统计截至该快照，并非全天累计。</p>',
+                '<ol class="delta-daily">']
+        max_new = max((day["new_count"] or 0 for day in days.values()), default=1) or 1
+        for d in dates:
+            info = days.get(d)
+            stamp = f'<time datetime="{d}">{d:%m/%d}</time>'
+            if info is None:
+                out.append(f'<li class="delta-row">{stamp}<span class="muted">无存档</span><span class="delta-value">—</span></li>')
+                continue
+            href = f'archive/{d}.html' if (archive_folder / f'{d}.html').exists() else f'data/{d}.json'
+            count = info["new_count"]
+            snapshot = esc(str(info["stamp"])[11:16])
+            baseline = info["baseline"]
+            total = len(info["articles"])
+            caption = f'{snapshot} · 精选 {total} 篇'
+            if baseline is None:
+                value = '<span class="delta-value">—</span>'
+                context = '无可比存档'
+                bar = ''
+            else:
+                value = f'<span class="delta-value">新增 <b>{count}</b> 条</span>'
+                context = f'较 {esc(baseline)}'
+                bar = f'<div class="delta-track" aria-hidden="true"><span style="width:{100 * count / max_new:.3f}%"></span></div>'
+            out.append(f'<li class="delta-row"><a href="{href}">{stamp}</a><div class="delta-info"><span>{caption} · {context}</span>{bar}</div>{value}</li>')
+        out.append('</ol><p class="muted delta-note">各日独立比较，不能将新增数相加当作七日独立文章总数。</p></section>')
+        out.append('<section><h2>连续出现的话题</h2><p class="muted">按标题关键词归类，仅列出至少两天出现的主题。展开可看原文示例和信源。</p>')
         if not topics:
             out.append('<p>本窗口还没有跨两天出现的主题。</p>')
         out.append('<div class="topics">')

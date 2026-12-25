@@ -15,7 +15,7 @@ import sys
 from collections import OrderedDict
 from concurrent.futures import ThreadPoolExecutor
 from time import time
-from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
+from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 from datetime import datetime
 from zoneinfo import ZoneInfo
@@ -23,9 +23,11 @@ from zoneinfo import ZoneInfo
 if __package__:
     from .provenance import REFERENCES
     from .dashboard import build as build_dashboard
+    from .selection import valid_link, link_key, prior_selection, new_selection_keys
 else:
     from provenance import REFERENCES
     from dashboard import build as build_dashboard
+    from selection import valid_link, link_key, prior_selection, new_selection_keys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TZ = ZoneInfo("Asia/Shanghai")
@@ -190,21 +192,6 @@ def tokens(title):
     return words | grams
 
 
-def valid_link(url):
-    try:
-        p = urlsplit(url)
-        return p.scheme.lower() in ("http", "https") and bool(p.hostname) and not p.username
-    except ValueError:
-        return False
-
-
-def link_key(url):
-    p = urlsplit(url)
-    query = [(k, v) for k, v in parse_qsl(p.query, keep_blank_values=True)
-             if not k.lower().startswith("utm_") and k.lower() not in ("fbclid", "gclid")]
-    return urlunsplit(("", p.netloc.lower(), p.path or "/", urlencode(sorted(query)), ""))
-
-
 def fetch_feed(config):
     import feedparser
     group, source, url = config
@@ -339,25 +326,6 @@ def highlights_of(items, now=None):
     return highlights
 
 
-def prior_selection(root, day):
-    data = os.path.join(root, "data")
-    try:
-        dates = sorted((f[:-5] for f in os.listdir(data)
-                        if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", f) and f[:-5] < day), reverse=True)
-    except OSError:
-        return None, set()
-    for date in dates:
-        try:
-            with open(os.path.join(data, date + ".json"), encoding="utf-8") as file:
-                rows = json.load(file)["items"]
-            keys = {link_key(row["link"]) for row in rows if valid_link(row["link"])}
-            if keys:
-                return date, keys
-        except (OSError, ValueError, TypeError, KeyError, AttributeError):
-            continue
-    return None, set()
-
-
 def card(it, new_link=False):
     marker = ' data-new-link="true"' if new_link else ""
     s = f'<div class="card"{marker}><a href="{h.escape(it["link"])}" target="_blank" rel="noopener">{h.escape(it["title"])}</a>'
@@ -400,8 +368,7 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href=
             groups[g] = bs
     total = len(items)
     prior_day, prior_keys = comparison or (None, set())
-    new_keys = {link_key(it["link"]) for it in items if prior_day and not it.get("cached")
-                and link_key(it["link"]) not in prior_keys}
+    new_keys = new_selection_keys(items, comparison)
     delta = (f'<p class="edition-delta" data-prior-day="{h.escape(prior_day)}">'
              f'较 {h.escape(prior_day)} 存档新增链接：<strong>{len(new_keys)} 条</strong>。'
              '按入选链接比较，不等同于新发布；原链接内容也可能更新，不计沿用缓存的条目。</p>'
