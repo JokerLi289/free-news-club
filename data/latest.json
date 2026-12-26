@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-27 00:13",
+ "generated_at": "2026-12-27 02:14",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -71,7 +71,7 @@
    "published_at": "2026-12-25T17:50:46+00:00",
    "summary": "随着AI产业重心从训练向推理转移，英伟达GPU主导的AI芯片市场，或将在明年迎来一个重要转折点。 12月23日，瑞穗证券（Mizuho）分析师Vijay Rakesh团队发布最新研报，在举行季度AI专用集成电路（ASIC）技术路线图电话会议后指出， 2027年，定制ASIC出货量有望首次超过GPU，占全球AI加速器出货量的54%。 瑞穗预计， 2026年至2028年，ASIC出货量将增至原来的2.",
    "comment": "",
-   "score": 54
+   "score": 46
   },
   {
    "group": "快讯",
