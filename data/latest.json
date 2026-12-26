@@ -1,10 +1,10 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-26 15:14",
- "raw_total": 205,
+ "generated_at": "2026-12-26 16:16",
+ "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
-  "国家统计局": "cached",
+  "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
   "Not Boring": "ok",
@@ -173,6 +173,17 @@
    "score": 22
   },
   {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "国家统计局关于2026年棉花产量的公告",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
+   "time": "2026-12-25 03:00",
+   "published_at": "2026-12-25T03:00:01+08:00",
+   "summary": "根据对全国31个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），2026年全国棉花播种面积、单位面积产量和总产量分别如下： 一、全国棉花播种面积3018.7千公顷（4528.0万亩），比2025年增加39.5千公顷（59.3万亩），增长1.3%。 二、全国棉花单位面积产量2181.0公斤/公顷（145.4公斤/亩），比...",
+   "comment": "",
+   "score": 16
+  },
+  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "Winter Break: December 22nd to January 4th",
@@ -215,6 +226,17 @@
    "summary": "",
    "comment": "",
    "score": 16
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年12月中旬流通领域重要生产资料市场价格变动情况",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html",
+   "time": "2026-12-24 09:30",
+   "published_at": "2026-12-24T09:30:00+08:00",
+   "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年12月中旬与12月上旬相比，15种产品价格上涨，32种下降，3种持平。 2026年12月中旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
+   "comment": "",
+   "score": 15
   },
   {
    "group": "财经深度",
@@ -303,6 +325,17 @@
    "summary": "[Updated on 2023-01-24: add a small section on Distillation .] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to t",
    "comment": "",
    "score": 0
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
+   "time": "2026-11-27 09:30",
+   "published_at": "2026-11-27T09:30:01+08:00",
+   "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。 1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
+   "comment": "",
+   "score": -2
   },
   {
    "group": "快讯",
@@ -466,42 +499,6 @@
    "summary": "arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear attention and the delta rule, and halting is undecidable for all three. The proof simulates counter machines one token per step: the last token carries the machine's label, and the attention state holds its counters. A Lean proof of Minsky's theorem links counter machines to the partial recursive functions, and all proofs use only Lean's standard axioms. With fixed precision the same models accept only regular languages, so precision is the resource that must grow. Our constructions need O(log t) bits after t tokens for vanilla and normalized attention, and O(t) bits for the delta rule. We compare the model part by part with deployed linear-attention models and with earlier proofs, and we read unbounded precision as an idealization of competence rather than a defect of the result.",
    "comment": "",
    "score": 22,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "国家统计局关于2026年棉花产量的公告",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261225_1966157.html",
-   "time": "2026-12-25 03:00",
-   "published_at": "2026-12-25T03:00:01+08:00",
-   "summary": "根据对全国31个省（区、市）的统计调查（新疆棉花播种面积通过遥感测量取得），2026年全国棉花播种面积、单位面积产量和总产量分别如下： 一、全国棉花播种面积3018.7千公顷（4528.0万亩），比2025年增加39.5千公顷（59.3万亩），增长1.3%。 二、全国棉花单位面积产量2181.0公斤/公顷（145.4公斤/亩），比...",
-   "comment": "",
-   "score": 16,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年12月中旬流通领域重要生产资料市场价格变动情况",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261223_1966146.html",
-   "time": "2026-12-24 09:30",
-   "published_at": "2026-12-24T09:30:00+08:00",
-   "summary": "中国统计信息服务中心 卓创资讯 据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年12月中旬与12月上旬相比，15种产品价格上涨，32种下降，3种持平。 2026年12月中旬流通领域重要生产资料市场价格变动情况 产品名称单位本期价格（元）比上期价格涨跌（元）涨跌幅（%）一、黑色金属 螺纹钢...",
-   "comment": "",
-   "score": 15,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年1—10月份全国规模以上工业企业利润增长16.0%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202611/t20261127_1965949.html",
-   "time": "2026-11-27 09:30",
-   "published_at": "2026-11-27T09:30:01+08:00",
-   "summary": "1—10月份，全国规模以上工业企业实现利润总额67373.6亿元，同比增长16.0%（按可比口径计算，详见附注二）。 1—10月份，规模以上工业企业中，国有控股企业实现利润总额21080.3亿元，同比增长13.0%；股份制企业实现利润总额52426.6亿元，增长21.4%；外商及港澳台投资企业实现利润总额14678.7亿元，增长0.2%；私...",
-   "comment": "",
-   "score": 6,
    "cached": true
   }
  ]
