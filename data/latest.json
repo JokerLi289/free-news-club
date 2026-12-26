@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-26 20:17",
+ "generated_at": "2026-12-26 22:12",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -140,17 +140,6 @@
    "score": 25
   },
   {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #225",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
-   "time": "2026-12-25 21:23",
-   "published_at": "2026-12-25T13:23:43+00:00",
-   "summary": "Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
@@ -191,6 +180,17 @@
    "time": "2026-12-22 23:04",
    "published_at": "2026-12-22T15:04:04+00:00",
    "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the ",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Weekly Dose of Optimism #225",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+   "time": "2026-12-25 21:23",
+   "published_at": "2026-12-25T13:23:43+00:00",
+   "summary": "Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses",
    "comment": "",
    "score": 16
   },
