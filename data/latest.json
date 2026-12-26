@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-26 07:12",
+ "generated_at": "2026-12-26 09:14",
  "raw_total": 280,
  "source_status": {
   "华尔街见闻": "ok",
@@ -52,17 +52,6 @@
    "score": 66
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "号称对标GPT-Ada水平，英伟达开源AI摄制组，但40秒短片就花费至少4519美元",
-   "link": "https://wallstreetcn.com/articles/3788957",
-   "time": "2026-12-26 07:07",
-   "published_at": "2026-12-25T23:07:39+00:00",
-   "summary": "英伟达新加坡团队宣称利用公开模型即可对标OpenAI未发布的GPT-Ada演示效果，但随附的实测文档显示，该类短片生产仍伴随着高昂的算力账单与密集的人工干预。 12月25日圣诞节当天， 英伟达研究院新加坡团队成员Yukang Chen在社交平台X上宣布开源nano-code2video代码生成视频智能体框架，并发布了一段40秒的雨中拉力赛3D场景短片。 据其公开表态，利用公开的GPT-6.3 As",
-   "comment": "",
-   "score": 64
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "SAGE: Selective Attention-Guided Extraction for Token-Efficient Document Indexing",
@@ -72,6 +61,17 @@
    "summary": "arXiv:2604.15583v3 Announce Type: replace Abstract: Large language models with long context windows can answer complex questions directly from full-length academic, technical, and policy documents, but passing entire documents is often costly, slow, and can degrade answer quality. This paper targets the common setting of answering many heterogeneous questions over long document(s), where fixed position heuristics and standard retrieval-augmented generation (RAG) can fail due to document structure variability and weak query-chunk semantic similarity, which often requires task- and domain-specific tuning of embedding retrievers. We propose Selective Attention-Guided Extraction (SAGE), a training-free, plug-and-play context reduction framework that uses only the prefilling stage of a lightweight local LLM and turns its attention into a query-specific relevance heatmap at configurable granularities. SAGE further introduces differential attention strategies to better isolate question-relevant evidence, then selects the top-scoring units under a user-defined token budget and forwards only this reduced context to a downstream LLM for answer generation. SAGE surpasses traditional reduction techniques across multiple long-document QA benchmarks without the need for model fine-tuning or complex calibration. On QuALITY-hard, it stays within 2.25 points of full-context accuracy using only 30% of the context, showing that carefully selected attention-guided evidence can outperform much larger retrieved or compressed contexts.",
    "comment": "",
    "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "号称对标GPT-Ada水平，英伟达开源AI摄制组，但40秒短片就花费至少4519美元",
+   "link": "https://wallstreetcn.com/articles/3788957",
+   "time": "2026-12-26 07:07",
+   "published_at": "2026-12-25T23:07:39+00:00",
+   "summary": "英伟达新加坡团队宣称利用公开模型即可对标OpenAI未发布的GPT-Ada演示效果，但随附的实测文档显示，该类短片生产仍伴随着高昂的算力账单与密集的人工干预。 12月25日圣诞节当天， 英伟达研究院新加坡团队成员Yukang Chen在社交平台X上宣布开源nano-code2video代码生成视频智能体框架，并发布了一段40秒的雨中拉力赛3D场景短片。 据其公开表态，利用公开的GPT-6.3 As",
+   "comment": "",
+   "score": 62
   },
   {
    "group": "学术",
@@ -104,7 +104,7 @@
    "published_at": "2026-12-25T17:50:46+00:00",
    "summary": "随着AI产业重心从训练向推理转移，英伟达GPU主导的AI芯片市场，或将在明年迎来一个重要转折点。 12月23日，瑞穗证券（Mizuho）分析师Vijay Rakesh团队发布最新研报，在举行季度AI专用集成电路（ASIC）技术路线图电话会议后指出， 2027年，定制ASIC出货量有望首次超过GPU，占全球AI加速器出货量的54%。 瑞穗预计， 2026年至2028年，ASIC出货量将增至原来的2.",
    "comment": "",
-   "score": 55
+   "score": 54
   },
   {
    "group": "快讯",
@@ -137,7 +137,7 @@
    "published_at": "2026-12-25T23:00:44+00:00",
    "summary": "华见早安之声 要闻精选 中国 商务部 ： 美国出口管制立法如若实施，中方必将坚决反制 。 外交部 ：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制。 中国央行四季度例会 ：继续实施 适度宽松 货币政策，综合运用 存款准备金率 等多种货币政策工具， 密切关注债市非理性交易行为 ，完善资本市场 稳市机制 。 中国证监会 就资本市场改革发展稳定 相关工作 与央行、国资委、金融监管总局等交流",
    "comment": "",
-   "score": 52
+   "score": 50
   },
   {
    "group": "快讯",
@@ -148,7 +148,7 @@
    "published_at": "2026-12-25T20:25:37+00:00",
    "summary": "“ 我圣诞节唯一的愿望，就是让Grok来一次出色的训练！ ” 当地时间12月25日，马斯克在社交平台X上许下了自己的圣诞愿望。当其他人忙着拆圣诞礼物时，这位全球首富正忙着向外界展示其AI大模型训练的最新进展。 马斯克透露，得益于基于第一性原理重新构建的C/C++技术栈，SpaceX如今仅需约20天，就能利用22万块英伟达GB300 GPU训练一个3.6万亿参数的循环模型。而如果沿用此前的JAX技术",
    "comment": "",
-   "score": 47
+   "score": 45
   },
   {
    "group": "学术",
