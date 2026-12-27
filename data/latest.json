@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-27 07:11",
+ "generated_at": "2026-12-27 08:34",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -74,6 +74,17 @@
    "score": 46
   },
   {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "link": "https://latent.space/p/goodfire-2/",
+   "time": "2026-12-27 07:44",
+   "published_at": "2026-12-26T23:44:20+00:00",
+   "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a",
+   "comment": "",
+   "score": 44
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
@@ -119,17 +130,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-   "link": "https://latent.space/p/ainews-agent-oversight/",
-   "time": "2026-12-24 16:09",
-   "published_at": "2026-12-24T08:09:05+00:00",
-   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "[From the Archives] Data Engineering After AI",
    "link": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
@@ -142,24 +142,24 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-   "link": "https://latent.space/p/openai-agentic-modes/",
-   "time": "2026-12-23 23:00",
-   "published_at": "2026-12-23T15:00:00+00:00",
-   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "link": "https://latent.space/p/ainews-agent-oversight/",
+   "time": "2026-12-24 16:09",
+   "published_at": "2026-12-24T08:09:05+00:00",
+   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
    "comment": "",
    "score": 24
   },
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
-   "link": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
-   "time": "2026-12-22 11:18",
-   "published_at": "2026-12-22T03:18:21+00:00",
-   "summary": "December 21, 2026 — Opus leads on intelligence and cost efficiency as developers push back on Anthropic’s pretraining safeguards.",
+   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+   "link": "https://latent.space/p/openai-agentic-modes/",
+   "time": "2026-12-23 23:00",
+   "published_at": "2026-12-23T15:00:00+00:00",
+   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
    "comment": "",
-   "score": 22
+   "score": 23
   },
   {
    "group": "快讯",
