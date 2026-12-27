@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-27 10:19",
+ "generated_at": "2026-12-27 11:17",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,18 @@
    "published_at": "2026-12-26T09:18:29+00:00",
    "summary": "AI投资热潮是美国经济韧性的关键支柱，也正成为最突出的下行风险。德意志银行认为，一旦AI资本开支显著降温，美国经济增速将逼近失速，美联储的政策路径可能由加息转向降息。 据追风交易台，德银首席美国经济学家Matthew Luzzetti团队在12月21日发布的报告中推演了一个“温和下行”情景： 2027年美国实际GDP增速向1%放缓，失业率较基准预测上升约0.5个百分点，核心PCE通胀回落至2%-2",
    "comment": "",
-   "score": 79
+   "score": 76
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "下周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
+   "link": "https://wallstreetcn.com/articles/3788982",
+   "time": "2026-12-27 10:44",
+   "published_at": "2026-12-27T02:44:31+00:00",
+   "summary": "12月28日 - 01月03日当周重磅财经事件一览，以下均为北京时间： 下周迎来2026年收官时刻，见闻财经日历提醒下周重点关注： 一是宏观定调。 美联储周四凌晨公布12月纪要，明年加息节奏是最大看点；同日中国12月PMI出炉，能否扭转连续两月低于荣枯线的局面受到关注。 二是科技博弈。 特朗普称将签署出口管制法案，签署最后期限为1月2日；摩尔线程MDC开发者大会下周二开幕，国产算力进展迎来检验。 ",
+   "comment": "",
+   "score": 63
   },
   {
    "group": "快讯",
@@ -38,7 +49,7 @@
    "published_at": "2026-12-26T03:13:24+00:00",
    "summary": "如果将时间拨回一年前，ChatGPT还是人工智能的代名词，市场担忧Anthropic过于专注编程和企业客户，讨论AI智能体（Agent）能做什么时，人们最常举的例子还是订机票和酒店。 短短一年后，AI已经能够独立承担复杂的知识工作，Anthropic前三季度营收突破300亿美元，马斯克将SpaceX带入AI基础设施的竞争，黄仁勋则经历了离职与回归的戏剧性风波。与此同时，中国大模型正以接近全球最前沿",
    "comment": "",
-   "score": 64
+   "score": 56
   },
   {
    "group": "快讯",
@@ -72,17 +83,6 @@
    "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a",
    "comment": "",
    "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "2027年多模态AI十大预测：视频生成降本后，产业价值向何处转移？",
-   "link": "https://wallstreetcn.com/articles/3788968",
-   "time": "2026-12-26 14:28",
-   "published_at": "2026-12-26T06:28:04+00:00",
-   "summary": "AI正在让视频生产变得更便宜，但省下的成本未必会成为制作方的利润。随着生成能力普及，产业价值有望进一步向稀缺的IP、用户注意力和平台集中。 华泰研究在2026年12月25日发布的报告中，就2027年AI视频产业提出十大预测。该机构测算， 若2027年入门档模型API价格较2026年11月下降50%，生成100分钟视频的API费用有望降至480元。 内容端的回报压力已经显现。据澎湃新闻报道，国内AI",
-   "comment": "",
-   "score": 36
   },
   {
    "group": "快讯",
