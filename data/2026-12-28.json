@@ -1,10 +1,10 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-28 16:20",
- "raw_total": 205,
+ "generated_at": "2026-12-28 17:19",
+ "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
-  "国家统计局": "cached",
+  "国家统计局": "ok",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
   "Not Boring": "ok",
@@ -27,18 +27,18 @@
    "published_at": "2026-12-28T06:52:05+00:00",
    "summary": "高盛预计，2027年美国经济将在增长温和、通胀回落中避免衰退，AI仍是投资主引擎，美联储政策有望从加息转向降息。 高盛经济学家David Mericle在12月27日发布的报告中预计， 美联储将在2027年1月再加息25个基点，至4.25%-4.5%，并于11月首次降息。 相比之下，债券市场目前定价还将加息约两次半。高盛认为美联储的实际立场将比市场预期温和，并预计2年期美债收益率在2027年下行，",
    "comment": "",
-   "score": 70
+   "score": 69
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股三大股指午后震荡盘整，光模块反弹，网络安全活跃，国债全线上扬，恒科指跌超3%，智谱跌近15%",
+   "title": "科创50跌近2%，光通信、电路板局部反弹，网络安全活跃，国债全线拉升，恒科指大跌超3%，智谱跌近20%",
    "link": "https://wallstreetcn.com/articles/3789012",
-   "time": "2026-12-28 14:38",
-   "published_at": "2026-12-28T06:38:12+00:00",
-   "summary": "12月28日，A股午后维持震荡盘整的势头，沪指、深成指跌幅小幅扩大，创业板涨幅继续收窄。科创综指、科创50再低跌超1%，AI硬件、芯片半导体等科技股局部反弹，光模块、光通信等AI硬件回暖。网络安全、AI安全、稀土、碳酸铁锂电池等概念股活跃，煤炭、港口、电力等板块走强。 港股午后进一步扩大跌幅，恒科指跌超3%，权重科网股集体大跌，光模块、芯片等科技股同样下挫，中芯国际、华虹宏力、海光芯正等跌幅居前。",
+   "time": "2026-12-28 16:28",
+   "published_at": "2026-12-28T08:28:39+00:00",
+   "summary": "12月28日，A股全天震荡盘整，沪指、深成指承压，创业板冲高回落，收盘微涨0.2%。科创综指、科创50再跌超1%，AI硬件、芯片半导体等科技股局部反弹，光模块、光通信、电路板等AI硬件回暖，半导体等科技股继续下挫。网络安全、AI安全、稀土等概念股活跃，煤炭、港口、电力等板块走强。值得注意的是，中证500ETF嘉实成交额超70亿元，较上一交易日放量超20倍，创历史最高纪录。此前历史最高成交额为202",
    "comment": "",
-   "score": 59
+   "score": 63
   },
   {
    "group": "快讯",
@@ -107,6 +107,17 @@
    "score": 35
   },
   {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "国家统计局关于2025年国内生产总值最终核实的公告",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html",
+   "time": "2026-12-28 09:30",
+   "published_at": "2026-12-28T09:30:00+08:00",
+   "summary": "按照我国国内生产总值（GDP）核算和数据发布制度规定，年度GDP核算包括初步核算和最终核实两个步骤。近日，根据国家统计局统计年报、财政部财政决算和有关部门年度财务资料等，国家统计局对2025年GDP数据进行了最终核实，主要结果如下： 经最终核实，2025年，GDP现价总量为1400573亿元，比初步核算数减少1306亿...",
+   "comment": "",
+   "score": 33
+  },
+  {
    "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "How we got Gemini back to the frontier",
@@ -116,6 +127,28 @@
    "summary": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
    "comment": "",
    "score": 26
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966162.html",
+   "time": "2026-12-28 10:00",
+   "published_at": "2026-12-28T10:00:00+08:00",
+   "summary": "长三角一体化发展统计监测办公室 2025年是“十四五”规划的收官之年，长三角三省一市深入贯彻落实习近平总书记关于长三角一体化发展的重要讲话和指示精神，系统推进《长江三角洲区域一体化发展规划纲要》、《长三角一体化发展规划“十四五”实施方案》等部署落实落地，紧扣一体化和高质量两个关键词，在区域协调、...",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
+   "time": "2026-12-27 09:30",
+   "published_at": "2026-12-27T09:30:01+08:00",
+   "summary": "1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%（按可比口径计算，详见附注二）。 1—11月份，规模以上工业企业中，国有控股企业实现利润总额22676.9亿元，同比增长12.1%；股份制企业实现利润总额57958.6亿元，增长19.6%；外商及港澳台投资企业实现利润总额16289.6亿元，增长0.6%；私...",
+   "comment": "",
+   "score": 24
   },
   {
    "group": "财经深度",
@@ -445,18 +478,6 @@
    "cached": true
   },
   {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "国家统计局关于2025年国内生产总值最终核实的公告",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html",
-   "time": "2026-12-28 09:30",
-   "published_at": "2026-12-28T09:30:00+08:00",
-   "summary": "按照我国国内生产总值（GDP）核算和数据发布制度规定，年度GDP核算包括初步核算和最终核实两个步骤。近日，根据国家统计局统计年报、财政部财政决算和有关部门年度财务资料等，国家统计局对2025年GDP数据进行了最终核实，主要结果如下： 经最终核实，2025年，GDP现价总量为1400573亿元，比初步核算数减少1306亿...",
-   "comment": "",
-   "score": 34,
-   "cached": true
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
@@ -466,30 +487,6 @@
    "summary": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics, undermining the motivation of diffusion-based generation. In this work, we introduce BReSC (Balanced Remasking with Staleness Control), a training-free remasking sampler grounded in a principled Markov chain Monte Carlo (MCMC) viewpoint. We identify two fundamental biases in parallel remasking: drift bias caused by unbalanced transitions, and a staleness bias caused by simultaneously updating coupled tokens from stale contexts. BReSC addresses these biases through an entropy-balanced remasking policy satisfying coordinate-wise detailed balance, together with an online optimization routine that reduces a staleness proxy by suppressing high-interference parallel updates. We theoretically characterize both biases under idealized assumptions, guiding the design of our practical sampler. We benchmark BReSC on OpenWebText unconditional generation and downstream LLaDA tasks against existing baselines.",
    "comment": "",
    "score": 33,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年1—11月份全国规模以上工业企业利润增长14.8%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966160.html",
-   "time": "2026-12-27 09:30",
-   "published_at": "2026-12-27T09:30:01+08:00",
-   "summary": "1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%（按可比口径计算，详见附注二）。 1—11月份，规模以上工业企业中，国有控股企业实现利润总额22676.9亿元，同比增长12.1%；股份制企业实现利润总额57958.6亿元，增长19.6%；外商及港澳台投资企业实现利润总额16289.6亿元，增长0.6%；私...",
-   "comment": "",
-   "score": 24,
-   "cached": true
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261227_1966162.html",
-   "time": "2026-12-28 10:00",
-   "published_at": "2026-12-28T10:00:00+08:00",
-   "summary": "长三角一体化发展统计监测办公室 2025年是“十四五”规划的收官之年，长三角三省一市深入贯彻落实习近平总书记关于长三角一体化发展的重要讲话和指示精神，系统推进《长江三角洲区域一体化发展规划纲要》、《长三角一体化发展规划“十四五”实施方案》等部署落实落地，紧扣一体化和高质量两个关键词，在区域协调、...",
-   "comment": "",
-   "score": 23,
    "cached": true
   },
   {
