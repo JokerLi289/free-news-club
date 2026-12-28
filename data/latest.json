@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-28 22:15",
+ "generated_at": "2026-12-28 23:14",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -38,7 +38,7 @@
    "published_at": "2026-12-28T12:06:40+00:00",
    "summary": "日本央行的加息周期料将延续。高盛认为，日元贬值风险、通胀上行压力和依然宽松的金融环境，继续为进一步收紧政策提供依据，下一次加息预计在2027年3月。 日本央行12月28日公布12月货币政策会议意见摘要。该次会议将政策利率上调至1.50%，而摘要中仍有许多意见支持加息，理由包括日元贬值风险依然较高，以及金融环境仍然宽松。 高盛经济学家Tomohiro Ota在同日发布的报告中表示，摘要内容与日本央行",
    "comment": "",
-   "score": 59
+   "score": 58
   },
   {
    "group": "快讯",
@@ -82,7 +82,7 @@
    "published_at": "2026-12-28T12:50:34+00:00",
    "summary": "AI芯片的内存竞争正从高带宽内存（HBM）延伸至3D堆叠DRAM，SK海力士入局，意在争夺下一代产品的主导权。 据《韩国经济新闻》12月28日援引业内消息报道，SK海力士近期将其3D堆叠DRAM命名为“sHBM”，目标是明年推出样品。公司已为位于忠清北道清州的P&T6封装工厂订购设备，用于验证sHBM性能。 这一技术把DRAM直接堆叠在图形处理器（GPU）等运算芯片之上，可缩短数据传输距离，在提升",
    "comment": "",
-   "score": 51
+   "score": 50
   },
   {
    "group": "快讯",
@@ -104,7 +104,7 @@
    "published_at": "2026-12-26T23:44:20+00:00",
    "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a",
    "comment": "",
-   "score": 36
+   "score": 35
   },
   {
    "group": "AI与数据",
@@ -116,6 +116,17 @@
    "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
    "comment": "",
    "score": 35
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "link": "https://latent.space/p/ai-media-2026/",
+   "time": "2026-12-28 23:00",
+   "published_at": "2026-12-28T15:00:00+00:00",
+   "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "快讯",
@@ -162,17 +173,6 @@
    "score": 24
   },
   {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-   "link": "https://latent.space/p/ainews-agent-oversight/",
-   "time": "2026-12-24 16:09",
-   "published_at": "2026-12-24T08:09:05+00:00",
-   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Some Holiday Takes",
@@ -197,11 +197,11 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "OpenAI Best Practices for Persistent Mode, Skydive and Dots",
-   "link": "https://latent.space/p/openai-agentic-modes/",
-   "time": "2026-12-23 23:00",
-   "published_at": "2026-12-23T15:00:00+00:00",
-   "summary": "We talk to Open AI developer experience lead Vaibhav “VB” Srivastav about 3 new modes of interaction in agentic coding.",
+   "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+   "link": "https://latent.space/p/ainews-agent-oversight/",
+   "time": "2026-12-24 16:09",
+   "published_at": "2026-12-24T08:09:05+00:00",
+   "summary": "December 23, 2026 — How three labs supervise the agents helping build their next models.",
    "comment": "",
    "score": 23
   },
