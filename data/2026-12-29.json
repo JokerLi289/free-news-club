@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-29 01:13",
+ "generated_at": "2026-12-29 02:17",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -239,17 +239,6 @@
    "score": 16
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
-   "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
-   "time": "2026-12-22 02:12",
-   "published_at": "2026-12-21T18:12:39+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 16
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.50: Apple, Apps, and AI",
@@ -314,6 +303,17 @@
    "summary": "",
    "comment": "",
    "score": 6
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+   "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "time": "2026-12-17 08:00",
+   "published_at": "2026-12-17T00:00:00+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 3
   },
   {
    "group": "AI与数据",
