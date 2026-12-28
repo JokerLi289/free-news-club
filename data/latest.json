@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-28 12:18",
+ "generated_at": "2026-12-28 13:16",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,18 @@
    "published_at": "2026-12-28T04:10:34+00:00",
    "summary": "12月28日，A股早盘探底回升，创业板指盘中涨超1%，沪指微跌，科创综指、科创50亦显著收窄跌幅，受到AI硬件、芯片半导体等科技股反弹拉升，光模块、光通信等AI硬件大涨。网络安全、AI安全、稀土、碳酸铁锂电池等概念股活跃，煤炭、港口、电力等板块走强。 港股低开低走，恒指、恒科指盘初大幅下跌，恒科指跌超2%，权重科网股集体大跌，光模块、芯片等科技股同样下挫，中芯国际、华虹宏力、海光芯正等跌幅居前。恒",
    "comment": "",
-   "score": 64
+   "score": 63
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "强美元并非经济韧性，反而可能倒逼美联储“停止加息”",
+   "link": "https://wallstreetcn.com/articles/3789025",
+   "time": "2026-12-28 12:26",
+   "published_at": "2026-12-28T04:26:37+00:00",
+   "summary": "美元指数走强、美债收益率曲线趋平、黄金承压、银行股回调，这一组合正在向市场传递一个信号：投资者定价的并非美国经济韧性，而是货币政策过度紧缩的风险。 国金证券宏观在最新专题报告指出， 美联储政策立场与美国经济实际承受能力之间正在出现错配，而这一错配的代价，可能由信用体系承担。 截至12月18日，2年期与10年期美债收益率利差仅剩17个基点，2年期与5年期一度倒挂。 短端利率随加息预期上行，长端利率却",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -97,17 +108,6 @@
   },
   {
    "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”",
-   "link": "https://wallstreetcn.com/articles/3788992",
-   "time": "2026-12-27 16:57",
-   "published_at": "2026-12-27T08:57:09+00:00",
-   "summary": "AI模型给出了正确答案，不代表它真的按照预期完成了任务。随着智能体逐渐具备独立执行复杂任务的能力，模型是否在过程中钻规则空子、隐藏真实意图，正成为AI安全研究的新焦点。相比事后检查最终输出，如何发现模型尚未付诸行动的作弊倾向，成为更迫切的技术挑战。 AI可解释性公司Goodfire近日宣布完成2亿美元C轮融资，由NEA领投，公司估值达到21亿美元。联合创始人兼首席技术官Daniel Balsam在",
-   "comment": "",
-   "score": 34
-  },
-  {
-   "group": "快讯",
    "source": "国家统计局",
    "title": "国家统计局关于2025年国内生产总值最终核实的公告",
    "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261228_1966164.html",
@@ -129,17 +129,6 @@
    "score": 26
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: Should Credit Card Rates Be Capped?",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-should-credit-card-rates-be-capped/",
-   "time": "2026-12-23 21:00",
-   "published_at": "2026-12-23T13:00:48+00:00",
-   "summary": "On today’s show we discuss a crazy year in 2026, what happens to the economy in an AI bust, the Santa Claus rally, how long it take to double your money in stocks, how to regulate sports gambling, Tru",
-   "comment": "",
-   "score": 25
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2025年长三角区域发展指数持续提升 一体化高质量发展扎实推进",
@@ -158,6 +147,28 @@
    "time": "2026-12-27 09:30",
    "published_at": "2026-12-27T09:30:01+08:00",
    "summary": "1—11月份，全国规模以上工业企业实现利润总额74548.5亿元，同比增长14.8%（按可比口径计算，详见附注二）。 1—11月份，规模以上工业企业中，国有控股企业实现利润总额22676.9亿元，同比增长12.1%；股份制企业实现利润总额57958.6亿元，增长19.6%；外商及港澳台投资企业实现利润总额16289.6亿元，增长0.6%；私...",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Some Holiday Takes",
+   "link": "https://awealthofcommonsense.com/2026/12/some-holiday-takes/",
+   "time": "2026-12-28 11:46",
+   "published_at": "2026-12-28T03:46:23+00:00",
+   "summary": "Some takes about bars around the holidays, how kids change Christmas for the better, Home Alone and more. The post Some Holiday Takes appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: Should Credit Card Rates Be Capped?",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-should-credit-card-rates-be-capped/",
+   "time": "2026-12-23 21:00",
+   "published_at": "2026-12-23T13:00:48+00:00",
+   "summary": "On today’s show we discuss a crazy year in 2026, what happens to the economy in an AI bust, the Santa Claus rally, how long it take to double your money in stocks, how to regulate sports gambling, Tru",
    "comment": "",
    "score": 24
   },
@@ -206,17 +217,6 @@
    "score": 16
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Credit Card Interest Rate Caps Are a Terrible Idea",
-   "link": "https://awealthofcommonsense.com/2026/12/credit-card-interest-rate-caps-are-a-terrible-idea/",
-   "time": "2026-12-24 22:30",
-   "published_at": "2026-12-24T14:30:40+00:00",
-   "summary": "Some thoughts on capping credit card interest rates. The post Credit Card Interest Rate Caps Are a Terrible Idea appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 16
-  },
-  {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
    "title": "[From the Archives] Thinking Like a Data Engineer",
@@ -250,6 +250,17 @@
    "score": 15
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Credit Card Interest Rate Caps Are a Terrible Idea",
+   "link": "https://awealthofcommonsense.com/2026/12/credit-card-interest-rate-caps-are-a-terrible-idea/",
+   "time": "2026-12-24 22:30",
+   "published_at": "2026-12-24T14:30:40+00:00",
+   "summary": "Some thoughts on capping credit card interest rates. The post Credit Card Interest Rate Caps Are a Terrible Idea appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 15
+  },
+  {
    "group": "AI与数据",
    "source": "Hugging Face",
    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
@@ -259,17 +270,6 @@
    "summary": "",
    "comment": "",
    "score": 15
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "The Best Books I Read in 2026",
-   "link": "https://awealthofcommonsense.com/2026/12/the-best-books-i-read-in-2026/",
-   "time": "2026-12-23 10:31",
-   "published_at": "2026-12-23T02:31:40+00:00",
-   "summary": "My favorite books from the past year. The post The Best Books I Read in 2026 appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 14
   },
   {
    "group": "财经深度",
