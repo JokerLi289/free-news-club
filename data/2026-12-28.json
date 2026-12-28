@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-28 18:14",
+ "generated_at": "2026-12-28 19:13",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,7 @@
    "published_at": "2026-12-28T06:52:05+00:00",
    "summary": "高盛预计，2027年美国经济将在增长温和、通胀回落中避免衰退，AI仍是投资主引擎，美联储政策有望从加息转向降息。 高盛经济学家David Mericle在12月27日发布的报告中预计， 美联储将在2027年1月再加息25个基点，至4.25%-4.5%，并于11月首次降息。 相比之下，债券市场目前定价还将加息约两次半。高盛认为美联储的实际立场将比市场预期温和，并预计2年期美债收益率在2027年下行，",
    "comment": "",
-   "score": 68
+   "score": 64
   },
   {
    "group": "快讯",
@@ -38,7 +38,7 @@
    "published_at": "2026-12-28T08:28:39+00:00",
    "summary": "12月28日，A股全天震荡盘整，沪指、深成指承压，创业板冲高回落，收盘微涨0.2%。科创综指、科创50再跌超1%，AI硬件、芯片半导体等科技股局部反弹，光模块、光通信、电路板等AI硬件回暖，半导体等科技股继续下挫。网络安全、AI安全、稀土等概念股活跃，煤炭、港口、电力等板块走强。值得注意的是，中证500ETF嘉实成交额超70亿元，较上一交易日放量超20倍，创历史最高纪录。此前历史最高成交额为202",
    "comment": "",
-   "score": 62
+   "score": 57
   },
   {
    "group": "快讯",
@@ -49,29 +49,7 @@
    "published_at": "2026-12-28T06:01:26+00:00",
    "summary": "继大众汽车之后，小鹏自研的图灵AI芯片迎来了新的合作伙伴。 12月28日，小鹏集团宣布，旗下极睿智芯与斯年智驾、均胜电子旗下均联智行签署战略合作框架协议，将联合开发高算力域控制器，并推出L4级重载自动驾驶解决方案，率先在干线物流、封闭及限定作业场景推进商业化落地。 这也是小鹏旗下芯片公司极睿智芯首次公开亮相。小鹏方面表示，极睿智芯是集团芯片业务对外商业化的主体，专注于大模型端侧推理，面向外部客户提",
    "comment": "",
-   "score": 56
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
-   "link": "https://wallstreetcn.com/articles/3788982",
-   "time": "2026-12-28 00:44",
-   "published_at": "2026-12-27T16:44:31+00:00",
-   "summary": "12月28日 - 01月03日当周重磅财经事件一览，以下均为北京时间： 本周迎来2026年收官时刻，见闻财经日历提醒本周重点关注： 一是宏观定调。 美联储周四凌晨公布12月纪要，明年加息节奏是最大看点；同日中国12月PMI出炉，能否扭转连续两月低于荣枯线的局面受到关注。 二是科技博弈。 特朗普称将签署出口管制法案，签署最后期限为1月1日；摩尔线程MDC开发者大会本周二开幕，国产算力进展迎来检验。 ",
-   "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "SemiAnalysis研究员眼中的明年AI：AI交易“通缩”效应强烈，新云公司迎来清算潮，CPU逆增速赶上GPU，OpenAI有望翻盘",
-   "link": "https://wallstreetcn.com/articles/3789043",
-   "time": "2026-12-28 17:57",
-   "published_at": "2026-12-28T09:57:22+00:00",
-   "summary": "2026年6月，成为全球AI投资叙事的分水岭。12月26日，知名半导体与AI研究机构SemiAnalysis发布年终特辑播客，主持人Jordan Nanos与公司核心研究及周报撰稿人Nick Doyle、网络与光通信行业模型分析师Clara Ee、咨询业务负责人Abhilash Jain罕见同台复盘指出， 市场的核心焦虑已从供应链零部件彻底转向资本本身——“钱成了新的瓶颈。” 这一转向的背后，是A",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "快讯",
@@ -83,6 +61,28 @@
    "summary": "美元指数走强、美债收益率曲线趋平、黄金承压、银行股回调，这一组合正在向市场传递一个信号：投资者定价的并非美国经济韧性，而是货币政策过度紧缩的风险。 国金证券宏观在最新专题报告指出， 美联储政策立场与美国经济实际承受能力之间正在出现错配，而这一错配的代价，可能由信用体系承担。 截至12月18日，2年期与10年期美债收益率利差仅剩17个基点，2年期与5年期一度倒挂。 短端利率随加息预期上行，长端利率却",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "花910万博11.6亿美元！神秘买家天量押注美债大涨，可能引发做市商“被迫追涨”",
+   "link": "https://wallstreetcn.com/articles/3789009",
+   "time": "2026-12-28 10:00",
+   "published_at": "2026-12-28T02:00:01+00:00",
+   "summary": "身份不明的买家正在美国国债期权市场持续下注， 押注美债在明年1月22日前大幅上涨 。由此形成的仓位约有230万张期权合约，一旦行情朝这个方向快速发展，卖出期权的一方可能要追着买入国债期货，进一步推高价格。 据彭博记者的消息，这笔交易最早于12月17日被高盛利率交易台发现，买家在截至12月23日的五个交易日里三次出手。芝商所（CME）数据显示，截至12月23日收盘，三个行权价合计约230万份未平仓合",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "SemiAnalysis研究员眼中的明年AI：AI交易“通缩”效应强烈，新云公司迎来清算潮，CPU增速赶上GPU，OpenAI有望翻盘",
+   "link": "https://wallstreetcn.com/articles/3789043",
+   "time": "2026-12-28 17:57",
+   "published_at": "2026-12-28T09:57:22+00:00",
+   "summary": "2026年6月，成为全球AI投资叙事的分水岭。12月26日，知名半导体与AI研究机构SemiAnalysis发布年终特辑播客，主持人Jordan Nanos与公司核心研究及周报撰稿人Nick Doyle、网络与光通信行业模型分析师Clara Ee、咨询业务负责人Abhilash Jain罕见同台复盘指出， 市场的核心焦虑已从供应链零部件彻底转向资本本身——“钱成了新的瓶颈。” 这一转向的背后，是A",
+   "comment": "",
+   "score": 41
   },
   {
    "group": "AI与数据",
@@ -240,17 +240,6 @@
   },
   {
    "group": "财经深度",
-   "source": "Stratechery",
-   "title": "The 2026 Stratechery Year in Review",
-   "link": "https://stratechery.com/2026/the-2026-stratechery-year-in-review/",
-   "time": "2026-12-21 19:00",
-   "published_at": "2026-12-21T11:00:00+00:00",
-   "summary": "The most popular and most important posts on Stratechery in 2026.",
-   "comment": "",
-   "score": 15
-  },
-  {
-   "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Credit Card Interest Rate Caps Are a Terrible Idea",
    "link": "https://awealthofcommonsense.com/2026/12/credit-card-interest-rate-caps-are-a-terrible-idea/",
@@ -281,6 +270,17 @@
    "summary": "The best Stratechery content from the week of December 7, 2026, including a week of fun with Apple, what perfect chip enforcement might cost, and cryptography questions and concerns.",
    "comment": "",
    "score": 10
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "Sharp Tech on Video: Apple’s AI Conundrum, How Will Agents Change Phones?, Chip Controls and China Concerns",
+   "link": "https://stratechery.com/2026/sharp-tech-on-video-apples-ai-conundrum-how-will-agents-change-phones-chip-controls-and-china-concerns/",
+   "time": "2026-12-11 19:00",
+   "published_at": "2026-12-11T11:00:00+00:00",
+   "summary": "Sharp Tech is now available on video, you can watch on YouTube or Spotify.",
+   "comment": "",
+   "score": 9
   },
   {
    "group": "AI与数据",
