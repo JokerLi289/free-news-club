@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-28 10:19",
+ "generated_at": "2026-12-28 11:18",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -32,35 +32,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "A股三大股指早盘齐跌，网络安全活跃，AI硬件再度下挫，恒科指跌超2%，权重科网股普遍走低",
-   "link": "https://wallstreetcn.com/articles/3789012",
-   "time": "2026-12-28 10:07",
-   "published_at": "2026-12-28T02:07:13+00:00",
-   "summary": "12月28日，A股早盘集体低开，三大股指盘初震荡下跌，创业板短暂冲高最后再度回落，跌幅扩大至1%左右，科创50、科创综指均跌超1%，受到AI硬件、芯片半导体等科技股抛售拖累。GPU、物理AI、先进封装、MCU芯片等概念股纷纷下挫。网络安全、AI安全、稀土、碳酸铁锂电池等概念股回升，煤炭、港口、电力等板块活跃。 港股低开低走，恒指、恒科指盘初大幅下跌，恒科指跌超2%，权重科网股集体大跌，光模块、芯片",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "本周重磅日程：美联储纪要、中国PMI、特朗普签署芯片法案的最后期限",
    "link": "https://wallstreetcn.com/articles/3788982",
    "time": "2026-12-28 00:44",
    "published_at": "2026-12-27T16:44:31+00:00",
    "summary": "12月28日 - 01月03日当周重磅财经事件一览，以下均为北京时间： 本周迎来2026年收官时刻，见闻财经日历提醒本周重点关注： 一是宏观定调。 美联储周四凌晨公布12月纪要，明年加息节奏是最大看点；同日中国12月PMI出炉，能否扭转连续两月低于荣枯线的局面受到关注。 二是科技博弈。 特朗普称将签署出口管制法案，签署最后期限为1月1日；摩尔线程MDC开发者大会本周二开幕，国产算力进展迎来检验。 ",
    "comment": "",
-   "score": 58
+   "score": 54
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "载入AI史册的2026年：Agent元年、Anthropic逆袭、黄仁勋风波与科技大突破",
-   "link": "https://wallstreetcn.com/articles/3788966",
-   "time": "2026-12-26 11:13",
-   "published_at": "2026-12-26T03:13:24+00:00",
-   "summary": "如果将时间拨回一年前，ChatGPT还是人工智能的代名词，市场担忧Anthropic过于专注编程和企业客户，讨论AI智能体（Agent）能做什么时，人们最常举的例子还是订机票和酒店。 短短一年后，AI已经能够独立承担复杂的知识工作，Anthropic前三季度营收突破300亿美元，马斯克将SpaceX带入AI基础设施的竞争，黄仁勋则经历了离职与回归的戏剧性风波。与此同时，中国大模型正以接近全球最前沿",
+   "title": "A股三大股指早盘集体转涨，创业板涨1%，网络安全活跃，AI硬件反弹拉升，恒科指跌超2%，权重科网股普遍走低",
+   "link": "https://wallstreetcn.com/articles/3789012",
+   "time": "2026-12-28 10:33",
+   "published_at": "2026-12-28T02:33:42+00:00",
+   "summary": "12月28日，A股早盘集体低开，三大股指盘初震荡下跌，创业板短暂冲高最后再度回落，跌幅扩大至1%左右，科创50、科创综指均跌超1%，盘中各大股指纷纷反弹，创业板涨1%，科创50翻红，受到AI硬件、芯片半导体等科技股反弹拉升，光模块、PCB等AI硬件大涨。网络安全、AI安全、稀土、碳酸铁锂电池等概念股回升，煤炭、港口、电力等板块活跃。 港股低开低走，恒指、恒科指盘初大幅下跌，恒科指跌超2%，权重科网",
    "comment": "",
-   "score": 56
+   "score": 51
   },
   {
    "group": "快讯",
@@ -71,7 +60,7 @@
    "published_at": "2026-12-28T02:00:01+00:00",
    "summary": "身份不明的买家正在美国国债期权市场持续下注， 押注美债在明年1月22日前大幅上涨 。由此形成的仓位约有230万张期权合约，一旦行情朝这个方向快速发展，卖出期权的一方可能要追着买入国债期货，进一步推高价格。 据彭博记者的消息，这笔交易最早于12月17日被高盛利率交易台发现，买家在截至12月23日的五个交易日里三次出手。芝商所（CME）数据显示，截至12月23日收盘，三个行权价合计约230万份未平仓合",
    "comment": "",
-   "score": 53
+   "score": 48
   },
   {
    "group": "快讯",
@@ -82,7 +71,7 @@
    "published_at": "2026-12-27T23:07:01+00:00",
    "summary": "华见早安之声 要闻精选 中国 商务部 ： 美国出口管制立法如若实施，中方必将坚决反制 。 外交部 ：中方已敦促美方不得推动芯片法案落地生效，否则中方必将坚决反制。 中国央行四季度例会 ：继续实施 适度宽松 货币政策，综合运用 存款准备金率 等多种货币政策工具保持流动性充裕， 密切关注债市非理性交易行为 ，完善资本市场 稳市机制 。 中国证监会 就资本市场改革发展稳定 相关工作 与央行、国资委、金融",
    "comment": "",
-   "score": 49
+   "score": 44
   },
   {
    "group": "AI与数据",
@@ -105,6 +94,17 @@
    "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
    "comment": "",
    "score": 35
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "霍尔木兹海峡接连有船只遇袭，布油为何却跌破90美元？",
+   "link": "https://wallstreetcn.com/articles/3789010",
+   "time": "2026-12-28 10:50",
+   "published_at": "2026-12-28T02:50:54+00:00",
+   "summary": "尽管中东地缘冲突持续且霍尔木兹海峡接连发生船只遇袭事件，国际原油价格却意外承压下行，市场对供应中断的担忧正在让位于对全球供应过剩的预期。 在连续两周上涨后，布伦特原油在周一亚洲早盘跌破90美元关口， 布伦特原油交投于每桶90美元下方，而西德克萨斯中质油（WTI）则在每桶80美元附近徘徊。 刚刚过去的周末， 霍尔木兹海峡的紧张局势进一步升级。 英国海上贸易行动办公室（UKMTO）通报了该水域发生的两",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "快讯",
@@ -136,17 +136,6 @@
    "time": "2026-12-23 21:00",
    "published_at": "2026-12-23T13:00:48+00:00",
    "summary": "On today’s show we discuss a crazy year in 2026, what happens to the economy in an AI bust, the Santa Claus rally, how long it take to double your money in stocks, how to regulate sports gambling, Tru",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "[From the Archives] Data Engineering After AI",
-   "link": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
-   "time": "2026-12-21 11:11",
-   "published_at": "2026-12-21T03:11:15+00:00",
-   "summary": "Moving Data Was Never the Point. Meaning It Is.",
    "comment": "",
    "score": 25
   },
@@ -303,6 +292,17 @@
    "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, O",
    "comment": "",
    "score": 8
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "[From the Archives] Data Engineering After AI",
+   "link": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
+   "time": "2026-12-21 11:11",
+   "published_at": "2026-12-21T03:11:15+00:00",
+   "summary": "Moving Data Was Never the Point. Meaning It Is.",
+   "comment": "",
+   "score": 7
   },
   {
    "group": "AI与数据",
