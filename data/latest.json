@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-29 20:19",
+ "generated_at": "2026-12-29 21:14",
  "raw_total": 290,
  "source_status": {
   "华尔街见闻": "ok",
@@ -76,22 +76,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "腾讯再战Personal Agent， 小元能借到鹅厂生态的力吗？",
-   "link": "https://wallstreetcn.com/articles/3789147",
-   "time": "2026-12-29 20:13",
-   "published_at": "2026-12-29T12:13:30+00:00",
-   "summary": "在元宝未能取得预期中的成功后，腾讯元宝团队又推出了一款独立的AI应用。 12月29日，腾讯旗下个人AI助手“小元”已上架苹果App Store及腾讯应用宝，目前仍采取邀请制开放体验。 这是腾讯在Personal Agent（个人智能体）市场投下的一枚新筹码。 过去一个多月，随着Meta旗下Muse、字节跳动旗下小豆等产品相继受到市场关注，能够长期记住用户偏好、主动跟进个人事务并跨应用执行任务的Pe",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
-   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-the-asset-allocation-playbook-for-2027/",
-   "time": "2026-12-28 21:00",
-   "published_at": "2026-12-28T13:00:42+00:00",
-   "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
+   "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
+   "link": "https://wallstreetcn.com/articles/3789145",
+   "time": "2026-12-29 21:06",
+   "published_at": "2026-12-29T13:06:54+00:00",
+   "summary": "2026年，中国商业世界诞生了一个又一个打破纪录的时刻。 一家成立不到十年的存储芯片企业，上市首日便超越工商银行登顶A股，随后市值突破4万亿元；一家凭借春晚表演走红的人形机器人公司，在登陆科创板当天获得超过4400亿元的市场定价；中国汽车出口历史性突破1000万辆，创新药海外授权潜在交易规模则突破1800亿美元。 这一年，曾经出现在科幻电影里的场景，也在加速成为现实。国产火箭在40天内先后完成海上",
    "comment": "",
    "score": 54
   },
@@ -109,13 +98,46 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "AI资本开支要放缓？大摩拆解台积电2027年前景：EUV订单明年翻倍，先进制程将再涨价5%-10%",
+   "link": "https://wallstreetcn.com/articles/3789150",
+   "time": "2026-12-29 20:37",
+   "published_at": "2026-12-29T12:37:59+00:00",
+   "summary": "摩根士丹利最新发布的台积电业绩前瞻报告给出明确判断：AI半导体需求依然强劲，台积电的议价能力正在增强。 据追风交易台，大摩预计， 台积电2026年营收将达5.61万亿新台币，同比增长47.2%；2027年进一步升至7.54万亿新台币，同比增长34.4% 。报告指出，台积电正通过向大客户收取更高价格，以将长期毛利率维持在56%以上，先进制程有望再涨价5%-10%。 在盈利端，大摩预计台积电2026年",
+   "comment": "",
+   "score": 53
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "腾讯再战Personal Agent， 小元能借到鹅厂生态的力吗？",
+   "link": "https://wallstreetcn.com/articles/3789147",
+   "time": "2026-12-29 20:13",
+   "published_at": "2026-12-29T12:13:30+00:00",
+   "summary": "在元宝未能取得预期中的成功后，腾讯元宝团队又推出了一款独立的AI应用。 12月29日，腾讯旗下个人AI助手“小元”已上架苹果App Store及腾讯应用宝，目前仍采取邀请制开放体验。 这是腾讯在Personal Agent（个人智能体）市场投下的一枚新筹码。 过去一个多月，随着Meta旗下Muse、字节跳动旗下小豆等产品相继受到市场关注，能够长期记住用户偏好、主动跟进个人事务并跨应用执行任务的Pe",
+   "comment": "",
+   "score": 51
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
+   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-the-asset-allocation-playbook-for-2027/",
+   "time": "2026-12-28 21:00",
+   "published_at": "2026-12-28T13:00:42+00:00",
+   "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
+   "comment": "",
+   "score": 46
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "京东布局六大全球运营中心，加码物理AI",
    "link": "https://wallstreetcn.com/articles/3789133",
    "time": "2026-12-29 18:24",
    "published_at": "2026-12-29T10:24:18+00:00",
    "summary": "京东正加快建设智能设备的运营管理体系。 12月29日，京东集团在江苏宿迁披露六大全球中心建设进展。其中，智能体全球运控中心已投入运行，机器人、无人机和无人车三大全球运控中心同步启用，与此前已运行的全球客服中心和全球培训中心共同构成京东的全球运营服务体系。 京东集团CEO许冉表示，未来五年，京东计划布局80余个机器人产业基地，采购300万台机器人、100万台无人车及10万架无人机，采集超过1000万",
    "comment": "",
-   "score": 47
+   "score": 44
   },
   {
    "group": "快讯",
@@ -126,7 +148,7 @@
    "published_at": "2026-12-29T09:56:44+00:00",
    "summary": "市场风险偏好一度回升，科技股领涨，投资者暂时淡化美国芯片出口限制和古巴空袭带来的冲击，但地缘风险仍是市场不可忽视的变量。随着美股股指期货转跌、美债承压、油价走高，市场对通胀与地缘局势的担忧仍未消退。 周二，美股量子计算概念股盘前走高，IonQ Inc涨近7%，Rigetti Computing涨超4%，D-Wave Quantum涨超3%，SEALSQ Corp涨近3%。芯片股盘前普涨，其中，SK",
    "comment": "",
-   "score": 45
+   "score": 44
   },
   {
    "group": "快讯",
@@ -136,17 +158,6 @@
    "time": "2026-12-29 17:03",
    "published_at": "2026-12-29T09:03:26+00:00",
    "summary": "继星巴克中国、蓝瓶咖啡之后，又一家颇具规模的咖啡连锁品牌即将迎来新的控股股东。 12月29日，据36氪报道，方源资本拟收购精品咖啡品牌M Stand约60%的股权，交易对应估值约25亿元，易凯资本担任独家财务顾问。 报道称，M Stand目前已拥有730余家门店，2026年营收约20亿元，净利润接近2亿元。 五年前，仅拥有约60家门店的M Stand，B轮融资后的估值便达到40亿元。如今，其门店规",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "英伟达预训练研究员：2万亿参数Nemotron AI模型正在开发中，预计2027年发布",
-   "link": "https://wallstreetcn.com/articles/3789113",
-   "time": "2026-12-29 15:27",
-   "published_at": "2026-12-29T07:27:40+00:00",
-   "summary": "英伟达正将其开放权重模型推向更大规模，同时把推理速度和部署效率置于研发重点。 据预训练研究员 George Grigorev 在接受 MTS 采访时透露， 公司正在研发旗舰级 Nemotron 模型，总参数量约 2 万亿，活跃参数量为 1000 亿，计划明年（2027 年）晚些时候发布。 尽管这款 2 万亿参数的 AI 模型采用了稀疏架构，但作为一款前沿级大语言模型（LLM），其对显存（VRAM）",
    "comment": "",
    "score": 44
   },
@@ -204,17 +215,6 @@
    "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
    "comment": "",
    "score": 35
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "创业板午后回落一度转跌，网络安全再掀涨停潮，国债集体反弹，恒指、恒科指齐涨，半导体活跃",
-   "link": "https://wallstreetcn.com/articles/3789092",
-   "time": "2026-12-29 16:31",
-   "published_at": "2026-12-29T08:31:27+00:00",
-   "summary": "12月29日，A股全天冲高回落，创业板午后一度转跌，盘中曾涨超1.5%，科创50指数午后则一度接近平盘，盘中涨近2%。算力硬件午后涨幅收窄，光模块龙头股“易中天”等回吐涨幅，AI安全、网络安全概念股再度爆发，奇安信、启明星辰涨幅居前。锂电池、固态电池、动力电池等电池产业链大幅走低，光伏、煤炭、房地产等板块调整。银行、保险、白酒等板块走强。 港股全天维持涨势，恒指、恒科指午后回落，早盘恒科指一度涨超",
-   "comment": "",
-   "score": 34
   },
   {
    "group": "快讯",
