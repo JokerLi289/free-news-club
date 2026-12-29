@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-30 04:14",
+ "generated_at": "2026-12-30 06:13",
  "raw_total": 290,
  "source_status": {
   "华尔街见闻": "ok",
@@ -93,18 +93,7 @@
    "published_at": "2026-12-29T14:42:53+00:00",
    "summary": "市场风险偏好一度回升，科技股领涨，投资者暂时淡化美国芯片出口限制和古巴空袭带来的冲击，但地缘风险仍是市场不可忽视的变量。随着美股股指期货转跌、美债承压、油价走高，市场对通胀与地缘局势的担忧仍未消退。 周二美股开盘，标普500指数跌0.16%，道琼斯工业平均指数跌0.05%，纳斯达克综合指数跌0.14%，纳斯达克100指数跌0.2%，半导体指数跌1%。 个股方面，英伟达跌0.1%，闪迪、美光、阿斯麦",
    "comment": "",
-   "score": 50
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
-   "link": "https://wallstreetcn.com/articles/3789145",
-   "time": "2026-12-29 21:06",
-   "published_at": "2026-12-29T13:06:54+00:00",
-   "summary": "2026年，中国商业世界诞生了一个又一个打破纪录的时刻。 一家成立不到十年的存储芯片企业，上市首日便超越工商银行登顶A股，随后市值突破4万亿元；一家凭借春晚表演走红的人形机器人公司，在登陆科创板当天获得超过4400亿元的市场定价；中国汽车出口历史性突破1000万辆，创新药海外授权潜在交易规模则突破1800亿美元。 这一年，曾经出现在科幻电影里的场景，也在加速成为现实。国产火箭在40天内先后完成海上",
-   "comment": "",
-   "score": 47
+   "score": 46
   },
   {
    "group": "财经深度",
@@ -120,13 +109,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
+   "link": "https://wallstreetcn.com/articles/3789145",
+   "time": "2026-12-29 21:06",
+   "published_at": "2026-12-29T13:06:54+00:00",
+   "summary": "2026年，中国商业世界诞生了一个又一个打破纪录的时刻。 一家成立不到十年的存储芯片企业，上市首日便超越工商银行登顶A股，随后市值突破4万亿元；一家凭借春晚表演走红的人形机器人公司，在登陆科创板当天获得超过4400亿元的市场定价；中国汽车出口历史性突破1000万辆，创新药海外授权潜在交易规模则突破1800亿美元。 这一年，曾经出现在科幻电影里的场景，也在加速成为现实。国产火箭在40天内先后完成海上",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "AI资本开支要放缓？大摩拆解台积电2027年前景：EUV订单明年翻倍，先进制程将再涨价5%-10%",
    "link": "https://wallstreetcn.com/articles/3789150",
    "time": "2026-12-29 20:37",
    "published_at": "2026-12-29T12:37:59+00:00",
    "summary": "摩根士丹利最新发布的台积电业绩前瞻报告给出明确判断：AI半导体需求依然强劲，台积电的议价能力正在增强。 据追风交易台，大摩预计， 台积电2026年营收将达5.61万亿新台币，同比增长47.2%；2027年进一步升至7.54万亿新台币，同比增长34.4% 。报告指出，台积电正通过向大客户收取更高价格，以将长期毛利率维持在56%以上，先进制程有望再涨价5%-10%。 在盈利端，大摩预计台积电2026年",
    "comment": "",
-   "score": 45
+   "score": 44
   },
   {
    "group": "快讯",
@@ -214,7 +214,7 @@
    "published_at": "2026-12-26T23:44:20+00:00",
    "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a",
    "comment": "",
-   "score": 34
+   "score": 33
   },
   {
    "group": "快讯",
@@ -230,22 +230,22 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
+   "title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+   "link": "https://latent.space/p/dailygram/",
+   "time": "2026-12-30 05:57",
+   "published_at": "2026-12-29T21:57:06+00:00",
+   "summary": "You ask a conference concierge which talk to go to next. It finds the right session and gives you the right room number. How long did you spend listening to dead air? Kwindla Hultman Kramer, co-founde",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
    "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
    "link": "https://latent.space/p/ai-media-2026/",
    "time": "2026-12-28 23:00",
    "published_at": "2026-12-28T15:00:00+00:00",
    "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-   "comment": "",
-   "score": 25
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
-   "link": "https://latent.space/p/ainews-declaude/",
-   "time": "2026-12-29 14:27",
-   "published_at": "2026-12-29T06:27:20+00:00",
-   "summary": "December 28, 2026 — Gergely Orosz uninstalls Claude Desktop. Three of the top four stories on Hacker News were about Anthropic.",
    "comment": "",
    "score": 24
   },
