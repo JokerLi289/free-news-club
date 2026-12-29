@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-29 22:15",
+ "generated_at": "2026-12-29 23:14",
  "raw_total": 290,
  "source_status": {
   "华尔街见闻": "ok",
@@ -93,7 +93,7 @@
    "published_at": "2026-12-29T13:06:54+00:00",
    "summary": "2026年，中国商业世界诞生了一个又一个打破纪录的时刻。 一家成立不到十年的存储芯片企业，上市首日便超越工商银行登顶A股，随后市值突破4万亿元；一家凭借春晚表演走红的人形机器人公司，在登陆科创板当天获得超过4400亿元的市场定价；中国汽车出口历史性突破1000万辆，创新药海外授权潜在交易规模则突破1800亿美元。 这一年，曾经出现在科幻电影里的场景，也在加速成为现实。国产火箭在40天内先后完成海上",
    "comment": "",
-   "score": 53
+   "score": 52
   },
   {
    "group": "快讯",
@@ -104,7 +104,7 @@
    "published_at": "2026-12-29T12:37:59+00:00",
    "summary": "摩根士丹利最新发布的台积电业绩前瞻报告给出明确判断：AI半导体需求依然强劲，台积电的议价能力正在增强。 据追风交易台，大摩预计， 台积电2026年营收将达5.61万亿新台币，同比增长47.2%；2027年进一步升至7.54万亿新台币，同比增长34.4% 。报告指出，台积电正通过向大客户收取更高价格，以将长期毛利率维持在56%以上，先进制程有望再涨价5%-10%。 在盈利端，大摩预计台积电2026年",
    "comment": "",
-   "score": 51
+   "score": 50
   },
   {
    "group": "快讯",
@@ -115,7 +115,7 @@
    "published_at": "2026-12-29T12:13:30+00:00",
    "summary": "在元宝未能取得预期中的成功后，腾讯元宝团队又推出了一款独立的AI应用。 12月29日，腾讯旗下个人AI助手“小元”已上架苹果App Store及腾讯应用宝，目前仍采取邀请制开放体验。 这是腾讯在Personal Agent（个人智能体）市场投下的一枚新筹码。 过去一个多月，随着Meta旗下Muse、字节跳动旗下小豆等产品相继受到市场关注，能够长期记住用户偏好、主动跟进个人事务并跨应用执行任务的Pe",
    "comment": "",
-   "score": 49
+   "score": 48
   },
   {
    "group": "财经深度",
@@ -206,17 +206,6 @@
    "score": 37
   },
   {
-   "group": "AI与数据",
-   "source": "Google DeepMind",
-   "title": "Bringing real-time security oversight to AI agents",
-   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
-   "time": "2026-12-22 22:30",
-   "published_at": "2026-12-22T14:30:00+00:00",
-   "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
-   "comment": "",
-   "score": 35
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
@@ -240,17 +229,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-   "link": "https://latent.space/p/ai-media-2026/",
-   "time": "2026-12-28 23:00",
-   "published_at": "2026-12-28T15:00:00+00:00",
-   "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
-   "comment": "",
-   "score": 33
-  },
-  {
-   "group": "AI与数据",
    "source": "Google DeepMind",
    "title": "How we got Gemini back to the frontier",
    "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
@@ -259,6 +237,17 @@
    "summary": "Portrait of Melvin Johnson smiling, surrounded by Gemini model cards including Helium and Neon against a dark blue nebula.",
    "comment": "",
    "score": 26
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+   "link": "https://latent.space/p/ai-media-2026/",
+   "time": "2026-12-28 23:00",
+   "published_at": "2026-12-28T15:00:00+00:00",
+   "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
+   "comment": "",
+   "score": 25
   },
   {
    "group": "AI与数据",
@@ -305,15 +294,15 @@
    "score": 20
   },
   {
-   "group": "财经深度",
-   "source": "Stratechery",
-   "title": "Winter Break: December 22nd to January 4th",
-   "link": "https://stratechery.com/2026/winter-break-december-22nd-to-january-4th/",
-   "time": "2026-12-22 23:04",
-   "published_at": "2026-12-22T15:04:04+00:00",
-   "summary": "Stratechery is on holiday from December 22, 2025 to January 2, 2026; the next Stratechery Update will be on Tuesday, January 5. In addition, Sharp Tech, Sharp China, and Dithering will all return the ",
+   "group": "AI与数据",
+   "source": "Google DeepMind",
+   "title": "Bringing real-time security oversight to AI agents",
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/",
+   "time": "2026-12-22 22:30",
+   "published_at": "2026-12-22T14:30:00+00:00",
+   "summary": "Google DeepMind built a security oversight agent that cuts prompt injections by nearly 3x on Gemini. Read the full post for details.",
    "comment": "",
-   "score": 16
+   "score": 17
   },
   {
    "group": "财经深度",
@@ -391,6 +380,17 @@
    "summary": "Moving Data Was Never the Point. Meaning It Is.",
    "comment": "",
    "score": 7
+  },
+  {
+   "group": "财经深度",
+   "source": "Stratechery",
+   "title": "2026.51: Widgets and Workbenches",
+   "link": "https://stratechery.com/2026/widgets-and-workbenches/",
+   "time": "2026-12-19 02:00",
+   "published_at": "2026-12-18T18:00:00+00:00",
+   "summary": "The best Stratechery content from the week of December 14, 2026, including the future of devices in an AI world, widgets and Skydive, and Andy Jassy on Amazon, AWS, and agents.",
+   "comment": "",
+   "score": 6
   },
   {
    "group": "AI与数据",
