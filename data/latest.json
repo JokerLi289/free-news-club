@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-30 02:17",
+ "generated_at": "2026-12-30 03:12",
  "raw_total": 290,
  "source_status": {
   "华尔街见闻": "ok",
@@ -206,17 +206,6 @@
    "score": 37
   },
   {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html",
-   "time": "2026-12-29 03:00",
-   "published_at": "2026-12-29T03:00:03+08:00",
-   "summary": "经核算，2025年全国农业及相关产业增加值为209870亿元，占国内生产总值（GDP）的比重为14.98%。 分三次产业看，农业及相关产业增加值中，第一产业、第二产业、第三产业增加值占比分别为44.6%、25.7%、29.7%。第一产业增加值规模最大、占比最高。 从农业及相关产业大类看，农林牧渔业、食用农林牧渔产品加...",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
@@ -226,6 +215,17 @@
    "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a",
    "comment": "",
    "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html",
+   "time": "2026-12-29 03:00",
+   "published_at": "2026-12-29T03:00:03+08:00",
+   "summary": "经核算，2025年全国农业及相关产业增加值为209870亿元，占国内生产总值（GDP）的比重为14.98%。 分三次产业看，农业及相关产业增加值中，第一产业、第二产业、第三产业增加值占比分别为44.6%、25.7%、29.7%。第一产业增加值规模最大、占比最高。 从农业及相关产业大类看，农林牧渔业、食用农林牧渔产品加...",
+   "comment": "",
+   "score": 26
   },
   {
    "group": "AI与数据",
