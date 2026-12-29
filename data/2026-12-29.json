@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-29 18:14",
- "raw_total": 235,
+ "generated_at": "2026-12-29 19:13",
+ "raw_total": 290,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -14,20 +14,64 @@
   "Data Engineering Weekly": "ok",
   "Hugging Face": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "cached",
-  "arXiv cs.DB": "cached"
+  "arXiv cs.LG": "ok",
+  "arXiv cs.DB": "ok"
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "古巴局势扰动，美股期指涨跌互现，美股盘前量子计算、芯片股普涨，金油齐涨，美债下挫",
-   "link": "https://wallstreetcn.com/articles/3789121",
-   "time": "2026-12-29 17:56",
-   "published_at": "2026-12-29T09:56:44+00:00",
-   "summary": "市场风险偏好一度回升，科技股领涨，投资者暂时淡化美国芯片出口限制和古巴空袭带来的冲击，但地缘风险仍是市场不可忽视的变量。随着美股股指期货转跌、美债承压、油价走高，市场对通胀与地缘局势的担忧仍未消退。 周二，美股量子计算概念股盘前走高，IonQ Inc涨近7%，Rigetti Computing涨超4%，D-Wave Quantum涨超3%，SEALSQ Corp涨近3%。芯片股盘前普涨，其中，SK",
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "PDG: A Power-Distance Navigation Graph for High-Dimensional Approximate Reverse $k$-Nearest Neighbor Search",
+   "link": "https://arxiv.org/abs/2612.12994",
+   "time": "2026-12-29 13:00",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "arXiv:2612.12994v3 Announce Type: replace Abstract: Reverse $k$-nearest neighbor (R$k$NN) search is an important operation in vector data retrieval. Given a set of vectors, an R$k$NN query specifies a query vector and a positive integer $k$, and retrieves all data vectors that include the query among their $k$ nearest neighbors. Existing methods for high-dimensional approximate R$k$NN search rely on Euclidean proximity search, which is ineffective at identifying distant reverse nearest neighbors with large radii. To achieve high recall, these methods either incur prohibitive online verification costs or require heavy auxiliary index structures. To address this dilemma, we navigate directly by power distance, jointly capturing both geometric distance and each object's $k$-NN radius. We establish a theory of power-distance navigation in the original Euclidean space and derive a geometric bound on local minima that is independent of $k$. This provides a theoretical foundation for supporting varying-$k$ queries with a single original-space graph. Based on this analysis, we propose PDG (Power-Distance Navigation Graph), a compact single-graph index that combines a reverse-before-prune graph with bounded-error radius compression. We also develop efficient algorithms for index construction, query processing, and dynamic maintenance. Extensive experiments on seven real-world datasets show that PDG achieves significantly higher query performance with substantially lower auxiliary memory overhead than state-of-the-art methods. PDG also supports accurate dynamic updates and exhibits linear scaling in index space and construction time.",
    "comment": "",
-   "score": 54
+   "score": 94
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Text2SQL-Flow: A Robust SQL-Aware Data Augmentation Framework for Text-to-SQL",
+   "link": "https://arxiv.org/abs/2511.10192",
+   "time": "2026-12-29 13:00",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "arXiv:2511.10192v5 Announce Type: replace-cross Abstract: The data-centric paradigm has emerged as a pivotal direction in artificial intelligence (AI), emphasizing the role of high-quality training data. This shift is especially critical in the Text-to-SQL task, where the scarcity, limited diversity, and structural simplicity of existing datasets constrain model performance. To address these challenges, we propose Text2SQL-Flow, a SQL-aware data augmentation framework that systematically generates large-scale, semantically valid, and structurally diverse Text-to-SQL pairs from limited seed data. Our framework spans six augmentation dimensions and integrates an end-to-end pipeline with auxiliary database selection, SQL executability verification, natural language (NL) question generation, NL-SQL correspondence verification, and chain-of-thought (CoT) reasoning trace generation. Leveraging this framework, we construct SQLFlow, a high-quality dataset comprising 75,386 annotated examples. We demonstrate the utility of SQLFlow in both fine-tuning and prompt-based settings. (1) For open-source large language models (LLMs), fine-tuning with SQLFlow improves problem-solving ability, delivering competitive gains across multiple benchmarks under the same data budget. (2) For closed-source LLMs, we propose a masked alignment retrieval method that uses SQLFlow as both a knowledge base and training data for the retrieval model, enabling structure-aware example matching via fine-grained NL-SQL alignments. Experiments show that our retrieval strategy outperforms existing example retrieval methods, highlighting the combined value of SQLFlow's data quality and our retrieval technique. Overall, our work provides a scalable, data-centric foundation for advancing Text-to-SQL systems and underscores the importance of structured, high-fidelity data in modern AI development. Our code is available at https://github.com/TechNomad-ds/Text2SQL-Flow.",
+   "comment": "",
+   "score": 74
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Kamome: Breaking the Memory Wall in Provably Exact Batched Vector Search",
+   "link": "https://arxiv.org/abs/2612.43440",
+   "time": "2026-12-29 13:00",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "arXiv:2612.43440v1 Announce Type: new Abstract: Approximate nearest neighbor (ANN) search enables fast vector retrieval at scale, with costly exact top-$k$ searches supplying ground truth for recall evaluation and parameter tuning. We observe that the memory wall remains a major performance bottleneck in batched exact search, with DRAM bandwidth pressure and access stalls persisting despite efficient computation and pruning. Moreover, float-based exact-search methods can still return mathematically incorrect top-$k$ results due to rounding. We present Kamome, an add-on exact-search engine that adds batched exact retrieval to existing ANN systems while sharing their original vector storage. To overcome the memory wall, Kamome organizes compact quantized blocks and parallel block execution around cross-query CPU cache reuse, reading original vectors only for surviving candidates. It jointly selects screening conditions and computation paths to balance pruning effectiveness against DRAM access and computation costs. To guard against quantization and rounding errors, it enforces end-to-end numerical safeguards across screening, candidate selection, and result merging. We prove that the complete execution path returns mathematically exact top-$k$ results. We demonstrate the deployment model through integrations with hnswlib and DiskANN3. Our evaluation shows up to $38.51\\times$ speedup over the fastest baseline under the same configuration. In an ANN quality-evaluation task on MS-Turing10M, Kamome reduces total time by 30.0\\%.",
+   "comment": "",
+   "score": 68
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Learning Where to Store: Query-Aware Replication for Partition-Based Nearest Neighbor Search",
+   "link": "https://arxiv.org/abs/2612.41460",
+   "time": "2026-12-29 13:00",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "arXiv:2612.41460v1 Announce Type: new Abstract: Approximate nearest neighbor (ANN) search is a core primitive in AI systems. Partition-based ANN indexes such as IVF and ScaNN group vectors into lists and perform cache-friendly scans of selected lists at query time. Improving the recall of these indexes typically requires scanning more lists, which directly increases query latency. We propose an alternative approach that replicates vectors across multiple lists. Specifically, we introduce query-aware replication, which uses a sample of queries to learn where to place these copies. We formulate the allocation as a maximum coverage problem and solve it efficiently with a greedy algorithm. Across 24 datasets from the VIBE benchmark, query-aware replication increases the throughput of IVF at 90% recall by a median of $1.3\\times$ (up to $11.5\\times$) over query-agnostic replication methods, even when capped at $2\\times$ the memory of a standard index. Combined with ScaNN, query-aware replication is the fastest CPU method in VIBE on two of its out-of-distribution datasets, even outperforming graph-based indexes.",
+   "comment": "",
+   "score": 64
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "GRBench: A Comprehensive Benchmark Evaluation for Graph-relational Data Management",
+   "link": "https://arxiv.org/abs/2608.31027",
+   "time": "2026-12-29 13:00",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "arXiv:2608.31027v2 Announce Type: replace Abstract: SQL/PGQ brings graph queries into SQL, supporting queries that combine graph operations with relational processing. To support such workloads, multi-model databases, relational database extensions, and dedicated graph-relational systems have adopted diverse storage and execution designs. These developments reflect the growing importance of graph-relational data management, spanning storage, query processing, and optimization across relational and graph data. However, evaluation methodologies have not kept pace. Relational and graph benchmarks largely evaluate one data model at a time. Multi-model benchmarks provide limited coverage of graph-relational workloads, and these workloads mainly support functional validation, revealing little about how storage, operator, and optimization designs affect performance. To evaluate system capabilities in graph-relational data management, we present GRBench. First, GRBench constructs a linked graph-relational schema from the real-world SciSciNet-v2 dataset and derives scalable instances through consistency-preserving subset extraction. Second, it organizes purpose-built query series for controlled evaluation of query processing and system components. Third, GRBench provides semantically equivalent native query formulations and evaluates representative system architectures through a unified, multidimensional methodology. Based on this evaluation, we analyze design trade-offs and identify open challenges to guide future system design and optimization.",
+   "comment": "",
+   "score": 64
   },
   {
    "group": "快讯",
@@ -52,6 +96,50 @@
    "score": 54
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing",
+   "link": "https://arxiv.org/abs/2612.41824",
+   "time": "2026-12-29 13:00",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "arXiv:2612.41824v1 Announce Type: new Abstract: Long-context LLM inference is increasingly constrained by the KV cache, whose memory footprint and per-step access cost grow with context length. To mitigate this bottleneck, KV retrieval preserves the complete historical cache for later access and dynamically selects a subset of KV pairs at each decode step. However, many existing retrieval methods reduce per-head selection cost by grouping tokens into pages and ranking pages rather than individual positions. We instead reduce full-history scoring along the head dimension. We find that each KV head can reuse token indices from one of a few source KV heads, yielding outputs closer to those under its own token-level top-$b$ indices than those from page-level proxies. Based on this observation, we propose SourceKV, which performs one-time offline calibration to select source heads and target-to-source routes. During decoding, only the selected source heads perform token-level scoring over the complete history; each KV head reuses its routed source indices and computes attention with its own retrieved KV pairs. Experiments on four long-context benchmarks and six models spanning dense, MoE, and hybrid-attention architectures show that SourceKV matches or outperforms all evaluated KV cache compression baselines while remaining close to FullKV, with 17.7% lower decode latency than FreeKV on an A800 GPU at 128K context.",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "京东布局六大全球运营中心，加码物理AI",
+   "link": "https://wallstreetcn.com/articles/3789133",
+   "time": "2026-12-29 18:24",
+   "published_at": "2026-12-29T10:24:18+00:00",
+   "summary": "京东正加快建设智能设备的运营管理体系。 12月29日，京东集团在江苏宿迁披露六大全球中心建设进展。其中，智能体全球运控中心已投入运行，机器人、无人机和无人车三大全球运控中心同步启用，与此前已运行的全球客服中心和全球培训中心共同构成京东的全球运营服务体系。 京东集团CEO许冉表示，未来五年，京东计划布局80余个机器人产业基地，采购300万台机器人、100万台无人车及10万架无人机，采集超过1000万",
+   "comment": "",
+   "score": 53
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "古巴局势扰动，美股期指涨跌互现，美股盘前量子计算、芯片股普涨，金油齐涨，美债下挫",
+   "link": "https://wallstreetcn.com/articles/3789121",
+   "time": "2026-12-29 17:56",
+   "published_at": "2026-12-29T09:56:44+00:00",
+   "summary": "市场风险偏好一度回升，科技股领涨，投资者暂时淡化美国芯片出口限制和古巴空袭带来的冲击，但地缘风险仍是市场不可忽视的变量。随着美股股指期货转跌、美债承压、油价走高，市场对通胀与地缘局势的担忧仍未消退。 周二，美股量子计算概念股盘前走高，IonQ Inc涨近7%，Rigetti Computing涨超4%，D-Wave Quantum涨超3%，SEALSQ Corp涨近3%。芯片股盘前普涨，其中，SK",
+   "comment": "",
+   "score": 51
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "方源拟控股M Stand，PE重新押注一杯30元的咖啡",
+   "link": "https://wallstreetcn.com/articles/3789128",
+   "time": "2026-12-29 17:03",
+   "published_at": "2026-12-29T09:03:26+00:00",
+   "summary": "继星巴克中国、蓝瓶咖啡之后，又一家颇具规模的咖啡连锁品牌即将迎来新的控股股东。 12月29日，据36氪报道，方源资本拟收购精品咖啡品牌M Stand约60%的股权，交易对应估值约25亿元，易凯资本担任独家财务顾问。 报道称，M Stand目前已拥有730余家门店，2026年营收约20亿元，净利润接近2亿元。 五年前，仅拥有约60家门店的M Stand，B轮融资后的估值便达到40亿元。如今，其门店规",
+   "comment": "",
+   "score": 48
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "英伟达预训练研究员：2万亿参数Nemotron AI模型正在开发中，预计2027年发布",
@@ -60,27 +148,38 @@
    "published_at": "2026-12-29T07:27:40+00:00",
    "summary": "英伟达正将其开放权重模型推向更大规模，同时把推理速度和部署效率置于研发重点。 据预训练研究员 George Grigorev 在接受 MTS 采访时透露， 公司正在研发旗舰级 Nemotron 模型，总参数量约 2 万亿，活跃参数量为 1000 亿，计划明年（2027 年）晚些时候发布。 尽管这款 2 万亿参数的 AI 模型采用了稀疏架构，但作为一款前沿级大语言模型（LLM），其对显存（VRAM）",
    "comment": "",
-   "score": 47
+   "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "估值逼近重置成本，CoreWeave成并购资本口中的“肥肉”",
-   "link": "https://wallstreetcn.com/articles/3789085",
-   "time": "2026-12-29 08:57",
-   "published_at": "2026-12-29T00:57:24+00:00",
-   "summary": "CoreWeave的估值已接近自建同等规模算力的成本。 若股价进一步走低，这家AI新型云服务商（neocloud）可能成为大型云厂商或私募股权机构 的收购目标。 今年以来，随着市场对其前景的信心减弱， CoreWeave股价已下跌超20% 。计入620亿美元债务，截至周四，公司企业价值为 937亿美元 ，相当于每吉瓦在运容量约 550亿美元 。英伟达首席执行官黄仁勋估计，建设1吉瓦数据中心的成本为",
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
+   "link": "https://arxiv.org/abs/2612.41475",
+   "time": "2026-12-29 13:00",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "arXiv:2612.41475v1 Announce Type: new Abstract: Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local, backward-phase-free alternative that treats each stochastic binary neuron as a reinforcement-learning (RL) agent rewarded for increasing its outgoing weights. However, it has been shown to work only with two hidden layers on toy RL tasks, and suffers from stability issues when scaling to deeper networks. We propose Adaptive Noise Control (ANC), a local mechanism that stabilizes WM for deep networks by regulating the output variance of each neuron, preventing variance from compounding across layers. Our experiments show that, applied to an eight-layer neural network, WM with ANC reaches 100.8% of backpropagation's return on MinAtar and 97.4% across five raw-pixel Atari games, significantly improving upon vanilla WM. We further evaluate WM with ANC on three supervised learning tasks, showing that it reaches 99.4% of the performance of backpropagation in deep networks. These results suggest that the general idea of neuron-as-agent can scale to train deep neural networks with proper local rewards and stabilizing mechanisms while remaining free of a backward phase.",
    "comment": "",
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "高盛：2027美股“更难赚钱”，料大幅震荡，至少经历一次重挫",
-   "link": "https://wallstreetcn.com/articles/3789081",
-   "time": "2026-12-29 08:35",
-   "published_at": "2026-12-29T00:35:31+00:00",
-   "summary": "高盛全球对冲基金业务主管Tony Pasquariello在最新的年末展望中判断，2027年美股将呈现“跷跷板”式行情，主要牛市趋势虽未破坏， 但投资者将要求更高的风险溢价，市场至少会经历一次显著回调。 过去75年中，美股出现15%回调的概率约为三分之一，出现20%回调的概率约为六分之一。 Pasquariello在年末报告中写道，2026年“显然没有按计划走”。美联储原本预计降息两次，实际却加息",
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Batch-Invariant LLM Serving by Fixing the Reduction Order in GPU Kernels",
+   "link": "https://arxiv.org/abs/2612.41668",
+   "time": "2026-12-29 13:00",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "arXiv:2612.41668v1 Announce Type: new Abstract: Large language model (LLM) inference serving systems adapt GPU kernels to batch size for performance. These choices can change floating-point reduction orders, causing identical prompts to produce different outputs across batch sizes and positions. This batch variance undermines reproducibility and stability during both inference and training. In this paper, we present Goyo, a system that ensures batch invariance when serving an LLM, i.e., the same outputs for the same input prompts irrespective of the batch size. While existing systems achieve batch invariance by sacrificing performance, Goyo ensures batch invariance with only small overheads over batch-variant state-of-the-art serving systems. Goyo achieves batch invariance by fixing numerical reduction orders while retaining fast GPU kernel execution. It has an offline phase that selects the maximum number of reduction splits from small batch sizes and runtime kernels that use this maximum split count for higher batch sizes, thus ensuring the same reduction order for all batch sizes. It provides efficient batch-invariant kernels for three important operations: Generalized Matrix Multiplication, Attention, and AllReduce, which collectively account for most of the end-to-end execution time. In our evaluation on NVIDIA H200 GPUs and Qwen3 models, Goyo produced bitwise-identical token outputs across all evaluated batch sizes while retaining at least 89% of vLLM's inference throughput. In an fp8 reinforcement-learning post-training scenario, Goyo ensures that there are no mismatches between training and rollout inference, achieving quality comparable to bf16 with 3% faster training.",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Weight-Space Programming for Cross-Species Aging Clocks: Plato-Inspired Alignment and Pareto Trade-offs in Single-Cell Foundation Models",
+   "link": "https://arxiv.org/abs/2612.41682",
+   "time": "2026-12-29 13:00",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "arXiv:2612.41682v1 Announce Type: new Abstract: When a human age classifier is adapted to another species, which human predictions should it retain? Restricting Geneformer to shared genes reduced human balanced accuracy from 90.70% to 53.37% before adaptation. We study weight-space programming in scGPT and Geneformer under simultaneous constraints on the native and shared human gene panels. Inspired by Plato's Key, we align paired representations of the same human cells and fold the resulting maps into model weights. We evaluate supervised edits by withholding whole animals or collection groups, using 58,236 cells and nuclei from 26 units across fly, mouse and worm. At the prespecified limit of 1.8 percentage points of loss on each human panel, aligning two age directions changed balanced accuracy by $+0.004$ to $+0.031$ points in scGPT and $-0.613$ to $-0.124$ points in Geneformer relative to centering and scaling. At zero permitted loss, Geneformer gained 1.149 to 11.845 points. A post hoc decomposition attributes most of these gains to folds where only age alignment produced an eligible edit. In a separate scGPT analysis, a human-anchored readout trailed ridge by less than two points overall yet lost recall in all nine middle-aged groups. These internal comparisons show why reporting edit eligibility and stage-specific errors changes the interpretation of an accuracy trade-off.",
    "comment": "",
    "score": 44
   },
@@ -93,7 +192,18 @@
    "published_at": "2026-12-29T08:31:27+00:00",
    "summary": "12月29日，A股全天冲高回落，创业板午后一度转跌，盘中曾涨超1.5%，科创50指数午后则一度接近平盘，盘中涨近2%。算力硬件午后涨幅收窄，光模块龙头股“易中天”等回吐涨幅，AI安全、网络安全概念股再度爆发，奇安信、启明星辰涨幅居前。锂电池、固态电池、动力电池等电池产业链大幅走低，光伏、煤炭、房地产等板块调整。银行、保险、白酒等板块走强。 港股全天维持涨势，恒指、恒科指午后回落，早盘恒科指一度涨超",
    "comment": "",
-   "score": 42
+   "score": 37
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "A Reliable Reading of LLMs' Internal Representation of Code Correctness",
+   "link": "https://arxiv.org/abs/2612.41589",
+   "time": "2026-12-29 13:00",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "arXiv:2612.41589v1 Announce Type: new Abstract: Large language models (LLMs) encode information about the correctness of code in their hidden states, and this information can be read out along a linear direction. The existing reading method extracts such a direction at every layer and keeps the single layer that performs best on a small set of labeled validation tasks. Because labeled programs are costly, this choice is made from a few dozen tasks, so the selected layer and the resulting reading change with the tasks that happen to be labeled, and the reading gives no indication of this uncertainty. We propose Bayesian Linear Artificial Tomography (BayesLAT), which fits a Bayesian model to the scores of every layer and combines the layers by Bayesian model averaging, yielding a probability distribution over the candidate implementations of a task. We evaluate BayesLAT on HumanEval and BigCodeBench with Qwen2.5-Coder-7B-Instruct and Llama-3.2-3B-Instruct. BayesLAT identifies the correct implementation more often than existing methods in every setting and assigns a higher probability to it. It is also more stable across labeled sets, with the largest advantage when labeled tasks are scarce, and both the evidence-based choice of layers and the averaging over layers contribute to this gain. Ranking tasks by the confidence of BayesLAT leaves fewer errors among the most confident tasks. Accounting for the uncertainty in how the internal representation is read thus makes the correctness signal of an LLM more reliable to read from few labels, which is a prerequisite for using this signal in code assessment tools.",
+   "comment": "",
+   "score": 37
   },
   {
    "group": "AI与数据",
@@ -380,126 +490,6 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -6
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS",
-   "link": "https://arxiv.org/abs/2612.40654",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.40654v1 Announce Type: new Abstract: Large database management systems accumulate faults across query optimization, execution, storage, recovery, and cloud-service boundaries. Synthetic testing provides executable oracles, while production telemetry shows customer exposure, but neither alone connects a suspicious implementation path to a reproducible, prioritized, independently reviewed engineering change. We present Regression Scout, a deployed workflow combining feature-specific telemetry ontologies, code knowledge graphs, incident and retrospective knowledge, parallel bug-hunting agents, independent tester agents, isolated DBMS reproduction, duplicate detection, and a production-evidence gate. The gate permits a defect to be rated High or Critical only when production telemetry shows its symptom or exact trigger, with a narrow exception for code-proven security defects. In an observational deployment on Microsoft SQL Server, 47 runs produced 679 candidate records. Independent testers confirmed 372 defects; 73 candidates were duplicates and 177 remained below the publication threshold. The current evidence policy classified 166 confirmed defects for filing: 127 High and 39 Critical, spanning 68 features in seven engine areas. Of these, 145 had production telemetry evidence and 21 used the security exception. All 97 filed defects executable in an isolated retail SQL Server environment reproduced; 69 depended on cloud services or distributed components and were validated using path-specific tests plus production evidence. Ninety-four percent were latent, pre-existing faults rather than recent regressions. Two case studies show a per-execution vector-search memory leak and a restore-time metadata defect crossing service and storage-engine boundaries.",
-   "comment": "",
-   "score": 66,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG",
-   "link": "https://arxiv.org/abs/2411.00744",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2411.00744v3 Announce Type: replace Abstract: Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieval-Augmented Generation (RAG) mitigates this by retrieving and incorporating external knowledge into input prompts. In particular, due to LLMs' context window limitations and long-context hallucinations, only the most relevant \"chunks\" are retrieved. However, current RAG systems face three key challenges: (1) chunks are often retrieved independently without considering their relationships, such as redundancy and ordering; (2) the utility of chunks is non-monotonic, as adding more chunks can degrade quality; and (3) retrieval strategies fail to adapt to the unique characteristics of different queries. To overcome these challenges, we design a cost-constrained retrieval optimization framework for RAG. We adopt a Monte Carlo Tree Search (MCTS) based strategy to find the optimal chunk combination order, which considers the chunks' correlations. In addition, to address the non-monotonicity of chunk utility, instead of treating budget exhaustion as the termination condition, we design a utility computation strategy to identify the optimal chunk combination without necessarily exhausting the budget. Furthermore, we propose a configuration agent that predicts optimal configurations for each query domain, improving our framework's adaptability and efficiency. Experimental results demonstrate up to a 30% improvement over baseline models, highlighting the framework's effectiveness, scalability, and suitability. Our source code has been released at https://github.com/wang0702/CARROT.",
-   "comment": "",
-   "score": 65,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "SAGE: Selective Attention-Guided Extraction for Token-Efficient Document Indexing",
-   "link": "https://arxiv.org/abs/2604.15583",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2604.15583v3 Announce Type: replace Abstract: Large language models with long context windows can answer complex questions directly from full-length academic, technical, and policy documents, but passing entire documents is often costly, slow, and can degrade answer quality. This paper targets the common setting of answering many heterogeneous questions over long document(s), where fixed position heuristics and standard retrieval-augmented generation (RAG) can fail due to document structure variability and weak query-chunk semantic similarity, which often requires task- and domain-specific tuning of embedding retrievers. We propose Selective Attention-Guided Extraction (SAGE), a training-free, plug-and-play context reduction framework that uses only the prefilling stage of a lightweight local LLM and turns its attention into a query-specific relevance heatmap at configurable granularities. SAGE further introduces differential attention strategies to better isolate question-relevant evidence, then selects the top-scoring units under a user-defined token budget and forwards only this reduced context to a downstream LLM for answer generation. SAGE surpasses traditional reduction techniques across multiple long-document QA benchmarks without the need for model fine-tuning or complex calibration. On QuALITY-hard, it stays within 2.25 points of full-context accuracy using only 30% of the context, showing that carefully selected attention-guided evidence can outperform much larger retrieved or compressed contexts.",
-   "comment": "",
-   "score": 64,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "A Randomized Sketching Framework for Weak-Form PDE Identification from Streaming Data",
-   "link": "https://arxiv.org/abs/2612.39832",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.39832v1 Announce Type: new Abstract: Offline weak-form sparse identification of nonlinear dynamics (WSINDy) processes the full dataset in batch. We develop a streaming WSINDy formulation to identify partial differential equations (PDEs) from high-resolution data under memory constraints. Separable space-time test functions enable streaming assembly of the overdetermined linear system by separating spatial integration of incoming snapshots from deferred temporal integration. A snapshot records the field over the spatial grid at one sampling time. Each snapshot yields a block of $K_x$ rows, one per spatial query point. The block contains a target vector for the selected state component and a library matrix with one column per candidate PDE term. We use randomized sketching to reduce storage. A single fixed Gaussian sketch, shared by all snapshots, reduces each block from $K_x$ to $k$ rows. It combines only rows from the same sampling time. We integrate the retained blocks over the full observation interval. Sparse regression estimates PDE coefficients without reconstructing the original snapshots. For fixed $k$, storage per sketched block is independent of spatial resolution. The empirically selected $k$ is the only additional tuning parameter. We derive a sufficient condition on $k$ under which the relative difference between the solutions to the sketched and unsketched full-library least squares sub-problems associated with the sparse regression is bounded with high probability. Empirical tests on four benchmark PDEs show accuracy comparable to offline WSINDy with reduced memory requirements. The method provides more reliable recovery of the correct terms than an online variant of WSINDy under comparable, limited memory budgets.",
-   "comment": "",
-   "score": 56,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse",
-   "link": "https://arxiv.org/abs/2612.40938",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.40938v1 Announce Type: new Abstract: DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid. We also implement locality-aware block placement and two strategies for reusing retrieved nodes: query-local caching and immediate neighborhood expansion. We add support for larger blocks and additional lightweight on-disk vector codecs to fit more nodes per block and increase opportunities for reuse. We integrate asynchronous I/O into the search loop to help offset the additional computational cost by overlapping traversal with disk reads. We evaluate combined configurations against corresponding DiskANN baselines on four datasets containing up to one billion vectors, using graphs constructed with Vamana and CAGRA. Even with the original disk layout, the enhanced traversal configuration reduces logical reads per query by approximately 15-44%. At dataset-specific recall@10 targets, the selected configurations achieve 1.45-3.11x the throughput of their baselines on Vamana-built graphs and 1.56-3.63x on CAGRA-built graphs. We publicly release our implementation, benchmark framework, configurations, and experimental results.",
-   "comment": "",
-   "score": 53,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Agent-Driven Optimization for Semantic Query Plans",
-   "link": "https://arxiv.org/abs/2612.26961",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.26961v2 Announce Type: replace Abstract: Semantic query processing engines use LLM-powered maps, filters, joins, and aggregates to query large unstructured datasets. These engines execute trees of LLM-powered and relational operators called semantic query plans. Optimizing these plans is difficult due to the combinatorial nature of the plan search space and the complex performance trade-offs between optimizations. Current optimizers for these plans are ineffective and inefficient: they often fail to find the best-performing plans and have large optimization overheads. To address these limitations, we present RAPTOR: an agent-driven query optimizer that efficiently finds high-performing plans by iteratively exploring the dataset and plan performance, writing semantic query plans, and learning optimization trade-offs. Unlike existing optimizers that use predefined algorithms to apply one optimization at a time, our agent-driven framework fully leverages frontier LLMs' strong reasoning capabilities to make several high-potential query rewrites and accelerate the search process. Furthermore, RAPTOR supports a broader space of operator- and plan-level optimizations and is equipped with finer-grained metrics to better understand complex interactions between operators. We evaluated RAPTOR on workloads with varying domains, query tasks, and query complexity against baselines and MOAR, a state-of-the-art optimizer. RAPTOR's plans achieved higher quality than any plan on MOAR's frontier in 28% of queries with an average 1.12x quality improvement. Compared to MOAR plans with a similar quality, RAPTOR averaged 4.85x lower cost. RAPTOR achieved these gains while also searching very efficiently. Averaged across searches, 58% of RAPTOR's explored plans improved the cost-quality Pareto frontier (only 23% of MOAR's did) and RAPTOR incurred 6.05x and 2.89x lower optimization cost and latency.",
-   "comment": "",
-   "score": 52,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Mixing Beats Cross-Fitting: Multiview Ensembles for Multimodal Tabular Learning",
-   "link": "https://arxiv.org/abs/2612.40043",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.40043v1 Announce Type: new Abstract: In multimodal tabular learning, image and text columns are encoded with pretrained encoders, and the embeddings are then passed to a tabular head. Recent work has shown that fine-tuning the encoders on the target often improves performance. However, fine-tuning the encoder on the same set as the downstream tabular head introduces a distribution shift: the encoder overfits the training labels, so the head is fit on embeddings that are more predictive than the ones it sees at test time. Out-of-fold cross-fitting, which is the standard remedy for such leakage, does not carry over to embeddings, because separately tuned encoders embed rows into different spaces. We propose MMView for ensemble-based tabular heads such as tabular foundation models. Each member of the ensemble receives its embeddings either from a layer of the frozen encoder or from one of several LoRA adapters fine-tuned jointly in a single run. On the recent MulTaBench benchmark of image-text-table datasets, our method sets a new state-of-the-art and expands the cost-accuracy frontier.",
-   "comment": "",
-   "score": 45,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Shortcut Learning From Sampled Candidate Lists in Temporal Link Prediction",
-   "link": "https://arxiv.org/abs/2612.40226",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.40226v1 Announce Type: new Abstract: Temporal link predictors are trained against sampled negatives and evaluated on sampled candidate lists, and both samplers shape what a ranker learns. In this paper, we study both on the Temporal Graph Benchmark (TGB), whose lists draw up to half of their negatives from the past destinations of the source. These lists can reveal their own answer, because for a source with a long history, every list holds the same number of historical negatives, and hence a positive that the source has visited before adds one more. An audit confirms this on every query of four shipped test files. We then train log-linear, multilayer perceptron (MLP), list-aware, and DyGFormer rankers. Historical training negatives give the log-linear and MLP rankers an offset that the lists of tgbl-review and tgbl-comment reward and uniform lists penalize. Subtracting the log sampling probability removes this offset for the MLP but only in part for the log-linear ranker. A list-aware ranker trained on TGB-style lists learns their composition as a shortcut, and on lists that hide it, its mean reciprocal rank on the affected repeat positives falls by up to 66.6 points. To remove this shortcut, we propose a generator that fixes the number of historical candidates, with the positive included, and gives the list a closed-form posterior. A list-aware ranker trained on its lists keeps its accuracy on both kinds of lists. An MLP matches this ranker without training on whole lists when its negatives and scores are both corrected for their sampling probabilities.",
-   "comment": "",
-   "score": 44,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "MCMC-Guided Remasking for Discrete Diffusion: Bias-Controlled Parallel Inference",
-   "link": "https://arxiv.org/abs/2612.39913",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.39913v1 Announce Type: new Abstract: Masked diffusion models (MDMs) offer a promising alternative to autoregressive language models by enabling parallel token generation. Recent self-correction techniques, such as remasking, can improve generation quality, but their behavior under parallel token updates still remains poorly understood. In particular, the induced transition kernels can deviate from the desired sampling dynamics, undermining the motivation of diffusion-based generation. In this work, we introduce BReSC (Balanced Remasking with Staleness Control), a training-free remasking sampler grounded in a principled Markov chain Monte Carlo (MCMC) viewpoint. We identify two fundamental biases in parallel remasking: drift bias caused by unbalanced transitions, and a staleness bias caused by simultaneously updating coupled tokens from stale contexts. BReSC addresses these biases through an entropy-balanced remasking policy satisfying coordinate-wise detailed balance, together with an online optimization routine that reduces a staleness proxy by suppressing high-interference parallel updates. We theoretically characterize both biases under idealized assumptions, guiding the design of our practical sampler. We benchmark BReSC on OpenWebText unconditional generation and downstream LLaDA tasks against existing baselines.",
-   "comment": "",
-   "score": 33,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Linear-Attention Transformers Are Turing Complete: A Machine-Checked Proof in Lean 4",
-   "link": "https://arxiv.org/abs/2612.39772",
-   "time": "2026-12-25 13:00",
-   "published_at": "2026-12-25T05:00:00+00:00",
-   "summary": "arXiv:2612.39772v1 Announce Type: new Abstract: Linear attention replaces the softmax of a transformer with a dot product, so the whole past fits in a fixed-size state matrix. Recent production models use it in most of their layers. We ask whether such a model can carry out any computation, and prove in Lean 4 that it can. For every partial recursive function f, there is one fixed transformer with a single layer that, given the prompt bos a^n and greedy chain-of-thought decoding over exact rational numbers, halts exactly when f(n) is defined and then outputs f(n) in unary. This holds for vanilla linear attention, normalized linear attention and the delta rule, and halting is undecidable for all three. The proof simulates counter machines one token per step: the last token carries the machine's label, and the attention state holds its counters. A Lean proof of Minsky's theorem links counter machines to the partial recursive functions, and all proofs use only Lean's standard axioms. With fixed precision the same models accept only regular languages, so precision is the resource that must grow. Our constructions need O(log t) bits after t tokens for vanilla and normalized attention, and O(t) bits for the delta rule. We compare the model part by part with deployed linear-attention models and with earlier proofs, and we read unbounded precision as an idealization of competence rather than a defect of the result.",
-   "comment": "",
-   "score": 22,
-   "cached": true
   }
  ]
 }
