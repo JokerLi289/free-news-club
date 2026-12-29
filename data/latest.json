@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-30 06:13",
+ "generated_at": "2026-12-30 07:12",
  "raw_total": 290,
  "source_status": {
   "华尔街见闻": "ok",
@@ -74,6 +74,17 @@
    "score": 64
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月30日",
+   "link": "https://wallstreetcn.com/articles/3789171",
+   "time": "2026-12-30 07:07",
+   "published_at": "2026-12-29T23:07:14+00:00",
+   "summary": "华见早安之声 市场概述 美国对古巴的军事打击引发联合国安理会紧急讨论，美元指数走强，黄金、白银与原油同步回落；市场对美联储进一步加息的担忧推高美债收益率，芯片股和科技股承压拖累纳指领跌，欧洲股市在能源与防御板块支撑下小幅收高，亚太股市则在网络安全与半导体板块带动下普遍上涨。 美股 ：道指跌0.05%报50455.94点，标普500跌0.34%报7393.40点，纳指跌0.62%报24936.33点",
+   "comment": "",
+   "score": 54
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing",
@@ -83,17 +94,6 @@
    "summary": "arXiv:2612.41824v1 Announce Type: new Abstract: Long-context LLM inference is increasingly constrained by the KV cache, whose memory footprint and per-step access cost grow with context length. To mitigate this bottleneck, KV retrieval preserves the complete historical cache for later access and dynamically selects a subset of KV pairs at each decode step. However, many existing retrieval methods reduce per-head selection cost by grouping tokens into pages and ranking pages rather than individual positions. We instead reduce full-history scoring along the head dimension. We find that each KV head can reuse token indices from one of a few source KV heads, yielding outputs closer to those under its own token-level top-$b$ indices than those from page-level proxies. Based on this observation, we propose SourceKV, which performs one-time offline calibration to select source heads and target-to-source routes. During decoding, only the selected source heads perform token-level scoring over the complete history; each KV head reuses its routed source indices and computes attention with its own retrieved KV pairs. Experiments on four long-context benchmarks and six models spanning dense, MoE, and hybrid-attention architectures show that SourceKV matches or outperforms all evaluated KV cache compression baselines while remaining close to FullKV, with 17.7% lower decode latency than FreeKV on an A800 GPU at 128K context.",
    "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "古巴局势扰动，美股半导体指数跌1%，量子计算股上涨，金油齐涨，美债下挫",
-   "link": "https://wallstreetcn.com/articles/3789121",
-   "time": "2026-12-29 22:42",
-   "published_at": "2026-12-29T14:42:53+00:00",
-   "summary": "市场风险偏好一度回升，科技股领涨，投资者暂时淡化美国芯片出口限制和古巴空袭带来的冲击，但地缘风险仍是市场不可忽视的变量。随着美股股指期货转跌、美债承压、油价走高，市场对通胀与地缘局势的担忧仍未消退。 周二美股开盘，标普500指数跌0.16%，道琼斯工业平均指数跌0.05%，纳斯达克综合指数跌0.14%，纳斯达克100指数跌0.2%，半导体指数跌1%。 个股方面，英伟达跌0.1%，闪迪、美光、阿斯麦",
-   "comment": "",
-   "score": 46
   },
   {
    "group": "财经深度",
