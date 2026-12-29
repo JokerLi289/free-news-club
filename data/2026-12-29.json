@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-29 11:24",
+ "generated_at": "2026-12-29 12:26",
  "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
@@ -27,7 +27,18 @@
    "published_at": "2026-12-29T03:03:28+00:00",
    "summary": "亚特兰大联储GDPNow模型对2026年四季度美国GDP环比折年率的预测已下修至0.78%，较12月初3.1%的高点累计回落2.3个百分点。但这一数字未必意味着美国经济动能崩塌，也未必构成美联储1月加息的障碍。 东吴证券在12月28日发布的海外周报中指出， 预测值走低主要来自净出口拖累，反映内生增长动能的私人国内最终购买预测值仍维持在3.11%的高位。真正需要警惕的，是模型所揭示的美国经济对AI投",
    "comment": "",
-   "score": 64
+   "score": 58
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股双创指数均涨超1%，网络安全再爆发，光模块“易中天”反弹，电池产业链下挫，恒科指涨超1%，半导体拉升",
+   "link": "https://wallstreetcn.com/articles/3789092",
+   "time": "2026-12-29 12:04",
+   "published_at": "2026-12-29T04:04:33+00:00",
+   "summary": "12月29日，A股三大股指早间低开回升，创业板指涨超1%，得益于算力硬件、芯片半导体的反弹，科创50指数涨近2%。光模块大涨，龙头股“易中天”、东山精密等反弹，AI安全、网络安全概念股再度爆发，奇安信、启明星辰涨幅居前。锂电池、固态电池、动力电池等电池产业链大幅走低，稀土概念股调整。光伏、煤炭、房地产等板块调整。 港股高开高走，恒指、恒科指早盘双双维持涨势，恒科指一度涨超2%，权重科网股多数反弹，",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -71,7 +82,7 @@
    "published_at": "2026-12-29T00:57:24+00:00",
    "summary": "CoreWeave的估值已接近自建同等规模算力的成本。 若股价进一步走低，这家AI新型云服务商（neocloud）可能成为大型云厂商或私募股权机构 的收购目标。 今年以来，随着市场对其前景的信心减弱， CoreWeave股价已下跌超20% 。计入620亿美元债务，截至周四，公司企业价值为 937亿美元 ，相当于每吉瓦在运容量约 550亿美元 。英伟达首席执行官黄仁勋估计，建设1吉瓦数据中心的成本为",
    "comment": "",
-   "score": 49
+   "score": 44
   },
   {
    "group": "快讯",
@@ -81,17 +92,6 @@
    "time": "2026-12-29 08:35",
    "published_at": "2026-12-29T00:35:31+00:00",
    "summary": "高盛全球对冲基金业务主管Tony Pasquariello在最新的年末展望中判断，2027年美股将呈现“跷跷板”式行情，主要牛市趋势虽未破坏， 但投资者将要求更高的风险溢价，市场至少会经历一次显著回调。 过去75年中，美股出现15%回调的概率约为三分之一，出现20%回调的概率约为六分之一。 Pasquariello在年末报告中写道，2026年“显然没有按计划走”。美联储原本预计降息两次，实际却加息",
-   "comment": "",
-   "score": 46
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月29日",
-   "link": "https://wallstreetcn.com/articles/3789073",
-   "time": "2026-12-29 07:02",
-   "published_at": "2026-12-28T23:02:01+00:00",
-   "summary": "华见早安之声 市场概述 美军对古巴发动军事打击推升避险需求，美元走强，黄金与比特币同步承压， 原油回吐地缘溢价；美股在年末清淡交易中全线小幅收跌， 特朗普放行芯片出口管制法案令科技股承压，但半导体板块早盘下跌后逆势收涨 ；欧洲股市小幅收高；美债收益率基本持平，偏弱的美国经济数据与需求不佳的5年期国债拍卖相互抵消。 美股 ：道指跌0.11%报50481.92点，标普500跌0.16%报7418.97",
    "comment": "",
    "score": 44
   },
@@ -164,17 +164,6 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "Some Holiday Takes",
-   "link": "https://awealthofcommonsense.com/2026/12/some-holiday-takes/",
-   "time": "2026-12-28 11:46",
-   "published_at": "2026-12-28T03:46:23+00:00",
-   "summary": "Some takes about bars around the holidays, how kids change Christmas for the better, Home Alone and more. The post Some Holiday Takes appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
    "title": "Animal Spirits: Should Credit Card Rates Be Capped?",
    "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-should-credit-card-rates-be-capped/",
    "time": "2026-12-23 21:00",
@@ -237,6 +226,17 @@
    "summary": "A Journey Beyond Code — Toward Systems, Curiosity, and Confidence",
    "comment": "",
    "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Some Holiday Takes",
+   "link": "https://awealthofcommonsense.com/2026/12/some-holiday-takes/",
+   "time": "2026-12-28 11:46",
+   "published_at": "2026-12-28T03:46:23+00:00",
+   "summary": "Some takes about bars around the holidays, how kids change Christmas for the better, Home Alone and more. The post Some Holiday Takes appeared first on A Wealth of Common Sense. ...",
+   "comment": "",
+   "score": 15
   },
   {
    "group": "财经深度",
