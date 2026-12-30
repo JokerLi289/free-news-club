@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-31 03:13",
+ "generated_at": "2026-12-31 04:14",
  "raw_total": 275,
  "source_status": {
   "华尔街见闻": "ok",
@@ -28,17 +28,6 @@
    "summary": "arXiv:2612.46034v1 Announce Type: cross Abstract: AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects their accuracy and efficiency has not been measured. In this work, we conduct a controlled study of different data storage formats for DNA methylation data, a domain which requires structured retrieval. We introduce MethylGraph, a multilayer heterogeneous knowledge graph with over 131,000 entities and 766,000 edges covering DNA methylation concepts and literature. Holding the facts fixed, we give the same agent MethylGraph or one of four other storage formats and compare accuracy and token use on MethylForms, a benchmark of 701 questions derived from existing DNA methylation databases. On ordinary questions, MethylGraph with gpt-5.6-luna as the model was as accurate as SQL (97.7% against 98.3%, 95% CI for the difference -1.7 to 0.5) and used 32% fewer tokens. On long-path questions spanning many relation types, MethylGraph was more accurate than SQL by 52.3% (100% against 47.7%, 95% CI 42.4 to 62.1) and used 83% fewer tokens, showing that graph traversal outperforms SQL on these questions. The open-weight Qwen3.8-27B was also more accurate with MethylGraph on these questions. We will release MethylForms and supporting code.",
    "comment": "",
    "score": 68
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "芯片繁荣没传导给老百姓！野村：消费恐连缩两季，韩国Q4 GDP增速或归零",
-   "link": "https://wallstreetcn.com/articles/3789248",
-   "time": "2026-12-30 22:56",
-   "published_at": "2026-12-30T14:56:33+00:00",
-   "summary": "韩国半导体产业持续繁荣，但芯片行业的增长红利并未充分传导至居民消费，韩国经济正面临内外需表现分化的局面。 野村证券12月30日发布的报告指出， 韩国私人消费可能在第四季度再次收缩，连续两个季度陷入负增长，国内需求疲软正在加大经济增长的下行风险。 野村维持韩国央行加息周期已于3.25%结束的判断。 这一判断背后，是韩国经济增长动能的明显分化。11月半导体产出同比增长21.5%，但零售销售同比下降3.",
-   "comment": "",
-   "score": 64
   },
   {
    "group": "快讯",
@@ -76,6 +65,28 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "芯片繁荣没传导给老百姓！野村：消费恐连缩两季，韩国Q4 GDP增速或归零",
+   "link": "https://wallstreetcn.com/articles/3789248",
+   "time": "2026-12-30 22:56",
+   "published_at": "2026-12-30T14:56:33+00:00",
+   "summary": "韩国半导体产业持续繁荣，但芯片行业的增长红利并未充分传导至居民消费，韩国经济正面临内外需表现分化的局面。 野村证券12月30日发布的报告指出， 韩国私人消费可能在第四季度再次收缩，连续两个季度陷入负增长，国内需求疲软正在加大经济增长的下行风险。 野村维持韩国央行加息周期已于3.25%结束的判断。 这一判断背后，是韩国经济增长动能的明显分化。11月半导体产出同比增长21.5%，但零售销售同比下降3.",
+   "comment": "",
+   "score": 58
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "韩国拟砸逾9万亿韩元追赶前沿AI，瞄准10万亿参数大模型，拟部署1万块英伟达Rubin GPU",
+   "link": "https://wallstreetcn.com/articles/3789249",
+   "time": "2026-12-31 03:35",
+   "published_at": "2026-12-30T19:35:22+00:00",
+   "summary": "韩国正加大对前沿AI的押注，试图通过政府与民间资本联手、集中投入算力资源，缩小与前沿科技巨头之间的技术差距。 12月30日，韩国科学技术信息通信部宣布，政府已审议通过前沿AI项目推进计划， 拟由政府和民间联合出资超过9万亿韩元，目标于2027年7月成立一家由民间主导的AI合资企业，持续开发具备全球顶尖竞争力的前沿AI模型。 根据官方文件，韩国政府将于2027年出资4.645万亿韩元，要求民间资本在",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "沪指震荡上涨0.6%，中字头全天走强，宁德时代市值重回万亿，AI硬件仍陷调整，恒指涨近1%，AI大模型股大跌",
    "link": "https://wallstreetcn.com/articles/3789187",
    "time": "2026-12-30 16:27",
@@ -107,6 +118,17 @@
    "score": 51
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI故事降温、合并SpaceX落空，特斯拉股价今年跌12%",
+   "link": "https://wallstreetcn.com/articles/3789251",
+   "time": "2026-12-30 23:23",
+   "published_at": "2026-12-30T15:23:49+00:00",
+   "summary": "特斯拉曾经引以为傲的增长故事，正遭遇越来越多质疑。随着人工智能（AI）投资热潮降温，自动驾驶和机器人业务的商业化进展未能持续提振市场信心，公司的估值支撑开始受到考验。 与此同时，特斯拉与SpaceX的合并谈判最终未能达成协议，原本围绕马斯克商业版图整合的市场预期也随之落空。据彭博报道， 特斯拉股价今年以来累计下跌12%，正迈向2022年以来首次年度下跌。这也将是公司2010年首次公开募股（IPO）",
+   "comment": "",
+   "score": 49
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
@@ -118,17 +140,6 @@
    "score": 49
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "纯电反超这一年，合资借混动杀回牌桌｜「降频」2026年终特辑",
-   "link": "https://wallstreetcn.com/articles/3789242",
-   "time": "2026-12-30 20:46",
-   "published_at": "2026-12-30T12:46:13+00:00",
-   "summary": "过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.3%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂奔的新势力座次碎裂，车企间的合纵连横带上了求生的紧迫；安全强标",
-   "comment": "",
-   "score": 48
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
@@ -138,17 +149,6 @@
    "summary": "arXiv:2612.45524v1 Announce Type: new Abstract: Prior-fitted networks (PFNs) for graphs classify nodes on arbitrary graphs in a single forward pass. However, how their predictions are formed across layers remains unclear. For tabular foundation models, mechanistic studies show that depth performs iterative refinement and that a single looped transformer block can recover a full-depth model. We investigate whether this holds for graphs, where each layer also performs one hop of propagation. Six mechanistic experiments on the 12-layer NodePFN across 23 benchmarks show that depth plays two roles. The attention branch transfers the labels in the first layer and becomes redundant and self-repairing in later layers. The message-passing branch remains necessary on homophilous graphs, where the loss caused by removing one hop persists to the last layer. The depth at which predictions form increases with homophily in both NodePFN and GraphPFN, and a two-class analysis explains why no fixed depth is optimal across homophily levels. We propose Looped NodePFN, which applies a single block repeatedly and selects its depth for each graph in context from held-out labeled nodes, without gradient updates or additional parameters. With one-tenth of the parameters, it achieves a mean score of 64.0%, compared with 64.6% for the 12-layer model, although it is less accurate on heterophilous graphs, and predicts up to 5.1 times faster once its depth is selected. Thus, a single block suffices for NodePFN, provided that its iterations and message-passing steps are chosen per graph.",
    "comment": "",
    "score": 47
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
-   "link": "https://wallstreetcn.com/articles/3789145",
-   "time": "2026-12-30 18:52",
-   "published_at": "2026-12-30T10:52:41+00:00",
-   "summary": "2026年，中国商业世界诞生了一个又一个打破纪录的时刻。 一家成立不到十年的存储芯片企业，上市首日便超越工商银行登顶A股，随后市值突破4万亿元；一家凭借春晚表演走红的人形机器人公司，在登陆科创板当天获得超过4400亿元的市场定价；中国汽车出口历史性突破1000万辆，创新药海外授权潜在交易规模则突破1800亿美元。 这一年，曾经出现在科幻电影里的场景，也在加速成为现实。国产火箭在40天内先后完成海上",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "财经深度",
