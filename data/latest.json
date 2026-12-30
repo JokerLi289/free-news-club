@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-31 06:13",
+ "generated_at": "2026-12-31 07:12",
  "raw_total": 275,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,6 +18,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI交易担忧与美联储鹰派信号共振，美股三连跌，美元涨破107，大宗商品下挫",
+   "link": "https://wallstreetcn.com/articles/3789207",
+   "time": "2026-12-31 06:09",
+   "published_at": "2026-12-30T22:09:30+00:00",
+   "summary": "芯片出口禁令临近，叠加美联储12月纪要偏鹰，美股三连跌，科技股与半导体板块承压。库存增加压低油价，美元指数刷新2025年3月以来高位。 围绕SpaceX与Anthropic的AI模型使用争议成为市场新的导火索。据《纽约时报》报道，SpaceX工程师曾使用Anthropic的AI模型训练旗下Grok聊天机器人，双方随后因数据使用问题发生争议。 马斯克证实，SpaceX和Tesla此前曾短暂切断对An",
+   "comment": "",
+   "score": 71
+  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -74,6 +85,17 @@
    "score": 54
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "自研芯片还不够？OpenAI硬件副总裁：不排除自建晶圆厂，实现彻底的垂直整合",
+   "link": "https://wallstreetcn.com/articles/3789265",
+   "time": "2026-12-31 06:46",
+   "published_at": "2026-12-30T22:46:31+00:00",
+   "summary": "从开发大模型，到设计自己的AI芯片，再到未来可能亲自下场制造芯片，OpenAI的垂直整合野心正在进一步显现。 据Semafor美东时间12月30日报道，OpenAI硬件副总裁Richard Ho在接受该媒体专访时表示， 他不排除OpenAI未来自建晶圆厂的可能性，实现从AI模型到芯片制造的全面垂直整合。 随着AI开始参与设计支撑自身运行的物理基础设施，OpenAI正利用旗下模型优化从散热系统、芯片",
+   "comment": "",
+   "score": 52
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
@@ -83,28 +105,6 @@
    "summary": "arXiv:2612.45444v1 Announce Type: new Abstract: Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control. In addition to enabling smarter compressor scheduling, short-term forecasts support the integration of compressed air energy storage as a buffer in flexible manufacturing environments. This study investigates how retraining strategies improve forecast robustness and reduce reliance on large historical datasets. Using two real-world industrial datasets, we benchmark three representative forecasting models: Ridge regression, ExtraTreesRegressor, and LSTM, across different forecast horizons, training data volumes, and retraining frequencies. Our findings show that retraining is essential for maintaining accuracy even when training data is significantly reduced. Weekly retraining allows complex models to preserve performance despite reductions of up to 90 percent in dataset size, thereby reducing both data and computational demands. This also enables earlier model deployment without long data collection phases. The results provide practical guidance for implementing forecasting systems under industrial constraints and support efficient integration of predictive control in compressed air systems.",
    "comment": "",
    "score": 51
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
-   "link": "https://wallstreetcn.com/articles/3789260",
-   "time": "2026-12-31 04:50",
-   "published_at": "2026-12-30T20:50:46+00:00",
-   "summary": "继10月会议决定按兵不动、随后公布的 会议纪要释放鹰派信号 后，美联储12月的货币政策会议纪要再次传递强烈的鹰派倾向。面对持续高企的通胀和仍具韧性的美国经济，决策层对未来收紧货币的态度进一步趋于强硬。 12月30日周三公布的12月8日至9日货币政策会议纪要显示，在本月加息获得美联储FOMC全体投票委员支持后，几乎所有（Almost all）与会者认为未来仍有必要进一步加息，多数（Most）与会者认",
-   "comment": "",
-   "score": 50
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "韩国拟砸逾9万亿韩元追赶前沿AI，瞄准10万亿参数大模型，拟部署1万块英伟达Rubin GPU",
-   "link": "https://wallstreetcn.com/articles/3789249",
-   "time": "2026-12-31 03:35",
-   "published_at": "2026-12-30T19:35:22+00:00",
-   "summary": "韩国正加大对前沿AI的押注，试图通过政府与民间资本联手、集中投入算力资源，缩小与前沿科技巨头之间的技术差距。 12月30日，韩国科学技术信息通信部宣布，政府已审议通过前沿AI项目推进计划， 拟由政府和民间联合出资超过9万亿韩元，目标于2027年7月成立一家由民间主导的AI合资企业，持续开发具备全球顶尖竞争力的前沿AI模型。 根据官方文件，韩国政府将于2027年出资4.645万亿韩元，要求民间资本在",
-   "comment": "",
-   "score": 49
   },
   {
    "group": "学术",
@@ -131,24 +131,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美股回调到什么程度，美联储才会在意？12月纪要透露了官员的容忍度",
-   "link": "https://wallstreetcn.com/articles/3789262",
-   "time": "2026-12-31 05:52",
-   "published_at": "2026-12-30T21:52:02+00:00",
-   "summary": "尽管金融市场已经替美联储完成了相当于加息100个基点的紧缩工作，但在美联储官员眼中，金融状况似乎还远远谈不上紧张。 在美联储12月会议纪要公布前， 彭博经济研究经济学家Andrew Sacher曾预计，此次纪要将凸显美联储对股市回调具有较高的容忍度。 美东时间12月30日周三公布的会议纪要印证了这一判断。尽管与会者普遍承认金融状况已经收紧，但在就此对经济活动的影响程度发表评论的与会者中， 没有一人",
+   "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
+   "link": "https://wallstreetcn.com/articles/3789260",
+   "time": "2026-12-31 04:50",
+   "published_at": "2026-12-30T20:50:46+00:00",
+   "summary": "继10月会议决定按兵不动、随后公布的 会议纪要释放鹰派信号 后，美联储12月的货币政策会议纪要再次传递强烈的鹰派倾向。面对持续高企的通胀和仍具韧性的美国经济，决策层对未来收紧货币的态度进一步趋于强硬。 12月30日周三公布的12月8日至9日货币政策会议纪要显示，在本月加息获得美联储FOMC全体投票委员支持后，几乎所有（Almost all）与会者认为未来仍有必要进一步加息，多数（Most）与会者认",
    "comment": "",
-   "score": 44
+   "score": 46
   },
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "AI故事降温、合并SpaceX落空，特斯拉股价今年跌12%",
-   "link": "https://wallstreetcn.com/articles/3789251",
-   "time": "2026-12-30 23:23",
-   "published_at": "2026-12-30T15:23:49+00:00",
-   "summary": "特斯拉曾经引以为傲的增长故事，正遭遇越来越多质疑。随着人工智能（AI）投资热潮降温，自动驾驶和机器人业务的商业化进展未能持续提振市场信心，公司的估值支撑开始受到考验。 与此同时，特斯拉与SpaceX的合并谈判最终未能达成协议，原本围绕马斯克商业版图整合的市场预期也随之落空。据彭博报道， 特斯拉股价今年以来累计下跌12%，正迈向2022年以来首次年度下跌。这也将是公司2010年首次公开募股（IPO）",
+   "title": "韩国拟砸逾9万亿韩元追赶前沿AI，瞄准10万亿参数大模型，拟部署1万块英伟达Rubin GPU",
+   "link": "https://wallstreetcn.com/articles/3789249",
+   "time": "2026-12-31 03:35",
+   "published_at": "2026-12-30T19:35:22+00:00",
+   "summary": "韩国正加大对前沿AI的押注，试图通过政府与民间资本联手、集中投入算力资源，缩小与前沿科技巨头之间的技术差距。 12月30日，韩国科学技术信息通信部宣布，政府已审议通过前沿AI项目推进计划， 拟由政府和民间联合出资超过9万亿韩元，目标于2027年7月成立一家由民间主导的AI合资企业，持续开发具备全球顶尖竞争力的前沿AI模型。 根据官方文件，韩国政府将于2027年出资4.645万亿韩元，要求民间资本在",
    "comment": "",
-   "score": 44
+   "score": 45
   },
   {
    "group": "财经深度",
@@ -208,13 +208,24 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
+   "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+   "link": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/",
+   "time": "2026-12-31 06:45",
+   "published_at": "2026-12-30T22:45:31+00:00",
+   "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
    "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
    "link": "https://latent.space/p/ainews-gemini-4-breach/",
    "time": "2026-12-30 18:40",
    "published_at": "2026-12-30T10:40:07+00:00",
    "summary": "December 29, 2026 — CFP closes tomorrow!",
    "comment": "",
-   "score": 34
+   "score": 33
   },
   {
    "group": "AI与数据",
@@ -225,7 +236,7 @@
    "published_at": "2026-12-26T23:44:20+00:00",
    "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a",
    "comment": "",
-   "score": 32
+   "score": 31
   },
   {
    "group": "快讯",
@@ -268,17 +279,6 @@
    "time": "2026-12-30 12:38",
    "published_at": "2026-12-30T04:38:38+00:00",
    "summary": "2026 looks like an average year for the stock market. The post An Average Year in the Stock Market? appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 23
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
-   "title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
-   "link": "https://latent.space/p/ai-media-2026/",
-   "time": "2026-12-28 23:00",
-   "published_at": "2026-12-28T15:00:00+00:00",
-   "summary": "In 2026, AI songs went viral and AI microdramas topped viewing charts, while video models generated worlds you can explore in real time.",
    "comment": "",
    "score": 23
   },
