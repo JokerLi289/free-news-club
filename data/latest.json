@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-30 21:14",
+ "generated_at": "2026-12-30 22:15",
  "raw_total": 275,
  "source_status": {
   "华尔街见闻": "ok",
@@ -19,17 +19,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美军突袭委内瑞拉、中东战火冲击全球能源市场、美联储重启加息……一文盘点2026年全球十大宏观事件",
-   "link": "https://wallstreetcn.com/articles/3789214",
-   "time": "2026-12-30 19:56",
-   "published_at": "2026-12-30T11:56:22+00:00",
-   "summary": "2026年，全球宏观经济在地缘冲突、政策转向与财政压力的多重冲击下经历剧烈震荡。特朗普政府以军事行动和贸易政策重新塑造美国对外战略，中东战火引发全球能源供应危机，霍尔木兹海峡受阻推动油价飙升；与此同时，美国经济展现出超预期韧性，通胀反弹迫使美联储重回加息轨道，全球主要央行的货币政策也随之转向。 这一年，全球市场经历了多轮预期反转：黄金从历史高位大幅回撤，美元意外走强，美债收益率重新突破5%，日本财",
-   "comment": "",
-   "score": 69
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
@@ -39,6 +28,17 @@
    "summary": "arXiv:2612.46034v1 Announce Type: cross Abstract: AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects their accuracy and efficiency has not been measured. In this work, we conduct a controlled study of different data storage formats for DNA methylation data, a domain which requires structured retrieval. We introduce MethylGraph, a multilayer heterogeneous knowledge graph with over 131,000 entities and 766,000 edges covering DNA methylation concepts and literature. Holding the facts fixed, we give the same agent MethylGraph or one of four other storage formats and compare accuracy and token use on MethylForms, a benchmark of 701 questions derived from existing DNA methylation databases. On ordinary questions, MethylGraph with gpt-5.6-luna as the model was as accurate as SQL (97.7% against 98.3%, 95% CI for the difference -1.7 to 0.5) and used 32% fewer tokens. On long-path questions spanning many relation types, MethylGraph was more accurate than SQL by 52.3% (100% against 47.7%, 95% CI 42.4 to 62.1) and used 83% fewer tokens, showing that graph traversal outperforms SQL on these questions. The open-weight Qwen3.8-27B was also more accurate with MethylGraph on these questions. We will release MethylForms and supporting code.",
    "comment": "",
    "score": 68
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美军突袭委内瑞拉、中东战火冲击全球能源市场、美联储重启加息……一文盘点2026年全球十大宏观事件",
+   "link": "https://wallstreetcn.com/articles/3789214",
+   "time": "2026-12-30 19:56",
+   "published_at": "2026-12-30T11:56:22+00:00",
+   "summary": "2026年，全球宏观经济在地缘冲突、政策转向与财政压力的多重冲击下经历剧烈震荡。特朗普政府以军事行动和贸易政策重新塑造美国对外战略，中东战火引发全球能源供应危机，霍尔木兹海峡受阻推动油价飙升；与此同时，美国经济展现出超预期韧性，通胀反弹迫使美联储重回加息轨道，全球主要央行的货币政策也随之转向。 这一年，全球市场经历了多轮预期反转：黄金从历史高位大幅回撤，美元意外走强，美债收益率重新突破5%，日本财",
+   "comment": "",
+   "score": 65
   },
   {
    "group": "学术",
@@ -61,17 +61,6 @@
    "summary": "arXiv:2612.46232v1 Announce Type: new Abstract: Blockchain systems provide tamper-evident data management, and their historical data are queried repeatedly for verification, analytics, provenance tracking, and compliance auditing. Every such query leaves a trace, so the accesses to each shard constitute a time series. Existing blockchain query schemes optimize the evaluation of a query that has already arrived, whereas storage-oriented schemes place data by static rules or by retrospective access counters. Neither anticipates where the next window of queries will land, so both react slowly to periodic demand, bursty traffic, and hotspot migration. To this end, we propose \\textsc{TS-HotIndex}, a time-series-aware predictive query indexing framework for blockchain data retrieval. \\textsc{TS-HotIndex} summarizes shard-level access logs into five interpretable temporal factors, predicts next-window shard hotness from them, and materializes that prediction as a two-level index binding each predicted hot shard to its storage location and its verification reference. A query probes the temporal hot bucket first and falls back to a complete shard directory otherwise, so prediction accelerates localization before data reconstruction while Merkle-style commitments keep every accepted answer auditable. Prediction is thus an optimization and never a correctness dependency. Experiments offer evidence that \\textsc{TS-HotIndex} lowers query latency by 18.2\\% and raises throughput by 22.3\\% over a static authenticated index, and lowers latency by 21.1\\% under hotspot migration, while shipping a 412-byte proof against the static index's 448 bytes.",
    "comment": "",
    "score": 62
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "纯电反超这一年，合资借混动杀回牌桌｜「降频」2026年终特辑",
-   "link": "https://wallstreetcn.com/articles/3789242",
-   "time": "2026-12-30 20:46",
-   "published_at": "2026-12-30T12:46:13+00:00",
-   "summary": "过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.3%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂奔的新势力座次碎裂，车企间的合纵连横带上了求生的紧迫；安全强标",
-   "comment": "",
-   "score": 54
   },
   {
    "group": "快讯",
@@ -118,6 +107,17 @@
    "score": 51
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "纯电反超这一年，合资借混动杀回牌桌｜「降频」2026年终特辑",
+   "link": "https://wallstreetcn.com/articles/3789242",
+   "time": "2026-12-30 20:46",
+   "published_at": "2026-12-30T12:46:13+00:00",
+   "summary": "过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.3%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂奔的新势力座次碎裂，车企间的合纵连横带上了求生的紧迫；安全强标",
+   "comment": "",
+   "score": 50
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
@@ -140,17 +140,6 @@
    "score": 47
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
-   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-the-asset-allocation-playbook-for-2027/",
-   "time": "2026-12-28 21:00",
-   "published_at": "2026-12-28T13:00:42+00:00",
-   "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
-   "comment": "",
-   "score": 45
-  },
-  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
@@ -158,6 +147,17 @@
    "time": "2026-12-30 18:52",
    "published_at": "2026-12-30T10:52:41+00:00",
    "summary": "2026年，中国商业世界诞生了一个又一个打破纪录的时刻。 一家成立不到十年的存储芯片企业，上市首日便超越工商银行登顶A股，随后市值突破4万亿元；一家凭借春晚表演走红的人形机器人公司，在登陆科创板当天获得超过4400亿元的市场定价；中国汽车出口历史性突破1000万辆，创新药海外授权潜在交易规模则突破1800亿美元。 这一年，曾经出现在科幻电影里的场景，也在加速成为现实。国产火箭在40天内先后完成海上",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
+   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-the-asset-allocation-playbook-for-2027/",
+   "time": "2026-12-28 21:00",
+   "published_at": "2026-12-28T13:00:42+00:00",
+   "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
    "comment": "",
    "score": 44
   },
@@ -252,13 +252,24 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: We’re Cooked",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-were-cooked/",
+   "time": "2026-12-30 21:00",
+   "published_at": "2026-12-30T13:00:37+00:00",
+   "summary": "On today’s show we discuss the never-ending wave of consumer spending, why businesses keep raising prices, why an average year in the stock market isn’t normal, the anti-bubble in growth stocks, rich ",
+   "comment": "",
+   "score": 24
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
    "title": "An Average Year in the Stock Market?",
    "link": "https://awealthofcommonsense.com/2026/12/an-average-year-in-the-stock-market/",
    "time": "2026-12-30 12:38",
    "published_at": "2026-12-30T04:38:38+00:00",
    "summary": "2026 looks like an average year for the stock market. The post An Average Year in the Stock Market? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
-   "score": 24
+   "score": 23
   },
   {
    "group": "AI与数据",
@@ -303,17 +314,6 @@
    "summary": "Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses",
    "comment": "",
    "score": 16
-  },
-  {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Some Holiday Takes",
-   "link": "https://awealthofcommonsense.com/2026/12/some-holiday-takes/",
-   "time": "2026-12-28 11:46",
-   "published_at": "2026-12-28T03:46:23+00:00",
-   "summary": "Some takes about bars around the holidays, how kids change Christmas for the better, Home Alone and more. The post Some Holiday Takes appeared first on A Wealth of Common Sense. ...",
-   "comment": "",
-   "score": 14
   },
   {
    "group": "财经深度",
