@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-30 08:32",
+ "generated_at": "2026-12-30 09:15",
  "raw_total": 290,
  "source_status": {
   "华尔街见闻": "ok",
@@ -129,17 +129,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "京东布局六大全球运营中心，加码物理AI",
-   "link": "https://wallstreetcn.com/articles/3789133",
-   "time": "2026-12-29 18:24",
-   "published_at": "2026-12-29T10:24:18+00:00",
-   "summary": "京东正加快建设智能设备的运营管理体系。 12月29日，京东集团在江苏宿迁披露六大全球中心建设进展。其中，智能体全球运控中心已投入运行，机器人、无人机和无人车三大全球运控中心同步启用，与此前已运行的全球客服中心和全球培训中心共同构成京东的全球运营服务体系。 京东集团CEO许冉表示，未来五年，京东计划布局80余个机器人产业基地，采购300万台机器人、100万台无人车及10万架无人机，采集超过1000万",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
@@ -181,18 +170,7 @@
    "published_at": "2026-12-29T23:07:14+00:00",
    "summary": "华见早安之声 市场概述 美国对古巴的军事打击引发联合国安理会紧急讨论， 美元指数走强，黄金、白银与原油同步回落 ； 财政与通胀担忧叠加7年期美债拍卖需求疲弱，推高美债收益率，芯片股和科技股承压拖累纳指领跌 ，欧洲股市小幅收高、STOXX 600连涨八日，亚太股市则在网络安全与半导体板块带动下普遍上涨。 美股 ：道指跌0.05%报50455.94点，标普500跌0.34%报7393.40点，纳指跌0",
    "comment": "",
-   "score": 42
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "440亿美元七年期美债拍卖需求疲弱，尾差创三年最大，投标倍数降至五年最低",
-   "link": "https://wallstreetcn.com/articles/3789170",
-   "time": "2026-12-30 06:17",
-   "published_at": "2026-12-29T22:17:18+00:00",
-   "summary": "美国财政部2026年最后一场附息国债标售遭遇明显遇冷。 美东时间2026年12月29日下午1点过后， 美国财政部完成了440亿美元7年期国债标售，得标利率逼近5%关口，尾部利差创下三年来最高水平，投标倍数跌至五年低点。 衡量海外需求的关键指标大幅下滑至2021年2月以来最低水平，导致一级交易商被迫承接了三年来最高比例的发行份额。 此次标售为本就表现低迷的2026年美国债市画上句号，市场对2027年",
-   "comment": "",
-   "score": 39
+   "score": 37
   },
   {
    "group": "学术",
@@ -204,6 +182,28 @@
    "summary": "arXiv:2612.41589v1 Announce Type: new Abstract: Large language models (LLMs) encode information about the correctness of code in their hidden states, and this information can be read out along a linear direction. The existing reading method extracts such a direction at every layer and keeps the single layer that performs best on a small set of labeled validation tasks. Because labeled programs are costly, this choice is made from a few dozen tasks, so the selected layer and the resulting reading change with the tasks that happen to be labeled, and the reading gives no indication of this uncertainty. We propose Bayesian Linear Artificial Tomography (BayesLAT), which fits a Bayesian model to the scores of every layer and combines the layers by Bayesian model averaging, yielding a probability distribution over the candidate implementations of a task. We evaluate BayesLAT on HumanEval and BigCodeBench with Qwen2.5-Coder-7B-Instruct and Llama-3.2-3B-Instruct. BayesLAT identifies the correct implementation more often than existing methods in every setting and assigns a higher probability to it. It is also more stable across labeled sets, with the largest advantage when labeled tasks are scarce, and both the evidence-based choice of layers and the averaging over layers contribute to this gain. Ranking tasks by the confidence of BayesLAT leaves fewer errors among the most confident tasks. Accounting for the uncertainty in how the internal representation is read thus makes the correctness signal of an LLM more reliable to read from few labels, which is a prerequisite for using this signal in code assessment tools.",
    "comment": "",
    "score": 37
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "440亿美元七年期美债拍卖需求疲弱，尾差创三年最大，投标倍数降至五年最低",
+   "link": "https://wallstreetcn.com/articles/3789170",
+   "time": "2026-12-30 06:17",
+   "published_at": "2026-12-29T22:17:18+00:00",
+   "summary": "美国财政部2026年最后一场附息国债标售遭遇明显遇冷。 美东时间2026年12月29日下午1点过后， 美国财政部完成了440亿美元7年期国债标售，得标利率逼近5%关口，尾部利差创下三年来最高水平，投标倍数跌至五年低点。 衡量海外需求的关键指标大幅下滑至2021年2月以来最低水平，导致一级交易商被迫承接了三年来最高比例的发行份额。 此次标售为本就表现低迷的2026年美国债市画上句号，市场对2027年",
+   "comment": "",
+   "score": 34
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "英伟达AI霸权松动：谷歌预计明年芯片产量追平，客户转向谷歌和AMD，黄仁勋麻烦继续",
+   "link": "https://wallstreetcn.com/articles/3789165",
+   "time": "2026-12-30 03:04",
+   "published_at": "2026-12-29T19:04:47+00:00",
+   "summary": "黄仁勋突然辞职又重返英伟达CEO岗位一个月后，这家AI芯片巨头正面临来自自身最大客户的日益激烈的竞争，而黄仁勋本人在华盛顿的政治麻烦仍在持续。 据路透社12月29日报道，两名知情人士透露， 谷歌预计，2027年其在台积电等芯片代工厂的AI芯片产量将与英伟达大致持平。 作为英伟达的大客户之一，谷歌正加速向自有数据中心以外的客户销售自研AI芯片。 另一名知情人士透露， 英伟达的另一大客户Meta近期已",
+   "comment": "",
+   "score": 34
   },
   {
    "group": "AI与数据",
