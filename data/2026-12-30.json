@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-30 16:18",
+ "generated_at": "2026-12-30 17:14",
  "raw_total": 275,
  "source_status": {
   "华尔街见闻": "ok",
@@ -30,17 +30,6 @@
    "score": 68
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI前景疑虑加深，三星电子四季度股价跌34%，创2000年来最差季度",
-   "link": "https://wallstreetcn.com/articles/3789215",
-   "time": "2026-12-30 16:07",
-   "published_at": "2026-12-30T08:07:06+00:00",
-   "summary": "曾经最炙手可热的AI狂欢大赢家，在岁末成了抛售潮中最惨烈的重灾区。 周三（12月30日）韩国股市迎来2026年最后一个交易日，三星电子收跌2.8%，整个四季度累计暴跌34%， 创下2000年以来、即26年来的最差单季表现。 同业巨头SK海力士当日收跌2.9%，录得2008年以来最大季度跌幅。受两大存储芯片巨头拖累，韩国综合股价指数（Kospi）四季度大跌24%，同样创下26年最差单季纪录，在全球主",
-   "comment": "",
-   "score": 64
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
@@ -50,6 +39,17 @@
    "summary": "arXiv:2612.45476v1 Announce Type: new Abstract: AI agents are becoming a new kind of database user. They build and operate enterprise applications whose business data is as large as any, and they keep state of their own: they explore and back out, keep append-only records of what they did, run everywhere from a browser tab to a cloud fleet, and know the database interfaces in their training data. Zeta is a family of databases, written from scratch in Rust, built on one decision: transaction state lives in the log and in memory, never in the stored data, and the stores that serve reads, from the row store and its indexes to a columnar store for analytics, a change stream and branches of the whole database, are consumers of that log. This report describes the architecture that follows from the decision and how it serves two goals. For agents, versioned data gives branches that copy no data, a view of the past for as long as it is kept, and undo at the grain of a statement, a savepoint or a branch, behind PostgreSQL and MySQL interfaces, with agent memory (Zengram) and an agent-facing query language (Pipette) in layers above an engine that stays compatible. For scale, a commit on one shard is one append, no reader looks up another transaction's status on another node, nothing is left to clean up after commit, and isolating analytics from transactions becomes a choice of where a log consumer runs. We ground the agent requirements in a survey of production agent systems, compare where transaction state lives in Zeta and in Spanner, CockroachDB, YugabyteDB and TiDB, and say what the TLA+ models of its commit protocol have found. Each part is marked as built, designed or planned: this is a report on work in progress, and performance is left for later ones.",
    "comment": "",
    "score": 64
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "沪指震荡上涨0.6%，中字头全天走强，宁德时代市值重回万亿，AI硬件仍陷调整，恒指涨近1%，AI大模型股大跌",
+   "link": "https://wallstreetcn.com/articles/3789187",
+   "time": "2026-12-30 16:27",
+   "published_at": "2026-12-30T08:27:14+00:00",
+   "summary": "创业板权重股宁德时代再涨超4%。按证监会算法，公司总市值重回万亿大关。新能源电池产业链全天走高。消息面，12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，其中提出，支持个人消费者报废个人名下乘用车、皮卡车，并购置新能源车。 中字头个股全天走强，此前，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股",
+   "comment": "",
+   "score": 62
   },
   {
    "group": "学术",
@@ -65,13 +65,35 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "AI前景疑虑加深，三星电子四季度股价跌34%，创2000年来最差季度",
+   "link": "https://wallstreetcn.com/articles/3789215",
+   "time": "2026-12-30 16:07",
+   "published_at": "2026-12-30T08:07:06+00:00",
+   "summary": "曾经最炙手可热的AI狂欢大赢家，在岁末成了抛售潮中最惨烈的重灾区。 周三（12月30日）韩国股市迎来2026年最后一个交易日，三星电子收跌2.8%，整个四季度累计暴跌34%， 创下2000年以来、即26年来的最差单季表现。 同业巨头SK海力士当日收跌2.9%，录得2008年以来最大季度跌幅。受两大存储芯片巨头拖累，韩国综合股价指数（Kospi）四季度大跌24%，同样创下26年最差单季纪录，在全球主",
+   "comment": "",
+   "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "日韩股市2026年收官！日经225指数、韩国KOSPI指数全年均涨超20%，日元午后拉升",
    "link": "https://wallstreetcn.com/articles/3789207",
    "time": "2026-12-30 14:43",
    "published_at": "2026-12-30T06:43:09+00:00",
    "summary": "全球市场在2026年收官之际迎来买盘回流，但AI监管、芯片出口限制和美联储加息预期，正让2027年的投资前景更趋复杂。 周三是今年倒数第二个交易日，亚太股市和美股股指期货走高。2026年日经225指数全年收涨21%，涨幅超万点；韩国KOSPI指数全年收涨近23%。个股方面，三星电子股价全年收涨逾46%，SK海力士收涨逾72%。 日元是汇市焦点。日元午后突然走强，盘中一度上涨0.4%，至1美元兑16",
    "comment": "",
-   "score": 58
+   "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "实测腾讯小元：接入全量微信小程序后，能帮用户办多少事？",
+   "link": "https://wallstreetcn.com/articles/3789220",
+   "time": "2026-12-30 16:39",
+   "published_at": "2026-12-30T08:39:33+00:00",
+   "summary": "12月29日，腾讯旗下个人AI助手小元陆续登陆小米、华为、vivo等安卓应用商店。 随着小元的上线，腾讯也加入了由Muse、小豆等产品参与的Personal Agent（个人智能体）争夺战。 据腾讯介绍，小元拥有自己的电脑和电话号码，可以上网、处理文件，甚至替用户拨打电话。同时，小元与元宝实现了记忆互通，用户使用元宝账号登录后，此前在元宝积累的个人偏好等信息也可以延续至小元。 更值得关注的是，小元",
+   "comment": "",
+   "score": 53
   },
   {
    "group": "学术",
@@ -107,17 +129,6 @@
    "score": 47
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "字节加码世界模型，从视频生成走向机器人训练",
-   "link": "https://wallstreetcn.com/articles/3789202",
-   "time": "2026-12-30 13:55",
-   "published_at": "2026-12-30T05:55:59+00:00",
-   "summary": "继AI视频生成之后，字节跳动正将其在多模态大模型领域的技术积累，进一步延伸至具身智能。 12月29日，字节跳动Seed团队正式发布世界模型SeedWorld，支持用户控制虚拟场景中的空间布局、物体运动及事件逻辑，并披露了该模型在机器人训练领域的实验进展。目前，SeedWorld 1.0 Preview已面向受邀企业合作伙伴开放，后续将逐步扩大开放范围。 此前的12月16日，字节跳动已在火山引擎原动",
-   "comment": "",
-   "score": 45
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
@@ -127,6 +138,17 @@
    "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
    "comment": "",
    "score": 45
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "字节加码世界模型，从视频生成走向机器人训练",
+   "link": "https://wallstreetcn.com/articles/3789202",
+   "time": "2026-12-30 13:55",
+   "published_at": "2026-12-30T05:55:59+00:00",
+   "summary": "继AI视频生成之后，字节跳动正将其在多模态大模型领域的技术积累，进一步延伸至具身智能。 12月29日，字节跳动Seed团队正式发布世界模型SeedWorld，支持用户控制虚拟场景中的空间布局、物体运动及事件逻辑，并披露了该模型在机器人训练领域的实验进展。目前，SeedWorld 1.0 Preview已面向受邀企业合作伙伴开放，后续将逐步扩大开放范围。 此前的12月16日，字节跳动已在火山引擎原动",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "学术",
@@ -149,17 +171,6 @@
    "summary": "arXiv:2612.45743v1 Announce Type: new Abstract: Operator learning has experienced a shift toward attention-based architectures. This trend has more recently extended to physics-informed operator learning, where stacked multi-head cross-attention blocks add considerable computational cost relative to the foundational PI-DeepONet. We ask whether this complexity is necessary. Starting from the DeepONet branch-trunk decomposition, we replace the bilinear readout with a single softmax-weighted readout in which the trunk emits a query vector and the branch emits a set of key-value pairs - a structure we show admits universal approximation via reduction to a simplex-bilinear form. The resulting architecture, KerONet, uses no iterated attention, layer normalization, or explicit learnable projection matrices. Under a unified hyperparameter optimization protocol, we evaluate KerONet alongside transformer architectures (PIT, PINTO) and PI-DeepONet on five canonical PDEs in one and two spatial dimensions, whose solutions range from globally smooth to sharply localized. Across all five problems and every evaluated parameter budget, KerONet matches or exceeds the accuracy of PIT and PINTO while training $1.8$-$7.4\\times$ faster and showing $2$-$91\\times$ lower seed-to-seed standard deviation. Against PI-DeepONet, KerONet shows substantial gains where input-dependent localized features dominate ($2.0$-$12.3\\times$ lower mean error), while exhibiting comparable accuracy on smoother operators - a balance the transformer architectures do not achieve. Our findings indicate that a single softmax readout realizes the benefits of query-dependent feature mixing in physics-informed operator learning without iterated cross-attention, at a fraction of its cost.",
    "comment": "",
    "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "达利欧年末发声：人类造出了一个可能取代自己的“新物种”",
-   "link": "https://wallstreetcn.com/articles/3789210",
-   "time": "2026-12-30 15:32",
-   "published_at": "2026-12-30T07:32:30+00:00",
-   "summary": "桥水基金创始人达利欧（Ray Dalio）对AI的忧虑正在加深。 他认为，人类可能已经造出一个比自己更聪明、更强大的“新物种”，而能否驾驭这股力量，最终取决于人性。 达利欧周一在Substack发布年终长文。他写道： “在我看来，AI拥有自己的思想，因此人类实质上发明了一个很可能比人类更聪明、更强大的新物种。我想知道人类的命运将会如何。” 这番表态发布之际，AI智能体的自主性正受到更多质疑。就在上",
-   "comment": "",
-   "score": 42
   },
   {
    "group": "学术",
@@ -186,24 +197,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美元兑日元突发跳水！是日本央行“突袭”还是年末平仓潮？",
-   "link": "https://wallstreetcn.com/articles/3789198",
-   "time": "2026-12-30 13:18",
-   "published_at": "2026-12-30T05:18:02+00:00",
-   "summary": "美元兑日元年末突然下挫，市场猜测日本当局进行了汇率问询，但交易员年末清仓是可能性更高的解释，日元能否持续走强仍待验证。 美元兑日元直线走低，日内跌约0.4%，现报162.29。据彭博的Mark Cranfield分析， 在市场猜测日本当局询价之际，这轮下跌更可能源于外汇交易员了结头寸，对许多人而言，这可能是2026年的最后一个交易时段。 即使官方确实采取了行动，日本官员也可能要在很久之后才会确认。",
+   "title": "达利欧年末发声：人类造出了一个可能取代自己的“新物种”",
+   "link": "https://wallstreetcn.com/articles/3789210",
+   "time": "2026-12-30 15:32",
+   "published_at": "2026-12-30T07:32:30+00:00",
+   "summary": "桥水基金创始人达利欧（Ray Dalio）对AI的忧虑正在加深。 他认为，人类可能已经造出一个比自己更聪明、更强大的“新物种”，而能否驾驭这股力量，最终取决于人性。 达利欧周一在Substack发布年终长文。他写道： “在我看来，AI拥有自己的思想，因此人类实质上发明了一个很可能比人类更聪明、更强大的新物种。我想知道人类的命运将会如何。” 这番表态发布之际，AI智能体的自主性正受到更多质疑。就在上",
    "comment": "",
-   "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "2026营收破万亿！华为2027年战略定调：聚焦AI算力基建，突破供应瓶颈（附全文）",
-   "link": "https://wallstreetcn.com/articles/3789189",
-   "time": "2026-12-30 10:51",
-   "published_at": "2026-12-30T02:51:21+00:00",
-   "summary": "华为预计2026年收入超1万亿元创新高，2027年押注AI算力基础设施。 12月30日，轮值董事长徐直军在2027年新年致辞中表示，公司2026年销售收入预计超过1万亿元人民币，创历史新高。 他称算力基础设施是“确定性的大机会”，2027年是迈向发展的关键一年。 公司计划把有限资源投向AI工厂竞争力、供应瓶颈和算力基础设施建设。徐直军同时明确，业务上“该投入的投足，该收缩的收缩，该关闭的关闭”。 ",
-   "comment": "",
-   "score": 34
+   "score": 37
   },
   {
    "group": "AI与数据",
