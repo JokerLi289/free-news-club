@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-30 19:12",
+ "generated_at": "2026-12-30 20:19",
  "raw_total": 275,
  "source_status": {
   "华尔街见闻": "ok",
@@ -18,6 +18,17 @@
   "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美军突袭委内瑞拉、中东战火冲击全球能源市场、美联储重启加息……一文盘点2026年全球十大宏观事件",
+   "link": "https://wallstreetcn.com/articles/3789214",
+   "time": "2026-12-30 19:56",
+   "published_at": "2026-12-30T11:56:22+00:00",
+   "summary": "2026年，全球宏观经济在地缘冲突、政策转向与财政压力的多重冲击下经历剧烈震荡。特朗普政府以军事行动和贸易政策重新塑造美国对外战略，中东战火引发全球能源供应危机，霍尔木兹海峡受阻推动油价飙升；与此同时，美国经济展现出超预期韧性，通胀反弹迫使美联储重回加息轨道，全球主要央行的货币政策也随之转向。 这一年，全球市场经历了多轮预期反转：黄金从历史高位大幅回撤，美元意外走强，美债收益率重新突破5%，日本财",
+   "comment": "",
+   "score": 73
+  },
   {
    "group": "学术",
    "source": "arXiv cs.DB",
@@ -41,17 +52,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储纪要公布前夕，美股期指走高，美债持稳，日元拉升，金涨油跌",
-   "link": "https://wallstreetcn.com/articles/3789207",
-   "time": "2026-12-30 17:21",
-   "published_at": "2026-12-30T09:21:10+00:00",
-   "summary": "全球市场在2026年收官之际迎来买盘回流，但AI监管、芯片出口限制和美联储加息预期，正让2027年的投资前景更趋复杂。 周三是今年倒数第二个交易日，美股股指期货走高，亚太股市上涨。2026年日经225指数全年收涨21%，涨幅超万点；韩国KOSPI指数全年收涨近23%。个股方面，三星电子股价全年收涨逾46%，SK海力士收涨逾72%。 日元是汇市焦点。日元午后突然走强，盘中一度上涨0.4%，至1美元兑",
-   "comment": "",
-   "score": 62
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval",
@@ -65,13 +65,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "美联储纪要公布前夕，美股期指走高，美债持稳，日元拉升，金涨油跌",
+   "link": "https://wallstreetcn.com/articles/3789207",
+   "time": "2026-12-30 17:21",
+   "published_at": "2026-12-30T09:21:10+00:00",
+   "summary": "全球市场在2026年收官之际迎来买盘回流，但AI监管、芯片出口限制和美联储加息预期，正让2027年的投资前景更趋复杂。 周三是今年倒数第二个交易日，美股股指期货走高，亚太股市上涨。2026年日经225指数全年收涨21%，涨幅超万点；韩国KOSPI指数全年收涨近23%。个股方面，三星电子股价全年收涨逾46%，SK海力士收涨逾72%。 日元是汇市焦点。日元午后突然走强，盘中一度上涨0.4%，至1美元兑",
+   "comment": "",
+   "score": 55
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "沪指震荡上涨0.6%，中字头全天走强，宁德时代市值重回万亿，AI硬件仍陷调整，恒指涨近1%，AI大模型股大跌",
    "link": "https://wallstreetcn.com/articles/3789187",
    "time": "2026-12-30 16:27",
    "published_at": "2026-12-30T08:27:14+00:00",
    "summary": "创业板权重股宁德时代再涨超4%。按证监会算法，公司总市值重回万亿大关。新能源电池产业链全天走高。消息面，12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》，其中提出，支持个人消费者报废个人名下乘用车、皮卡车，并购置新能源车。 中字头个股全天走强，此前，国务院国资委将指导中央企业进一步深化落实《关于支持中央企业控股上市公司股票回购增持的意见》，将股",
    "comment": "",
-   "score": 59
+   "score": 54
   },
   {
    "group": "快讯",
@@ -82,18 +93,7 @@
    "published_at": "2026-12-30T08:07:06+00:00",
    "summary": "曾经最炙手可热的AI狂欢大赢家，在岁末成了抛售潮中最惨烈的重灾区。 周三（12月30日）韩国股市迎来2026年最后一个交易日，三星电子收跌2.8%，整个四季度累计暴跌34%， 创下2000年以来、即26年来的最差单季表现。 同业巨头SK海力士当日收跌2.9%，录得2008年以来最大季度跌幅。受两大存储芯片巨头拖累，韩国综合股价指数（Kospi）四季度大跌24%，同样创下26年最差单季纪录，在全球主",
    "comment": "",
-   "score": 57
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
-   "link": "https://wallstreetcn.com/articles/3789145",
-   "time": "2026-12-30 18:52",
-   "published_at": "2026-12-30T10:52:41+00:00",
-   "summary": "2026年，中国商业世界诞生了一个又一个打破纪录的时刻。 一家成立不到十年的存储芯片企业，上市首日便超越工商银行登顶A股，随后市值突破4万亿元；一家凭借春晚表演走红的人形机器人公司，在登陆科创板当天获得超过4400亿元的市场定价；中国汽车出口历史性突破1000万辆，创新药海外授权潜在交易规模则突破1800亿美元。 这一年，曾经出现在科幻电影里的场景，也在加速成为现实。国产火箭在40天内先后完成海上",
-   "comment": "",
-   "score": 53
+   "score": 54
   },
   {
    "group": "学术",
@@ -107,17 +107,6 @@
    "score": 51
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "实测腾讯小元：接入全量微信小程序后，能帮用户办多少事？",
-   "link": "https://wallstreetcn.com/articles/3789220",
-   "time": "2026-12-30 16:39",
-   "published_at": "2026-12-30T08:39:33+00:00",
-   "summary": "12月29日，腾讯旗下个人AI助手小元陆续登陆小米、华为、vivo等安卓应用商店。 随着小元的上线，腾讯也加入了由Muse、小豆等产品参与的Personal Agent（个人智能体）争夺战。 据腾讯介绍，小元拥有自己的电脑和电话号码，可以上网、处理文件，甚至替用户拨打电话。同时，小元与元宝实现了记忆互通，用户使用元宝账号登录后，此前在元宝积累的个人偏好等信息也可以延续至小元。 更值得关注的是，小元",
-   "comment": "",
-   "score": 50
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
@@ -127,6 +116,17 @@
    "summary": "arXiv:2612.45481v1 Announce Type: new Abstract: Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throughput. Existing graph diffusion models confront a trilemma across dense $O(n^2)$ matrix noising on an $n$-vertex graph, relational transformers consuming heavy floating-point operations (FLOPs), and spectral models on unbounded adjacency spectra or the curved orthogonal group $O(n)$. We introduce Efficient Spectral Graph Diffusion (ESGD), decoupling offline orthonormal eigenvector frames $U \\in O(n)$ of the shifted symmetric normalized Laplacian (SNL), a traceless operator $S$ centered by subtracting the identity from the standard SNL, from $O(n)$ diffusion over vertex features and bounded eigenvalues. Coupling score networks solely via $S_t = U \\mathrm{diag}(\\Lambda_t) U^\\top$ at diffusion time $t$ cancels eigenvector sign and multiplicity ambiguity, while degree normalization confines clean spectra $\\Lambda_0$ to a compact $O(1)$ interval aligned with a unit Gaussian prior. We prove vertex permutation invariance, establish degree-independent spectral signal-to-noise ratio (SNR) and score Jacobian bounds, and solve the coupled degree inverse problem in closed form, predicting an exact covalent bond boundary ($\\Delta_{\\max}^{-1} = 0.25$) verified by a molecular phase transition. Across eleven generic and molecular benchmarks, ESGD achieves high topological and chemical fidelity at millisecond latency and end-to-end FLOPs near direct generators, while Grassmannian subspace audits, $O(n)$ Lie algebra perturbations, and iterative retraining reveal unseen eigenspace generalization, zero-shot novelty, and intrinsic planar stabilization.",
    "comment": "",
    "score": 49
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "4万亿存储巨头诞生、宇树上市、AI请客喝奶茶、脑机接口走进现实……2026中国十大商业事件全盘点",
+   "link": "https://wallstreetcn.com/articles/3789145",
+   "time": "2026-12-30 18:52",
+   "published_at": "2026-12-30T10:52:41+00:00",
+   "summary": "2026年，中国商业世界诞生了一个又一个打破纪录的时刻。 一家成立不到十年的存储芯片企业，上市首日便超越工商银行登顶A股，随后市值突破4万亿元；一家凭借春晚表演走红的人形机器人公司，在登陆科创板当天获得超过4400亿元的市场定价；中国汽车出口历史性突破1000万辆，创新药海外授权潜在交易规模则突破1800亿美元。 这一年，曾经出现在科幻电影里的场景，也在加速成为现实。国产火箭在40天内先后完成海上",
+   "comment": "",
+   "score": 47
   },
   {
    "group": "学术",
@@ -140,6 +140,17 @@
    "score": 47
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "告别“独狼”：2027，车圈迎来“新诸侯”",
+   "link": "https://wallstreetcn.com/articles/3789225",
+   "time": "2026-12-30 18:00",
+   "published_at": "2026-12-30T10:00:32+00:00",
+   "summary": "卷首语：过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。 可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.1%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂奔的新势力座次碎裂，车企间的合纵连横带上了求生的紧迫",
+   "comment": "",
+   "score": 46
+  },
+  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
@@ -149,17 +160,6 @@
    "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
    "comment": "",
    "score": 45
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "字节加码世界模型，从视频生成走向机器人训练",
-   "link": "https://wallstreetcn.com/articles/3789202",
-   "time": "2026-12-30 13:55",
-   "published_at": "2026-12-30T05:55:59+00:00",
-   "summary": "继AI视频生成之后，字节跳动正将其在多模态大模型领域的技术积累，进一步延伸至具身智能。 12月29日，字节跳动Seed团队正式发布世界模型SeedWorld，支持用户控制虚拟场景中的空间布局、物体运动及事件逻辑，并披露了该模型在机器人训练领域的实验进展。目前，SeedWorld 1.0 Preview已面向受邀企业合作伙伴开放，后续将逐步扩大开放范围。 此前的12月16日，字节跳动已在火山引擎原动",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "学术",
