@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-30 07:12",
+ "generated_at": "2026-12-30 08:32",
  "raw_total": 290,
  "source_status": {
   "华尔街见闻": "ok",
@@ -74,17 +74,6 @@
    "score": 64
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月30日",
-   "link": "https://wallstreetcn.com/articles/3789171",
-   "time": "2026-12-30 07:07",
-   "published_at": "2026-12-29T23:07:14+00:00",
-   "summary": "华见早安之声 市场概述 美国对古巴的军事打击引发联合国安理会紧急讨论，美元指数走强，黄金、白银与原油同步回落；市场对美联储进一步加息的担忧推高美债收益率，芯片股和科技股承压拖累纳指领跌，欧洲股市在能源与防御板块支撑下小幅收高，亚太股市则在网络安全与半导体板块带动下普遍上涨。 美股 ：道指跌0.05%报50455.94点，标普500跌0.34%报7393.40点，纳指跌0.62%报24936.33点",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "SourceKV: Efficient KV Retrieval for Long-Context LLM Inference via Head-Level Index Sharing",
@@ -151,17 +140,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "方源拟控股M Stand，PE重新押注一杯30元的咖啡",
-   "link": "https://wallstreetcn.com/articles/3789128",
-   "time": "2026-12-29 17:03",
-   "published_at": "2026-12-29T09:03:26+00:00",
-   "summary": "继星巴克中国、蓝瓶咖啡之后，又一家颇具规模的咖啡连锁品牌即将迎来新的控股股东。 12月29日，据36氪报道，方源资本拟收购精品咖啡品牌M Stand约60%的股权，交易对应估值约25亿元，易凯资本担任独家财务顾问。 报道称，M Stand目前已拥有730余家门店，2026年营收约20亿元，净利润接近2亿元。 五年前，仅拥有约60家门店的M Stand，B轮融资后的估值便达到40亿元。如今，其门店规",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Training Deep Networks as Teams of Reinforcement Learning Agents",
@@ -193,6 +171,28 @@
    "summary": "arXiv:2612.41682v1 Announce Type: new Abstract: When a human age classifier is adapted to another species, which human predictions should it retain? Restricting Geneformer to shared genes reduced human balanced accuracy from 90.70% to 53.37% before adaptation. We study weight-space programming in scGPT and Geneformer under simultaneous constraints on the native and shared human gene panels. Inspired by Plato's Key, we align paired representations of the same human cells and fold the resulting maps into model weights. We evaluate supervised edits by withholding whole animals or collection groups, using 58,236 cells and nuclei from 26 units across fly, mouse and worm. At the prespecified limit of 1.8 percentage points of loss on each human panel, aligning two age directions changed balanced accuracy by $+0.004$ to $+0.031$ points in scGPT and $-0.613$ to $-0.124$ points in Geneformer relative to centering and scaling. At zero permitted loss, Geneformer gained 1.149 to 11.845 points. A post hoc decomposition attributes most of these gains to folds where only age alignment produced an eligible edit. In a separate scGPT analysis, a human-anchored readout trailed ridge by less than two points overall yet lost recall in all nine middle-aged groups. These internal comparisons show why reporting edit eligibility and stage-specific errors changes the interpretation of an accuracy trade-off.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月30日",
+   "link": "https://wallstreetcn.com/articles/3789171",
+   "time": "2026-12-30 07:07",
+   "published_at": "2026-12-29T23:07:14+00:00",
+   "summary": "华见早安之声 市场概述 美国对古巴的军事打击引发联合国安理会紧急讨论， 美元指数走强，黄金、白银与原油同步回落 ； 财政与通胀担忧叠加7年期美债拍卖需求疲弱，推高美债收益率，芯片股和科技股承压拖累纳指领跌 ，欧洲股市小幅收高、STOXX 600连涨八日，亚太股市则在网络安全与半导体板块带动下普遍上涨。 美股 ：道指跌0.05%报50455.94点，标普500跌0.34%报7393.40点，纳指跌0",
+   "comment": "",
+   "score": 42
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "440亿美元七年期美债拍卖需求疲弱，尾差创三年最大，投标倍数降至五年最低",
+   "link": "https://wallstreetcn.com/articles/3789170",
+   "time": "2026-12-30 06:17",
+   "published_at": "2026-12-29T22:17:18+00:00",
+   "summary": "美国财政部2026年最后一场附息国债标售遭遇明显遇冷。 美东时间2026年12月29日下午1点过后， 美国财政部完成了440亿美元7年期国债标售，得标利率逼近5%关口，尾部利差创下三年来最高水平，投标倍数跌至五年低点。 衡量海外需求的关键指标大幅下滑至2021年2月以来最低水平，导致一级交易商被迫承接了三年来最高比例的发行份额。 此次标售为本就表现低迷的2026年美国债市画上句号，市场对2027年",
+   "comment": "",
+   "score": 39
   },
   {
    "group": "学术",
