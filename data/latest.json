@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-31 15:15",
+ "generated_at": "2026-12-31 16:18",
  "raw_total": 273,
  "source_status": {
   "华尔街见闻": "ok",
@@ -43,24 +43,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
-   "link": "https://wallstreetcn.com/articles/3789207",
-   "time": "2026-12-31 07:00",
-   "published_at": "2026-12-30T23:00:10+00:00",
-   "summary": "年末清淡的交投里，AI模型使用争议、芯片出口限制临近与美联储鹰派纪要同时打压科技股，油价则因美国原油库存大幅增加而下跌。美元走强，贵金属同步承压，小盘股跌幅明显大于大盘。 围绕SpaceX与Anthropic的AI模型使用争议成为市场新的导火索。 华尔街见闻提及 ，据《纽约时报》报道，SpaceX工程师曾使用Anthropic的AI模型训练旗下Grok聊天机器人，双方随后因数据使用问题发生争议。 ",
-   "comment": "",
-   "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
    "title": "三重大山压顶，黄金创13年来最差年度表现，2027年还会更差吗？",
    "link": "https://wallstreetcn.com/articles/3789299",
    "time": "2026-12-31 13:52",
    "published_at": "2026-12-31T05:52:50+00:00",
    "summary": "开年冲上每盎司5595美元的历史峰值，年末却录得约17%的年度跌幅——2026年，黄金创下2013年以来最差年度表现，自1月高点回撤逾三分之一。美伊战争推升的能源通胀、全球央行的同步紧缩，以及人工智能（AI）交易退潮引发的流动性抛售形成“三重大山”，不仅终结了持续数年的贵金属牛市，更让黄金在动荡中罕见失灵。 市场剧烈反转的核心在于利率预期的彻底重估。 中东战事推高能源价格，迫使七国集团（G7）五大",
    "comment": "",
-   "score": 62
+   "score": 61
   },
   {
    "group": "快讯",
@@ -71,7 +60,7 @@
    "published_at": "2026-12-31T04:25:40+00:00",
    "summary": "摩根士丹利认为，12月FOMC纪要偏鹰，通胀粘性与中性利率上修将支撑美联储在1月、3月和4月连续加息25个基点。 追风交易台消息，12月30日，摩根士丹利发布研报点评称，美联储12月联邦公开市场委员会（FOMC）会议纪要整体偏鹰， 反映出决策层对通胀持续性的担忧加深、中性利率估计上调，以及对金融条件收紧的相对温和评估。 尽管纪要对1月政策路径给出的明确指引有限，但摩根士丹利指出，与10月相比，文件",
    "comment": "",
-   "score": 58
+   "score": 56
   },
   {
    "group": "快讯",
@@ -149,6 +138,17 @@
    "summary": "arXiv:2606.14201v2 Announce Type: replace Abstract: Text-to-SQL aims to translate natural language questions into executable SQL queries over structured databases. Existing benchmarks mainly focus on closed-domain settings with predefined database schemas and well-specified questions, but they fall short in addressing the challenges of open-domain scenarios, such as ambiguous questions, unspecified databases, and cross-database querying. To bridge this gap, we introduce TACO, a benchmark for open-domain Text-to-SQL with Ambiguous and Cross-database queries. TACO consists of 1,500 real-world Text-to-SQL examples based on a smart city data service and 13,000 high-quality synthetic examples generated based on large-scale open data portals, covering diverse domains such as transportation, healthcare, and finance. To construct the synthetic examples, we develop an effective data synthesis pipeline that preserves the complexity of real-world queries. To demonstrate the utility of TACO, we introduce a baseline TACO-SQL composed of question rewriting, table linking, and query planning, to illustrate the challenges posed by TACO and to better understand the limitations of existing Text-to-SQL approaches. Extensive experiments on TACO using a variety of recent Text-to-SQL approaches show that, while TACO-SQL achieves the best results, a significant gap still remains between the existing approaches and human-written SQL. These findings highlight the difficulty of open-domain Text-to-SQL and position TACO as a valuable benchmark to drive future research.",
    "comment": "",
    "score": 48
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "吉利2027年落子：领克推首款换电车，具身机器人进厂上岗",
+   "link": "https://wallstreetcn.com/articles/3789294",
+   "time": "2026-12-31 12:34",
+   "published_at": "2026-12-31T04:34:15+00:00",
+   "summary": "作者 | 周智宇 车企谈AI，过去大多停在车里。2026年底，吉利却把2027年的两个新落点，同时放到了换电站和工厂车间里。 2026年12月31日，华尔街见闻从知情人士处获悉，吉利汽车集团于12月30日召开内部战略解析会，计划设立能源、电子、智能体三大产业军团，均为事业群级别。会议同时敲定了两项产品和时间节点：领克将于2027年推出首款换电车型，具身机器人EvaBot将在2027年进入自有制造基",
+   "comment": "",
+   "score": 47
   },
   {
    "group": "财经深度",
