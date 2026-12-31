@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-31 13:15",
- "raw_total": 235,
+ "generated_at": "2026-12-31 14:22",
+ "raw_total": 273,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -14,10 +14,21 @@
   "Data Engineering Weekly": "ok",
   "Hugging Face": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "cached",
-  "arXiv cs.DB": "cached"
+  "arXiv cs.LG": "ok",
+  "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG",
+   "link": "https://arxiv.org/abs/2411.00744",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2411.00744v4 Announce Type: replace Abstract: Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieval-Augmented Generation (RAG) mitigates this by retrieving and incorporating external knowledge into input prompts. In particular, due to LLMs' context window limitations and long-context hallucinations, only the most relevant \"chunks\" are retrieved. However, current RAG systems face three key challenges: (1) chunks are often retrieved independently without considering their relationships, such as redundancy and ordering; (2) the utility of chunks is non-monotonic, as adding more chunks can degrade quality; and (3) retrieval strategies fail to adapt to the unique characteristics of different queries. To overcome these challenges, we design a cost-constrained retrieval optimization framework for RAG. We adopt a Monte Carlo Tree Search (MCTS) based strategy to find the optimal chunk combination order, which considers the chunks' correlations. In addition, to address the non-monotonicity of chunk utility, instead of treating budget exhaustion as the termination condition, we design a utility computation strategy to identify the optimal chunk combination without necessarily exhausting the budget. Furthermore, we propose a configuration agent that predicts optimal configurations for each query domain, improving our framework's adaptability and efficiency. Experimental results demonstrate up to a 30% improvement over baseline models, highlighting the framework's effectiveness, scalability, and suitability. Our source code has been released at https://github.com/wang0702/CARROT.",
+   "comment": "",
+   "score": 70
+  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -27,7 +38,7 @@
    "published_at": "2026-12-31T02:58:26+00:00",
    "summary": "中国债市在政策措辞转向的背景下正面临重新定价风险，收益率上行与反转压力不容忽视。 中国人民银行于12月25日公告，货币政策委员会2026年第四季度（总第115次）例会已于12月19日召开。 会议延续适度宽松的货币政策基调，但在货币政策工具、汇率市场及维护金融市场稳定运行等方面有所调整与补充。 12月30日，开源证券固定收益研究团队报告指出，其中 最受市场关注的变化，是央行将债市表述从三季度关注长期",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "快讯",
@@ -49,7 +60,18 @@
    "published_at": "2026-12-31T04:25:40+00:00",
    "summary": "摩根士丹利认为，12月FOMC纪要偏鹰，通胀粘性与中性利率上修将支撑美联储在1月、3月和4月连续加息25个基点。 追风交易台消息，12月30日，摩根士丹利发布研报点评称，美联储12月联邦公开市场委员会（FOMC）会议纪要整体偏鹰， 反映出决策层对通胀持续性的担忧加深、中性利率估计上调，以及对金融条件收紧的相对温和评估。 尽管纪要对1月政策路径给出的明确指引有限，但摩根士丹利指出，与10月相比，文件",
    "comment": "",
-   "score": 62
+   "score": 60
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股午后进一步拉升，沪指重新站上3600点，网络安全再爆发，铜金属大涨，银行逆势下跌",
+   "link": "https://wallstreetcn.com/articles/3789286",
+   "time": "2026-12-31 14:01",
+   "published_at": "2026-12-31T06:01:44+00:00",
+   "summary": "12月31日，A股午后进一步走强，沪指重新站上3600点，深成指、创业板指盘中涨超1%。网络安全、数据安全等概念股继续爆发，奇安信、盛邦安全等大幅拉升，AI办公、AI编程等亦走强。文化传媒、航天军工、生物科技等板块走强。银行、地产等板块调整。AI硬件、芯片半导体等科技股卖压较大。有色金属板块走强，受到LME铜价大涨5%，COMEX铜价飙升18%影响。 港股低开低走，恒指、恒科指双双下跌，临近午盘跌",
+   "comment": "",
+   "score": 54
   },
   {
    "group": "快讯",
@@ -74,15 +96,59 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "吉利2027年落子：领克推首款换电车，具身机器人进厂上岗",
-   "link": "https://wallstreetcn.com/articles/3789294",
-   "time": "2026-12-31 12:34",
-   "published_at": "2026-12-31T04:34:15+00:00",
-   "summary": "作者 | 周智宇 车企谈AI，过去大多停在车里。2026年底，吉利却把2027年的两个新落点，同时放到了换电站和工厂车间里。 2026年12月31日，华尔街见闻从知情人士处获悉，吉利汽车集团于12月30日召开内部战略解析会，计划设立能源、电子、智能体三大产业军团，均为事业群级别。会议同时敲定了两项产品和时间节点：领克将于2027年推出首款换电车型，具身机器人EvaBot将在2027年进入自有制造基",
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
+   "link": "https://arxiv.org/abs/2612.47216",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47216v1 Announce Type: new Abstract: Bedside diagnosis is probabilistic: how much a finding should revise a prior belief depends not only on its value but on the reliability of the process that produced it. Automated echocardiography often returns left ventricular ejection fraction (EF) as a single number, concealing its uncertainty and constituent volumes. As a ratio derived from end-diastolic and end-systolic volumes (EDV, ESV), EF permits proportional errors to offset: a correct ratio can conceal a heart measured at the wrong size. We present EchoVerse, a video transformer developed solely on the EchoNet-Dynamic dataset to learn a ventricular volume-time analog rather than regress EF directly. Prior to volume supervision, the self-supervised encoder exhibited cardiac phase encoding and ventricular wall attention under frozen-encoder interrogation. From study-level volumes alone, a weakly supervised read-out learns quantile-indexed trajectories; stitched across held-out cines, the analog tracks segmentation-derived cavity area (median r = 0.923). Opposing soft extrema yield EDV and ESV distributions, coupled under a validation-selected dependence to derive EF. Against external biplane references, EchoVerse achieved competitive zero-shot EF accuracy (mean absolute error 8.17 pp; best benchmark 7.45 pp), yet underestimated EDV by 36.7 mL on average, an error that EF alone could not expose. Its 90% EF intervals covered 73.3% of references versus 41.6% for a conditional diffusion model, though neither reached nominal coverage. By exposing the volume-time analog, temporal selection, attribution, constituent uncertainty, and dependence, EchoVerse makes the measurement behind EF structurally inspectable rather than a matter of numerical agreement alone.",
    "comment": "",
    "score": 53
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "From Next Steps to Destinations: Anticipating Analytical Interest in Exploratory Data Analysis",
+   "link": "https://arxiv.org/abs/2612.47733",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47733v1 Announce Type: new Abstract: Exploratory data analysis (EDA) is rarely aimless. Analysts usually have a goal in mind, even when they do not know exactly what it is. Yet the systems that assist EDA mostly predict an analyst's next step: the next query, action, or chart. Alternatively, they ask the analyst to label what they want. We argue that database systems should instead anticipate where an investigation is heading: its destination, the pattern, exception, or set of entities the exploration is converging on. Anticipating destinations requires four shifts in how systems support EDA. Interest should be inferred implicitly from exploration rather than elicited through feedback. Inference should be conditioned on the whole trajectory rather than the current step. Systems should recognise that analytical interest takes several forms. Finally, they should be evaluated with reproducible benchmarks that plant destinations of known kinds and measure how early each is recovered. We describe such a benchmark and use it to examine Multi-Dimensional Interestingness (MDI), a scorer that is agnostic to the query language, alongside simple history-based baselines. On controlled trajectories, history-conditioned scorers recognise a destination's context as soon as a query reveals it. They recover structural and distributional patterns within about a step of the evidence that distinguishes them. The benchmark also exposes what remains hard: compositional patterns, destinations that share a context with a competitor, and detours. We close with a research agenda on interfaces that act on predicted destinations and on studies that test whether doing so accelerates EDA.",
+   "comment": "",
+   "score": 53
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "SQLAct: SQL as the Action Space for Web Agents",
+   "link": "https://arxiv.org/abs/2612.47759",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47759v1 Announce Type: cross Abstract: LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions. As a result, existing agents either yield long trajectories or fail to express unseen tasks, leading to low success rates, high latency, and high cost. Our key insight is that many websites are backed by databases, so the tasks on them are representable as SQL statements. Based on this insight, we present SQLAct, a web agent paradigm whose action space is SQL. SQLAct models a website as virtual web tables through a table spec, which binds SQL operations to the actions of the website and is generated automatically by a builder agent, once for each website. At run time, the agent works in a loop whose only action is a SQL statement, and a web SQL engine executes each statement on the live website with query optimizations such as predicate pushdown, order pushdown, and incremental replay. On all 1,344 tasks of WebArena and WebChoreArena with 5 LLMs, SQLAct forms a new Pareto frontier of success rate, cost, and latency. With each model, it achieves the highest success rate on both benchmarks. Overall, SQLAct beats the strongest baselines in success rate by up to 5.2 percentage points while running 2.5x to 3x faster at as little as 1/5 of the cost. The source code is available at https://github.com/Liu-rj/SQLAct.",
+   "comment": "",
+   "score": 52
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+   "link": "https://arxiv.org/abs/2612.47304",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47304v1 Announce Type: new Abstract: Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new attack surfaces that can lead to unsafe outcomes. To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single optimized prompt containing a malicious instruction (payload) that can propagate across cooperating agents to a target agent's memory, bypassing safeguards such as safety monitors that screen information flowing in and out of the system. The payload remains dormant until an attacker-defined trigger activates it without directly interacting with the target agent. To our knowledge, MemProp is the first attack to combine cross-agent memory propagation with a trigger-based payload activation in a multi-agent setting. The prompt generated by MemProp succeeds across distinct multi-agent scenarios, diverse communication topologies, varying propagation distances, and safety monitors/guardrails. Finally, we show that MemProp successfully transfers zero-shot across different multi-agent systems based on various LLMs, establishing memory propagation with a trigger-based payload activation as a practical risk to multi-agent systems.",
+   "comment": "",
+   "score": 49
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "TACO: A Benchmark for Open-Domain Text-to-SQL with Ambiguous and Cross-Database Queries",
+   "link": "https://arxiv.org/abs/2606.14201",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2606.14201v2 Announce Type: replace Abstract: Text-to-SQL aims to translate natural language questions into executable SQL queries over structured databases. Existing benchmarks mainly focus on closed-domain settings with predefined database schemas and well-specified questions, but they fall short in addressing the challenges of open-domain scenarios, such as ambiguous questions, unspecified databases, and cross-database querying. To bridge this gap, we introduce TACO, a benchmark for open-domain Text-to-SQL with Ambiguous and Cross-database queries. TACO consists of 1,500 real-world Text-to-SQL examples based on a smart city data service and 13,000 high-quality synthetic examples generated based on large-scale open data portals, covering diverse domains such as transportation, healthcare, and finance. To construct the synthetic examples, we develop an effective data synthesis pipeline that preserves the complexity of real-world queries. To demonstrate the utility of TACO, we introduce a baseline TACO-SQL composed of question rewriting, table linking, and query planning, to illustrate the challenges posed by TACO and to better understand the limitations of existing Text-to-SQL approaches. Extensive experiments on TACO using a variety of recent Text-to-SQL approaches show that, while TACO-SQL achieves the best results, a significant gap still remains between the existing approaches and human-written SQL. These findings highlight the difficulty of open-domain Text-to-SQL and position TACO as a valuable benchmark to drive future research.",
+   "comment": "",
+   "score": 48
   },
   {
    "group": "财经深度",
@@ -94,6 +160,50 @@
    "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Neural Transition Stitching: Offline RL without Deep Value Functions",
+   "link": "https://arxiv.org/abs/2612.47550",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47550v1 Announce Type: new Abstract: An offline agent may have seen every step needed to reach a goal without ever seeing those steps in sequence. A goal-conditioned policy can stitch these steps together by reaching one subgoal after another. A subgoal is often a complete observation, even when only part of it matters for the next step. For a robot moving a cube, a subgoal that also fixes the gripper's position may force the robot to reproduce an incidental detail of the demonstration. We introduce Neural Transition Stitching (NTS), a method for learning which observation coordinates to specify together in a subgoal. We call each such group a slot. We train a policy to predict actions from the current observation and a subgoal, then read the slots from its weights. The policy sees the full observation, including coordinates we omit from the subgoal. We then freeze the policy, discretize the slots and join transitions from different trajectories in a finite graph. We solve a Bellman equation on this graph to select subgoals. No network is trained on Bellman targets. Across 47 state-based OGBench datasets, NTS averages 73.0% success and exceeds every published mean we compare with on 24 datasets. On the four datasets with three or four cubes, NTS averages 69.9% success, and no published baseline exceeds 17% on any of them. NTS trails recent graph planners in many mazes, especially those with random teleporters. On 50 tasks specified by scalar rewards, we reuse the same slots and policies. Planning for return succeeds in 80.5% of episodes and inferring a single goal from rewards succeeds in 82.0%, compared with 60.3% for Flow Actor-Critic, the best published mean we compare with. This paper is a proof of concept that carefully learned features with strong inductive biases can outperform deep RL methods on many offline tasks, and it motivates rethinking how such features are learned.",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
+   "link": "https://arxiv.org/abs/2612.47552",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47552v1 Announce Type: new Abstract: Large training runs of foundation models are too expensive to tune directly, so how to scale and how to set every hyperparameter has to be extrapolated from smaller runs. Scaling laws and the prescriptions derived from them only cover a part of this: the loss, and the split of compute between model size and data size. Extrapolating the complete configuration, which we refer to as full scaling analysis, has received little attention, and, to the best of our knowledge, the only existing algorithm for it does not consistently outperform random search. In this work, we introduce ScAn-BO, a Bayesian optimization (BO) algorithm for full scaling analysis that combines a joint probabilistic model of scale parameters and hyperparameters, a prior on how the loss and the optimum change with compute, and an acquisition function that selects the runs most informative about the optimum at the target scale. Further, to evaluate beyond language and vision-language models, we introduce ScAn-Bench-TFM, the first surrogate benchmark for scaling tabular foundation models. Extrapolating to $20\\times$ the compute of the largest observed run, ScAn-BO sets the state of the art across all three model families, with the best average rank at every search budget and up to $5.9\\times$ lower regret than the best baseline.",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Independent Overlap-Aware Sampling on Interval Data",
+   "link": "https://arxiv.org/abs/2612.47525",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47525v1 Announce Type: new Abstract: Given a query interval $q$, an overlap reporting query returns all data intervals that intersect $q$. Such queries arise naturally in temporal, uncertain, and interval-valued data. However, the output size, i.e., the number of intervals intersecting $q$, can be very large. Independent sampling offers an alternative that returns a small representative sample of the overlap answer. Existing interval samplers use sampling probabilities determined solely by query-independent weights, and thus cannot distinguish intervals by how much they overlap $q$. We introduce independent overlap-aware sampling (IOAS), which draws independent samples from the overlapping intervals, returning each interval $I$ with probability proportional to $w(I,q)=\\alpha(I)+\\beta(I)|I\\cap q|$. Here, $\\alpha(I)$ and $\\beta(I)$ are nonnegative parameters of $I$: $\\alpha(I)$ contributes a query-independent term, and $\\beta(I)$ scales the overlap length $|I\\cap q|$. As the weight $w(I,q)$ depends on the query $q$ and is known only when the query arrives, directly applying existing weighted samplers would require enumerating the overlap answer before sampling. We develop static and fully dynamic indexes that support this query-dependent sampling without enumerating the overlap answer. For a set of $n$ data intervals, our static index uses $O(n)$ space and returns $t$ samples in $O(\\log^2 n+t)$ time, independent of the answer size; a practical variant, which we implement, takes $O(\\log^2 n+t\\log\\log n)$ time. Our fully dynamic index uses $O(n)$ space, supports interval insertions and deletions, and answers queries in $O(\\log^2 n+t\\log n)$ time. Experiments on five real-world datasets show that our indexes often reduce query time by an order of magnitude or more in both static and fully dynamic settings, with construction time, memory usage, and update time comparable to those of state-of-the-art overlap reporting indexes.",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+   "link": "https://arxiv.org/abs/2612.47239",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47239v1 Announce Type: new Abstract: Resource-efficient representation of transient dynamic structural response under axial crushing is challenging for simulations and data-driven models. Nonlinear deformations, progressive folding, and contact are difficult for full-field surrogates, while open, computationally affordable datasets are rare in this domain. This work presents CrashBoxSim, an open simulation model and full-field dataset of the progressive axial crushing of thin-walled aluminum tubes. The simulation model runs on the open-source solver OpenRadioss in minutes per case; its settings are selected on part of the published Langseth--Hopperstad experiments and compared with the remaining, held-out tests. The dataset contains crush trajectories of displacement, stress, and plastic strain for 193 designs with varying wall thickness and impact velocity. As a lightweight baseline, CrashBoxNet is presented, a compact transformer with a Transolver physics-attention backbone that predicts these fields over the response history and trains in under two hours on a single consumer GPU. Two variants are investigated: one with a space-time decoder and one whose readout keeps the plastic strain from decreasing. Reference results for CrashBoxNet, two further neural surrogates (PhysicsNeMo GeoTransolver and a DeepONet), and a classical reduced-order model illustrate the use of the dataset. They show that assessing a surrogate's performance depends on the criterion, the statistic, and the designs considered, and that accurate final-state fields alone do not guarantee a physically consistent trajectory. The simulation models, dataset, evaluator, and baseline model are released as archived records under open licenses and can be used for benchmarking full-field surrogates.",
+   "comment": "",
+   "score": 42
   },
   {
    "group": "快讯",
@@ -380,126 +490,6 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -6
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
-   "link": "https://arxiv.org/abs/2612.46034",
-   "time": "2026-12-30 13:00",
-   "published_at": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.46034v1 Announce Type: cross Abstract: AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects their accuracy and efficiency has not been measured. In this work, we conduct a controlled study of different data storage formats for DNA methylation data, a domain which requires structured retrieval. We introduce MethylGraph, a multilayer heterogeneous knowledge graph with over 131,000 entities and 766,000 edges covering DNA methylation concepts and literature. Holding the facts fixed, we give the same agent MethylGraph or one of four other storage formats and compare accuracy and token use on MethylForms, a benchmark of 701 questions derived from existing DNA methylation databases. On ordinary questions, MethylGraph with gpt-5.6-luna as the model was as accurate as SQL (97.7% against 98.3%, 95% CI for the difference -1.7 to 0.5) and used 32% fewer tokens. On long-path questions spanning many relation types, MethylGraph was more accurate than SQL by 52.3% (100% against 47.7%, 95% CI 42.4 to 62.1) and used 83% fewer tokens, showing that graph traversal outperforms SQL on these questions. The open-weight Qwen3.8-27B was also more accurate with MethylGraph on these questions. We will release MethylForms and supporting code.",
-   "comment": "",
-   "score": 66,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
-   "link": "https://arxiv.org/abs/2612.45476",
-   "time": "2026-12-30 13:00",
-   "published_at": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.45476v1 Announce Type: new Abstract: AI agents are becoming a new kind of database user. They build and operate enterprise applications whose business data is as large as any, and they keep state of their own: they explore and back out, keep append-only records of what they did, run everywhere from a browser tab to a cloud fleet, and know the database interfaces in their training data. Zeta is a family of databases, written from scratch in Rust, built on one decision: transaction state lives in the log and in memory, never in the stored data, and the stores that serve reads, from the row store and its indexes to a columnar store for analytics, a change stream and branches of the whole database, are consumers of that log. This report describes the architecture that follows from the decision and how it serves two goals. For agents, versioned data gives branches that copy no data, a view of the past for as long as it is kept, and undo at the grain of a statement, a savepoint or a branch, behind PostgreSQL and MySQL interfaces, with agent memory (Zengram) and an agent-facing query language (Pipette) in layers above an engine that stays compatible. For scale, a commit on one shard is one append, no reader looks up another transaction's status on another node, nothing is left to clean up after commit, and isolating analytics from transactions becomes a choice of where a log consumer runs. We ground the agent requirements in a survey of production agent systems, compare where transaction state lives in Zeta and in Spanner, CockroachDB, YugabyteDB and TiDB, and say what the TLA+ models of its commit protocol have found. Each part is marked as built, designed or planned: this is a report on work in progress, and performance is left for later ones.",
-   "comment": "",
-   "score": 55,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "TS-HotIndex: Time-Series-Aware Predictive Query Indexing for Blockchain Data Retrieval",
-   "link": "https://arxiv.org/abs/2612.46232",
-   "time": "2026-12-30 13:00",
-   "published_at": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.46232v1 Announce Type: new Abstract: Blockchain systems provide tamper-evident data management, and their historical data are queried repeatedly for verification, analytics, provenance tracking, and compliance auditing. Every such query leaves a trace, so the accesses to each shard constitute a time series. Existing blockchain query schemes optimize the evaluation of a query that has already arrived, whereas storage-oriented schemes place data by static rules or by retrospective access counters. Neither anticipates where the next window of queries will land, so both react slowly to periodic demand, bursty traffic, and hotspot migration. To this end, we propose \\textsc{TS-HotIndex}, a time-series-aware predictive query indexing framework for blockchain data retrieval. \\textsc{TS-HotIndex} summarizes shard-level access logs into five interpretable temporal factors, predicts next-window shard hotness from them, and materializes that prediction as a two-level index binding each predicted hot shard to its storage location and its verification reference. A query probes the temporal hot bucket first and falls back to a complete shard directory otherwise, so prediction accelerates localization before data reconstruction while Merkle-style commitments keep every accepted answer auditable. Prediction is thus an optimization and never a correctness dependency. Experiments offer evidence that \\textsc{TS-HotIndex} lowers query latency by 18.2\\% and raises throughput by 22.3\\% over a static authenticated index, and lowers latency by 21.1\\% under hotspot migration, while shipping a 412-byte proof against the static index's 448 bytes.",
-   "comment": "",
-   "score": 54,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Data-Efficient Forecasting for Compressed Air Systems: Retraining Instead of More Data",
-   "link": "https://arxiv.org/abs/2612.45444",
-   "time": "2026-12-30 13:00",
-   "published_at": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.45444v1 Announce Type: new Abstract: Compressed air is a widely used but energy-intensive utility in industry, making demand forecasting an important lever for energy efficiency and intelligent system control. In addition to enabling smarter compressor scheduling, short-term forecasts support the integration of compressed air energy storage as a buffer in flexible manufacturing environments. This study investigates how retraining strategies improve forecast robustness and reduce reliance on large historical datasets. Using two real-world industrial datasets, we benchmark three representative forecasting models: Ridge regression, ExtraTreesRegressor, and LSTM, across different forecast horizons, training data volumes, and retraining frequencies. Our findings show that retraining is essential for maintaining accuracy even when training data is significantly reduced. Weekly retraining allows complex models to preserve performance despite reductions of up to 90 percent in dataset size, thereby reducing both data and computational demands. This also enables earlier model deployment without long data collection phases. The results provide practical guidance for implementing forecasting systems under industrial constraints and support efficient integration of predictive control in compressed air systems.",
-   "comment": "",
-   "score": 46,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
-   "link": "https://arxiv.org/abs/2612.45481",
-   "time": "2026-12-30 13:00",
-   "published_at": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.45481v1 Announce Type: new Abstract: Synthesizing realistic graphs powers critical applications across de novo drug discovery, protein design, crystalline material synthesis, physical mesh construction, and relational network modeling, demanding global topological validity and rapid throughput. Existing graph diffusion models confront a trilemma across dense $O(n^2)$ matrix noising on an $n$-vertex graph, relational transformers consuming heavy floating-point operations (FLOPs), and spectral models on unbounded adjacency spectra or the curved orthogonal group $O(n)$. We introduce Efficient Spectral Graph Diffusion (ESGD), decoupling offline orthonormal eigenvector frames $U \\in O(n)$ of the shifted symmetric normalized Laplacian (SNL), a traceless operator $S$ centered by subtracting the identity from the standard SNL, from $O(n)$ diffusion over vertex features and bounded eigenvalues. Coupling score networks solely via $S_t = U \\mathrm{diag}(\\Lambda_t) U^\\top$ at diffusion time $t$ cancels eigenvector sign and multiplicity ambiguity, while degree normalization confines clean spectra $\\Lambda_0$ to a compact $O(1)$ interval aligned with a unit Gaussian prior. We prove vertex permutation invariance, establish degree-independent spectral signal-to-noise ratio (SNR) and score Jacobian bounds, and solve the coupled degree inverse problem in closed form, predicting an exact covalent bond boundary ($\\Delta_{\\max}^{-1} = 0.25$) verified by a molecular phase transition. Across eleven generic and molecular benchmarks, ESGD achieves high topological and chemical fidelity at millisecond latency and end-to-end FLOPs near direct generators, while Grassmannian subspace audits, $O(n)$ Lie algebra perturbations, and iterative retraining reveal unseen eigenspace generalization, zero-shot novelty, and intrinsic planar stabilization.",
-   "comment": "",
-   "score": 45,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
-   "link": "https://arxiv.org/abs/2612.45524",
-   "time": "2026-12-30 13:00",
-   "published_at": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.45524v1 Announce Type: new Abstract: Prior-fitted networks (PFNs) for graphs classify nodes on arbitrary graphs in a single forward pass. However, how their predictions are formed across layers remains unclear. For tabular foundation models, mechanistic studies show that depth performs iterative refinement and that a single looped transformer block can recover a full-depth model. We investigate whether this holds for graphs, where each layer also performs one hop of propagation. Six mechanistic experiments on the 12-layer NodePFN across 23 benchmarks show that depth plays two roles. The attention branch transfers the labels in the first layer and becomes redundant and self-repairing in later layers. The message-passing branch remains necessary on homophilous graphs, where the loss caused by removing one hop persists to the last layer. The depth at which predictions form increases with homophily in both NodePFN and GraphPFN, and a two-class analysis explains why no fixed depth is optimal across homophily levels. We propose Looped NodePFN, which applies a single block repeatedly and selects its depth for each graph in context from held-out labeled nodes, without gradient updates or additional parameters. With one-tenth of the parameters, it achieves a mean score of 64.0%, compared with 64.6% for the 12-layer model, although it is less accurate on heterophilous graphs, and predicts up to 5.1 times faster once its depth is selected. Thus, a single block suffices for NodePFN, provided that its iterations and message-passing steps are chosen per graph.",
-   "comment": "",
-   "score": 44,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "When Offline Evaluation Picks the Wrong In-Context Agent",
-   "link": "https://arxiv.org/abs/2612.45616",
-   "time": "2026-12-30 13:00",
-   "published_at": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.45616v1 Announce Type: new Abstract: Agents that learn in context, including AI scientists, are often evaluated offline, where each candidate reads a fixed history collected by someone else and is scored on its next decision. Once deployed, however, it must act in closed loop and read its own trajectories. We ask when such fixed-history evaluation still picks the best deployed agent, and show that it can fail even when its rankings look highly reliable. Offline tests measure how well an agent uses given evidence, not whether it collects informative evidence or reads its own noisy histories accurately. We formalize this closed-loop gap, split it into missing evidence and misread evidence, and bound it by how far the agent's own histories diverge from the logged ones. Across four settings, offline selection can fail under identifiable conditions. In one of three BoxingGym environments (peregrines), the LLM picked by our fixed-history variant (Qwen3 32B) incurs 1.7 times the error of the online pick (Phi-4) on 300 new tasks for this pair. In a constructed Dark Room task, an offline-picked Decision-Pretrained Transformer loses 0.51 more (0-1 scale) because it rarely explores the rare-goal region (7% of rare tasks). Fine-tuned LLMs on fault localization show a 0.24 gap across all six seeds, though below the corrected significance bar. By contrast, 15 off-the-shelf open LLMs and a bandit pool show no failure (gaps at most 0.03). Replaying an adaptive online check, successive halving at 10% of full online evaluation cost, avoids the fault-localization failure and picks a near-best agent.",
-   "comment": "",
-   "score": 43,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "KerONet: Rethinking Cross-Attention for Physics-Informed Operator Learning",
-   "link": "https://arxiv.org/abs/2612.45743",
-   "time": "2026-12-30 13:00",
-   "published_at": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.45743v1 Announce Type: new Abstract: Operator learning has experienced a shift toward attention-based architectures. This trend has more recently extended to physics-informed operator learning, where stacked multi-head cross-attention blocks add considerable computational cost relative to the foundational PI-DeepONet. We ask whether this complexity is necessary. Starting from the DeepONet branch-trunk decomposition, we replace the bilinear readout with a single softmax-weighted readout in which the trunk emits a query vector and the branch emits a set of key-value pairs - a structure we show admits universal approximation via reduction to a simplex-bilinear form. The resulting architecture, KerONet, uses no iterated attention, layer normalization, or explicit learnable projection matrices. Under a unified hyperparameter optimization protocol, we evaluate KerONet alongside transformer architectures (PIT, PINTO) and PI-DeepONet on five canonical PDEs in one and two spatial dimensions, whose solutions range from globally smooth to sharply localized. Across all five problems and every evaluated parameter budget, KerONet matches or exceeds the accuracy of PIT and PINTO while training $1.8$-$7.4\\times$ faster and showing $2$-$91\\times$ lower seed-to-seed standard deviation. Against PI-DeepONet, KerONet shows substantial gains where input-dependent localized features dominate ($2.0$-$12.3\\times$ lower mean error), while exhibiting comparable accuracy on smoother operators - a balance the transformer architectures do not achieve. Our findings indicate that a single softmax readout realizes the benefits of query-dependent feature mixing in physics-informed operator learning without iterated cross-attention, at a fraction of its cost.",
-   "comment": "",
-   "score": 42,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "HotBC: A Data Hotness-Aware Blockchain Storage Mechanism through Off-Chain Offloading",
-   "link": "https://arxiv.org/abs/2612.46375",
-   "time": "2026-12-30 13:00",
-   "published_at": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.46375v1 Announce Type: new Abstract: Blockchain provides data security, transparency, and immutability through the synergy of decentralized ledgers, consensus protocols, and cryptographic primitives. However, the full-replication strategy incurs high storage overhead. Erasure coding-based sharding mitigates this issue by distributing encoded data across nodes; however, such approaches still face two key challenges: (i) heavy decoding computation at nodes and (ii) inefficient access to sequential data due to lack of hotness-aware scheduling. To address these, we propose HotBC, a data hotness-aware blockchain storage mechanism that leverages off-chain offloading for high throughput and low latency. HotBC partitions data on-chain while offloading decoding and verification off-chain, reducing storage pressure and retrieval latency while ensuring data integrity. Moreover, it introduces a hotness-aware shard mechanism to manage shard replication and placement. Experimental results demonstrate that HotBC outperforms state-of-the-art methods in read/write latency, throughput, and storage efficiency.",
-   "comment": "",
-   "score": 33,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "A Tractable Circuit Map For Join Queries",
-   "link": "https://arxiv.org/abs/2612.46474",
-   "time": "2026-12-30 13:00",
-   "published_at": "2026-12-30T05:00:00+00:00",
-   "summary": "arXiv:2612.46474v1 Announce Type: new Abstract: One of the most fundamental tasks in database theory is evaluating join queries. Since the answer set may be exponentially large, it is natural to represent it in a succinct data-structure; this is the framework of factorised databases. But what data-structure should we use for our representation? There are two desirable properties: succinctness and algorithmic tractability. However, these may be in tension with each other. The key aim of this paper is to begin the systematic process of mapping out this trade-off. In keeping with the existing literature, we focus on (subclasses of) $\\{\\cup,\\times\\}$-circuits (also known as d-representations). The main question studied in previous work is: given a join query $Q$ what is the best guarantee we can give on the size of a $\\{\\cup,\\times\\}$-circuit representing $Q(D)$ for a database $D$? We ask the same question for various subclasses of $\\{\\cup,\\times\\}$-circuits, in particular those corresponding to f-representations and to (non-deterministic) (ordered) read-once branching programs. We adapt existing upper bounds to this setting and show (often matching) lower bounds. Through this we are able to exactly quantify the trade-off of using different representation formats on different queries. Our (unconditional) lower bounds are all proved in a unified and novel framework which connects circuit size to certain pursuit-evasion games. It turns out this framework allows us to achieve extremely fine-grained lower bounds. As one concrete application we show that $Q(D)$ admits $O(\\|D\\|)$-sized $\\{\\cup,\\times\\}$-circuits iff $Q$ is $\\alpha$-acyclic.",
-   "comment": "",
-   "score": 32,
-   "cached": true
   }
  ]
 }
