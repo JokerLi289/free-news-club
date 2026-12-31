@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-31 18:14",
+ "generated_at": "2026-12-31 19:13",
  "raw_total": 273,
  "source_status": {
   "华尔街见闻": "ok",
@@ -49,7 +49,7 @@
    "published_at": "2026-12-31T05:52:50+00:00",
    "summary": "开年冲上每盎司5595美元的历史峰值，年末却录得约17%的年度跌幅——2026年，黄金创下2013年以来最差年度表现，自1月高点回撤逾三分之一。美伊战争推升的能源通胀、全球央行的同步紧缩，以及人工智能（AI）交易退潮引发的流动性抛售形成“三重大山”，不仅终结了持续数年的贵金属牛市，更让黄金在动荡中罕见失灵。 市场剧烈反转的核心在于利率预期的彻底重估。 中东战事推高能源价格，迫使七国集团（G7）五大",
    "comment": "",
-   "score": 57
+   "score": 56
   },
   {
    "group": "快讯",
@@ -140,17 +140,6 @@
    "score": 44
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
-   "link": "https://wallstreetcn.com/articles/3789260",
-   "time": "2026-12-31 08:10",
-   "published_at": "2026-12-31T00:10:51+00:00",
-   "summary": "继10月会议决定按兵不动、随后公布的 会议纪要释放鹰派信号 后，美联储12月的货币政策会议纪要再次传递强烈的鹰派倾向。面对持续高企的通胀和仍具韧性的美国经济，决策层对未来收紧货币的态度进一步趋于强硬。 12月30日周三公布的12月8日至9日货币政策会议纪要显示，在本月加息获得美联储FOMC全体投票委员支持后，几乎所有（Almost all）与会者认为未来仍有必要进一步加息，多数（Most）与会者认",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
@@ -207,6 +196,17 @@
   },
   {
    "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "A股2026收官！沪指守住3600点，红利下半年爆发，九阳股份等40股全年翻倍",
+   "link": "https://wallstreetcn.com/articles/3789286",
+   "time": "2026-12-31 16:24",
+   "published_at": "2026-12-31T08:24:09+00:00",
+   "summary": "12月31日，A股早盘震荡走强，午后科创阵营进一步发力，主要指数悉数拉升，沪指重新站上3600点，深成指、创业板指涨超1%，科创总值涨超2%。网络安全、数据安全等概念股继续爆发，奇安信、盛邦安全等大幅拉升，AI办公、AI编程等亦走强。文化传媒、航天军工、生物科技等板块走强。银行、地产等板块调整。有色金属板块走强，受到LME铜价大涨5%，COMEX铜价飙升18%影响。 全年来看，三大指数皆呈现冲高回",
+   "comment": "",
+   "score": 40
+  },
+  {
+   "group": "快讯",
    "source": "国家统计局",
    "title": "2025年全国专利密集型产业增加值数据公告",
    "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
@@ -252,13 +252,13 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "[AINews] AI Engineer Europe: the Major Themes of 2027",
-   "link": "https://latent.space/p/ainews-gemini-4-breach/",
-   "time": "2026-12-30 18:40",
-   "published_at": "2026-12-30T10:40:07+00:00",
-   "summary": "December 29, 2026 — CFP closes tomorrow!",
+   "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+   "link": "https://latent.space/p/goodfire-2/",
+   "time": "2026-12-27 07:44",
+   "published_at": "2026-12-26T23:44:20+00:00",
+   "summary": "Watch the annotated video on YouTube for the replay chart, the Mountain Car demo and the attention experiment. “Models actually know when they’re cheating.” — Daniel Balsam A coding agent recognizes a",
    "comment": "",
-   "score": 32
+   "score": 30
   },
   {
    "group": "快讯",
