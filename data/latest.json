@@ -1,10 +1,10 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-31 11:17",
- "raw_total": 275,
+ "generated_at": "2026-12-31 12:17",
+ "raw_total": 215,
  "source_status": {
-  "华尔街见闻": "ok",
-  "国家统计局": "ok",
+  "华尔街见闻": "cached",
+  "国家统计局": "cached",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
   "Not Boring": "ok",
@@ -19,17 +19,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "债牛还会继续吗？开源证券：若股市企稳，资金利率或回升，长债涨势面临反转风险",
-   "link": "https://wallstreetcn.com/articles/3789287",
-   "time": "2026-12-31 10:58",
-   "published_at": "2026-12-31T02:58:26+00:00",
-   "summary": "中国债市在政策措辞转向的背景下正面临重新定价风险，收益率上行与反转压力不容忽视。 中国人民银行于12月25日公告，货币政策委员会2026年第四季度（总第115次）例会已于12月19日召开。 会议延续适度宽松的货币政策基调，但在货币政策工具、汇率市场及维护金融市场稳定运行等方面有所调整与补充。 12月30日，开源证券固定收益研究团队报告指出，其中 最受市场关注的变化，是央行将债市表述从三季度关注长期",
-   "comment": "",
-   "score": 71
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
@@ -39,17 +28,6 @@
    "summary": "arXiv:2612.46034v1 Announce Type: cross Abstract: AI agents answer biological questions by querying databases and knowledge graphs, yet how the storage format of that knowledge affects their accuracy and efficiency has not been measured. In this work, we conduct a controlled study of different data storage formats for DNA methylation data, a domain which requires structured retrieval. We introduce MethylGraph, a multilayer heterogeneous knowledge graph with over 131,000 entities and 766,000 edges covering DNA methylation concepts and literature. Holding the facts fixed, we give the same agent MethylGraph or one of four other storage formats and compare accuracy and token use on MethylForms, a benchmark of 701 questions derived from existing DNA methylation databases. On ordinary questions, MethylGraph with gpt-5.6-luna as the model was as accurate as SQL (97.7% against 98.3%, 95% CI for the difference -1.7 to 0.5) and used 32% fewer tokens. On long-path questions spanning many relation types, MethylGraph was more accurate than SQL by 52.3% (100% against 47.7%, 95% CI 42.4 to 62.1) and used 83% fewer tokens, showing that graph traversal outperforms SQL on these questions. The open-weight Qwen3.8-27B was also more accurate with MethylGraph on these questions. We will release MethylForms and supporting code.",
    "comment": "",
    "score": 68
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
-   "link": "https://wallstreetcn.com/articles/3789207",
-   "time": "2026-12-31 07:00",
-   "published_at": "2026-12-30T23:00:10+00:00",
-   "summary": "年末清淡的交投里，AI模型使用争议、芯片出口限制临近与美联储鹰派纪要同时打压科技股，油价则因美国原油库存大幅增加而下跌。美元走强，贵金属同步承压，小盘股跌幅明显大于大盘。 围绕SpaceX与Anthropic的AI模型使用争议成为市场新的导火索。 华尔街见闻提及 ，据《纽约时报》报道，SpaceX工程师曾使用Anthropic的AI模型训练旗下Grok聊天机器人，双方随后因数据使用问题发生争议。 ",
-   "comment": "",
-   "score": 64
   },
   {
    "group": "学术",
@@ -72,28 +50,6 @@
    "summary": "arXiv:2612.46232v1 Announce Type: new Abstract: Blockchain systems provide tamper-evident data management, and their historical data are queried repeatedly for verification, analytics, provenance tracking, and compliance auditing. Every such query leaves a trace, so the accesses to each shard constitute a time series. Existing blockchain query schemes optimize the evaluation of a query that has already arrived, whereas storage-oriented schemes place data by static rules or by retrospective access counters. Neither anticipates where the next window of queries will land, so both react slowly to periodic demand, bursty traffic, and hotspot migration. To this end, we propose \\textsc{TS-HotIndex}, a time-series-aware predictive query indexing framework for blockchain data retrieval. \\textsc{TS-HotIndex} summarizes shard-level access logs into five interpretable temporal factors, predicts next-window shard hotness from them, and materializes that prediction as a two-level index binding each predicted hot shard to its storage location and its verification reference. A query probes the temporal hot bucket first and falls back to a complete shard directory otherwise, so prediction accelerates localization before data reconstruction while Merkle-style commitments keep every accepted answer auditable. Prediction is thus an optimization and never a correctness dependency. Experiments offer evidence that \\textsc{TS-HotIndex} lowers query latency by 18.2\\% and raises throughput by 22.3\\% over a static authenticated index, and lowers latency by 21.1\\% under hotspot migration, while shipping a 412-byte proof against the static index's 448 bytes.",
    "comment": "",
    "score": 62
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "3次加息依旧控不住！通胀考验韩国央行",
-   "link": "https://wallstreetcn.com/articles/3789274",
-   "time": "2026-12-31 10:02",
-   "published_at": "2026-12-31T02:02:09+00:00",
-   "summary": "韩国12月通胀加速幅度超出市场预期，凸显出在今年三次加息后物价压力依然顽固，令进一步收紧货币政策的前景保持悬念。 韩国数据与统计部周四公布的数据显示， 12月消费者价格指数（CPI）同比上涨2.9%，高于11月2.8%的涨幅，也超出据彭博调查的经济学家中值预期2.7%。 剔除波动较大的食品和能源价格后的核心通胀率从11月的2.9%升至3%。 韩国财政部第一副部长权大荣周四在通胀数据评估会议上表示，",
-   "comment": "",
-   "score": 56
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "华尔街见闻早餐FM-Radio | 2026年12月31日",
-   "link": "https://wallstreetcn.com/articles/3789267",
-   "time": "2026-12-31 07:12",
-   "published_at": "2026-12-30T23:12:33+00:00",
-   "summary": "华见早安之声 市场概述 美联储12月会议纪要释放鹰派信号，几乎所有与会者认为仍需进一步加息，叠加AI安全事件与科技股估值压力， 美股三大指数连续下跌 ；美国原油库存意外大增压低油价， 美元指数走强、黄金白银回落 ，欧洲股市小幅收高、连涨九个交易日，A股与港股则在中字头和新能源板块走强支撑下收高。 美股 ：道指跌0.98%报49962.51点，标普500跌0.84%报7331.44点，纳指跌0.83",
-   "comment": "",
-   "score": 54
   },
   {
    "group": "学术",
@@ -127,28 +83,6 @@
    "summary": "arXiv:2612.45524v1 Announce Type: new Abstract: Prior-fitted networks (PFNs) for graphs classify nodes on arbitrary graphs in a single forward pass. However, how their predictions are formed across layers remains unclear. For tabular foundation models, mechanistic studies show that depth performs iterative refinement and that a single looped transformer block can recover a full-depth model. We investigate whether this holds for graphs, where each layer also performs one hop of propagation. Six mechanistic experiments on the 12-layer NodePFN across 23 benchmarks show that depth plays two roles. The attention branch transfers the labels in the first layer and becomes redundant and self-repairing in later layers. The message-passing branch remains necessary on homophilous graphs, where the loss caused by removing one hop persists to the last layer. The depth at which predictions form increases with homophily in both NodePFN and GraphPFN, and a two-class analysis explains why no fixed depth is optimal across homophily levels. We propose Looped NodePFN, which applies a single block repeatedly and selects its depth for each graph in context from held-out labeled nodes, without gradient updates or additional parameters. With one-tenth of the parameters, it achieves a mean score of 64.0%, compared with 64.6% for the 12-layer model, although it is less accurate on heterophilous graphs, and predicts up to 5.1 times faster once its depth is selected. Thus, a single block suffices for NodePFN, provided that its iterations and message-passing steps are chosen per graph.",
    "comment": "",
    "score": 47
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "花旗2027网安七大预测：企业被迫交“AI税”，小众软件迎商业化爆发，高估值只是开始",
-   "link": "https://wallstreetcn.com/articles/3789288",
-   "time": "2026-12-31 11:16",
-   "published_at": "2026-12-31T03:16:24+00:00",
-   "summary": "AI正在把网络安全推成企业绕不开的一项成本。花旗认为，安全预算有望迎来多年期的阶梯式增长，头部平台将拿走更大份额，板块估值溢价也将延续。 据追风交易台，花旗分析师Fatima Boolani及其团队在12月30日发布的报告中，提出2027年网安行业七大预测，涵盖漏洞修复、AI代理管控、后量子迁移、系统韧性、厂商与AI实验室关系、“AI税”及行业并购。花旗的核心判断是， AI让攻击变得廉价，让防御变",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
-   "link": "https://wallstreetcn.com/articles/3789260",
-   "time": "2026-12-31 08:10",
-   "published_at": "2026-12-31T00:10:51+00:00",
-   "summary": "继10月会议决定按兵不动、随后公布的 会议纪要释放鹰派信号 后，美联储12月的货币政策会议纪要再次传递强烈的鹰派倾向。面对持续高企的通胀和仍具韧性的美国经济，决策层对未来收紧货币的态度进一步趋于强硬。 12月30日周三公布的12月8日至9日货币政策会议纪要显示，在本月加息获得美联储FOMC全体投票委员支持后，几乎所有（Almost all）与会者认为未来仍有必要进一步加息，多数（Most）与会者认",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "财经深度",
@@ -206,17 +140,6 @@
    "score": 40
   },
   {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2025年全国专利密集型产业增加值数据公告",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
-   "time": "2026-12-31 09:30",
-   "published_at": "2026-12-31T09:30:03+08:00",
-   "summary": "国家统计局 国家知识产权局2026年12月31日 经核算，2025年全国专利密集型产业增加值为193613亿元，占国内生产总值（GDP）的比重为13.82%，比上年提高0.44个百分点。 从内部构成看，新装备制造业规模最大，增加值为55232亿元，占专利密集型产业增加值的比重为28.5%；其次是信息通信技术服务业，增加值为48008...",
-   "comment": "",
-   "score": 34
-  },
-  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
@@ -226,17 +149,6 @@
    "summary": "Why General Catalyst bought a $515M hospital system as a test bed, how AI agents are taking over healthcare billing, and why insurance companies are fighting back with agents of their own",
    "comment": "",
    "score": 34
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2025年全国体育产业总规模与增加值数据公告",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
-   "time": "2026-12-31 09:30",
-   "published_at": "2026-12-31T09:30:02+08:00",
-   "summary": "国家统计局 国家体育总局2026年12月31日 经核算，2025年全国体育产业总规模（总产出）为41891亿元，增加值为17509亿元，占国内生产总值（GDP）的比重为1.25%，比上年提高0.06个百分点。 从内部构成看，2025年体育服务业增加值为12728亿元，占体育产业增加值的比重为72.7%，比上年提高0.7个百分点。体育用品及...",
-   "comment": "",
-   "score": 33
   },
   {
    "group": "AI与数据",
@@ -292,17 +204,6 @@
    "summary": "2026 looks like an average year for the stock market. The post An Average Year in the Stock Market? appeared first on A Wealth of Common Sense. ...",
    "comment": "",
    "score": 23
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2026年12月中国采购经理指数运行情况",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
-   "time": "2026-12-31 09:30",
-   "published_at": "2026-12-31T09:30:01+08:00",
-   "summary": "国家统计局服务业调查中心中国物流与采购联合会 一、中国制造业采购经理指数运行情况 12月份，制造业采购经理指数（PMI）为49.5%，比上月上升0.1个百分点，制造业景气水平略有回升。 从企业规模看，大型企业PMI为50.8%，比上月上升1.2个百分点，高于临界点；中、小型企业PMI分别为48.1%和47.0%，比上月...",
-   "comment": "",
-   "score": 22
   },
   {
    "group": "AI与数据",
@@ -490,6 +391,114 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -6
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "债牛还会继续吗？开源证券：若股市企稳，资金利率或回升，长债涨势面临反转风险",
+   "link": "https://wallstreetcn.com/articles/3789287",
+   "time": "2026-12-31 10:58",
+   "published_at": "2026-12-31T02:58:26+00:00",
+   "summary": "中国债市在政策措辞转向的背景下正面临重新定价风险，收益率上行与反转压力不容忽视。 中国人民银行于12月25日公告，货币政策委员会2026年第四季度（总第115次）例会已于12月19日召开。 会议延续适度宽松的货币政策基调，但在货币政策工具、汇率市场及维护金融市场稳定运行等方面有所调整与补充。 12月30日，开源证券固定收益研究团队报告指出，其中 最受市场关注的变化，是央行将债市表述从三季度关注长期",
+   "comment": "",
+   "score": 74,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "AI交易担忧叠加美联储鹰派信号，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
+   "link": "https://wallstreetcn.com/articles/3789207",
+   "time": "2026-12-31 07:00",
+   "published_at": "2026-12-30T23:00:10+00:00",
+   "summary": "年末清淡的交投里，AI模型使用争议、芯片出口限制临近与美联储鹰派纪要同时打压科技股，油价则因美国原油库存大幅增加而下跌。美元走强，贵金属同步承压，小盘股跌幅明显大于大盘。 围绕SpaceX与Anthropic的AI模型使用争议成为市场新的导火索。 华尔街见闻提及 ，据《纽约时报》报道，SpaceX工程师曾使用Anthropic的AI模型训练旗下Grok聊天机器人，双方随后因数据使用问题发生争议。 ",
+   "comment": "",
+   "score": 73,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "3次加息依旧控不住！通胀考验韩国央行",
+   "link": "https://wallstreetcn.com/articles/3789274",
+   "time": "2026-12-31 10:02",
+   "published_at": "2026-12-31T02:02:09+00:00",
+   "summary": "韩国12月通胀加速幅度超出市场预期，凸显出在今年三次加息后物价压力依然顽固，令进一步收紧货币政策的前景保持悬念。 韩国数据与统计部周四公布的数据显示， 12月消费者价格指数（CPI）同比上涨2.9%，高于11月2.8%的涨幅，也超出据彭博调查的经济学家中值预期2.7%。 剔除波动较大的食品和能源价格后的核心通胀率从11月的2.9%升至3%。 韩国财政部第一副部长权大荣周四在通胀数据评估会议上表示，",
+   "comment": "",
+   "score": 62,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "华尔街见闻早餐FM-Radio | 2026年12月31日",
+   "link": "https://wallstreetcn.com/articles/3789267",
+   "time": "2026-12-31 07:12",
+   "published_at": "2026-12-30T23:12:33+00:00",
+   "summary": "华见早安之声 市场概述 美联储12月会议纪要释放鹰派信号，几乎所有与会者认为仍需进一步加息，叠加AI安全事件与科技股估值压力， 美股三大指数连续下跌 ；美国原油库存意外大增压低油价， 美元指数走强、黄金白银回落 ，欧洲股市小幅收高、连涨九个交易日，A股与港股则在中字头和新能源板块走强支撑下收高。 美股 ：道指跌0.98%报49962.51点，标普500跌0.84%报7331.44点，纳指跌0.83",
+   "comment": "",
+   "score": 61,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
+   "link": "https://wallstreetcn.com/articles/3789260",
+   "time": "2026-12-31 08:10",
+   "published_at": "2026-12-31T00:10:51+00:00",
+   "summary": "继10月会议决定按兵不动、随后公布的 会议纪要释放鹰派信号 后，美联储12月的货币政策会议纪要再次传递强烈的鹰派倾向。面对持续高企的通胀和仍具韧性的美国经济，决策层对未来收紧货币的态度进一步趋于强硬。 12月30日周三公布的12月8日至9日货币政策会议纪要显示，在本月加息获得美联储FOMC全体投票委员支持后，几乎所有（Almost all）与会者认为未来仍有必要进一步加息，多数（Most）与会者认",
+   "comment": "",
+   "score": 49,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "花旗2027网安七大预测：企业被迫交“AI税”，小众软件迎商业化爆发，高估值只是开始",
+   "link": "https://wallstreetcn.com/articles/3789288",
+   "time": "2026-12-31 11:16",
+   "published_at": "2026-12-31T03:16:24+00:00",
+   "summary": "AI正在把网络安全推成企业绕不开的一项成本。花旗认为，安全预算有望迎来多年期的阶梯式增长，头部平台将拿走更大份额，板块估值溢价也将延续。 据追风交易台，花旗分析师Fatima Boolani及其团队在12月30日发布的报告中，提出2027年网安行业七大预测，涵盖漏洞修复、AI代理管控、后量子迁移、系统韧性、厂商与AI实验室关系、“AI税”及行业并购。花旗的核心判断是， AI让攻击变得廉价，让防御变",
+   "comment": "",
+   "score": 40,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2025年全国专利密集型产业增加值数据公告",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
+   "time": "2026-12-31 09:30",
+   "published_at": "2026-12-31T09:30:03+08:00",
+   "summary": "国家统计局 国家知识产权局2026年12月31日 经核算，2025年全国专利密集型产业增加值为193613亿元，占国内生产总值（GDP）的比重为13.82%，比上年提高0.44个百分点。 从内部构成看，新装备制造业规模最大，增加值为55232亿元，占专利密集型产业增加值的比重为28.5%；其次是信息通信技术服务业，增加值为48008...",
+   "comment": "",
+   "score": 34,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2025年全国体育产业总规模与增加值数据公告",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
+   "time": "2026-12-31 09:30",
+   "published_at": "2026-12-31T09:30:02+08:00",
+   "summary": "国家统计局 国家体育总局2026年12月31日 经核算，2025年全国体育产业总规模（总产出）为41891亿元，增加值为17509亿元，占国内生产总值（GDP）的比重为1.25%，比上年提高0.06个百分点。 从内部构成看，2025年体育服务业增加值为12728亿元，占体育产业增加值的比重为72.7%，比上年提高0.7个百分点。体育用品及...",
+   "comment": "",
+   "score": 33,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2026年12月中国采购经理指数运行情况",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966220.html",
+   "time": "2026-12-31 09:30",
+   "published_at": "2026-12-31T09:30:01+08:00",
+   "summary": "国家统计局服务业调查中心中国物流与采购联合会 一、中国制造业采购经理指数运行情况 12月份，制造业采购经理指数（PMI）为49.5%，比上月上升0.1个百分点，制造业景气水平略有回升。 从企业规模看，大型企业PMI为50.8%，比上月上升1.2个百分点，高于临界点；中、小型企业PMI分别为48.1%和47.0%，比上月...",
+   "comment": "",
+   "score": 22,
+   "cached": true
   }
  ]
 }
