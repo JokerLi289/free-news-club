@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-01 03:12",
+ "generated_at": "2027-01-01 04:14",
  "raw_total": 273,
  "source_status": {
   "华尔街见闻": "ok",
@@ -21,13 +21,13 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "“圣诞行情”恐落空！美股年末四连跌，AI泡沫担忧、鹰派美联储与油价冲击三重打压",
+   "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，创1996年以来最差收官日",
    "link": "https://wallstreetcn.com/articles/3789343",
    "time": "2027-01-01 02:05",
    "published_at": "2026-12-31T18:05:55+00:00",
-   "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，未到午盘 ，标普500指数、道指和纳指的日内跌幅就已经扩大至1%以上、势将连续第四个交易日收跌。此前市场期待的“圣诞行情”不仅迟迟没有兑现，反而在年末最后几个交易日遭遇连续打击。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储释放的进一步加息信号、美国国债收益率走高，以及美伊紧张局势推升油价，共同削弱了投资者的风险偏好。尤其值得注意",
+   "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，未到午盘，标普500指数、道指和纳指的日内跌幅就已经扩大至1%以上、势将连续第四个交易日收跌。此前市场期待的“圣诞行情”迟迟未能兑现，反而在年末最后几个交易日遭遇连续打击，创1996年来最糟糕的年末收官日表现。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储释放的进一步加息信号、美国国债收益率走高，以及美伊紧张局势推升油价，共同削弱",
    "comment": "",
-   "score": 73
+   "score": 83
   },
   {
    "group": "学术",
@@ -228,6 +228,17 @@
    "score": 34
   },
   {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
+   "title": "DEW 2027 - Trends & Predictions",
+   "link": "https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions",
+   "time": "2027-01-01 03:15",
+   "published_at": "2026-12-31T19:15:02+00:00",
+   "summary": "From 2026’s unforgiving AI agents to 2027’s shifts in data modeling, infrastructure, and decision engineering—a roadmap for what to learn next",
+   "comment": "",
+   "score": 34
+  },
+  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2025年全国体育产业总规模与增加值数据公告",
@@ -382,17 +393,6 @@
    "score": 8
   },
   {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "[From the Archives] Data Engineering After AI",
-   "link": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
-   "time": "2026-12-21 11:11",
-   "published_at": "2026-12-21T03:11:15+00:00",
-   "summary": "Moving Data Was Never the Point. Meaning It Is.",
-   "comment": "",
-   "score": 7
-  },
-  {
    "group": "财经深度",
    "source": "Stratechery",
    "title": "2026.51: Widgets and Workbenches",
@@ -406,13 +406,24 @@
   {
    "group": "AI与数据",
    "source": "Data Engineering Weekly",
+   "title": "[From the Archives] Data Engineering After AI",
+   "link": "https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering",
+   "time": "2026-12-21 11:11",
+   "published_at": "2026-12-21T03:11:15+00:00",
+   "summary": "Moving Data Was Never the Point. Meaning It Is.",
+   "comment": "",
+   "score": 6
+  },
+  {
+   "group": "AI与数据",
+   "source": "Data Engineering Weekly",
    "title": "DEW 2027 Predictions — The Year the Data Architecture Changes",
    "link": "https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the",
    "time": "2026-12-18 09:38",
    "published_at": "2026-12-18T01:38:26+00:00",
    "summary": "In 2026, AI agents became the consumer. In 2027, the duct tape gives out",
    "comment": "",
-   "score": 6
+   "score": 5
   },
   {
    "group": "AI与数据",
@@ -446,17 +457,6 @@
    "summary": "[Updated on 2023-01-24: add a small section on Distillation .] Large transformer models are mainstream nowadays, creating SoTA results for a variety of tasks. They are powerful but very expensive to t",
    "comment": "",
    "score": 0
-  },
-  {
-   "group": "AI与数据",
-   "source": "Data Engineering Weekly",
-   "title": "[From the Archives] Thinking Like a Data Engineer",
-   "link": "https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a",
-   "time": "2026-12-23 12:53",
-   "published_at": "2026-12-23T04:53:20+00:00",
-   "summary": "A Journey Beyond Code — Toward Systems, Curiosity, and Confidence",
-   "comment": "",
-   "score": -2
   },
   {
    "group": "快讯",
