@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-31 21:14",
+ "generated_at": "2027-01-01 00:15",
  "raw_total": 273,
  "source_status": {
   "华尔街见闻": "ok",
@@ -43,13 +43,24 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
+   "title": "特朗普据报考虑再度大规模打击伊朗，油价飙升6%，美股美债跌幅扩大，纽约铜一度暴涨18%",
+   "link": "https://wallstreetcn.com/articles/3789302",
+   "time": "2026-12-31 23:46",
+   "published_at": "2026-12-31T15:46:39+00:00",
+   "summary": "2026年最后一个交易日，中东局势再生变数，原油价格大幅飙升，通胀担忧卷土重来，美股美债双双下挫。 12月31日周四，据《纽约时报》，美国总统特朗普正在考虑恢复对伊朗的大规模军事打击。消息传出后，布伦特原油大涨5.9%，突破89美元/桶，美油同样飙升近6%。 纳斯达克100指数跌幅扩大至1.1%，刷新日低，成分股Anthropic跌5.9%，Medline跌4.4%，Shopify跌3.1%，Ro",
+   "comment": "",
+   "score": 62
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
    "title": "三重大山压顶，黄金创13年来最差年度表现，2027年还会更差吗？",
    "link": "https://wallstreetcn.com/articles/3789299",
    "time": "2026-12-31 13:52",
    "published_at": "2026-12-31T05:52:50+00:00",
    "summary": "开年冲上每盎司5595美元的历史峰值，年末却录得约17%的年度跌幅——2026年，黄金创下2013年以来最差年度表现，自1月高点回撤逾三分之一。美伊战争推升的能源通胀、全球央行的同步紧缩，以及人工智能（AI）交易退潮引发的流动性抛售形成“三重大山”，不仅终结了持续数年的贵金属牛市，更让黄金在动荡中罕见失灵。 市场剧烈反转的核心在于利率预期的彻底重估。 中东战事推高能源价格，迫使七国集团（G7）五大",
    "comment": "",
-   "score": 55
+   "score": 54
   },
   {
    "group": "快讯",
@@ -131,11 +142,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "吉利2027年落子：领克推首款换电车，具身机器人进厂上岗",
-   "link": "https://wallstreetcn.com/articles/3789294",
-   "time": "2026-12-31 12:34",
-   "published_at": "2026-12-31T04:34:15+00:00",
-   "summary": "作者 | 周智宇 车企谈AI，过去大多停在车里。2026年底，吉利却把2027年的两个新落点，同时放到了换电站和工厂车间里。 2026年12月31日，华尔街见闻从知情人士处获悉，吉利汽车集团于12月30日召开内部战略解析会，计划设立能源、电子、智能体三大产业军团，均为事业群级别。会议同时敲定了两项产品和时间节点：领克将于2027年推出首款换电车型，具身机器人EvaBot将在2027年进入自有制造基",
+   "title": "报道：英伟达拟投68亿美元支持三星电机建厂，加码AI芯片先进封装基板产能",
+   "link": "https://wallstreetcn.com/articles/3789339",
+   "time": "2026-12-31 23:55",
+   "published_at": "2026-12-31T15:55:17+00:00",
+   "summary": "AI算力竞赛持续升温，英伟达正将巨额资金投向芯片供应链上游，以确保关键零部件的供应。 12月31日，据《韩国经济日报》报道， 英伟达计划投资约9万亿韩元（约合68亿美元），支持三星电机（Samsung Electro-Mechanics）扩大先进半导体封装基板产能。 据报道，这笔资金将用于支持三星电机在韩国世宗和釜山建设新工厂，生产用于AI芯片的先进封装基板。 若消息属实，这将是英伟达首次被披露向",
    "comment": "",
    "score": 44
   },
@@ -193,17 +204,6 @@
    "summary": "arXiv:2612.47239v1 Announce Type: new Abstract: Resource-efficient representation of transient dynamic structural response under axial crushing is challenging for simulations and data-driven models. Nonlinear deformations, progressive folding, and contact are difficult for full-field surrogates, while open, computationally affordable datasets are rare in this domain. This work presents CrashBoxSim, an open simulation model and full-field dataset of the progressive axial crushing of thin-walled aluminum tubes. The simulation model runs on the open-source solver OpenRadioss in minutes per case; its settings are selected on part of the published Langseth--Hopperstad experiments and compared with the remaining, held-out tests. The dataset contains crush trajectories of displacement, stress, and plastic strain for 193 designs with varying wall thickness and impact velocity. As a lightweight baseline, CrashBoxNet is presented, a compact transformer with a Transolver physics-attention backbone that predicts these fields over the response history and trains in under two hours on a single consumer GPU. Two variants are investigated: one with a space-time decoder and one whose readout keeps the plastic strain from decreasing. Reference results for CrashBoxNet, two further neural surrogates (PhysicsNeMo GeoTransolver and a DeepONet), and a classical reduced-order model illustrate the use of the dataset. They show that assessing a surrogate's performance depends on the criterion, the statistic, and the designs considered, and that accurate final-state fields alone do not guarantee a physically consistent trajectory. The simulation models, dataset, evaluator, and baseline model are released as archived records under open licenses and can be used for benchmarking full-field surrogates.",
    "comment": "",
    "score": 42
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "A股2026收官！沪指守住3600点，红利下半年爆发，九阳股份等40股全年翻倍",
-   "link": "https://wallstreetcn.com/articles/3789286",
-   "time": "2026-12-31 16:24",
-   "published_at": "2026-12-31T08:24:09+00:00",
-   "summary": "12月31日，A股早盘震荡走强，午后科创阵营进一步发力，主要指数悉数拉升，沪指重新站上3600点，深成指、创业板指涨超1%，科创总值涨超2%。网络安全、数据安全等概念股继续爆发，奇安信、盛邦安全等大幅拉升，AI办公、AI编程等亦走强。文化传媒、航天军工、生物科技等板块走强。银行、地产等板块调整。有色金属板块走强，受到LME铜价大涨5%，COMEX铜价飙升18%影响。 全年来看，三大指数皆呈现冲高回",
-   "comment": "",
-   "score": 39
   },
   {
    "group": "快讯",
