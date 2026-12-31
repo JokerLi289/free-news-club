@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-31 20:19",
+ "generated_at": "2026-12-31 21:14",
  "raw_total": 273,
  "source_status": {
   "华尔街见闻": "ok",
@@ -272,17 +272,6 @@
    "score": 24
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: We’re Cooked",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-were-cooked/",
-   "time": "2026-12-30 21:00",
-   "published_at": "2026-12-30T13:00:37+00:00",
-   "summary": "On today’s show we discuss the never-ending wave of consumer spending, why businesses keep raising prices, why an average year in the stock market isn’t normal, the anti-bubble in growth stocks, rich ",
-   "comment": "",
-   "score": 24
-  },
-  {
    "group": "快讯",
    "source": "国家统计局",
    "title": "2026年12月中国采购经理指数运行情况",
@@ -312,6 +301,17 @@
    "time": "2026-12-25 21:23",
    "published_at": "2026-12-25T13:23:43+00:00",
    "summary": "Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Animal Spirits: We’re Cooked",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-were-cooked/",
+   "time": "2026-12-30 21:00",
+   "published_at": "2026-12-30T13:00:37+00:00",
+   "summary": "On today’s show we discuss the never-ending wave of consumer spending, why businesses keep raising prices, why an average year in the stock market isn’t normal, the anti-bubble in growth stocks, rich ",
    "comment": "",
    "score": 16
   },
