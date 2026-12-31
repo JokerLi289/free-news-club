@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2026-12-31 08:31",
+ "generated_at": "2026-12-31 09:14",
  "raw_total": 275,
  "source_status": {
   "华尔街见闻": "ok",
@@ -19,17 +19,6 @@
  },
  "items": [
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
-   "link": "https://wallstreetcn.com/articles/3789207",
-   "time": "2026-12-31 07:00",
-   "published_at": "2026-12-30T23:00:10+00:00",
-   "summary": "年末清淡的交投里，AI模型使用争议、芯片出口限制临近与美联储鹰派纪要同时打压科技股，油价则因美国原油库存大幅增加而下跌。美元走强，贵金属同步承压，小盘股跌幅明显大于大盘。 围绕SpaceX与Anthropic的AI模型使用争议成为市场新的导火索。 华尔街见闻提及 ，据《纽约时报》报道，SpaceX工程师曾使用Anthropic的AI模型训练旗下Grok聊天机器人，双方随后因数据使用问题发生争议。 ",
-   "comment": "",
-   "score": 70
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.DB",
    "title": "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
@@ -43,11 +32,11 @@
   {
    "group": "快讯",
    "source": "华尔街见闻",
-   "title": "美军突袭委内瑞拉、中东战火冲击全球能源市场、美联储重启加息……一文盘点2026年全球十大宏观事件",
-   "link": "https://wallstreetcn.com/articles/3789214",
-   "time": "2026-12-30 19:56",
-   "published_at": "2026-12-30T11:56:22+00:00",
-   "summary": "2026年，全球宏观经济在地缘冲突、政策转向与财政压力的多重冲击下经历剧烈震荡。特朗普政府以军事行动和贸易政策重新塑造美国对外战略，中东战火引发全球能源供应危机，霍尔木兹海峡受阻推动油价飙升；与此同时，美国经济展现出超预期韧性，通胀反弹迫使美联储重回加息轨道，全球主要央行的货币政策也随之转向。 这一年，全球市场经历了多轮预期反转：黄金从历史高位大幅回撤，美元意外走强，美债收益率重新突破5%，日本财",
+   "title": "AI模型争端与美联储鹰派信号共振，美股三连跌，美光八连跌，美元涨破107，美油五连跌",
+   "link": "https://wallstreetcn.com/articles/3789207",
+   "time": "2026-12-31 07:00",
+   "published_at": "2026-12-30T23:00:10+00:00",
+   "summary": "年末清淡的交投里，AI模型使用争议、芯片出口限制临近与美联储鹰派纪要同时打压科技股，油价则因美国原油库存大幅增加而下跌。美元走强，贵金属同步承压，小盘股跌幅明显大于大盘。 围绕SpaceX与Anthropic的AI模型使用争议成为市场新的导火索。 华尔街见闻提及 ，据《纽约时报》报道，SpaceX工程师曾使用Anthropic的AI模型训练旗下Grok聊天机器人，双方随后因数据使用问题发生争议。 ",
    "comment": "",
    "score": 64
   },
@@ -82,18 +71,7 @@
    "published_at": "2026-12-30T23:12:33+00:00",
    "summary": "华见早安之声 市场概述 美联储12月会议纪要释放鹰派信号，几乎所有与会者认为仍需进一步加息，叠加AI安全事件与科技股估值压力， 美股三大指数连续下跌 ；美国原油库存意外大增压低油价， 美元指数走强、黄金白银回落 ，欧洲股市小幅收高、连涨九个交易日，A股与港股则在中字头和新能源板块走强支撑下收高。 美股 ：道指跌0.98%报49962.51点，标普500跌0.84%报7331.44点，纳指跌0.83",
    "comment": "",
-   "score": 61
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
-   "link": "https://wallstreetcn.com/articles/3789260",
-   "time": "2026-12-31 08:10",
-   "published_at": "2026-12-31T00:10:51+00:00",
-   "summary": "继10月会议决定按兵不动、随后公布的 会议纪要释放鹰派信号 后，美联储12月的货币政策会议纪要再次传递强烈的鹰派倾向。面对持续高企的通胀和仍具韧性的美国经济，决策层对未来收紧货币的态度进一步趋于强硬。 12月30日周三公布的12月8日至9日货币政策会议纪要显示，在本月加息获得美联储FOMC全体投票委员支持后，几乎所有（Almost all）与会者认为未来仍有必要进一步加息，多数（Most）与会者认",
-   "comment": "",
-   "score": 54
+   "score": 55
   },
   {
    "group": "快讯",
@@ -118,6 +96,17 @@
    "score": 51
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "美联储纪要再度鹰歌嘹亮：几乎全体认为仍需加息，多数指出通胀回落停滞，两人曾考虑12月加息50基点",
+   "link": "https://wallstreetcn.com/articles/3789260",
+   "time": "2026-12-31 08:10",
+   "published_at": "2026-12-31T00:10:51+00:00",
+   "summary": "继10月会议决定按兵不动、随后公布的 会议纪要释放鹰派信号 后，美联储12月的货币政策会议纪要再次传递强烈的鹰派倾向。面对持续高企的通胀和仍具韧性的美国经济，决策层对未来收紧货币的态度进一步趋于强硬。 12月30日周三公布的12月8日至9日货币政策会议纪要显示，在本月加息获得美联储FOMC全体投票委员支持后，几乎所有（Almost all）与会者认为未来仍有必要进一步加息，多数（Most）与会者认",
+   "comment": "",
+   "score": 49
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Parsimonious Bounded-Spectrum Diffusion for Graph Generation",
@@ -129,17 +118,6 @@
    "score": 49
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "自研芯片还不够？OpenAI硬件副总裁：不排除自建晶圆厂，实现彻底的垂直整合",
-   "link": "https://wallstreetcn.com/articles/3789265",
-   "time": "2026-12-31 06:46",
-   "published_at": "2026-12-30T22:46:31+00:00",
-   "summary": "从开发大模型，到设计自己的AI芯片，再到未来可能亲自下场制造芯片，OpenAI的垂直整合野心正在进一步显现。 据Semafor美东时间12月30日报道，OpenAI硬件副总裁Richard Ho在接受该媒体专访时表示， 他不排除OpenAI未来自建晶圆厂的可能性，实现从AI模型到芯片制造的全面垂直整合。 随着AI开始参与设计支撑自身运行的物理基础设施，OpenAI正利用旗下模型优化从散热系统、芯片",
-   "comment": "",
-   "score": 47
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Looping in Context: Node Classification with Looped Prior-Fitted Networks",
@@ -149,6 +127,28 @@
    "summary": "arXiv:2612.45524v1 Announce Type: new Abstract: Prior-fitted networks (PFNs) for graphs classify nodes on arbitrary graphs in a single forward pass. However, how their predictions are formed across layers remains unclear. For tabular foundation models, mechanistic studies show that depth performs iterative refinement and that a single looped transformer block can recover a full-depth model. We investigate whether this holds for graphs, where each layer also performs one hop of propagation. Six mechanistic experiments on the 12-layer NodePFN across 23 benchmarks show that depth plays two roles. The attention branch transfers the labels in the first layer and becomes redundant and self-repairing in later layers. The message-passing branch remains necessary on homophilous graphs, where the loss caused by removing one hop persists to the last layer. The depth at which predictions form increases with homophily in both NodePFN and GraphPFN, and a two-class analysis explains why no fixed depth is optimal across homophily levels. We propose Looped NodePFN, which applies a single block repeatedly and selects its depth for each graph in context from held-out labeled nodes, without gradient updates or additional parameters. With one-tenth of the parameters, it achieves a mean score of 64.0%, compared with 64.6% for the 12-layer model, although it is less accurate on heterophilous graphs, and predicts up to 5.1 times faster once its depth is selected. Thus, a single block suffices for NodePFN, provided that its iterations and message-passing steps are chosen per graph.",
    "comment": "",
    "score": 47
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "自研芯片还不够？OpenAI硬件副总裁：不排除自建晶圆厂，实现彻底的垂直整合",
+   "link": "https://wallstreetcn.com/articles/3789265",
+   "time": "2026-12-31 06:46",
+   "published_at": "2026-12-30T22:46:31+00:00",
+   "summary": "从开发大模型，到设计自己的AI芯片，再到未来可能亲自下场制造芯片，OpenAI的垂直整合野心正在进一步显现。 据Semafor美东时间12月30日报道，OpenAI硬件副总裁Richard Ho在接受该媒体专访时表示， 他不排除OpenAI未来自建晶圆厂的可能性，实现从AI模型到芯片制造的全面垂直整合。 随着AI开始参与设计支撑自身运行的物理基础设施，OpenAI正利用旗下模型优化从散热系统、芯片",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "韩国拟砸逾9万亿韩元追赶前沿AI，瞄准10万亿参数大模型，拟部署1万块英伟达Rubin GPU",
+   "link": "https://wallstreetcn.com/articles/3789249",
+   "time": "2026-12-31 03:35",
+   "published_at": "2026-12-30T19:35:22+00:00",
+   "summary": "韩国正加大对前沿AI的押注，试图通过政府与民间资本联手、集中投入算力资源，缩小与前沿科技巨头之间的技术差距。 12月30日，韩国科学技术信息通信部宣布，政府已审议通过前沿AI项目推进计划， 拟由政府和民间联合出资超过9万亿韩元，目标于2027年7月成立一家由民间主导的AI合资企业，持续开发具备全球顶尖竞争力的前沿AI模型。 根据官方文件，韩国政府将于2027年出资4.645万亿韩元，要求民间资本在",
+   "comment": "",
+   "score": 44
   },
   {
    "group": "财经深度",
