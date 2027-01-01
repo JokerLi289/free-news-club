@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-01 12:17",
- "raw_total": 273,
+ "generated_at": "2027-01-01 13:15",
+ "raw_total": 235,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -14,21 +14,10 @@
   "Data Engineering Weekly": "ok",
   "Hugging Face": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "ok",
-  "arXiv cs.DB": "ok"
+  "arXiv cs.LG": "cached",
+  "arXiv cs.DB": "cached"
  },
  "items": [
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG",
-   "link": "https://arxiv.org/abs/2411.00744",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2411.00744v4 Announce Type: replace Abstract: Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieval-Augmented Generation (RAG) mitigates this by retrieving and incorporating external knowledge into input prompts. In particular, due to LLMs' context window limitations and long-context hallucinations, only the most relevant \"chunks\" are retrieved. However, current RAG systems face three key challenges: (1) chunks are often retrieved independently without considering their relationships, such as redundancy and ordering; (2) the utility of chunks is non-monotonic, as adding more chunks can degrade quality; and (3) retrieval strategies fail to adapt to the unique characteristics of different queries. To overcome these challenges, we design a cost-constrained retrieval optimization framework for RAG. We adopt a Monte Carlo Tree Search (MCTS) based strategy to find the optimal chunk combination order, which considers the chunks' correlations. In addition, to address the non-monotonicity of chunk utility, instead of treating budget exhaustion as the termination condition, we design a utility computation strategy to identify the optimal chunk combination without necessarily exhausting the budget. Furthermore, we propose a configuration agent that predicts optimal configurations for each query domain, improving our framework's adaptability and efficiency. Experimental results demonstrate up to a 30% improvement over baseline models, highlighting the framework's effectiveness, scalability, and suitability. Our source code has been released at https://github.com/wang0702/CARROT.",
-   "comment": "",
-   "score": 70
-  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -74,39 +63,6 @@
    "score": 54
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
-   "link": "https://arxiv.org/abs/2612.47216",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47216v1 Announce Type: new Abstract: Bedside diagnosis is probabilistic: how much a finding should revise a prior belief depends not only on its value but on the reliability of the process that produced it. Automated echocardiography often returns left ventricular ejection fraction (EF) as a single number, concealing its uncertainty and constituent volumes. As a ratio derived from end-diastolic and end-systolic volumes (EDV, ESV), EF permits proportional errors to offset: a correct ratio can conceal a heart measured at the wrong size. We present EchoVerse, a video transformer developed solely on the EchoNet-Dynamic dataset to learn a ventricular volume-time analog rather than regress EF directly. Prior to volume supervision, the self-supervised encoder exhibited cardiac phase encoding and ventricular wall attention under frozen-encoder interrogation. From study-level volumes alone, a weakly supervised read-out learns quantile-indexed trajectories; stitched across held-out cines, the analog tracks segmentation-derived cavity area (median r = 0.923). Opposing soft extrema yield EDV and ESV distributions, coupled under a validation-selected dependence to derive EF. Against external biplane references, EchoVerse achieved competitive zero-shot EF accuracy (mean absolute error 8.17 pp; best benchmark 7.45 pp), yet underestimated EDV by 36.7 mL on average, an error that EF alone could not expose. Its 90% EF intervals covered 73.3% of references versus 41.6% for a conditional diffusion model, though neither reached nominal coverage. By exposing the volume-time analog, temporal selection, attribution, constituent uncertainty, and dependence, EchoVerse makes the measurement behind EF structurally inspectable rather than a matter of numerical agreement alone.",
-   "comment": "",
-   "score": 53
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "From Next Steps to Destinations: Anticipating Analytical Interest in Exploratory Data Analysis",
-   "link": "https://arxiv.org/abs/2612.47733",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47733v1 Announce Type: new Abstract: Exploratory data analysis (EDA) is rarely aimless. Analysts usually have a goal in mind, even when they do not know exactly what it is. Yet the systems that assist EDA mostly predict an analyst's next step: the next query, action, or chart. Alternatively, they ask the analyst to label what they want. We argue that database systems should instead anticipate where an investigation is heading: its destination, the pattern, exception, or set of entities the exploration is converging on. Anticipating destinations requires four shifts in how systems support EDA. Interest should be inferred implicitly from exploration rather than elicited through feedback. Inference should be conditioned on the whole trajectory rather than the current step. Systems should recognise that analytical interest takes several forms. Finally, they should be evaluated with reproducible benchmarks that plant destinations of known kinds and measure how early each is recovered. We describe such a benchmark and use it to examine Multi-Dimensional Interestingness (MDI), a scorer that is agnostic to the query language, alongside simple history-based baselines. On controlled trajectories, history-conditioned scorers recognise a destination's context as soon as a query reveals it. They recover structural and distributional patterns within about a step of the evidence that distinguishes them. The benchmark also exposes what remains hard: compositional patterns, destinations that share a context with a competitor, and detours. We close with a research agenda on interfaces that act on predicted destinations and on studies that test whether doing so accelerates EDA.",
-   "comment": "",
-   "score": 53
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "SQLAct: SQL as the Action Space for Web Agents",
-   "link": "https://arxiv.org/abs/2612.47759",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47759v1 Announce Type: cross Abstract: LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions. As a result, existing agents either yield long trajectories or fail to express unseen tasks, leading to low success rates, high latency, and high cost. Our key insight is that many websites are backed by databases, so the tasks on them are representable as SQL statements. Based on this insight, we present SQLAct, a web agent paradigm whose action space is SQL. SQLAct models a website as virtual web tables through a table spec, which binds SQL operations to the actions of the website and is generated automatically by a builder agent, once for each website. At run time, the agent works in a loop whose only action is a SQL statement, and a web SQL engine executes each statement on the live website with query optimizations such as predicate pushdown, order pushdown, and incremental replay. On all 1,344 tasks of WebArena and WebChoreArena with 5 LLMs, SQLAct forms a new Pareto frontier of success rate, cost, and latency. With each model, it achieves the highest success rate on both benchmarks. Overall, SQLAct beats the strongest baselines in success rate by up to 5.2 percentage points while running 2.5x to 3x faster at as little as 1/5 of the cost. The source code is available at https://github.com/Liu-rj/SQLAct.",
-   "comment": "",
-   "score": 52
-  },
-  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "“手机式改款”失灵，2027车企重回长周期",
@@ -129,28 +85,6 @@
    "score": 50
   },
   {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
-   "link": "https://arxiv.org/abs/2612.47304",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47304v1 Announce Type: new Abstract: Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new attack surfaces that can lead to unsafe outcomes. To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single optimized prompt containing a malicious instruction (payload) that can propagate across cooperating agents to a target agent's memory, bypassing safeguards such as safety monitors that screen information flowing in and out of the system. The payload remains dormant until an attacker-defined trigger activates it without directly interacting with the target agent. To our knowledge, MemProp is the first attack to combine cross-agent memory propagation with a trigger-based payload activation in a multi-agent setting. The prompt generated by MemProp succeeds across distinct multi-agent scenarios, diverse communication topologies, varying propagation distances, and safety monitors/guardrails. Finally, we show that MemProp successfully transfers zero-shot across different multi-agent systems based on various LLMs, establishing memory propagation with a trigger-based payload activation as a practical risk to multi-agent systems.",
-   "comment": "",
-   "score": 49
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "TACO: A Benchmark for Open-Domain Text-to-SQL with Ambiguous and Cross-Database Queries",
-   "link": "https://arxiv.org/abs/2606.14201",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2606.14201v2 Announce Type: replace Abstract: Text-to-SQL aims to translate natural language questions into executable SQL queries over structured databases. Existing benchmarks mainly focus on closed-domain settings with predefined database schemas and well-specified questions, but they fall short in addressing the challenges of open-domain scenarios, such as ambiguous questions, unspecified databases, and cross-database querying. To bridge this gap, we introduce TACO, a benchmark for open-domain Text-to-SQL with Ambiguous and Cross-database queries. TACO consists of 1,500 real-world Text-to-SQL examples based on a smart city data service and 13,000 high-quality synthetic examples generated based on large-scale open data portals, covering diverse domains such as transportation, healthcare, and finance. To construct the synthetic examples, we develop an effective data synthesis pipeline that preserves the complexity of real-world queries. To demonstrate the utility of TACO, we introduce a baseline TACO-SQL composed of question rewriting, table linking, and query planning, to illustrate the challenges posed by TACO and to better understand the limitations of existing Text-to-SQL approaches. Extensive experiments on TACO using a variety of recent Text-to-SQL approaches show that, while TACO-SQL achieves the best results, a significant gap still remains between the existing approaches and human-written SQL. These findings highlight the difficulty of open-domain Text-to-SQL and position TACO as a valuable benchmark to drive future research.",
-   "comment": "",
-   "score": 48
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
@@ -160,50 +94,6 @@
    "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
    "comment": "",
    "score": 44
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Neural Transition Stitching: Offline RL without Deep Value Functions",
-   "link": "https://arxiv.org/abs/2612.47550",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47550v1 Announce Type: new Abstract: An offline agent may have seen every step needed to reach a goal without ever seeing those steps in sequence. A goal-conditioned policy can stitch these steps together by reaching one subgoal after another. A subgoal is often a complete observation, even when only part of it matters for the next step. For a robot moving a cube, a subgoal that also fixes the gripper's position may force the robot to reproduce an incidental detail of the demonstration. We introduce Neural Transition Stitching (NTS), a method for learning which observation coordinates to specify together in a subgoal. We call each such group a slot. We train a policy to predict actions from the current observation and a subgoal, then read the slots from its weights. The policy sees the full observation, including coordinates we omit from the subgoal. We then freeze the policy, discretize the slots and join transitions from different trajectories in a finite graph. We solve a Bellman equation on this graph to select subgoals. No network is trained on Bellman targets. Across 47 state-based OGBench datasets, NTS averages 73.0% success and exceeds every published mean we compare with on 24 datasets. On the four datasets with three or four cubes, NTS averages 69.9% success, and no published baseline exceeds 17% on any of them. NTS trails recent graph planners in many mazes, especially those with random teleporters. On 50 tasks specified by scalar rewards, we reuse the same slots and policies. Planning for return succeeds in 80.5% of episodes and inferring a single goal from rewards succeeds in 82.0%, compared with 60.3% for Flow Actor-Critic, the best published mean we compare with. This paper is a proof of concept that carefully learned features with strong inductive biases can outperform deep RL methods on many offline tasks, and it motivates rethinking how such features are learned.",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
-   "link": "https://arxiv.org/abs/2612.47552",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47552v1 Announce Type: new Abstract: Large training runs of foundation models are too expensive to tune directly, so how to scale and how to set every hyperparameter has to be extrapolated from smaller runs. Scaling laws and the prescriptions derived from them only cover a part of this: the loss, and the split of compute between model size and data size. Extrapolating the complete configuration, which we refer to as full scaling analysis, has received little attention, and, to the best of our knowledge, the only existing algorithm for it does not consistently outperform random search. In this work, we introduce ScAn-BO, a Bayesian optimization (BO) algorithm for full scaling analysis that combines a joint probabilistic model of scale parameters and hyperparameters, a prior on how the loss and the optimum change with compute, and an acquisition function that selects the runs most informative about the optimum at the target scale. Further, to evaluate beyond language and vision-language models, we introduce ScAn-Bench-TFM, the first surrogate benchmark for scaling tabular foundation models. Extrapolating to $20\\times$ the compute of the largest observed run, ScAn-BO sets the state of the art across all three model families, with the best average rank at every search budget and up to $5.9\\times$ lower regret than the best baseline.",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Independent Overlap-Aware Sampling on Interval Data",
-   "link": "https://arxiv.org/abs/2612.47525",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47525v1 Announce Type: new Abstract: Given a query interval $q$, an overlap reporting query returns all data intervals that intersect $q$. Such queries arise naturally in temporal, uncertain, and interval-valued data. However, the output size, i.e., the number of intervals intersecting $q$, can be very large. Independent sampling offers an alternative that returns a small representative sample of the overlap answer. Existing interval samplers use sampling probabilities determined solely by query-independent weights, and thus cannot distinguish intervals by how much they overlap $q$. We introduce independent overlap-aware sampling (IOAS), which draws independent samples from the overlapping intervals, returning each interval $I$ with probability proportional to $w(I,q)=\\alpha(I)+\\beta(I)|I\\cap q|$. Here, $\\alpha(I)$ and $\\beta(I)$ are nonnegative parameters of $I$: $\\alpha(I)$ contributes a query-independent term, and $\\beta(I)$ scales the overlap length $|I\\cap q|$. As the weight $w(I,q)$ depends on the query $q$ and is known only when the query arrives, directly applying existing weighted samplers would require enumerating the overlap answer before sampling. We develop static and fully dynamic indexes that support this query-dependent sampling without enumerating the overlap answer. For a set of $n$ data intervals, our static index uses $O(n)$ space and returns $t$ samples in $O(\\log^2 n+t)$ time, independent of the answer size; a practical variant, which we implement, takes $O(\\log^2 n+t\\log\\log n)$ time. Our fully dynamic index uses $O(n)$ space, supports interval insertions and deletions, and answers queries in $O(\\log^2 n+t\\log n)$ time. Experiments on five real-world datasets show that our indexes often reduce query time by an order of magnitude or more in both static and fully dynamic settings, with construction time, memory usage, and update time comparable to those of state-of-the-art overlap reporting indexes.",
-   "comment": "",
-   "score": 44
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
-   "link": "https://arxiv.org/abs/2612.47239",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47239v1 Announce Type: new Abstract: Resource-efficient representation of transient dynamic structural response under axial crushing is challenging for simulations and data-driven models. Nonlinear deformations, progressive folding, and contact are difficult for full-field surrogates, while open, computationally affordable datasets are rare in this domain. This work presents CrashBoxSim, an open simulation model and full-field dataset of the progressive axial crushing of thin-walled aluminum tubes. The simulation model runs on the open-source solver OpenRadioss in minutes per case; its settings are selected on part of the published Langseth--Hopperstad experiments and compared with the remaining, held-out tests. The dataset contains crush trajectories of displacement, stress, and plastic strain for 193 designs with varying wall thickness and impact velocity. As a lightweight baseline, CrashBoxNet is presented, a compact transformer with a Transolver physics-attention backbone that predicts these fields over the response history and trains in under two hours on a single consumer GPU. Two variants are investigated: one with a space-time decoder and one whose readout keeps the plastic strain from decreasing. Reference results for CrashBoxNet, two further neural surrogates (PhysicsNeMo GeoTransolver and a DeepONet), and a classical reduced-order model illustrate the use of the dataset. They show that assessing a surrogate's performance depends on the criterion, the statistic, and the designs considered, and that accurate final-state fields alone do not guarantee a physically consistent trajectory. The simulation models, dataset, evaluator, and baseline model are released as archived records under open licenses and can be used for benchmarking full-field surrogates.",
-   "comment": "",
-   "score": 42
   },
   {
    "group": "AI与数据",
@@ -490,6 +380,126 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -6
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG",
+   "link": "https://arxiv.org/abs/2411.00744",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2411.00744v4 Announce Type: replace Abstract: Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieval-Augmented Generation (RAG) mitigates this by retrieving and incorporating external knowledge into input prompts. In particular, due to LLMs' context window limitations and long-context hallucinations, only the most relevant \"chunks\" are retrieved. However, current RAG systems face three key challenges: (1) chunks are often retrieved independently without considering their relationships, such as redundancy and ordering; (2) the utility of chunks is non-monotonic, as adding more chunks can degrade quality; and (3) retrieval strategies fail to adapt to the unique characteristics of different queries. To overcome these challenges, we design a cost-constrained retrieval optimization framework for RAG. We adopt a Monte Carlo Tree Search (MCTS) based strategy to find the optimal chunk combination order, which considers the chunks' correlations. In addition, to address the non-monotonicity of chunk utility, instead of treating budget exhaustion as the termination condition, we design a utility computation strategy to identify the optimal chunk combination without necessarily exhausting the budget. Furthermore, we propose a configuration agent that predicts optimal configurations for each query domain, improving our framework's adaptability and efficiency. Experimental results demonstrate up to a 30% improvement over baseline models, highlighting the framework's effectiveness, scalability, and suitability. Our source code has been released at https://github.com/wang0702/CARROT.",
+   "comment": "",
+   "score": 66,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
+   "link": "https://arxiv.org/abs/2612.47216",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47216v1 Announce Type: new Abstract: Bedside diagnosis is probabilistic: how much a finding should revise a prior belief depends not only on its value but on the reliability of the process that produced it. Automated echocardiography often returns left ventricular ejection fraction (EF) as a single number, concealing its uncertainty and constituent volumes. As a ratio derived from end-diastolic and end-systolic volumes (EDV, ESV), EF permits proportional errors to offset: a correct ratio can conceal a heart measured at the wrong size. We present EchoVerse, a video transformer developed solely on the EchoNet-Dynamic dataset to learn a ventricular volume-time analog rather than regress EF directly. Prior to volume supervision, the self-supervised encoder exhibited cardiac phase encoding and ventricular wall attention under frozen-encoder interrogation. From study-level volumes alone, a weakly supervised read-out learns quantile-indexed trajectories; stitched across held-out cines, the analog tracks segmentation-derived cavity area (median r = 0.923). Opposing soft extrema yield EDV and ESV distributions, coupled under a validation-selected dependence to derive EF. Against external biplane references, EchoVerse achieved competitive zero-shot EF accuracy (mean absolute error 8.17 pp; best benchmark 7.45 pp), yet underestimated EDV by 36.7 mL on average, an error that EF alone could not expose. Its 90% EF intervals covered 73.3% of references versus 41.6% for a conditional diffusion model, though neither reached nominal coverage. By exposing the volume-time analog, temporal selection, attribution, constituent uncertainty, and dependence, EchoVerse makes the measurement behind EF structurally inspectable rather than a matter of numerical agreement alone.",
+   "comment": "",
+   "score": 46,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
+   "link": "https://arxiv.org/abs/2612.47304",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47304v1 Announce Type: new Abstract: Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new attack surfaces that can lead to unsafe outcomes. To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single optimized prompt containing a malicious instruction (payload) that can propagate across cooperating agents to a target agent's memory, bypassing safeguards such as safety monitors that screen information flowing in and out of the system. The payload remains dormant until an attacker-defined trigger activates it without directly interacting with the target agent. To our knowledge, MemProp is the first attack to combine cross-agent memory propagation with a trigger-based payload activation in a multi-agent setting. The prompt generated by MemProp succeeds across distinct multi-agent scenarios, diverse communication topologies, varying propagation distances, and safety monitors/guardrails. Finally, we show that MemProp successfully transfers zero-shot across different multi-agent systems based on various LLMs, establishing memory propagation with a trigger-based payload activation as a practical risk to multi-agent systems.",
+   "comment": "",
+   "score": 45,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "From Next Steps to Destinations: Anticipating Analytical Interest in Exploratory Data Analysis",
+   "link": "https://arxiv.org/abs/2612.47733",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47733v1 Announce Type: new Abstract: Exploratory data analysis (EDA) is rarely aimless. Analysts usually have a goal in mind, even when they do not know exactly what it is. Yet the systems that assist EDA mostly predict an analyst's next step: the next query, action, or chart. Alternatively, they ask the analyst to label what they want. We argue that database systems should instead anticipate where an investigation is heading: its destination, the pattern, exception, or set of entities the exploration is converging on. Anticipating destinations requires four shifts in how systems support EDA. Interest should be inferred implicitly from exploration rather than elicited through feedback. Inference should be conditioned on the whole trajectory rather than the current step. Systems should recognise that analytical interest takes several forms. Finally, they should be evaluated with reproducible benchmarks that plant destinations of known kinds and measure how early each is recovered. We describe such a benchmark and use it to examine Multi-Dimensional Interestingness (MDI), a scorer that is agnostic to the query language, alongside simple history-based baselines. On controlled trajectories, history-conditioned scorers recognise a destination's context as soon as a query reveals it. They recover structural and distributional patterns within about a step of the evidence that distinguishes them. The benchmark also exposes what remains hard: compositional patterns, destinations that share a context with a competitor, and detours. We close with a research agenda on interfaces that act on predicted destinations and on studies that test whether doing so accelerates EDA.",
+   "comment": "",
+   "score": 45,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Neural Transition Stitching: Offline RL without Deep Value Functions",
+   "link": "https://arxiv.org/abs/2612.47550",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47550v1 Announce Type: new Abstract: An offline agent may have seen every step needed to reach a goal without ever seeing those steps in sequence. A goal-conditioned policy can stitch these steps together by reaching one subgoal after another. A subgoal is often a complete observation, even when only part of it matters for the next step. For a robot moving a cube, a subgoal that also fixes the gripper's position may force the robot to reproduce an incidental detail of the demonstration. We introduce Neural Transition Stitching (NTS), a method for learning which observation coordinates to specify together in a subgoal. We call each such group a slot. We train a policy to predict actions from the current observation and a subgoal, then read the slots from its weights. The policy sees the full observation, including coordinates we omit from the subgoal. We then freeze the policy, discretize the slots and join transitions from different trajectories in a finite graph. We solve a Bellman equation on this graph to select subgoals. No network is trained on Bellman targets. Across 47 state-based OGBench datasets, NTS averages 73.0% success and exceeds every published mean we compare with on 24 datasets. On the four datasets with three or four cubes, NTS averages 69.9% success, and no published baseline exceeds 17% on any of them. NTS trails recent graph planners in many mazes, especially those with random teleporters. On 50 tasks specified by scalar rewards, we reuse the same slots and policies. Planning for return succeeds in 80.5% of episodes and inferring a single goal from rewards succeeds in 82.0%, compared with 60.3% for Flow Actor-Critic, the best published mean we compare with. This paper is a proof of concept that carefully learned features with strong inductive biases can outperform deep RL methods on many offline tasks, and it motivates rethinking how such features are learned.",
+   "comment": "",
+   "score": 44,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "SQLAct: SQL as the Action Space for Web Agents",
+   "link": "https://arxiv.org/abs/2612.47759",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47759v1 Announce Type: cross Abstract: LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions. As a result, existing agents either yield long trajectories or fail to express unseen tasks, leading to low success rates, high latency, and high cost. Our key insight is that many websites are backed by databases, so the tasks on them are representable as SQL statements. Based on this insight, we present SQLAct, a web agent paradigm whose action space is SQL. SQLAct models a website as virtual web tables through a table spec, which binds SQL operations to the actions of the website and is generated automatically by a builder agent, once for each website. At run time, the agent works in a loop whose only action is a SQL statement, and a web SQL engine executes each statement on the live website with query optimizations such as predicate pushdown, order pushdown, and incremental replay. On all 1,344 tasks of WebArena and WebChoreArena with 5 LLMs, SQLAct forms a new Pareto frontier of success rate, cost, and latency. With each model, it achieves the highest success rate on both benchmarks. Overall, SQLAct beats the strongest baselines in success rate by up to 5.2 percentage points while running 2.5x to 3x faster at as little as 1/5 of the cost. The source code is available at https://github.com/Liu-rj/SQLAct.",
+   "comment": "",
+   "score": 44,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
+   "link": "https://arxiv.org/abs/2612.47552",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47552v1 Announce Type: new Abstract: Large training runs of foundation models are too expensive to tune directly, so how to scale and how to set every hyperparameter has to be extrapolated from smaller runs. Scaling laws and the prescriptions derived from them only cover a part of this: the loss, and the split of compute between model size and data size. Extrapolating the complete configuration, which we refer to as full scaling analysis, has received little attention, and, to the best of our knowledge, the only existing algorithm for it does not consistently outperform random search. In this work, we introduce ScAn-BO, a Bayesian optimization (BO) algorithm for full scaling analysis that combines a joint probabilistic model of scale parameters and hyperparameters, a prior on how the loss and the optimum change with compute, and an acquisition function that selects the runs most informative about the optimum at the target scale. Further, to evaluate beyond language and vision-language models, we introduce ScAn-Bench-TFM, the first surrogate benchmark for scaling tabular foundation models. Extrapolating to $20\\times$ the compute of the largest observed run, ScAn-BO sets the state of the art across all three model families, with the best average rank at every search budget and up to $5.9\\times$ lower regret than the best baseline.",
+   "comment": "",
+   "score": 43,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "TACO: A Benchmark for Open-Domain Text-to-SQL with Ambiguous and Cross-Database Queries",
+   "link": "https://arxiv.org/abs/2606.14201",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2606.14201v2 Announce Type: replace Abstract: Text-to-SQL aims to translate natural language questions into executable SQL queries over structured databases. Existing benchmarks mainly focus on closed-domain settings with predefined database schemas and well-specified questions, but they fall short in addressing the challenges of open-domain scenarios, such as ambiguous questions, unspecified databases, and cross-database querying. To bridge this gap, we introduce TACO, a benchmark for open-domain Text-to-SQL with Ambiguous and Cross-database queries. TACO consists of 1,500 real-world Text-to-SQL examples based on a smart city data service and 13,000 high-quality synthetic examples generated based on large-scale open data portals, covering diverse domains such as transportation, healthcare, and finance. To construct the synthetic examples, we develop an effective data synthesis pipeline that preserves the complexity of real-world queries. To demonstrate the utility of TACO, we introduce a baseline TACO-SQL composed of question rewriting, table linking, and query planning, to illustrate the challenges posed by TACO and to better understand the limitations of existing Text-to-SQL approaches. Extensive experiments on TACO using a variety of recent Text-to-SQL approaches show that, while TACO-SQL achieves the best results, a significant gap still remains between the existing approaches and human-written SQL. These findings highlight the difficulty of open-domain Text-to-SQL and position TACO as a valuable benchmark to drive future research.",
+   "comment": "",
+   "score": 43,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
+   "link": "https://arxiv.org/abs/2612.47239",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47239v1 Announce Type: new Abstract: Resource-efficient representation of transient dynamic structural response under axial crushing is challenging for simulations and data-driven models. Nonlinear deformations, progressive folding, and contact are difficult for full-field surrogates, while open, computationally affordable datasets are rare in this domain. This work presents CrashBoxSim, an open simulation model and full-field dataset of the progressive axial crushing of thin-walled aluminum tubes. The simulation model runs on the open-source solver OpenRadioss in minutes per case; its settings are selected on part of the published Langseth--Hopperstad experiments and compared with the remaining, held-out tests. The dataset contains crush trajectories of displacement, stress, and plastic strain for 193 designs with varying wall thickness and impact velocity. As a lightweight baseline, CrashBoxNet is presented, a compact transformer with a Transolver physics-attention backbone that predicts these fields over the response history and trains in under two hours on a single consumer GPU. Two variants are investigated: one with a space-time decoder and one whose readout keeps the plastic strain from decreasing. Reference results for CrashBoxNet, two further neural surrogates (PhysicsNeMo GeoTransolver and a DeepONet), and a classical reduced-order model illustrate the use of the dataset. They show that assessing a surrogate's performance depends on the criterion, the statistic, and the designs considered, and that accurate final-state fields alone do not guarantee a physically consistent trajectory. The simulation models, dataset, evaluator, and baseline model are released as archived records under open licenses and can be used for benchmarking full-field surrogates.",
+   "comment": "",
+   "score": 32,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Independent Overlap-Aware Sampling on Interval Data",
+   "link": "https://arxiv.org/abs/2612.47525",
+   "time": "2026-12-31 13:00",
+   "published_at": "2026-12-31T05:00:00+00:00",
+   "summary": "arXiv:2612.47525v1 Announce Type: new Abstract: Given a query interval $q$, an overlap reporting query returns all data intervals that intersect $q$. Such queries arise naturally in temporal, uncertain, and interval-valued data. However, the output size, i.e., the number of intervals intersecting $q$, can be very large. Independent sampling offers an alternative that returns a small representative sample of the overlap answer. Existing interval samplers use sampling probabilities determined solely by query-independent weights, and thus cannot distinguish intervals by how much they overlap $q$. We introduce independent overlap-aware sampling (IOAS), which draws independent samples from the overlapping intervals, returning each interval $I$ with probability proportional to $w(I,q)=\\alpha(I)+\\beta(I)|I\\cap q|$. Here, $\\alpha(I)$ and $\\beta(I)$ are nonnegative parameters of $I$: $\\alpha(I)$ contributes a query-independent term, and $\\beta(I)$ scales the overlap length $|I\\cap q|$. As the weight $w(I,q)$ depends on the query $q$ and is known only when the query arrives, directly applying existing weighted samplers would require enumerating the overlap answer before sampling. We develop static and fully dynamic indexes that support this query-dependent sampling without enumerating the overlap answer. For a set of $n$ data intervals, our static index uses $O(n)$ space and returns $t$ samples in $O(\\log^2 n+t)$ time, independent of the answer size; a practical variant, which we implement, takes $O(\\log^2 n+t\\log\\log n)$ time. Our fully dynamic index uses $O(n)$ space, supports interval insertions and deletions, and answers queries in $O(\\log^2 n+t\\log n)$ time. Experiments on five real-world datasets show that our indexes often reduce query time by an order of magnitude or more in both static and fully dynamic settings, with construction time, memory usage, and update time comparable to those of state-of-the-art overlap reporting indexes.",
+   "comment": "",
+   "score": 32,
+   "cached": true
   }
  ]
 }
