@@ -18,15 +18,16 @@ from time import time
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
 from datetime import datetime
+from pathlib import Path
 from zoneinfo import ZoneInfo
 
 if __package__:
     from .provenance import REFERENCES
-    from .dashboard import build as build_dashboard
+    from .dashboard import build as build_dashboard, collect as collect_dashboard
     from .selection import valid_link, link_key, prior_selection, new_selection_keys
 else:
     from provenance import REFERENCES
-    from dashboard import build as build_dashboard
+    from dashboard import build as build_dashboard, collect as collect_dashboard
     from selection import valid_link, link_key, prior_selection, new_selection_keys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -349,7 +350,64 @@ def card(it, new_link=False):
     return s + f'<div class="meta"><span class="time">{h.escape(it["time"])}{cached}</span></div></div>'
 
 
-def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href="archive.html", source_status=None, comparison=None):
+def edition_trend(root, day):
+    """Seven calendar dates ending at the current saved edition; no invented zeroes."""
+    dates, days, _, _ = collect_dashboard(Path(root) / "data")
+    if not dates or dates[-1].isoformat() != day:
+        return []
+    return [(d, days.get(d, {}).get("new_count")) for d in dates]
+
+
+def overview(items, source_status, comparison, new_keys, health, trend):
+    """Homepage-only snapshot metrics, intentionally independent of reader filters."""
+    total = len(items)
+    good = sum(v == "ok" for v in source_status.values())
+    health_count = len(source_status)
+    cached = sum(v == "cached" for v in source_status.values())
+    failed = sum(v == "error" for v in source_status.values())
+    prior_day = (comparison or (None, set()))[0]
+    delta_value = str(len(new_keys)) if prior_day else "—"
+    delta_note = f"较 {h.escape(prior_day[5:].replace('-', '/'))} 存档" if prior_day else "暂无可比存档"
+    health_value = f"{good}/{health_count}" if health_count else "—"
+    health_note = f"缓存 {cached} · 未取回 {failed}" if health_count else "暂无抓取记录"
+    out = ['<div class="edition-overview" role="region" aria-labelledby="overview-title">',
+           '<div class="overview-head"><div><p class="overview-kicker">NEWSROOM / SNAPSHOT</p>',
+           '<h2 id="overview-title">本期资讯速览</h2></div><a class="overview-dashboard" href="dashboard.html">近 7 天完整看板 ↗</a></div>',
+           '<p class="overview-context">基于本期精选快照 · 不随下方筛选变化</p>',
+           '<div class="overview-metrics">',
+           f'<div class="overview-metric"><span>本期精选</span><strong>{total}</strong><small>四大栏目</small></div>',
+           f'<div class="overview-metric overview-accent"><span>新增入选链接</span><strong>{delta_value}</strong><small>{delta_note}</small></div>',
+           f'<div class="overview-metric"><span>信源正常</span><strong>{health_value}</strong><small>{health_note}</small></div></div>',
+           '<div class="overview-visuals"><div class="overview-panel"><h3>本期栏目分布</h3>',
+           '<ul class="overview-groups">']
+    for group in GROUP_ORDER:
+        count = sum(it.get("group") == group for it in items)
+        width = 100 * count / total if total else 0
+        out.append(f'<li><span>{THEMES[group]["icon"]} {group}</span><span class="overview-group-track" aria-hidden="true"><i style="width:{width:.3f}%;--bar:{THEMES[group]["c1"]}"></i></span><b>{count}</b></li>')
+    out.append('</ul></div><div class="overview-panel"><h3>近 7 天 · 每日新增链接</h3>')
+    if trend:
+        max_count = max((count or 0 for _, count in trend), default=0) or 1
+        out.append('<ol class="overview-trend">')
+        for index, (d, count) in enumerate(trend):
+            label = "—" if count is None else str(count)
+            height = 0 if count is None else 100 * count / max_count
+            state = " missing" if count is None else " zero" if count == 0 else ""
+            if index == len(trend) - 1:
+                state += " current"
+            out.append(f'<li class="overview-day{state}"><b>{label}</b><span class="overview-chart-track" aria-hidden="true"><i style="height:{height:.3f}%"></i></span><time datetime="{d}">{d:%m/%d}</time></li>')
+        out.append('</ol><p class="overview-note">按每日最近一期比较；— 表示无可比数据，不等于 0 条。</p>')
+    else:
+        out.append('<p class="overview-note">暂无可比趋势数据。<a href="dashboard.html">查看历史看板</a>。</p>')
+    out.append('</div></div>')
+    if prior_day:
+        out.append(f'<p class="edition-delta" data-prior-day="{h.escape(prior_day)}">较 {h.escape(prior_day)} 存档按入选链接比较，不等同于新发布；原链接内容也可能更新，不计沿用缓存的条目。共 <strong>{len(new_keys)} 条</strong>新增。</p>')
+    if health:
+        out.append(health)
+    out.append('</div>')
+    return "".join(out)
+
+
+def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href="archive.html", source_status=None, comparison=None, trend=None):
     source_status = source_status or {}
     labels = {"ok": "已抓取", "cached": "暂不可用 · 沿用上期", "error": "暂不可用"}
     health = ""
@@ -392,9 +450,11 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href=
     btns += "".join(
         f'<button onclick="goNav(\'{THEMES[n]["anchor"]}\')" style="background:linear-gradient(120deg,{THEMES[n]["c1"]},{THEMES[n]["c2"]})">{THEMES[n]["icon"]} {n}</button>'
         for n in groups)
-    o.append(f'<div class="nav">{btns}</div><div class="wrap">{health}{delta}')
+    is_home = archive_href == "archive.html"
+    snapshot = overview(items, source_status, comparison, new_keys, health, trend) if is_home else health + delta
+    o.append(f'<div class="nav">{btns}</div><div class="wrap">{snapshot}')
     o.append('<section id="top" style="margin-top:22px"><div class="hl"><h2>⭐ 本期重点</h2>'
-             '<div class="hsub">兼顾发布时间与重要性，优先展示本期抓取的内容</div>')
+             '<div class="hsub">兼顾发布时间与重要性，优先展示本期抓取的内容</div>' + ('<div class="overview-headlines">' if is_home else ''))
     for it in highlights_of(items):
         summ = (it.get("summary") or "").strip()
         sh = f'<span class="hsum">{h.escape(summ)}</span>' if summ else ""
@@ -404,7 +464,7 @@ def build_html(items, raw_total, gen_time, asset_prefix="assets/", archive_href=
                  f'<span class="hmeta"><span class="gtag">{it["group"]}</span>'
                  f'<span class="stag">{h.escape(it["source"])}</span>'
                  f'<span class="time">{h.escape(it["time"])}{cached}</span></span></a>')
-    o.append("</div></section>")
+    o.append(("</div>" if is_home else "") + "</div></section>")
     for name, by_source in groups.items():
         t = THEMES[name]
         gcount = sum(len(v) for v in by_source.values())
@@ -479,7 +539,8 @@ def main():
     with open(latest_path, "w", encoding="utf-8") as f:
         json.dump(payload, f, ensure_ascii=False, indent=1)
     comparison = prior_selection(ROOT, day)
-    page = build_html(items, raw_total, gen_time, source_status=source_status, comparison=comparison)
+    page = build_html(items, raw_total, gen_time, source_status=source_status, comparison=comparison,
+                      trend=edition_trend(ROOT, day))
     with open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
     with open(os.path.join(ROOT, "archive", f"{day}.html"), "w", encoding="utf-8") as f:
