@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-02 04:14",
+ "generated_at": "2027-01-02 05:12",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -71,7 +71,7 @@
    "published_at": "2027-01-01T05:30:37+00:00",
    "summary": "2026年，标普500指数全年上涨6%，但这条上涨之路远非坦途。全年有八个月收跌，却仍以年度上涨收官，这在标普历史上尚属首次。拉长时间轴来看，2026年真正主导市场的是三条主线： 霍尔木兹海峡关闭引发的史上最大石油供应冲击 、 沃什执掌的美联储从降息转向加息 ，以及 AI资本开支热潮撞上融资账单 。 油价、美联储与AI建设争夺同一笔稀缺的美元，谁需要融资，谁就得付出代价。高盛Tony Pasqua",
    "comment": "",
-   "score": 66
+   "score": 65
   },
   {
    "group": "快讯",
@@ -151,17 +151,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "2026年，金银史诗级暴跌",
-   "link": "https://wallstreetcn.com/articles/3789370",
-   "time": "2027-01-01 15:20",
-   "published_at": "2027-01-01T07:20:46+00:00",
-   "summary": "2026年，黄金和白银由年初的历史高位急转直下， 以美元计的年度下跌金额双双创下纪录 。 加息预期、通胀压力、美元走强和获利资金撤离 ，终结了此前的涨势 。 道琼斯市场数据显示，周四（2026年12月31日）收盘， Comex黄金2026全年下跌17.13%，报3584.70美元/盎司 ，创2013年以来最大年度跌幅。 Comex白银全年重挫39.48%，报42.442美元 ，跌幅为1981年以来",
-   "comment": "",
-   "score": 49
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Scaling Predictive Coding to Large Language Models",
@@ -171,6 +160,17 @@
    "summary": "arXiv:2612.49276v1 Announce Type: new Abstract: Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this relaxation does not converge in practical time, making predictive coding-based transformers limited to two-layer toy models. We address this by noting that (i) the prediction error of every layer can be weighted by any positive factor without changing the update at convergence, allowing us to set these factors from how much the network amplifies the signal up to each layer, computed with local information; and (ii) heavy-ball momentum allows settling to converge with a number of steps that grows at most linearly with depth, making convergence feasible. However, in single precision, the small changes reaching early layers are still lost to rounding. To this end, we show that (iii) storing the response of each layer to the nudge separately from its activity avoids this, either by solving the linearized problem directly (TanPC) or online, without a frozen copy of the forward pass ($\\Delta$PC). Both allow the use of PC to pretrain a Qwen3-0.6B language model on 1B tokens to the perplexity of backpropagation, and to train a vision transformer on ImageNet to the same accuracy: by far the largest transformer models trained with PC to date. We also study the performance under hardware non-idealities, and show that this settling also tolerates asynchronous updates, device mismatch, saturation and 3-bit weights.",
    "comment": "",
    "score": 49
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "2026年，金银史诗级暴跌",
+   "link": "https://wallstreetcn.com/articles/3789370",
+   "time": "2027-01-01 15:20",
+   "published_at": "2027-01-01T07:20:46+00:00",
+   "summary": "2026年，黄金和白银由年初的历史高位急转直下， 以美元计的年度下跌金额双双创下纪录 。 加息预期、通胀压力、美元走强和获利资金撤离 ，终结了此前的涨势 。 道琼斯市场数据显示，周四（2026年12月31日）收盘， Comex黄金2026全年下跌17.13%，报3584.70美元/盎司 ，创2013年以来最大年度跌幅。 Comex白银全年重挫39.48%，报42.442美元 ，跌幅为1981年以来",
+   "comment": "",
+   "score": 48
   },
   {
    "group": "财经深度",
