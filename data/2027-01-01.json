@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-01 19:13",
+ "generated_at": "2027-01-01 22:15",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -261,6 +261,17 @@
    "score": 25
   },
   {
+   "group": "财经深度",
+   "source": "Not Boring",
+   "title": "Weekly Dose of Optimism #226",
+   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-226",
+   "time": "2027-01-01 21:58",
+   "published_at": "2027-01-01T13:58:40+00:00",
+   "summary": "2026 in Optimism, Grand Unification of Math, Optimus Gen 3, Alzheimer’s Blood Test, Reminder",
+   "comment": "",
+   "score": 24
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
@@ -301,17 +312,6 @@
    "time": "2026-12-31 03:00",
    "published_at": "2026-12-30T19:00:00+00:00",
    "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
-   "comment": "",
-   "score": 16
-  },
-  {
-   "group": "财经深度",
-   "source": "Not Boring",
-   "title": "Weekly Dose of Optimism #225",
-   "link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
-   "time": "2026-12-25 21:23",
-   "published_at": "2026-12-25T13:23:43+00:00",
-   "summary": "Starship, Blindsight, Clinical Trial Abundance, Psilocybin, Cuby + Astro on S3 + Core Memory + Extra Doses",
    "comment": "",
    "score": 16
   },
@@ -478,7 +478,7 @@
    "published_at": "2026-12-13T14:03:18+00:00",
    "summary": "Dario Amodei’s Horse, Intelligent Media by Perfect™, and Making Fun as a Free Market Mechanism",
    "comment": "",
-   "score": -4
+   "score": -5
   },
   {
    "group": "财经深度",
@@ -489,7 +489,7 @@
    "published_at": "2026-12-08T13:57:07+00:00",
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
-   "score": -6
+   "score": -7
   }
  ]
 }
