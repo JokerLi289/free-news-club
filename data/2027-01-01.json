@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-01 11:18",
+ "generated_at": "2027-01-01 12:17",
  "raw_total": 273,
  "source_status": {
   "华尔街见闻": "ok",
@@ -38,7 +38,7 @@
    "published_at": "2026-12-31T23:30:20+00:00",
    "summary": "经历了从历史高点回撤逾三成的剧烈调整后，黄金牛市结束了吗？长江证券认为，黄金新周期正在进入下半场，而下一轮行情的启动，可能早于美联储首次降息。 12月31日，长江证券王鹤涛、赵超、叶如祯团队发布贵金属行业2027年度投资策略报告《新周期下半场：黄金的压力测试与路径选择》，指出2026年金价深度回撤主要源于高实际利率、强美元与黄金ETF资金流出的共同冲击，支撑本轮黄金牛市的央行购金趋势依然稳固。 长",
    "comment": "",
-   "score": 65
+   "score": 64
   },
   {
    "group": "快讯",
@@ -60,7 +60,7 @@
    "published_at": "2026-12-31T23:30:41+00:00",
    "summary": "美国总统特朗普宣布对进口精炼铜加征阶梯关税，叠加媒体曝光其正考虑恢复对伊朗大规模军事打击，2026年最后一个交易日通胀预期再度升温。 国际油价与铜价大幅飙升，美债遭遇抛售、收益率跳升，美元走强；年末清淡成交放大了股市跌幅，美股以连续第四个交易日下跌结束全年。 周四截至收盘，标普500报7,265.61点，跌0.90%；纳斯达克综合指数报24,493.17点，跌0.96%；道琼斯工业平均指数报49,",
    "comment": "",
-   "score": 56
+   "score": 54
   },
   {
    "group": "快讯",
@@ -72,17 +72,6 @@
    "summary": "尽管特朗普刚刚将美联储称为美国“最危险的敌人”，但据白宫首席经济顾问透露，他对亲自选定的美联储主席沃什依然信心十足。 美东时间12月31日，美国白宫国家经济委员会主任凯文·哈塞特在接受CNBC采访时表示，特朗普相信沃什有能力协调美联储内部的政策分歧，即便总统未必认同美联储的每一项决定，美联储犯下重大错误的可能性也微乎其微。 面对美联储持续加息以及油价、铜价上涨带来的通胀压力，哈塞特依然看好2027",
    "comment": "",
    "score": 54
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
-   "link": "https://wallstreetcn.com/articles/3789358",
-   "time": "2027-01-01 10:21",
-   "published_at": "2027-01-01T02:21:52+00:00",
-   "summary": "美元以逾十年来最佳年度表现结束2026年。 鹰派美联储、流入AI投资的资本和阶段性避险需求共同推高美元，市场正在评估这轮涨势能否延续至2027年。 周四是2026年最后一个交易日， 彭博美元现货指数上涨0.2%，连续第四个交易日走高 ，创2025年3月以来新高，12月累计涨幅超过2%。衡量美元兑一篮子货币的美元指数 全年累涨9.32%，为2015年以来最佳 。 油价急升是周四当天的主要推手。 油价",
-   "comment": "",
-   "score": 53
   },
   {
    "group": "学术",
@@ -118,6 +107,28 @@
    "score": 52
   },
   {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "“手机式改款”失灵，2027车企重回长周期",
+   "link": "https://wallstreetcn.com/articles/3789366",
+   "time": "2027-01-01 11:17",
+   "published_at": "2027-01-01T03:17:51+00:00",
+   "summary": "过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。 可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.1%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂奔的新势力座次碎裂，车企间的合纵连横带上了求生的紧迫；安全强",
+   "comment": "",
+   "score": 51
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
+   "link": "https://wallstreetcn.com/articles/3789358",
+   "time": "2027-01-01 10:21",
+   "published_at": "2027-01-01T02:21:52+00:00",
+   "summary": "美元以逾十年来最佳年度表现结束2026年。 鹰派美联储、流入AI投资的资本和阶段性避险需求共同推高美元，市场正在评估这轮涨势能否延续至2027年。 周四是2026年最后一个交易日， 彭博美元现货指数上涨0.2%，连续第四个交易日走高 ，创2025年3月以来新高，12月累计涨幅超过2%。衡量美元兑一篮子货币的美元指数 全年累涨9.32%，为2015年以来最佳 。 油价急升是周四当天的主要推手。 油价",
+   "comment": "",
+   "score": 50
+  },
+  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
@@ -138,17 +149,6 @@
    "summary": "arXiv:2606.14201v2 Announce Type: replace Abstract: Text-to-SQL aims to translate natural language questions into executable SQL queries over structured databases. Existing benchmarks mainly focus on closed-domain settings with predefined database schemas and well-specified questions, but they fall short in addressing the challenges of open-domain scenarios, such as ambiguous questions, unspecified databases, and cross-database querying. To bridge this gap, we introduce TACO, a benchmark for open-domain Text-to-SQL with Ambiguous and Cross-database queries. TACO consists of 1,500 real-world Text-to-SQL examples based on a smart city data service and 13,000 high-quality synthetic examples generated based on large-scale open data portals, covering diverse domains such as transportation, healthcare, and finance. To construct the synthetic examples, we develop an effective data synthesis pipeline that preserves the complexity of real-world queries. To demonstrate the utility of TACO, we introduce a baseline TACO-SQL composed of question rewriting, table linking, and query planning, to illustrate the challenges posed by TACO and to better understand the limitations of existing Text-to-SQL approaches. Extensive experiments on TACO using a variety of recent Text-to-SQL approaches show that, while TACO-SQL achieves the best results, a significant gap still remains between the existing approaches and human-written SQL. These findings highlight the difficulty of open-domain Text-to-SQL and position TACO as a valuable benchmark to drive future research.",
    "comment": "",
    "score": 48
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "通胀担忧扼杀“圣诞行情”！美股年末四连跌，险创1996年以来最差收官日",
-   "link": "https://wallstreetcn.com/articles/3789343",
-   "time": "2027-01-01 05:05",
-   "published_at": "2026-12-31T21:05:55+00:00",
-   "summary": "2026年最后一个交易日，美股仍未能摆脱抛售压力，早盘三大股指的日内跌幅扩大至1%以上，盘中创1996年来最差年度收官日表现，午盘收窄部分跌幅，收盘时标普和纳指跌不足1%，道指跌近0.9%，均连续四个交易日收跌。此前市场期待的“圣诞行情”迟迟未能兑现，反而在年末最后几个交易日遭遇连续打击，截至收盘，年末收官日表现为创2015年来最差。 这轮回落并非单纯的年末获利了结。AI投资回报的不确定性、美联储",
-   "comment": "",
-   "score": 44
   },
   {
    "group": "财经深度",
