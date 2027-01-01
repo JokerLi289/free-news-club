@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-01 14:23",
+ "generated_at": "2027-01-01 15:15",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -230,17 +230,6 @@
   {
    "group": "AI与数据",
    "source": "Latent Space",
-   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
-   "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
-   "time": "2026-12-31 14:33",
-   "published_at": "2026-12-31T06:33:49+00:00",
-   "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
-   "comment": "",
-   "score": 32
-  },
-  {
-   "group": "AI与数据",
-   "source": "Latent Space",
    "title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
    "link": "https://latent.space/p/goodfire-2/",
    "time": "2026-12-27 07:44",
@@ -270,6 +259,17 @@
    "summary": "国家统计局 国家体育总局2026年12月31日 经核算，2025年全国体育产业总规模（总产出）为41891亿元，增加值为17509亿元，占国内生产总值（GDP）的比重为1.25%，比上年提高0.06个百分点。 从内部构成看，2025年体育服务业增加值为12728亿元，占体育产业增加值的比重为72.7%，比上年提高0.7个百分点。体育用品及...",
    "comment": "",
    "score": 25
+  },
+  {
+   "group": "AI与数据",
+   "source": "Latent Space",
+   "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+   "link": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+   "time": "2026-12-31 14:33",
+   "published_at": "2026-12-31T06:33:49+00:00",
+   "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
+   "comment": "",
+   "score": 24
   },
   {
    "group": "快讯",
