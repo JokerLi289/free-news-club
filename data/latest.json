@@ -1,10 +1,10 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-01 23:14",
+ "generated_at": "2027-01-02 00:14",
  "raw_total": 253,
  "source_status": {
   "华尔街见闻": "ok",
-  "国家统计局": "ok",
+  "国家统计局": "cached",
   "美联储货币政策": "ok",
   "Stratechery": "ok",
   "Not Boring": "ok",
@@ -12,7 +12,7 @@
   "Lil'Log": "ok",
   "Latent Space": "ok",
   "Data Engineering Weekly": "ok",
-  "Hugging Face": "cached",
+  "Hugging Face": "ok",
   "Google DeepMind": "ok",
   "arXiv cs.LG": "ok",
   "arXiv cs.DB": "ok"
@@ -239,28 +239,6 @@
    "score": 28
   },
   {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2025年全国专利密集型产业增加值数据公告",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
-   "time": "2026-12-31 09:30",
-   "published_at": "2026-12-31T09:30:03+08:00",
-   "summary": "国家统计局 国家知识产权局2026年12月31日 经核算，2025年全国专利密集型产业增加值为193613亿元，占国内生产总值（GDP）的比重为13.82%，比上年提高0.44个百分点。 从内部构成看，新装备制造业规模最大，增加值为55232亿元，占专利密集型产业增加值的比重为28.5%；其次是信息通信技术服务业，增加值为48008...",
-   "comment": "",
-   "score": 26
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2025年全国体育产业总规模与增加值数据公告",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
-   "time": "2026-12-31 09:30",
-   "published_at": "2026-12-31T09:30:02+08:00",
-   "summary": "国家统计局 国家体育总局2026年12月31日 经核算，2025年全国体育产业总规模（总产出）为41891亿元，增加值为17509亿元，占国内生产总值（GDP）的比重为1.25%，比上年提高0.06个百分点。 从内部构成看，2025年体育服务业增加值为12728亿元，占体育产业增加值的比重为72.7%，比上年提高0.7个百分点。体育用品及...",
-   "comment": "",
-   "score": 25
-  },
-  {
    "group": "财经深度",
    "source": "Not Boring",
    "title": "Weekly Dose of Optimism #226",
@@ -281,17 +259,6 @@
    "summary": "December 30, 2026 — Qwen Image 3.5 and Audio 4 TTS",
    "comment": "",
    "score": 24
-  },
-  {
-   "group": "快讯",
-   "source": "国家统计局",
-   "title": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
-   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html",
-   "time": "2026-12-29 03:00",
-   "published_at": "2026-12-29T03:00:03+08:00",
-   "summary": "经核算，2025年全国农业及相关产业增加值为209870亿元，占国内生产总值（GDP）的比重为14.98%。 分三次产业看，农业及相关产业增加值中，第一产业、第二产业、第三产业增加值占比分别为44.6%、25.7%、29.7%。第一产业增加值规模最大、占比最高。 从农业及相关产业大类看，农林牧渔业、食用农林牧渔产品加...",
-   "comment": "",
-   "score": 22
   },
   {
    "group": "AI与数据",
@@ -323,6 +290,17 @@
    "time": "2026-12-30 21:00",
    "published_at": "2026-12-30T13:00:37+00:00",
    "summary": "On today’s show we discuss the never-ending wave of consumer spending, why businesses keep raising prices, why an average year in the stock market isn’t normal, the anti-bubble in growth stocks, rich ",
+   "comment": "",
+   "score": 16
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "time": "2026-12-30 08:00",
+   "published_at": "2026-12-30T00:00:00+00:00",
+   "summary": "",
    "comment": "",
    "score": 16
   },
@@ -416,6 +394,17 @@
   },
   {
    "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "time": "2026-12-18 08:00",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 5
+  },
+  {
+   "group": "AI与数据",
    "source": "Lil'Log",
    "title": "LLM Powered Autonomous Agents",
    "link": "https://lilianweng.github.io/posts/2023-06-23-agent/",
@@ -470,27 +459,39 @@
    "score": -7
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "link": "https://huggingface.co/blog/agentic-resource-discovery",
-   "time": "2026-12-30 08:00",
-   "published_at": "2026-12-30T00:00:00+00:00",
-   "summary": "",
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2025年全国专利密集型产业增加值数据公告",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966222.html",
+   "time": "2026-12-31 09:30",
+   "published_at": "2026-12-31T09:30:03+08:00",
+   "summary": "国家统计局 国家知识产权局2026年12月31日 经核算，2025年全国专利密集型产业增加值为193613亿元，占国内生产总值（GDP）的比重为13.82%，比上年提高0.44个百分点。 从内部构成看，新装备制造业规模最大，增加值为55232亿元，占专利密集型产业增加值的比重为28.5%；其次是信息通信技术服务业，增加值为48008...",
    "comment": "",
-   "score": 16,
+   "score": 26,
    "cached": true
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "time": "2026-12-18 08:00",
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "summary": "",
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2025年全国体育产业总规模与增加值数据公告",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261231_1966221.html",
+   "time": "2026-12-31 09:30",
+   "published_at": "2026-12-31T09:30:02+08:00",
+   "summary": "国家统计局 国家体育总局2026年12月31日 经核算，2025年全国体育产业总规模（总产出）为41891亿元，增加值为17509亿元，占国内生产总值（GDP）的比重为1.25%，比上年提高0.06个百分点。 从内部构成看，2025年体育服务业增加值为12728亿元，占体育产业增加值的比重为72.7%，比上年提高0.7个百分点。体育用品及...",
    "comment": "",
-   "score": 7,
+   "score": 25,
+   "cached": true
+  },
+  {
+   "group": "快讯",
+   "source": "国家统计局",
+   "title": "2025年全国农业及相关产业增加值占GDP比重为14.98%",
+   "link": "https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html",
+   "time": "2026-12-29 03:00",
+   "published_at": "2026-12-29T03:00:03+08:00",
+   "summary": "经核算，2025年全国农业及相关产业增加值为209870亿元，占国内生产总值（GDP）的比重为14.98%。 分三次产业看，农业及相关产业增加值中，第一产业、第二产业、第三产业增加值占比分别为44.6%、25.7%、29.7%。第一产业增加值规模最大、占比最高。 从农业及相关产业大类看，农林牧渔业、食用农林牧渔产品加...",
+   "comment": "",
+   "score": 24,
    "cached": true
   }
  ]
