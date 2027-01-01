@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-01 22:15",
- "raw_total": 283,
+ "generated_at": "2027-01-01 23:14",
+ "raw_total": 253,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -12,7 +12,7 @@
   "Lil'Log": "ok",
   "Latent Space": "ok",
   "Data Engineering Weekly": "ok",
-  "Hugging Face": "ok",
+  "Hugging Face": "cached",
   "Google DeepMind": "ok",
   "arXiv cs.LG": "ok",
   "arXiv cs.DB": "ok"
@@ -327,17 +327,6 @@
    "score": 16
   },
   {
-   "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-   "link": "https://huggingface.co/blog/agentic-resource-discovery",
-   "time": "2026-12-30 08:00",
-   "published_at": "2026-12-30T00:00:00+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 16
-  },
-  {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
    "title": "An Average Year in the Stock Market?",
@@ -427,17 +416,6 @@
   },
   {
    "group": "AI与数据",
-   "source": "Hugging Face",
-   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
-   "time": "2026-12-18 08:00",
-   "published_at": "2026-12-18T00:00:00+00:00",
-   "summary": "",
-   "comment": "",
-   "score": 5
-  },
-  {
-   "group": "AI与数据",
    "source": "Lil'Log",
    "title": "LLM Powered Autonomous Agents",
    "link": "https://lilianweng.github.io/posts/2023-06-23-agent/",
@@ -490,6 +468,30 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -7
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+   "link": "https://huggingface.co/blog/agentic-resource-discovery",
+   "time": "2026-12-30 08:00",
+   "published_at": "2026-12-30T00:00:00+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 16,
+   "cached": true
+  },
+  {
+   "group": "AI与数据",
+   "source": "Hugging Face",
+   "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+   "link": "https://huggingface.co/blog/qwen4-harness-adapters",
+   "time": "2026-12-18 08:00",
+   "published_at": "2026-12-18T00:00:00+00:00",
+   "summary": "",
+   "comment": "",
+   "score": 7,
+   "cached": true
   }
  ]
 }
