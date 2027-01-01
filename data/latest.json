@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-02 01:12",
+ "generated_at": "2027-01-02 02:15",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -331,8 +331,8 @@
    "source": "Hugging Face",
    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
    "link": "https://huggingface.co/blog/agentic-resource-discovery",
-   "time": "2026-12-30 08:00",
-   "published_at": "2026-12-30T00:00:00+00:00",
+   "time": "2026-12-31 08:00",
+   "published_at": "2026-12-31T00:00:00+00:00",
    "summary": "",
    "comment": "",
    "score": 16
