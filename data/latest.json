@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-01 16:18",
+ "generated_at": "2027-01-01 17:16",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -71,7 +71,7 @@
    "published_at": "2027-01-01T05:30:37+00:00",
    "summary": "2026年，标普500指数全年上涨6%，但这条上涨之路远非坦途。全年有八个月收跌，却仍以年度上涨收官，这在标普历史上尚属首次。拉长时间轴来看，2026年真正主导市场的是三条主线： 霍尔木兹海峡关闭引发的史上最大石油供应冲击 、 沃什执掌的美联储从降息转向加息 ，以及 AI资本开支热潮撞上融资账单 。 油价、美联储与AI建设争夺同一笔稀缺的美元，谁需要融资，谁就得付出代价。高盛Tony Pasqua",
    "comment": "",
-   "score": 71
+   "score": 69
   },
   {
    "group": "快讯",
@@ -94,17 +94,6 @@
    "summary": "华见早安之声 市场概述 美国精炼铜关税落地引发铜价飙升，美伊动武预期与霍尔木兹海峡油轮爆炸推动国际油价大涨6%至7% ，能源成本上升叠加美联储鹰派预期推高美债收益率和美元，美股三大指数四连跌收官， 盘中创1996年以来最差收官日 ；A股在网络安全与有色板块带动下收涨并守住3600点，港股半日市小幅收高，黄金白银反弹周四反弹、但全年大跌。 美股 ：道指跌0.88%报49520.78点，标普500跌0",
    "comment": "",
    "score": 64
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "2026年，金银史诗级暴跌",
-   "link": "https://wallstreetcn.com/articles/3789370",
-   "time": "2027-01-01 15:20",
-   "published_at": "2027-01-01T07:20:46+00:00",
-   "summary": "2026年，黄金和白银由年初的历史高位急转直下， 以美元计的年度下跌金额双双创下纪录 。 加息预期、通胀压力、美元走强和获利资金撤离 ，终结了此前的涨势 。 道琼斯市场数据显示，周四（2026年12月31日）收盘， Comex黄金2026全年下跌17.13%，报3584.70美元/盎司 ，创2013年以来最大年度跌幅。 Comex白银全年重挫39.48%，报42.442美元 ，跌幅为1981年以来",
-   "comment": "",
-   "score": 54
   },
   {
    "group": "快讯",
@@ -160,6 +149,17 @@
    "summary": "arXiv:2604.14725v2 Announce Type: replace Abstract: Recent advances in query optimization have shifted from traditional rule-based and cost-based techniques towards machine learning-driven approaches. Among these, reinforcement learning (RL) has attracted significant attention due to its ability to optimize long-term performance by learning policies over query planning. However, existing RL-based query optimizers often exhibit unstable performance at the level of individual queries, including severe performance regressions, and require prolonged training to reach the plan quality of expert, cost-based optimizers. These shortcomings make learned query optimizers difficult to deploy in practice and remain a major barrier to their adoption in production database systems. To address these challenges, we present RELOAD, a robust and efficient learned query optimizer for database systems. RELOAD focuses on (i) robustness, by minimizing query-level performance regressions and ensuring consistent optimization behavior across executions, and (ii) efficiency, by accelerating convergence to expert-level plan quality. Through extensive experiments on standard benchmarks, including Join Order Benchmark, TPC-DS, and Star Schema Benchmark, RELOAD demonstrates up to 2.4x higher robustness and 3.1x greater efficiency compared to state-of-the-art RL-based query optimization techniques.",
    "comment": "",
    "score": 54
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "2026年，金银史诗级暴跌",
+   "link": "https://wallstreetcn.com/articles/3789370",
+   "time": "2027-01-01 15:20",
+   "published_at": "2027-01-01T07:20:46+00:00",
+   "summary": "2026年，黄金和白银由年初的历史高位急转直下， 以美元计的年度下跌金额双双创下纪录 。 加息预期、通胀压力、美元走强和获利资金撤离 ，终结了此前的涨势 。 道琼斯市场数据显示，周四（2026年12月31日）收盘， Comex黄金2026全年下跌17.13%，报3584.70美元/盎司 ，创2013年以来最大年度跌幅。 Comex白银全年重挫39.48%，报42.442美元 ，跌幅为1981年以来",
+   "comment": "",
+   "score": 52
   },
   {
    "group": "学术",
