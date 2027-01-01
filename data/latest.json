@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-01 13:15",
- "raw_total": 235,
+ "generated_at": "2027-01-01 14:23",
+ "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -14,10 +14,65 @@
   "Data Engineering Weekly": "ok",
   "Hugging Face": "ok",
   "Google DeepMind": "ok",
-  "arXiv cs.LG": "cached",
-  "arXiv cs.DB": "cached"
+  "arXiv cs.LG": "ok",
+  "arXiv cs.DB": "ok"
  },
  "items": [
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "COAT: Co-Optimizing Agent Trajectory Retrieval",
+   "link": "https://arxiv.org/abs/2612.50514",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2612.50514v1 Announce Type: new Abstract: LLM agents retrieve past execution trajectories across vector, graph, and relational stores as episodic memory to guide multi-step rea- soning and avoid repeating earlier mistakes on new agent tasks. Unlike relational query optimization, where equivalent plans return the same answer, changing the query plan structure or parame- ters of a trajectory retrieval plan alters the retrieved memory and changes agent task quality, token consumption, and latency. Op- timizing these plans is challenging because evaluating candidates without an analytical cost model requires costly full-episode agent rollout, plan structures and operator parameters exhibit strong inter-dependencies across a large design space, and heterogeneous workloads favor different retrieval plans. We present COAT, to our knowledge, the first multi-objective optimizer that jointly searches query plans and configurations for cross-storage agent trajectory retrieval. COAT embeds diverse query plans and configurations into a continuous latent space for joint exploration and discovers quality, token, and latency Pareto frontiers under limited budgets via design-space pruning and structure-space Gaussian processes. At runtime, COAT reuses the exploration history with no extra profiling runs to select the optimal retrieval plan for each query. Across three long-horizon agent benchmarks, COAT reaches 1.37x to 5.09x the quality of a no-memory agent. It outperforms six experience-based memory baselines in mean quality with up to 64.2% fewer tokens and 60.3% lower latency. Under the same evaluation budget, COAT discovers Pareto frontiers with up to 113.6% higher normalized hypervolume than competing design-space search methods.",
+   "comment": "",
+   "score": 87
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Exploring Distributed Vector Databases Performance on HPC Platforms: A Study with Qdrant",
+   "link": "https://arxiv.org/abs/2509.12384",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2509.12384v3 Announce Type: replace-cross Abstract: Vector databases have rapidly grown in popularity, enabling efficient similarity search over data such as text, images, and video. They now play a central role in modern AI workflows, aiding large language models by grounding model outputs in external literature through retrieval-augmented generation. Despite their importance, little is known about the performance characteristics of vector databases in high-performance computing (HPC) systems that drive large-scale science. This work presents an empirical study of distributed vector database performance on the Polaris supercomputer in the Argonne Leadership Computing Facility. We construct a realistic biological-text workload from BV-BRC and generate embeddings from the peS2o corpus using Qwen3-Embedding-4B. We select Qdrant to evaluate insertion, index construction, and query latency with up to 32 workers. Informed by practical lessons from our experience, this work takes a first step toward characterizing vector database performance on HPC platforms to guide future research and optimization.",
+   "comment": "",
+   "score": 84
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization",
+   "link": "https://arxiv.org/abs/2612.50427",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2612.50427v1 Announce Type: new Abstract: Multi-codebook quantization (MCQ) is widely used for approximate nearest neighbor search, enabling compact storage and fast asymmetric distance computation (ADC). However, conventional methods encode database vectors independently, ignoring spatial redundancy among nearby vectors and limiting accuracy under constrained bit budgets. Our previous method, Spatio-Topological Linkage Quantization (STLQ), exploits such cross-vector redundancy through a compact directed forest, but incurs heavy construction costs and introduces sequential traversal dependencies during retrieval. To address these limitations, we propose STLQ++, an efficient shallow MCQ method that improves accuracy while accelerating both index construction and retrieval. For index construction, STLQ++ introduces a ranked single-deviation encoder that improves code initialization while reducing costly refinements. An alternating full-replay training pipeline further amortizes the repeated construction overhead of the directed forest. For retrieval, we design a SIMD-accelerated scanning scheme over an optimized memory layout, resolving traversal dependencies by decoupling parallel codeword scoring from sequential parent-score accumulation. Moreover, a lightweight ADC calibration reuses existing norm labels to compensate for norm distortion with no extra per-vector storage. Experiments on million- and billion-scale datasets demonstrate that STLQ++ generally achieves lower reconstruction error and favorable recall-throughput trade-offs than existing methods, while substantially reducing construction cost relative to STLQ.",
+   "comment": "",
+   "score": 79
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "When More Cores Hurts: The Vector Database Scaling Paradox in HPC",
+   "link": "https://arxiv.org/abs/2606.08950",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2606.08950v2 Announce Type: replace-cross Abstract: Vector databases have been designed and optimized for cloud environments; however, emerging scientific AI workloads (e.g., molecular search, meteorological trajectory detection, and literature-driven hypothesis generation) demand efficient, scalable execution on HPC systems. We present a large-scale evaluation of three state-of-the-art vector databases -- Qdrant, Milvus, and Weaviate -- on two production supercomputers, scaling to 256 distributed workers across 64 compute nodes. We evaluate representative workload patterns -- mixed read/write and write-then-read -- using popular benchmarks, multimodal embeddings, and a novel real-world scientific dataset. Our results reveal that workload characteristics can limit latency reduction, additional cores can reduce query throughput by up to 30.67%, and scaling from 16 to 256 workers (16x) only yields a 5.46x improvement. This scaling paradox exposes the fundamental mismatch between cloud-oriented designs and HPC systems, highlighting the need for new, HPC-aware vector database designs.",
+   "comment": "",
+   "score": 74
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "跌宕起伏的2026--一文回顾过去12个月海外市场发生了什么？",
+   "link": "https://wallstreetcn.com/articles/3789365",
+   "time": "2027-01-01 13:30",
+   "published_at": "2027-01-01T05:30:37+00:00",
+   "summary": "2026年，标普500指数全年上涨6%，但这条上涨之路远非坦途。全年有八个月收跌，却仍以年度上涨收官，这在标普历史上尚属首次。拉长时间轴来看，2026年真正主导市场的是三条主线： 霍尔木兹海峡关闭引发的史上最大石油供应冲击 、 沃什执掌的美联储从降息转向加息 ，以及 AI资本开支热潮撞上融资账单 。 油价、美联储与AI建设争夺同一笔稀缺的美元，谁需要融资，谁就得付出代价。高盛Tony Pasqua",
+   "comment": "",
+   "score": 72
+  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -63,6 +118,50 @@
    "score": 54
   },
   {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift",
+   "link": "https://arxiv.org/abs/2612.49380",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2612.49380v1 Announce Type: new Abstract: Semantic caches verify borderline hits with a small cross-encoder and a calibrated threshold. We stress-test this on three benchmark streams and a real support stream. (1) On 306 LLM-generated minimal pairs, an off-the-shelf verifier accepts 84.0% under forced verification, and in-domain fine-tuning does not help. False accepts alone mislead: a word-level diff of the cached query cuts them to 12.4% mostly by rejecting correct rewordings. On correct edits as small as the adversarial ones, the diff hurts in all eight comparisons, and only an NLI-pretrained cross-encoder with targeted data clearly beats similarity (AUC 0.82-0.86 vs 0.68), still accepting 41-51% of adversarial pairs at 10% false rejects. (2) Margin-based deferral to an LLM judge and a per-request conformal gate do not beat a cost-tuned threshold with periodic recalibration. (3) The discarded retrieval similarity helps only a weak verifier. In a two-candidate cascade the second candidate's correct rate climbs from 0% to 83% as the cache fills, defeating fit-then-freeze calibration. With full feedback an online threshold holds a per-request target (4.8-6.4% at 5%) without a prospective guarantee; neither it nor a frozen threshold nears target for error among accepted hits.",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Failed Jailbreaks Can Still Break Your LLM",
+   "link": "https://arxiv.org/abs/2612.49454",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2612.49454v1 Announce Type: new Abstract: Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we address this gap by investigating potential harmful side effects of unsuccessful jailbreaks on subsequent model behavior. For instance, an attacker could embed a prompt injection into a public website. Even when it fails to elicit harm, it could trigger negative side effects and degrade performance during subsequent legitimate interactions. We present the first systematic investigation into the aftereffects of failed jailbreaks on continued model behavior. Evaluating seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests, we find that failed jailbreaks can considerably degrade downstream model behavior. Our work provides a foundation for researchers and practitioners to systematically detect diverse post-attack side effects, paving the way for mitigation and thus better alignment in future models.",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "RELOAD: A Robust and Efficient Learned Query Optimizer for Database Systems",
+   "link": "https://arxiv.org/abs/2604.14725",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2604.14725v2 Announce Type: replace Abstract: Recent advances in query optimization have shifted from traditional rule-based and cost-based techniques towards machine learning-driven approaches. Among these, reinforcement learning (RL) has attracted significant attention due to its ability to optimize long-term performance by learning policies over query planning. However, existing RL-based query optimizers often exhibit unstable performance at the level of individual queries, including severe performance regressions, and require prolonged training to reach the plan quality of expert, cost-based optimizers. These shortcomings make learned query optimizers difficult to deploy in practice and remain a major barrier to their adoption in production database systems. To address these challenges, we present RELOAD, a robust and efficient learned query optimizer for database systems. RELOAD focuses on (i) robustness, by minimizing query-level performance regressions and ensuring consistent optimization behavior across executions, and (ii) efficiency, by accelerating convergence to expert-level plan quality. Through extensive experiments on standard benchmarks, including Join Order Benchmark, TPC-DS, and Star Schema Benchmark, RELOAD demonstrates up to 2.4x higher robustness and 3.1x greater efficiency compared to state-of-the-art RL-based query optimization techniques.",
+   "comment": "",
+   "score": 54
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Scaling Predictive Coding to Large Language Models",
+   "link": "https://arxiv.org/abs/2612.49276",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2612.49276v1 Announce Type: new Abstract: Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this relaxation does not converge in practical time, making predictive coding-based transformers limited to two-layer toy models. We address this by noting that (i) the prediction error of every layer can be weighted by any positive factor without changing the update at convergence, allowing us to set these factors from how much the network amplifies the signal up to each layer, computed with local information; and (ii) heavy-ball momentum allows settling to converge with a number of steps that grows at most linearly with depth, making convergence feasible. However, in single precision, the small changes reaching early layers are still lost to rounding. To this end, we show that (iii) storing the response of each layer to the nudge separately from its activity avoids this, either by solving the linearized problem directly (TanPC) or online, without a frozen copy of the forward pass ($\\Delta$PC). Both allow the use of PC to pretrain a Qwen3-0.6B language model on 1B tokens to the perplexity of backpropagation, and to train a vision transformer on ImageNet to the same accuracy: by far the largest transformer models trained with PC to date. We also study the performance under hardware non-idealities, and show that this settling also tolerates asynchronous updates, device mismatch, saturation and 3-bit weights.",
+   "comment": "",
+   "score": 49
+  },
+  {
    "group": "快讯",
    "source": "华尔街见闻",
    "title": "“手机式改款”失灵，2027车企重回长周期",
@@ -71,18 +170,7 @@
    "published_at": "2027-01-01T03:17:51+00:00",
    "summary": "过去五年，中国汽车业跑得太快，快到我们几乎习惯了“一年改三回”的节奏、年年降价的硬件，以及装船出海就能赚回的毛利。 可走到2026年底，熟悉的剧本同时失灵了：前11个月国内乘用车少卖近500万辆，全行业利润率压到3.1%；车规内存一年暴涨超5倍，AI开始向汽车业“收税”；出口首破千万辆当口，欧盟封死混动配额，国内退税同步退坡。 曾经并肩狂奔的新势力座次碎裂，车企间的合纵连横带上了求生的紧迫；安全强",
    "comment": "",
-   "score": 51
-  },
-  {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "四连涨强势收官！美元2026年涨超9%，创2015年来最强年度表现",
-   "link": "https://wallstreetcn.com/articles/3789358",
-   "time": "2027-01-01 10:21",
-   "published_at": "2027-01-01T02:21:52+00:00",
-   "summary": "美元以逾十年来最佳年度表现结束2026年。 鹰派美联储、流入AI投资的资本和阶段性避险需求共同推高美元，市场正在评估这轮涨势能否延续至2027年。 周四是2026年最后一个交易日， 彭博美元现货指数上涨0.2%，连续第四个交易日走高 ，创2025年3月以来新高，12月累计涨幅超过2%。衡量美元兑一篮子货币的美元指数 全年累涨9.32%，为2015年以来最佳 。 油价急升是周四当天的主要推手。 油价",
-   "comment": "",
-   "score": 50
+   "score": 48
   },
   {
    "group": "财经深度",
@@ -94,6 +182,28 @@
    "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Generalized Edit Flows Beyond Single-Token Edits",
+   "link": "https://arxiv.org/abs/2612.49356",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2612.49356v1 Announce Type: new Abstract: Masked diffusion and Edit Flows operate on token sequences with single-token edits. Yet many natural units of generation, from matched parentheses to the children of a tree node, span multiple tokens. Splitting these units into separate edits complicates constraint preservation and discards their dependencies under independent parallel sampling. We introduce Generalized Edit Flows, a framework for discrete generative flows over arbitrary objects and operations. We derive closed-form conditional transition rates from shortest-path distances in the operation graph and establish exact conditional sampling at arbitrary step sizes whenever an alignment exists. Our framework recovers masked diffusion and Edit Flows as special cases. By operating directly on structured objects without serialization, edits can preserve structural constraints throughout generation. A single edit can also write multiple dependent tokens jointly, and we show that grouping decisions into a single edit reduces the minimum KL divergence to a factorized distribution over edits by exactly their total correlation. On MNIST quadtrees with four network calls, editing individual quadrants directly on the tree improves validity from 0.06% to 32.1%, and jointly expanding all four quadrants further raises it to 65.9%. On QM9 with eight network calls, adding matched parentheses, ring closures and molecular fragments to Edit Flows improves SMILES validity from 57.9% to 78.5% under the same backbone and training budget.",
+   "comment": "",
+   "score": 44
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.LG",
+   "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+   "link": "https://arxiv.org/abs/2612.49238",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2612.49238v1 Announce Type: new Abstract: Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric rules by trial and error in a small empty room, then freezes them. An episodic graph assigns adjacent subgoals to these frozen reflexes and triggers a generic interaction primitive without object labels. On five fresh seeds, evaluated with success criteria fixed in advance, the agent solves 100% of test episodes on all eight non-FourRooms tasks and reaches 64.0% (symbolic) and 66.8% (RGB) on FourRooms, whereas a PPO baseline and a frozen LeJEPA (SIGReg) + PPO baseline trained on the same empty room remain at 0.0% on all DoorKey and Unlock tasks. The only active neural module is the 7,760-weight RGB encoder. Ablations show that a one-step predictor prior degrades control, whereas a softly localised egocentric state removes classifier fragility. Accurate latent prediction and effective control are therefore distinct properties: on safe worlds without costly contact, frozen reflexes and episodic memory suffice, and prediction should matter in risky worlds or imagined rollouts. Full-grid observations, grid-specific engineering and non-matched baseline budgets define the scope of these results.",
+   "comment": "",
+   "score": 42
   },
   {
    "group": "AI与数据",
@@ -380,126 +490,6 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -6
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "CARROT: A Learned Cost-Constrained Retrieval Optimization System for RAG",
-   "link": "https://arxiv.org/abs/2411.00744",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2411.00744v4 Announce Type: replace Abstract: Large Language Models (LLMs) have demonstrated impressive ability in generation and reasoning tasks but struggle with handling up-to-date knowledge, leading to inaccuracies or hallucinations. Retrieval-Augmented Generation (RAG) mitigates this by retrieving and incorporating external knowledge into input prompts. In particular, due to LLMs' context window limitations and long-context hallucinations, only the most relevant \"chunks\" are retrieved. However, current RAG systems face three key challenges: (1) chunks are often retrieved independently without considering their relationships, such as redundancy and ordering; (2) the utility of chunks is non-monotonic, as adding more chunks can degrade quality; and (3) retrieval strategies fail to adapt to the unique characteristics of different queries. To overcome these challenges, we design a cost-constrained retrieval optimization framework for RAG. We adopt a Monte Carlo Tree Search (MCTS) based strategy to find the optimal chunk combination order, which considers the chunks' correlations. In addition, to address the non-monotonicity of chunk utility, instead of treating budget exhaustion as the termination condition, we design a utility computation strategy to identify the optimal chunk combination without necessarily exhausting the budget. Furthermore, we propose a configuration agent that predicts optimal configurations for each query domain, improving our framework's adaptability and efficiency. Experimental results demonstrate up to a 30% improvement over baseline models, highlighting the framework's effectiveness, scalability, and suitability. Our source code has been released at https://github.com/wang0702/CARROT.",
-   "comment": "",
-   "score": 66,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
-   "link": "https://arxiv.org/abs/2612.47216",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47216v1 Announce Type: new Abstract: Bedside diagnosis is probabilistic: how much a finding should revise a prior belief depends not only on its value but on the reliability of the process that produced it. Automated echocardiography often returns left ventricular ejection fraction (EF) as a single number, concealing its uncertainty and constituent volumes. As a ratio derived from end-diastolic and end-systolic volumes (EDV, ESV), EF permits proportional errors to offset: a correct ratio can conceal a heart measured at the wrong size. We present EchoVerse, a video transformer developed solely on the EchoNet-Dynamic dataset to learn a ventricular volume-time analog rather than regress EF directly. Prior to volume supervision, the self-supervised encoder exhibited cardiac phase encoding and ventricular wall attention under frozen-encoder interrogation. From study-level volumes alone, a weakly supervised read-out learns quantile-indexed trajectories; stitched across held-out cines, the analog tracks segmentation-derived cavity area (median r = 0.923). Opposing soft extrema yield EDV and ESV distributions, coupled under a validation-selected dependence to derive EF. Against external biplane references, EchoVerse achieved competitive zero-shot EF accuracy (mean absolute error 8.17 pp; best benchmark 7.45 pp), yet underestimated EDV by 36.7 mL on average, an error that EF alone could not expose. Its 90% EF intervals covered 73.3% of references versus 41.6% for a conditional diffusion model, though neither reached nominal coverage. By exposing the volume-time analog, temporal selection, attribution, constituent uncertainty, and dependence, EchoVerse makes the measurement behind EF structurally inspectable rather than a matter of numerical agreement alone.",
-   "comment": "",
-   "score": 46,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Multi-Hop Memory Propagation Attacks in Multi-Agent Systems",
-   "link": "https://arxiv.org/abs/2612.47304",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47304v1 Announce Type: new Abstract: Multi-agent systems have achieved remarkable success in solving complex tasks by enabling multiple large language model (LLM) agents to collaborate and go beyond the capabilities of a single agent. To support successful collaboration, agents now rely on persistent memory to retain information across interactions. However, using persistent memory across collaborating agents also introduces new attack surfaces that can lead to unsafe outcomes. To demonstrate this vulnerability, we introduce MemProp, a novel single-shot multi-agent memory propagation attack in which an attacker injects a single optimized prompt containing a malicious instruction (payload) that can propagate across cooperating agents to a target agent's memory, bypassing safeguards such as safety monitors that screen information flowing in and out of the system. The payload remains dormant until an attacker-defined trigger activates it without directly interacting with the target agent. To our knowledge, MemProp is the first attack to combine cross-agent memory propagation with a trigger-based payload activation in a multi-agent setting. The prompt generated by MemProp succeeds across distinct multi-agent scenarios, diverse communication topologies, varying propagation distances, and safety monitors/guardrails. Finally, we show that MemProp successfully transfers zero-shot across different multi-agent systems based on various LLMs, establishing memory propagation with a trigger-based payload activation as a practical risk to multi-agent systems.",
-   "comment": "",
-   "score": 45,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "From Next Steps to Destinations: Anticipating Analytical Interest in Exploratory Data Analysis",
-   "link": "https://arxiv.org/abs/2612.47733",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47733v1 Announce Type: new Abstract: Exploratory data analysis (EDA) is rarely aimless. Analysts usually have a goal in mind, even when they do not know exactly what it is. Yet the systems that assist EDA mostly predict an analyst's next step: the next query, action, or chart. Alternatively, they ask the analyst to label what they want. We argue that database systems should instead anticipate where an investigation is heading: its destination, the pattern, exception, or set of entities the exploration is converging on. Anticipating destinations requires four shifts in how systems support EDA. Interest should be inferred implicitly from exploration rather than elicited through feedback. Inference should be conditioned on the whole trajectory rather than the current step. Systems should recognise that analytical interest takes several forms. Finally, they should be evaluated with reproducible benchmarks that plant destinations of known kinds and measure how early each is recovered. We describe such a benchmark and use it to examine Multi-Dimensional Interestingness (MDI), a scorer that is agnostic to the query language, alongside simple history-based baselines. On controlled trajectories, history-conditioned scorers recognise a destination's context as soon as a query reveals it. They recover structural and distributional patterns within about a step of the evidence that distinguishes them. The benchmark also exposes what remains hard: compositional patterns, destinations that share a context with a competitor, and detours. We close with a research agenda on interfaces that act on predicted destinations and on studies that test whether doing so accelerates EDA.",
-   "comment": "",
-   "score": 45,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Neural Transition Stitching: Offline RL without Deep Value Functions",
-   "link": "https://arxiv.org/abs/2612.47550",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47550v1 Announce Type: new Abstract: An offline agent may have seen every step needed to reach a goal without ever seeing those steps in sequence. A goal-conditioned policy can stitch these steps together by reaching one subgoal after another. A subgoal is often a complete observation, even when only part of it matters for the next step. For a robot moving a cube, a subgoal that also fixes the gripper's position may force the robot to reproduce an incidental detail of the demonstration. We introduce Neural Transition Stitching (NTS), a method for learning which observation coordinates to specify together in a subgoal. We call each such group a slot. We train a policy to predict actions from the current observation and a subgoal, then read the slots from its weights. The policy sees the full observation, including coordinates we omit from the subgoal. We then freeze the policy, discretize the slots and join transitions from different trajectories in a finite graph. We solve a Bellman equation on this graph to select subgoals. No network is trained on Bellman targets. Across 47 state-based OGBench datasets, NTS averages 73.0% success and exceeds every published mean we compare with on 24 datasets. On the four datasets with three or four cubes, NTS averages 69.9% success, and no published baseline exceeds 17% on any of them. NTS trails recent graph planners in many mazes, especially those with random teleporters. On 50 tasks specified by scalar rewards, we reuse the same slots and policies. Planning for return succeeds in 80.5% of episodes and inferring a single goal from rewards succeeds in 82.0%, compared with 60.3% for Flow Actor-Critic, the best published mean we compare with. This paper is a proof of concept that carefully learned features with strong inductive biases can outperform deep RL methods on many offline tasks, and it motivates rethinking how such features are learned.",
-   "comment": "",
-   "score": 44,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "SQLAct: SQL as the Action Space for Web Agents",
-   "link": "https://arxiv.org/abs/2612.47759",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47759v1 Announce Type: cross Abstract: LLM-based web agents carry out user tasks on websites through UI actions, code, site-specific tools, or compiled programs. However, none of these action spaces is both expressive, i.e., able to express almost any task that a website supports, and succinct, i.e., the intent of a task easily maps onto a short sequence of actions. As a result, existing agents either yield long trajectories or fail to express unseen tasks, leading to low success rates, high latency, and high cost. Our key insight is that many websites are backed by databases, so the tasks on them are representable as SQL statements. Based on this insight, we present SQLAct, a web agent paradigm whose action space is SQL. SQLAct models a website as virtual web tables through a table spec, which binds SQL operations to the actions of the website and is generated automatically by a builder agent, once for each website. At run time, the agent works in a loop whose only action is a SQL statement, and a web SQL engine executes each statement on the live website with query optimizations such as predicate pushdown, order pushdown, and incremental replay. On all 1,344 tasks of WebArena and WebChoreArena with 5 LLMs, SQLAct forms a new Pareto frontier of success rate, cost, and latency. With each model, it achieves the highest success rate on both benchmarks. Overall, SQLAct beats the strongest baselines in success rate by up to 5.2 percentage points while running 2.5x to 3x faster at as little as 1/5 of the cost. The source code is available at https://github.com/Liu-rj/SQLAct.",
-   "comment": "",
-   "score": 44,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "Bayesian Optimization for Full Scaling Analysis of Foundation Models",
-   "link": "https://arxiv.org/abs/2612.47552",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47552v1 Announce Type: new Abstract: Large training runs of foundation models are too expensive to tune directly, so how to scale and how to set every hyperparameter has to be extrapolated from smaller runs. Scaling laws and the prescriptions derived from them only cover a part of this: the loss, and the split of compute between model size and data size. Extrapolating the complete configuration, which we refer to as full scaling analysis, has received little attention, and, to the best of our knowledge, the only existing algorithm for it does not consistently outperform random search. In this work, we introduce ScAn-BO, a Bayesian optimization (BO) algorithm for full scaling analysis that combines a joint probabilistic model of scale parameters and hyperparameters, a prior on how the loss and the optimum change with compute, and an acquisition function that selects the runs most informative about the optimum at the target scale. Further, to evaluate beyond language and vision-language models, we introduce ScAn-Bench-TFM, the first surrogate benchmark for scaling tabular foundation models. Extrapolating to $20\\times$ the compute of the largest observed run, ScAn-BO sets the state of the art across all three model families, with the best average rank at every search budget and up to $5.9\\times$ lower regret than the best baseline.",
-   "comment": "",
-   "score": 43,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "TACO: A Benchmark for Open-Domain Text-to-SQL with Ambiguous and Cross-Database Queries",
-   "link": "https://arxiv.org/abs/2606.14201",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2606.14201v2 Announce Type: replace Abstract: Text-to-SQL aims to translate natural language questions into executable SQL queries over structured databases. Existing benchmarks mainly focus on closed-domain settings with predefined database schemas and well-specified questions, but they fall short in addressing the challenges of open-domain scenarios, such as ambiguous questions, unspecified databases, and cross-database querying. To bridge this gap, we introduce TACO, a benchmark for open-domain Text-to-SQL with Ambiguous and Cross-database queries. TACO consists of 1,500 real-world Text-to-SQL examples based on a smart city data service and 13,000 high-quality synthetic examples generated based on large-scale open data portals, covering diverse domains such as transportation, healthcare, and finance. To construct the synthetic examples, we develop an effective data synthesis pipeline that preserves the complexity of real-world queries. To demonstrate the utility of TACO, we introduce a baseline TACO-SQL composed of question rewriting, table linking, and query planning, to illustrate the challenges posed by TACO and to better understand the limitations of existing Text-to-SQL approaches. Extensive experiments on TACO using a variety of recent Text-to-SQL approaches show that, while TACO-SQL achieves the best results, a significant gap still remains between the existing approaches and human-written SQL. These findings highlight the difficulty of open-domain Text-to-SQL and position TACO as a valuable benchmark to drive future research.",
-   "comment": "",
-   "score": 43,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.LG",
-   "title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
-   "link": "https://arxiv.org/abs/2612.47239",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47239v1 Announce Type: new Abstract: Resource-efficient representation of transient dynamic structural response under axial crushing is challenging for simulations and data-driven models. Nonlinear deformations, progressive folding, and contact are difficult for full-field surrogates, while open, computationally affordable datasets are rare in this domain. This work presents CrashBoxSim, an open simulation model and full-field dataset of the progressive axial crushing of thin-walled aluminum tubes. The simulation model runs on the open-source solver OpenRadioss in minutes per case; its settings are selected on part of the published Langseth--Hopperstad experiments and compared with the remaining, held-out tests. The dataset contains crush trajectories of displacement, stress, and plastic strain for 193 designs with varying wall thickness and impact velocity. As a lightweight baseline, CrashBoxNet is presented, a compact transformer with a Transolver physics-attention backbone that predicts these fields over the response history and trains in under two hours on a single consumer GPU. Two variants are investigated: one with a space-time decoder and one whose readout keeps the plastic strain from decreasing. Reference results for CrashBoxNet, two further neural surrogates (PhysicsNeMo GeoTransolver and a DeepONet), and a classical reduced-order model illustrate the use of the dataset. They show that assessing a surrogate's performance depends on the criterion, the statistic, and the designs considered, and that accurate final-state fields alone do not guarantee a physically consistent trajectory. The simulation models, dataset, evaluator, and baseline model are released as archived records under open licenses and can be used for benchmarking full-field surrogates.",
-   "comment": "",
-   "score": 32,
-   "cached": true
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Independent Overlap-Aware Sampling on Interval Data",
-   "link": "https://arxiv.org/abs/2612.47525",
-   "time": "2026-12-31 13:00",
-   "published_at": "2026-12-31T05:00:00+00:00",
-   "summary": "arXiv:2612.47525v1 Announce Type: new Abstract: Given a query interval $q$, an overlap reporting query returns all data intervals that intersect $q$. Such queries arise naturally in temporal, uncertain, and interval-valued data. However, the output size, i.e., the number of intervals intersecting $q$, can be very large. Independent sampling offers an alternative that returns a small representative sample of the overlap answer. Existing interval samplers use sampling probabilities determined solely by query-independent weights, and thus cannot distinguish intervals by how much they overlap $q$. We introduce independent overlap-aware sampling (IOAS), which draws independent samples from the overlapping intervals, returning each interval $I$ with probability proportional to $w(I,q)=\\alpha(I)+\\beta(I)|I\\cap q|$. Here, $\\alpha(I)$ and $\\beta(I)$ are nonnegative parameters of $I$: $\\alpha(I)$ contributes a query-independent term, and $\\beta(I)$ scales the overlap length $|I\\cap q|$. As the weight $w(I,q)$ depends on the query $q$ and is known only when the query arrives, directly applying existing weighted samplers would require enumerating the overlap answer before sampling. We develop static and fully dynamic indexes that support this query-dependent sampling without enumerating the overlap answer. For a set of $n$ data intervals, our static index uses $O(n)$ space and returns $t$ samples in $O(\\log^2 n+t)$ time, independent of the answer size; a practical variant, which we implement, takes $O(\\log^2 n+t\\log\\log n)$ time. Our fully dynamic index uses $O(n)$ space, supports interval insertions and deletions, and answers queries in $O(\\log^2 n+t\\log n)$ time. Experiments on five real-world datasets show that our indexes often reduce query time by an order of magnitude or more in both static and fully dynamic settings, with construction time, memory usage, and update time comparable to those of state-of-the-art overlap reporting indexes.",
-   "comment": "",
-   "score": 32,
-   "cached": true
   }
  ]
 }
