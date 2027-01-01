@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-02 05:12",
+ "generated_at": "2027-01-02 06:13",
  "raw_total": 283,
  "source_status": {
   "华尔街见闻": "ok",
@@ -107,17 +107,6 @@
    "score": 54
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "哈塞特：特朗普相信沃什能“驾驭美联储内部各方”，2027年美国经济有望延续近3%增长",
-   "link": "https://wallstreetcn.com/articles/3789346",
-   "time": "2027-01-01 05:29",
-   "published_at": "2026-12-31T21:29:20+00:00",
-   "summary": "尽管特朗普刚刚将美联储称为美国“最危险的敌人”，但据白宫首席经济顾问透露，他对亲自选定的美联储主席沃什依然信心十足。 美东时间12月31日，美国白宫国家经济委员会主任凯文·哈塞特在接受CNBC采访时表示，特朗普相信沃什有能力协调美联储内部的政策分歧，即便总统未必认同美联储的每一项决定，美联储犯下重大错误的可能性也微乎其微。 面对美联储持续加息以及油价、铜价上涨带来的通胀压力，哈塞特依然看好2027",
-   "comment": "",
-   "score": 54
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift",
@@ -173,15 +162,15 @@
    "score": 48
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
-   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-the-asset-allocation-playbook-for-2027/",
-   "time": "2026-12-28 21:00",
-   "published_at": "2026-12-28T13:00:42+00:00",
-   "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "哈塞特：特朗普相信沃什能“驾驭美联储内部各方”，2027年美国经济有望延续近3%增长",
+   "link": "https://wallstreetcn.com/articles/3789346",
+   "time": "2027-01-01 05:29",
+   "published_at": "2026-12-31T21:29:20+00:00",
+   "summary": "尽管特朗普刚刚将美联储称为美国“最危险的敌人”，但据白宫首席经济顾问透露，他对亲自选定的美联储主席沃什依然信心十足。 美东时间12月31日，美国白宫国家经济委员会主任凯文·哈塞特在接受CNBC采访时表示，特朗普相信沃什有能力协调美联储内部的政策分歧，即便总统未必认同美联储的每一项决定，美联储犯下重大错误的可能性也微乎其微。 面对美联储持续加息以及油价、铜价上涨带来的通胀压力，哈塞特依然看好2027",
    "comment": "",
-   "score": 44
+   "score": 46
   },
   {
    "group": "学术",
@@ -193,6 +182,17 @@
    "summary": "arXiv:2612.49356v1 Announce Type: new Abstract: Masked diffusion and Edit Flows operate on token sequences with single-token edits. Yet many natural units of generation, from matched parentheses to the children of a tree node, span multiple tokens. Splitting these units into separate edits complicates constraint preservation and discards their dependencies under independent parallel sampling. We introduce Generalized Edit Flows, a framework for discrete generative flows over arbitrary objects and operations. We derive closed-form conditional transition rates from shortest-path distances in the operation graph and establish exact conditional sampling at arbitrary step sizes whenever an alignment exists. Our framework recovers masked diffusion and Edit Flows as special cases. By operating directly on structured objects without serialization, edits can preserve structural constraints throughout generation. A single edit can also write multiple dependent tokens jointly, and we show that grouping decisions into a single edit reduces the minimum KL divergence to a factorized distribution over edits by exactly their total correlation. On MNIST quadtrees with four network calls, editing individual quadrants directly on the tree improves validity from 0.06% to 32.1%, and jointly expanding all four quadrants further raises it to 65.9%. On QM9 with eight network calls, adding matched parentheses, ring closures and molecular fragments to Edit Flows improves SMILES validity from 57.9% to 78.5% under the same backbone and training budget.",
    "comment": "",
    "score": 44
+  },
+  {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "Talk Your Book: The Asset Allocation Playbook for 2027",
+   "link": "https://awealthofcommonsense.com/2026/12/talk-your-book-the-asset-allocation-playbook-for-2027/",
+   "time": "2026-12-28 21:00",
+   "published_at": "2026-12-28T13:00:42+00:00",
+   "summary": "On today’s show we speak with Darby Nielsen from Invesco about the biggest risks and opportunities in 2027, the benefits of model portfolios for advisors, the Fed, AI, defensive stocks and more. The p",
+   "comment": "",
+   "score": 43
   },
   {
    "group": "学术",
@@ -272,6 +272,17 @@
    "score": 24
   },
   {
+   "group": "财经深度",
+   "source": "A Wealth of Common Sense",
+   "title": "The Math of Paying Off Your Debt vs. Investing in Stocks",
+   "link": "https://awealthofcommonsense.com/2027/01/the-math-of-paying-off-your-debt-vs-investing-in-stocks/",
+   "time": "2027-01-02 04:22",
+   "published_at": "2027-01-01T20:22:18+00:00",
+   "summary": "Should someone in their 20s pay off student loans early? What about someone with a mortgage in their 30s? The post The Math of Paying Off Your Debt vs. Investing in Stocks appeared first on A Wealth o",
+   "comment": "",
+   "score": 24
+  },
+  {
    "group": "AI与数据",
    "source": "Latent Space",
    "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
@@ -316,17 +327,6 @@
    "score": 16
   },
   {
-   "group": "财经深度",
-   "source": "A Wealth of Common Sense",
-   "title": "Animal Spirits: We’re Cooked",
-   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-were-cooked/",
-   "time": "2026-12-30 21:00",
-   "published_at": "2026-12-30T13:00:37+00:00",
-   "summary": "On today’s show we discuss the never-ending wave of consumer spending, why businesses keep raising prices, why an average year in the stock market isn’t normal, the anti-bubble in growth stocks, rich ",
-   "comment": "",
-   "score": 16
-  },
-  {
    "group": "AI与数据",
    "source": "Hugging Face",
    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
@@ -340,11 +340,11 @@
   {
    "group": "财经深度",
    "source": "A Wealth of Common Sense",
-   "title": "An Average Year in the Stock Market?",
-   "link": "https://awealthofcommonsense.com/2026/12/an-average-year-in-the-stock-market/",
-   "time": "2026-12-30 12:38",
-   "published_at": "2026-12-30T04:38:38+00:00",
-   "summary": "2026 looks like an average year for the stock market. The post An Average Year in the Stock Market? appeared first on A Wealth of Common Sense. ...",
+   "title": "Animal Spirits: We’re Cooked",
+   "link": "https://awealthofcommonsense.com/2026/12/animal-spirits-were-cooked/",
+   "time": "2026-12-30 21:00",
+   "published_at": "2026-12-30T13:00:37+00:00",
+   "summary": "On today’s show we discuss the never-ending wave of consumer spending, why businesses keep raising prices, why an average year in the stock market isn’t normal, the anti-bubble in growth stocks, rich ",
    "comment": "",
    "score": 15
   },
