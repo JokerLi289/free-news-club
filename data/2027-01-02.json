@@ -1,6 +1,6 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-02 15:13",
+ "generated_at": "2027-01-02 16:16",
  "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
@@ -85,17 +85,6 @@
    "score": 46
   },
   {
-   "group": "快讯",
-   "source": "华尔街见闻",
-   "title": "2026年，金银史诗级暴跌",
-   "link": "https://wallstreetcn.com/articles/3789370",
-   "time": "2027-01-01 15:20",
-   "published_at": "2027-01-01T07:20:46+00:00",
-   "summary": "2026年，黄金和白银由年初的历史高位急转直下， 以美元计的年度下跌金额双双创下纪录 。 加息预期、通胀压力、美元走强和获利资金撤离 ，终结了此前的涨势 。 道琼斯市场数据显示，周四（2026年12月31日）收盘， Comex黄金2026全年下跌17.13%，报3584.70美元/盎司 ，创2013年以来最大年度跌幅。 Comex白银全年重挫39.48%，报42.442美元 ，跌幅为1981年以来",
-   "comment": "",
-   "score": 44
-  },
-  {
    "group": "学术",
    "source": "arXiv cs.LG",
    "title": "Generalized Edit Flows Beyond Single-Token Edits",
@@ -137,7 +126,18 @@
    "published_at": "2027-01-02T05:27:12+00:00",
    "summary": "芯片与AI研究机构SemiAnalysis创始人Dylan Patel公开表示，SpaceX新一代AI模型Grok 5“显然不是”Anthropic旗下Claude的复制品。 这一表态直接回应了近期围绕Grok 5的“蒸馏”质疑。周三，《纽约时报》报道称，SpaceX工程师曾长期使用Claude的输出来改进Grok，随后业内便流传出Grok 5系由Claude“蒸馏”训练而成的指控。 Patel周",
    "comment": "",
-   "score": 40
+   "score": 39
+  },
+  {
+   "group": "快讯",
+   "source": "华尔街见闻",
+   "title": "2026年，金银史诗级暴跌",
+   "link": "https://wallstreetcn.com/articles/3789370",
+   "time": "2027-01-01 15:20",
+   "published_at": "2027-01-01T07:20:46+00:00",
+   "summary": "2026年，黄金和白银由年初的历史高位急转直下， 以美元计的年度下跌金额双双创下纪录 。 加息预期、通胀压力、美元走强和获利资金撤离 ，终结了此前的涨势 。 道琼斯市场数据显示，周四（2026年12月31日）收盘， Comex黄金2026全年下跌17.13%，报3584.70美元/盎司 ，创2013年以来最大年度跌幅。 Comex白银全年重挫39.48%，报42.442美元 ，跌幅为1981年以来",
+   "comment": "",
+   "score": 36
   },
   {
    "group": "快讯",
