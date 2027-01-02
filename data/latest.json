@@ -1,7 +1,7 @@
 {
  "format_version": 3,
- "generated_at": "2027-01-02 12:15",
- "raw_total": 283,
+ "generated_at": "2027-01-02 13:13",
+ "raw_total": 265,
  "source_status": {
   "华尔街见闻": "ok",
   "国家统计局": "ok",
@@ -15,53 +15,9 @@
   "Hugging Face": "ok",
   "Google DeepMind": "ok",
   "arXiv cs.LG": "ok",
-  "arXiv cs.DB": "ok"
+  "arXiv cs.DB": "cached"
  },
  "items": [
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "COAT: Co-Optimizing Agent Trajectory Retrieval",
-   "link": "https://arxiv.org/abs/2612.50514",
-   "time": "2027-01-01 13:00",
-   "published_at": "2027-01-01T05:00:00+00:00",
-   "summary": "arXiv:2612.50514v1 Announce Type: new Abstract: LLM agents retrieve past execution trajectories across vector, graph, and relational stores as episodic memory to guide multi-step rea- soning and avoid repeating earlier mistakes on new agent tasks. Unlike relational query optimization, where equivalent plans return the same answer, changing the query plan structure or parame- ters of a trajectory retrieval plan alters the retrieved memory and changes agent task quality, token consumption, and latency. Op- timizing these plans is challenging because evaluating candidates without an analytical cost model requires costly full-episode agent rollout, plan structures and operator parameters exhibit strong inter-dependencies across a large design space, and heterogeneous workloads favor different retrieval plans. We present COAT, to our knowledge, the first multi-objective optimizer that jointly searches query plans and configurations for cross-storage agent trajectory retrieval. COAT embeds diverse query plans and configurations into a continuous latent space for joint exploration and discovers quality, token, and latency Pareto frontiers under limited budgets via design-space pruning and structure-space Gaussian processes. At runtime, COAT reuses the exploration history with no extra profiling runs to select the optimal retrieval plan for each query. Across three long-horizon agent benchmarks, COAT reaches 1.37x to 5.09x the quality of a no-memory agent. It outperforms six experience-based memory baselines in mean quality with up to 64.2% fewer tokens and 60.3% lower latency. Under the same evaluation budget, COAT discovers Pareto frontiers with up to 113.6% higher normalized hypervolume than competing design-space search methods.",
-   "comment": "",
-   "score": 87
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "Exploring Distributed Vector Databases Performance on HPC Platforms: A Study with Qdrant",
-   "link": "https://arxiv.org/abs/2509.12384",
-   "time": "2027-01-01 13:00",
-   "published_at": "2027-01-01T05:00:00+00:00",
-   "summary": "arXiv:2509.12384v3 Announce Type: replace-cross Abstract: Vector databases have rapidly grown in popularity, enabling efficient similarity search over data such as text, images, and video. They now play a central role in modern AI workflows, aiding large language models by grounding model outputs in external literature through retrieval-augmented generation. Despite their importance, little is known about the performance characteristics of vector databases in high-performance computing (HPC) systems that drive large-scale science. This work presents an empirical study of distributed vector database performance on the Polaris supercomputer in the Argonne Leadership Computing Facility. We construct a realistic biological-text workload from BV-BRC and generate embeddings from the peS2o corpus using Qwen3-Embedding-4B. We select Qdrant to evaluate insertion, index construction, and query latency with up to 32 workers. Informed by practical lessons from our experience, this work takes a first step toward characterizing vector database performance on HPC platforms to guide future research and optimization.",
-   "comment": "",
-   "score": 84
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization",
-   "link": "https://arxiv.org/abs/2612.50427",
-   "time": "2027-01-01 13:00",
-   "published_at": "2027-01-01T05:00:00+00:00",
-   "summary": "arXiv:2612.50427v1 Announce Type: new Abstract: Multi-codebook quantization (MCQ) is widely used for approximate nearest neighbor search, enabling compact storage and fast asymmetric distance computation (ADC). However, conventional methods encode database vectors independently, ignoring spatial redundancy among nearby vectors and limiting accuracy under constrained bit budgets. Our previous method, Spatio-Topological Linkage Quantization (STLQ), exploits such cross-vector redundancy through a compact directed forest, but incurs heavy construction costs and introduces sequential traversal dependencies during retrieval. To address these limitations, we propose STLQ++, an efficient shallow MCQ method that improves accuracy while accelerating both index construction and retrieval. For index construction, STLQ++ introduces a ranked single-deviation encoder that improves code initialization while reducing costly refinements. An alternating full-replay training pipeline further amortizes the repeated construction overhead of the directed forest. For retrieval, we design a SIMD-accelerated scanning scheme over an optimized memory layout, resolving traversal dependencies by decoupling parallel codeword scoring from sequential parent-score accumulation. Moreover, a lightweight ADC calibration reuses existing norm labels to compensate for norm distortion with no extra per-vector storage. Experiments on million- and billion-scale datasets demonstrate that STLQ++ generally achieves lower reconstruction error and favorable recall-throughput trade-offs than existing methods, while substantially reducing construction cost relative to STLQ.",
-   "comment": "",
-   "score": 79
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "When More Cores Hurts: The Vector Database Scaling Paradox in HPC",
-   "link": "https://arxiv.org/abs/2606.08950",
-   "time": "2027-01-01 13:00",
-   "published_at": "2027-01-01T05:00:00+00:00",
-   "summary": "arXiv:2606.08950v2 Announce Type: replace-cross Abstract: Vector databases have been designed and optimized for cloud environments; however, emerging scientific AI workloads (e.g., molecular search, meteorological trajectory detection, and literature-driven hypothesis generation) demand efficient, scalable execution on HPC systems. We present a large-scale evaluation of three state-of-the-art vector databases -- Qdrant, Milvus, and Weaviate -- on two production supercomputers, scaling to 256 distributed workers across 64 compute nodes. We evaluate representative workload patterns -- mixed read/write and write-then-read -- using popular benchmarks, multimodal embeddings, and a novel real-world scientific dataset. Our results reveal that workload characteristics can limit latency reduction, additional cores can reduce query throughput by up to 30.67%, and scaling from 16 to 256 workers (16x) only yields a 5.46x improvement. This scaling paradox exposes the fundamental mismatch between cloud-oriented designs and HPC systems, highlighting the need for new, HPC-aware vector database designs.",
-   "comment": "",
-   "score": 74
-  },
   {
    "group": "快讯",
    "source": "华尔街见闻",
@@ -100,8 +56,8 @@
    "source": "arXiv cs.LG",
    "title": "Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift",
    "link": "https://arxiv.org/abs/2612.49380",
-   "time": "2027-01-01 13:00",
-   "published_at": "2027-01-01T05:00:00+00:00",
+   "time": "2027-01-02 13:00",
+   "published_at": "2027-01-02T05:00:00+00:00",
    "summary": "arXiv:2612.49380v1 Announce Type: new Abstract: Semantic caches verify borderline hits with a small cross-encoder and a calibrated threshold. We stress-test this on three benchmark streams and a real support stream. (1) On 306 LLM-generated minimal pairs, an off-the-shelf verifier accepts 84.0% under forced verification, and in-domain fine-tuning does not help. False accepts alone mislead: a word-level diff of the cached query cuts them to 12.4% mostly by rejecting correct rewordings. On correct edits as small as the adversarial ones, the diff hurts in all eight comparisons, and only an NLI-pretrained cross-encoder with targeted data clearly beats similarity (AUC 0.82-0.86 vs 0.68), still accepting 41-51% of adversarial pairs at 10% false rejects. (2) Margin-based deferral to an LLM judge and a per-request conformal gate do not beat a cost-tuned threshold with periodic recalibration. (3) The discarded retrieval similarity helps only a weak verifier. In a two-candidate cascade the second candidate's correct rate climbs from 0% to 83% as the cache fills, defeating fit-then-freeze calibration. With full feedback an online threshold holds a per-request target (4.8-6.4% at 5%) without a prospective guarantee; neither it nor a frozen threshold nears target for error among accepted hits.",
    "comment": "",
    "score": 54
@@ -111,20 +67,9 @@
    "source": "arXiv cs.LG",
    "title": "Failed Jailbreaks Can Still Break Your LLM",
    "link": "https://arxiv.org/abs/2612.49454",
-   "time": "2027-01-01 13:00",
-   "published_at": "2027-01-01T05:00:00+00:00",
+   "time": "2027-01-02 13:00",
+   "published_at": "2027-01-02T05:00:00+00:00",
    "summary": "arXiv:2612.49454v1 Announce Type: new Abstract: Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely unexplored. In this work, we address this gap by investigating potential harmful side effects of unsuccessful jailbreaks on subsequent model behavior. For instance, an attacker could embed a prompt injection into a public website. Even when it fails to elicit harm, it could trigger negative side effects and degrade performance during subsequent legitimate interactions. We present the first systematic investigation into the aftereffects of failed jailbreaks on continued model behavior. Evaluating seven LLMs across three benchmarks against two optimization-based attacks, a persona attack, and plain harmful requests, we find that failed jailbreaks can considerably degrade downstream model behavior. Our work provides a foundation for researchers and practitioners to systematically detect diverse post-attack side effects, paving the way for mitigation and thus better alignment in future models.",
-   "comment": "",
-   "score": 54
-  },
-  {
-   "group": "学术",
-   "source": "arXiv cs.DB",
-   "title": "RELOAD: A Robust and Efficient Learned Query Optimizer for Database Systems",
-   "link": "https://arxiv.org/abs/2604.14725",
-   "time": "2027-01-01 13:00",
-   "published_at": "2027-01-01T05:00:00+00:00",
-   "summary": "arXiv:2604.14725v2 Announce Type: replace Abstract: Recent advances in query optimization have shifted from traditional rule-based and cost-based techniques towards machine learning-driven approaches. Among these, reinforcement learning (RL) has attracted significant attention due to its ability to optimize long-term performance by learning policies over query planning. However, existing RL-based query optimizers often exhibit unstable performance at the level of individual queries, including severe performance regressions, and require prolonged training to reach the plan quality of expert, cost-based optimizers. These shortcomings make learned query optimizers difficult to deploy in practice and remain a major barrier to their adoption in production database systems. To address these challenges, we present RELOAD, a robust and efficient learned query optimizer for database systems. RELOAD focuses on (i) robustness, by minimizing query-level performance regressions and ensuring consistent optimization behavior across executions, and (ii) efficiency, by accelerating convergence to expert-level plan quality. Through extensive experiments on standard benchmarks, including Join Order Benchmark, TPC-DS, and Star Schema Benchmark, RELOAD demonstrates up to 2.4x higher robustness and 3.1x greater efficiency compared to state-of-the-art RL-based query optimization techniques.",
    "comment": "",
    "score": 54
   },
@@ -133,8 +78,8 @@
    "source": "arXiv cs.LG",
    "title": "Scaling Predictive Coding to Large Language Models",
    "link": "https://arxiv.org/abs/2612.49276",
-   "time": "2027-01-01 13:00",
-   "published_at": "2027-01-01T05:00:00+00:00",
+   "time": "2027-01-02 13:00",
+   "published_at": "2027-01-02T05:00:00+00:00",
    "summary": "arXiv:2612.49276v1 Announce Type: new Abstract: Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this relaxation does not converge in practical time, making predictive coding-based transformers limited to two-layer toy models. We address this by noting that (i) the prediction error of every layer can be weighted by any positive factor without changing the update at convergence, allowing us to set these factors from how much the network amplifies the signal up to each layer, computed with local information; and (ii) heavy-ball momentum allows settling to converge with a number of steps that grows at most linearly with depth, making convergence feasible. However, in single precision, the small changes reaching early layers are still lost to rounding. To this end, we show that (iii) storing the response of each layer to the nudge separately from its activity avoids this, either by solving the linearized problem directly (TanPC) or online, without a frozen copy of the forward pass ($\\Delta$PC). Both allow the use of PC to pretrain a Qwen3-0.6B language model on 1B tokens to the perplexity of backpropagation, and to train a vision transformer on ImageNet to the same accuracy: by far the largest transformer models trained with PC to date. We also study the performance under hardware non-idealities, and show that this settling also tolerates asynchronous updates, device mismatch, saturation and 3-bit weights.",
    "comment": "",
    "score": 49
@@ -166,8 +111,8 @@
    "source": "arXiv cs.LG",
    "title": "Generalized Edit Flows Beyond Single-Token Edits",
    "link": "https://arxiv.org/abs/2612.49356",
-   "time": "2027-01-01 13:00",
-   "published_at": "2027-01-01T05:00:00+00:00",
+   "time": "2027-01-02 13:00",
+   "published_at": "2027-01-02T05:00:00+00:00",
    "summary": "arXiv:2612.49356v1 Announce Type: new Abstract: Masked diffusion and Edit Flows operate on token sequences with single-token edits. Yet many natural units of generation, from matched parentheses to the children of a tree node, span multiple tokens. Splitting these units into separate edits complicates constraint preservation and discards their dependencies under independent parallel sampling. We introduce Generalized Edit Flows, a framework for discrete generative flows over arbitrary objects and operations. We derive closed-form conditional transition rates from shortest-path distances in the operation graph and establish exact conditional sampling at arbitrary step sizes whenever an alignment exists. Our framework recovers masked diffusion and Edit Flows as special cases. By operating directly on structured objects without serialization, edits can preserve structural constraints throughout generation. A single edit can also write multiple dependent tokens jointly, and we show that grouping decisions into a single edit reduces the minimum KL divergence to a factorized distribution over edits by exactly their total correlation. On MNIST quadtrees with four network calls, editing individual quadrants directly on the tree improves validity from 0.06% to 32.1%, and jointly expanding all four quadrants further raises it to 65.9%. On QM9 with eight network calls, adding matched parentheses, ring closures and molecular fragments to Edit Flows improves SMILES validity from 57.9% to 78.5% under the same backbone and training budget.",
    "comment": "",
    "score": 44
@@ -188,8 +133,8 @@
    "source": "arXiv cs.LG",
    "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
    "link": "https://arxiv.org/abs/2612.49238",
-   "time": "2027-01-01 13:00",
-   "published_at": "2027-01-01T05:00:00+00:00",
+   "time": "2027-01-02 13:00",
+   "published_at": "2027-01-02T05:00:00+00:00",
    "summary": "arXiv:2612.49238v1 Announce Type: new Abstract: Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric rules by trial and error in a small empty room, then freezes them. An episodic graph assigns adjacent subgoals to these frozen reflexes and triggers a generic interaction primitive without object labels. On five fresh seeds, evaluated with success criteria fixed in advance, the agent solves 100% of test episodes on all eight non-FourRooms tasks and reaches 64.0% (symbolic) and 66.8% (RGB) on FourRooms, whereas a PPO baseline and a frozen LeJEPA (SIGReg) + PPO baseline trained on the same empty room remain at 0.0% on all DoorKey and Unlock tasks. The only active neural module is the 7,760-weight RGB encoder. Ablations show that a one-step predictor prior degrades control, whereas a softly localised egocentric state removes classifier fragility. Accurate latent prediction and effective control are therefore distinct properties: on safe worlds without costly contact, frozen reflexes and episodic memory suffice, and prediction should matter in risky worlds or imagined rollouts. Full-grid observations, grid-specific engineering and non-matched baseline budgets define the scope of these results.",
    "comment": "",
    "score": 42
@@ -490,6 +435,66 @@
    "summary": "A Co-Written Essay with TELO’s Jason Marks on 140 years of auto winners, losers, & lessons",
    "comment": "",
    "score": -7
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "COAT: Co-Optimizing Agent Trajectory Retrieval",
+   "link": "https://arxiv.org/abs/2612.50514",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2612.50514v1 Announce Type: new Abstract: LLM agents retrieve past execution trajectories across vector, graph, and relational stores as episodic memory to guide multi-step rea- soning and avoid repeating earlier mistakes on new agent tasks. Unlike relational query optimization, where equivalent plans return the same answer, changing the query plan structure or parame- ters of a trajectory retrieval plan alters the retrieved memory and changes agent task quality, token consumption, and latency. Op- timizing these plans is challenging because evaluating candidates without an analytical cost model requires costly full-episode agent rollout, plan structures and operator parameters exhibit strong inter-dependencies across a large design space, and heterogeneous workloads favor different retrieval plans. We present COAT, to our knowledge, the first multi-objective optimizer that jointly searches query plans and configurations for cross-storage agent trajectory retrieval. COAT embeds diverse query plans and configurations into a continuous latent space for joint exploration and discovers quality, token, and latency Pareto frontiers under limited budgets via design-space pruning and structure-space Gaussian processes. At runtime, COAT reuses the exploration history with no extra profiling runs to select the optimal retrieval plan for each query. Across three long-horizon agent benchmarks, COAT reaches 1.37x to 5.09x the quality of a no-memory agent. It outperforms six experience-based memory baselines in mean quality with up to 64.2% fewer tokens and 60.3% lower latency. Under the same evaluation budget, COAT discovers Pareto frontiers with up to 113.6% higher normalized hypervolume than competing design-space search methods.",
+   "comment": "",
+   "score": 86,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "Exploring Distributed Vector Databases Performance on HPC Platforms: A Study with Qdrant",
+   "link": "https://arxiv.org/abs/2509.12384",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2509.12384v3 Announce Type: replace-cross Abstract: Vector databases have rapidly grown in popularity, enabling efficient similarity search over data such as text, images, and video. They now play a central role in modern AI workflows, aiding large language models by grounding model outputs in external literature through retrieval-augmented generation. Despite their importance, little is known about the performance characteristics of vector databases in high-performance computing (HPC) systems that drive large-scale science. This work presents an empirical study of distributed vector database performance on the Polaris supercomputer in the Argonne Leadership Computing Facility. We construct a realistic biological-text workload from BV-BRC and generate embeddings from the peS2o corpus using Qwen3-Embedding-4B. We select Qdrant to evaluate insertion, index construction, and query latency with up to 32 workers. Informed by practical lessons from our experience, this work takes a first step toward characterizing vector database performance on HPC platforms to guide future research and optimization.",
+   "comment": "",
+   "score": 85,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "STLQ++: Efficient Index Construction and Search with Topological Linkage Vector Quantization",
+   "link": "https://arxiv.org/abs/2612.50427",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2612.50427v1 Announce Type: new Abstract: Multi-codebook quantization (MCQ) is widely used for approximate nearest neighbor search, enabling compact storage and fast asymmetric distance computation (ADC). However, conventional methods encode database vectors independently, ignoring spatial redundancy among nearby vectors and limiting accuracy under constrained bit budgets. Our previous method, Spatio-Topological Linkage Quantization (STLQ), exploits such cross-vector redundancy through a compact directed forest, but incurs heavy construction costs and introduces sequential traversal dependencies during retrieval. To address these limitations, we propose STLQ++, an efficient shallow MCQ method that improves accuracy while accelerating both index construction and retrieval. For index construction, STLQ++ introduces a ranked single-deviation encoder that improves code initialization while reducing costly refinements. An alternating full-replay training pipeline further amortizes the repeated construction overhead of the directed forest. For retrieval, we design a SIMD-accelerated scanning scheme over an optimized memory layout, resolving traversal dependencies by decoupling parallel codeword scoring from sequential parent-score accumulation. Moreover, a lightweight ADC calibration reuses existing norm labels to compensate for norm distortion with no extra per-vector storage. Experiments on million- and billion-scale datasets demonstrate that STLQ++ generally achieves lower reconstruction error and favorable recall-throughput trade-offs than existing methods, while substantially reducing construction cost relative to STLQ.",
+   "comment": "",
+   "score": 74,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "When More Cores Hurts: The Vector Database Scaling Paradox in HPC",
+   "link": "https://arxiv.org/abs/2606.08950",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2606.08950v2 Announce Type: replace-cross Abstract: Vector databases have been designed and optimized for cloud environments; however, emerging scientific AI workloads (e.g., molecular search, meteorological trajectory detection, and literature-driven hypothesis generation) demand efficient, scalable execution on HPC systems. We present a large-scale evaluation of three state-of-the-art vector databases -- Qdrant, Milvus, and Weaviate -- on two production supercomputers, scaling to 256 distributed workers across 64 compute nodes. We evaluate representative workload patterns -- mixed read/write and write-then-read -- using popular benchmarks, multimodal embeddings, and a novel real-world scientific dataset. Our results reveal that workload characteristics can limit latency reduction, additional cores can reduce query throughput by up to 30.67%, and scaling from 16 to 256 workers (16x) only yields a 5.46x improvement. This scaling paradox exposes the fundamental mismatch between cloud-oriented designs and HPC systems, highlighting the need for new, HPC-aware vector database designs.",
+   "comment": "",
+   "score": 73,
+   "cached": true
+  },
+  {
+   "group": "学术",
+   "source": "arXiv cs.DB",
+   "title": "RELOAD: A Robust and Efficient Learned Query Optimizer for Database Systems",
+   "link": "https://arxiv.org/abs/2604.14725",
+   "time": "2027-01-01 13:00",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "arXiv:2604.14725v2 Announce Type: replace Abstract: Recent advances in query optimization have shifted from traditional rule-based and cost-based techniques towards machine learning-driven approaches. Among these, reinforcement learning (RL) has attracted significant attention due to its ability to optimize long-term performance by learning policies over query planning. However, existing RL-based query optimizers often exhibit unstable performance at the level of individual queries, including severe performance regressions, and require prolonged training to reach the plan quality of expert, cost-based optimizers. These shortcomings make learned query optimizers difficult to deploy in practice and remain a major barrier to their adoption in production database systems. To address these challenges, we present RELOAD, a robust and efficient learned query optimizer for database systems. RELOAD focuses on (i) robustness, by minimizing query-level performance regressions and ensuring consistent optimization behavior across executions, and (ii) efficiency, by accelerating convergence to expert-level plan quality. Through extensive experiments on standard benchmarks, including Join Order Benchmark, TPC-DS, and Star Schema Benchmark, RELOAD demonstrates up to 2.4x higher robustness and 3.1x greater efficiency compared to state-of-the-art RL-based query optimization techniques.",
+   "comment": "",
+   "score": 52,
+   "cached": true
   }
  ]
 }
